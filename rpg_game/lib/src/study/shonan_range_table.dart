@@ -740,13 +740,21 @@ class ShonanRangeTable {
               'science_shonan_104_chem_acid_02',
               'science_shonan_104_chem_acid_03',
               'science_shonan_104_chem_neutral_01',
-              'science_shonan_104_chem_neutral_02'
+              'science_shonan_104_chem_neutral_02',
+              'science_shonan_104_chem_redox_01',
+              'science_shonan_104_chem_terms_01',
+              'science_shonan_104_chem_terms_02',
+              'science_shonan_104_chem_terms_03'
             ],
             status: RangeStatus.empty,
             materials: const []);
         subjects['biology_basic'] = SubjectExamPlan(
             subjectId: 'biology_basic',
             rangeText: '',
+            committeeSetIds: const [
+              'science_shonan_104_bio_eco_01',
+              'science_shonan_104_bio_terms_05'
+            ],
             status: RangeStatus.empty,
             materials: const []);
         subjects['geography_general'] = SubjectExamPlan(

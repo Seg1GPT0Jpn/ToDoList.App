@@ -55,6 +55,8 @@ PLAN = [
         (['神経系と自律神経', 'ホルモンと血糖・体温'], 'science.biology.body', 'science.biology.body.nerve.hormone'),
         (['免疫'], 'science.biology.body.immunity', 'science.biology.body.immunity.adaptive'),
         (['植生と遷移・バイオーム'], 'science.biology.ecology.vegetation', 'science.biology.ecology.vegetation.succession'),
+        # 後期期末（生態系）
+        (['生態系'], 'science.biology.ecology.ecosystem', 'science.biology.ecology.ecosystem.structure'),
     ]),
     ('chem', 'science', 'science_shonan_104_chem_terms', 'chemistry_basic', [
         (['物質量', '溶液の濃度'], 'science.chemistry.change.mole', 'science.chemistry.change.mole.mole'),

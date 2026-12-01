@@ -131,7 +131,7 @@ const curriculumQuestionCounts = <String, int>{
   'english.eng.exam.common.reading': 3,
   'english.eng.exam.advanced': 10,
   'english.eng.exam.advanced.synthesis': 5,
-  'science': 3680,
+  'science': 3802,
   'science.physics': 623,
   'science.physics.mechanics': 304,
   'science.physics.mechanics.kinematics': 95,
@@ -225,7 +225,7 @@ const curriculumQuestionCounts = <String, int>{
   'science.physics.atom.nucleus.decay': 9,
   'science.physics.atom.nucleus.reaction': 3,
   'science.physics.atom.nucleus.particle': 2,
-  'science.chemistry': 1398,
+  'science.chemistry': 1440,
   'science.chemistry.structure': 139,
   'science.chemistry.structure.life': 35,
   'science.chemistry.structure.life.separation': 8,
@@ -245,7 +245,7 @@ const curriculumQuestionCounts = <String, int>{
   'science.chemistry.structure.bond.polarity': 2,
   'science.chemistry.structure.bond.intermolecular': 1,
   'science.chemistry.structure.bond.metal': 9,
-  'science.chemistry.change': 974,
+  'science.chemistry.change': 1016,
   'science.chemistry.change.mole': 460,
   'science.chemistry.change.mole.mass': 140,
   'science.chemistry.change.mole.mole': 129,
@@ -258,11 +258,11 @@ const curriculumQuestionCounts = <String, int>{
   'science.chemistry.change.acid.ph': 38,
   'science.chemistry.change.acid.neutral': 46,
   'science.chemistry.change.acid.salt': 46,
-  'science.chemistry.change.redox': 37,
-  'science.chemistry.change.redox.oxnum': 24,
-  'science.chemistry.change.redox.agent': 2,
-  'science.chemistry.change.redox.ionization': 5,
-  'science.chemistry.change.redox.cell': 4,
+  'science.chemistry.change.redox': 79,
+  'science.chemistry.change.redox.oxnum': 41,
+  'science.chemistry.change.redox.agent': 12,
+  'science.chemistry.change.redox.ionization': 13,
+  'science.chemistry.change.redox.cell': 11,
   'science.chemistry.state': 68,
   'science.chemistry.state.gas': 35,
   'science.chemistry.state.gas.vapor': 11,
@@ -320,7 +320,7 @@ const curriculumQuestionCounts = <String, int>{
   'science.chemistry.organic.polymer.protein': 10,
   'science.chemistry.organic.polymer.nucleic': 1,
   'science.chemistry.organic.polymer.role': 2,
-  'science.biology': 1108,
+  'science.biology': 1188,
   'science.biology.cell': 112,
   'science.biology.cell.common': 37,
   'science.biology.cell.common.common': 1,
@@ -349,15 +349,15 @@ const curriculumQuestionCounts = <String, int>{
   'science.biology.body.immunity.innate': 23,
   'science.biology.body.immunity.adaptive': 77,
   'science.biology.body.immunity.disease': 32,
-  'science.biology.ecology': 260,
+  'science.biology.ecology': 340,
   'science.biology.ecology.vegetation': 193,
   'science.biology.ecology.vegetation.vegetation': 57,
   'science.biology.ecology.vegetation.succession': 49,
   'science.biology.ecology.vegetation.biome': 74,
-  'science.biology.ecology.ecosystem': 41,
-  'science.biology.ecology.ecosystem.structure': 19,
-  'science.biology.ecology.ecosystem.cycle': 2,
-  'science.biology.ecology.ecosystem.conservation': 7,
+  'science.biology.ecology.ecosystem': 121,
+  'science.biology.ecology.ecosystem.structure': 50,
+  'science.biology.ecology.ecosystem.cycle': 11,
+  'science.biology.ecology.ecosystem.conservation': 35,
   'science.biology.ecology.population': 26,
   'science.biology.ecology.population.population': 6,
   'science.biology.ecology.population.interaction': 7,
@@ -2327,13 +2327,21 @@ const curriculumUnitSets = <String, List<String>>{
   'science.chemistry.change.redox.oxnum': [
     'science_chem_basic_01',
     'science_chemistry_08',
-    'science_formats_01'
+    'science_formats_01',
+    'science_shonan_104_chem_redox_01'
   ],
-  'science.chemistry.change.redox.agent': ['science_v4_02'],
-  'science.chemistry.change.redox.ionization': ['science_chemistry_08'],
+  'science.chemistry.change.redox.agent': [
+    'science_shonan_104_chem_redox_01',
+    'science_v4_02'
+  ],
+  'science.chemistry.change.redox.ionization': [
+    'science_chemistry_08',
+    'science_shonan_104_chem_redox_01'
+  ],
   'science.chemistry.change.redox.cell': [
     'science_chem_basic_01',
-    'science_chemistry_08'
+    'science_chemistry_08',
+    'science_shonan_104_chem_redox_01'
   ],
   'science.chemistry.state.gas': ['science_chemistry_09'],
   'science.chemistry.state.gas.vapor': ['science_chemistry_09'],
@@ -2548,16 +2556,26 @@ const curriculumUnitSets = <String, List<String>>{
     'science_shonan_104_bio_terms_04',
     'science_shonan_104_bio_veg_02'
   ],
-  'science.biology.ecology.ecosystem': ['science_biology_08'],
+  'science.biology.ecology.ecosystem': [
+    'science_biology_08',
+    'science_shonan_104_bio_terms_05'
+  ],
   'science.biology.ecology.ecosystem.structure': [
     'science_bio_basic_01',
     'science_biology_08',
-    'science_biology_16'
+    'science_biology_16',
+    'science_shonan_104_bio_eco_01',
+    'science_shonan_104_bio_terms_05'
   ],
-  'science.biology.ecology.ecosystem.cycle': ['science_v4_02'],
+  'science.biology.ecology.ecosystem.cycle': [
+    'science_shonan_104_bio_eco_01',
+    'science_v4_02'
+  ],
   'science.biology.ecology.ecosystem.conservation': [
     'science_biology_08',
-    'science_biology_16'
+    'science_biology_16',
+    'science_shonan_104_bio_eco_01',
+    'science_shonan_104_bio_terms_05'
   ],
   'science.biology.ecology.population': ['science_biology_16'],
   'science.biology.ecology.population.population': ['science_biology_16'],

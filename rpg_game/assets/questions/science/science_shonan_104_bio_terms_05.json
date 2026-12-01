@@ -1,0 +1,848 @@
+{
+  "setId": "science_shonan_104_bio_terms_05",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "science_shonan_104_bio_terms_05_001",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "knowledge",
+      "prompt": "ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの。これを何という？",
+      "choices": [
+        "生態系",
+        "生物濃縮",
+        "レッドリスト",
+        "キーストーン種"
+      ],
+      "answerIndex": 0,
+      "explanation": "生態系：ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_002",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "thinking",
+      "prompt": "「生態系」の説明として正しいものは？",
+      "choices": [
+        "個体数は多くないが、生態系のバランスを保つのに大きな影響を与える種",
+        "絶滅のおそれがある生物の種をまとめた一覧",
+        "分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること",
+        "ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの"
+      ],
+      "answerIndex": 3,
+      "explanation": "生態系：ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_003",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "knowledge",
+      "prompt": "光合成などで無機物から有機物をつくる生物。これを何という？",
+      "choices": [
+        "生態系",
+        "特定外来生物",
+        "エネルギー効率",
+        "生産者"
+      ],
+      "answerIndex": 3,
+      "explanation": "生産者：光合成などで無機物から有機物をつくる生物。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_004",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "thinking",
+      "prompt": "「生産者」の説明として正しいものは？",
+      "choices": [
+        "ある栄養段階の同化量を、1つ前の栄養段階の同化量で割った割合",
+        "光合成などで無機物から有機物をつくる生物",
+        "ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの",
+        "外来生物法で指定され、許可なく飼育・運搬・野外へ放つことが禁止された生物"
+      ],
+      "answerIndex": 1,
+      "explanation": "生産者：光合成などで無機物から有機物をつくる生物。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_005",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "knowledge",
+      "prompt": "ほかの生物を食べて有機物を得る生物。これを何という？",
+      "choices": [
+        "生産者",
+        "消費者",
+        "栄養段階",
+        "食物連鎖"
+      ],
+      "answerIndex": 1,
+      "explanation": "消費者：ほかの生物を食べて有機物を得る生物。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_006",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "thinking",
+      "prompt": "「消費者」の説明として正しいものは？",
+      "choices": [
+        "「食べる・食べられる」の関係が鎖のようにつながっていること",
+        "生産者・一次消費者・二次消費者…のような、食物連鎖の各段階",
+        "ほかの生物を食べて有機物を得る生物",
+        "光合成などで無機物から有機物をつくる生物"
+      ],
+      "answerIndex": 2,
+      "explanation": "消費者：ほかの生物を食べて有機物を得る生物。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_007",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "knowledge",
+      "prompt": "遺体や排出物の有機物を無機物に分解する生物（菌類・細菌など）。これを何という？",
+      "choices": [
+        "絶滅危惧種",
+        "分解者",
+        "キーストーン種",
+        "エネルギー効率"
+      ],
+      "answerIndex": 1,
+      "explanation": "分解者：遺体や排出物の有機物を無機物に分解する生物（菌類・細菌など）。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_008",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "thinking",
+      "prompt": "「分解者」の説明として正しいものは？",
+      "choices": [
+        "個体数は多くないが、生態系のバランスを保つのに大きな影響を与える種",
+        "絶滅のおそれがある生物の種",
+        "遺体や排出物の有機物を無機物に分解する生物（菌類・細菌など）",
+        "ある栄養段階の同化量を、1つ前の栄養段階の同化量で割った割合"
+      ],
+      "answerIndex": 2,
+      "explanation": "分解者：遺体や排出物の有機物を無機物に分解する生物（菌類・細菌など）。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_009",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "knowledge",
+      "prompt": "「食べる・食べられる」の関係が鎖のようにつながっていること。これを何という？",
+      "choices": [
+        "食物連鎖",
+        "分解者",
+        "窒素固定",
+        "間接効果"
+      ],
+      "answerIndex": 0,
+      "explanation": "食物連鎖：「食べる・食べられる」の関係が鎖のようにつながっていること。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_010",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "thinking",
+      "prompt": "「食物連鎖」の説明として正しいものは？",
+      "choices": [
+        "遺体や排出物の有機物を無機物に分解する生物（菌類・細菌など）",
+        "空気中の窒素を、生物が利用できる窒素化合物に変えるはたらき",
+        "「食べる・食べられる」の関係が鎖のようにつながっていること",
+        "ある生物が、ほかの生物を介して別の生物に影響をおよぼすこと"
+      ],
+      "answerIndex": 2,
+      "explanation": "食物連鎖：「食べる・食べられる」の関係が鎖のようにつながっていること。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_011",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "knowledge",
+      "prompt": "食物連鎖が網の目のように複雑につながっている関係。これを何という？",
+      "choices": [
+        "生物多様性",
+        "エネルギー効率",
+        "生態系",
+        "食物網"
+      ],
+      "answerIndex": 3,
+      "explanation": "食物網：食物連鎖が網の目のように複雑につながっている関係。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_012",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "thinking",
+      "prompt": "「食物網」の説明として正しいものは？",
+      "choices": [
+        "ある栄養段階の同化量を、1つ前の栄養段階の同化量で割った割合",
+        "ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの",
+        "食物連鎖が網の目のように複雑につながっている関係",
+        "遺伝子・種・生態系のそれぞれのレベルでの、生物の多様さ"
+      ],
+      "answerIndex": 2,
+      "explanation": "食物網：食物連鎖が網の目のように複雑につながっている関係。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_013",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "knowledge",
+      "prompt": "生産者・一次消費者・二次消費者…のような、食物連鎖の各段階。これを何という？",
+      "choices": [
+        "生態ピラミッド",
+        "生物濃縮",
+        "栄養段階",
+        "外来生物"
+      ],
+      "answerIndex": 2,
+      "explanation": "栄養段階：生産者・一次消費者・二次消費者…のような、食物連鎖の各段階。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_014",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "thinking",
+      "prompt": "「栄養段階」の説明として正しいものは？",
+      "choices": [
+        "分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること",
+        "生産者・一次消費者・二次消費者…のような、食物連鎖の各段階",
+        "人間の活動によって、本来の生息地以外から持ち込まれた生物",
+        "各栄養段階の個体数・生物量などを、下から積み上げて表したもの"
+      ],
+      "answerIndex": 1,
+      "explanation": "栄養段階：生産者・一次消費者・二次消費者…のような、食物連鎖の各段階。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_015",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "knowledge",
+      "prompt": "各栄養段階の個体数・生物量などを、下から積み上げて表したもの。これを何という？",
+      "choices": [
+        "間接効果",
+        "生態ピラミッド",
+        "食物網",
+        "生物多様性"
+      ],
+      "answerIndex": 1,
+      "explanation": "生態ピラミッド：各栄養段階の個体数・生物量などを、下から積み上げて表したもの。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_016",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "thinking",
+      "prompt": "「生態ピラミッド」の説明として正しいものは？",
+      "choices": [
+        "遺伝子・種・生態系のそれぞれのレベルでの、生物の多様さ",
+        "各栄養段階の個体数・生物量などを、下から積み上げて表したもの",
+        "食物連鎖が網の目のように複雑につながっている関係",
+        "ある生物が、ほかの生物を介して別の生物に影響をおよぼすこと"
+      ],
+      "answerIndex": 1,
+      "explanation": "生態ピラミッド：各栄養段階の個体数・生物量などを、下から積み上げて表したもの。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_017",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "knowledge",
+      "prompt": "ある栄養段階の同化量を、1つ前の栄養段階の同化量で割った割合。これを何という？",
+      "choices": [
+        "食物連鎖",
+        "エネルギー効率",
+        "特定外来生物",
+        "消費者"
+      ],
+      "answerIndex": 1,
+      "explanation": "エネルギー効率：ある栄養段階の同化量を、1つ前の栄養段階の同化量で割った割合。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_018",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "thinking",
+      "prompt": "「エネルギー効率」の説明として正しいものは？",
+      "choices": [
+        "外来生物法で指定され、許可なく飼育・運搬・野外へ放つことが禁止された生物",
+        "ある栄養段階の同化量を、1つ前の栄養段階の同化量で割った割合",
+        "ほかの生物を食べて有機物を得る生物",
+        "「食べる・食べられる」の関係が鎖のようにつながっていること"
+      ],
+      "answerIndex": 1,
+      "explanation": "エネルギー効率：ある栄養段階の同化量を、1つ前の栄養段階の同化量で割った割合。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_019",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "knowledge",
+      "prompt": "分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること。これを何という？",
+      "choices": [
+        "生態系",
+        "食物連鎖",
+        "生物濃縮",
+        "生物多様性"
+      ],
+      "answerIndex": 2,
+      "explanation": "生物濃縮：分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_020",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "thinking",
+      "prompt": "「生物濃縮」の説明として正しいものは？",
+      "choices": [
+        "分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること",
+        "ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの",
+        "「食べる・食べられる」の関係が鎖のようにつながっていること",
+        "遺伝子・種・生態系のそれぞれのレベルでの、生物の多様さ"
+      ],
+      "answerIndex": 0,
+      "explanation": "生物濃縮：分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_021",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "knowledge",
+      "prompt": "川などに流れこんだ少量の有機物が、微生物の分解などで取り除かれること。これを何という？",
+      "choices": [
+        "窒素固定",
+        "生態系",
+        "自然浄化",
+        "栄養段階"
+      ],
+      "answerIndex": 2,
+      "explanation": "自然浄化：川などに流れこんだ少量の有機物が、微生物の分解などで取り除かれること。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_022",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "thinking",
+      "prompt": "「自然浄化」の説明として正しいものは？",
+      "choices": [
+        "ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの",
+        "川などに流れこんだ少量の有機物が、微生物の分解などで取り除かれること",
+        "生産者・一次消費者・二次消費者…のような、食物連鎖の各段階",
+        "空気中の窒素を、生物が利用できる窒素化合物に変えるはたらき"
+      ],
+      "answerIndex": 1,
+      "explanation": "自然浄化：川などに流れこんだ少量の有機物が、微生物の分解などで取り除かれること。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_023",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "knowledge",
+      "prompt": "湖や海に窒素やリンなどの栄養塩類が増えること（赤潮・アオコの原因）。これを何という？",
+      "choices": [
+        "生物多様性",
+        "生物濃縮",
+        "食物網",
+        "富栄養化"
+      ],
+      "answerIndex": 3,
+      "explanation": "富栄養化：湖や海に窒素やリンなどの栄養塩類が増えること（赤潮・アオコの原因）。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_024",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "thinking",
+      "prompt": "「富栄養化」の説明として正しいものは？",
+      "choices": [
+        "分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること",
+        "湖や海に窒素やリンなどの栄養塩類が増えること（赤潮・アオコの原因）",
+        "食物連鎖が網の目のように複雑につながっている関係",
+        "遺伝子・種・生態系のそれぞれのレベルでの、生物の多様さ"
+      ],
+      "answerIndex": 1,
+      "explanation": "富栄養化：湖や海に窒素やリンなどの栄養塩類が増えること（赤潮・アオコの原因）。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_025",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "knowledge",
+      "prompt": "個体数は多くないが、生態系のバランスを保つのに大きな影響を与える種。これを何という？",
+      "choices": [
+        "キーストーン種",
+        "栄養段階",
+        "自然浄化",
+        "窒素固定"
+      ],
+      "answerIndex": 0,
+      "explanation": "キーストーン種：個体数は多くないが、生態系のバランスを保つのに大きな影響を与える種。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_026",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "thinking",
+      "prompt": "「キーストーン種」の説明として正しいものは？",
+      "choices": [
+        "生産者・一次消費者・二次消費者…のような、食物連鎖の各段階",
+        "空気中の窒素を、生物が利用できる窒素化合物に変えるはたらき",
+        "川などに流れこんだ少量の有機物が、微生物の分解などで取り除かれること",
+        "個体数は多くないが、生態系のバランスを保つのに大きな影響を与える種"
+      ],
+      "answerIndex": 3,
+      "explanation": "キーストーン種：個体数は多くないが、生態系のバランスを保つのに大きな影響を与える種。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_027",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "knowledge",
+      "prompt": "ある生物が、ほかの生物を介して別の生物に影響をおよぼすこと。これを何という？",
+      "choices": [
+        "キーストーン種",
+        "間接効果",
+        "栄養段階",
+        "食物網"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接効果：ある生物が、ほかの生物を介して別の生物に影響をおよぼすこと。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_028",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "thinking",
+      "prompt": "「間接効果」の説明として正しいものは？",
+      "choices": [
+        "生産者・一次消費者・二次消費者…のような、食物連鎖の各段階",
+        "食物連鎖が網の目のように複雑につながっている関係",
+        "個体数は多くないが、生態系のバランスを保つのに大きな影響を与える種",
+        "ある生物が、ほかの生物を介して別の生物に影響をおよぼすこと"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接効果：ある生物が、ほかの生物を介して別の生物に影響をおよぼすこと。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_029",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "knowledge",
+      "prompt": "人間の活動によって、本来の生息地以外から持ち込まれた生物。これを何という？",
+      "choices": [
+        "外来生物",
+        "生物濃縮",
+        "富栄養化",
+        "生態系"
+      ],
+      "answerIndex": 0,
+      "explanation": "外来生物：人間の活動によって、本来の生息地以外から持ち込まれた生物。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_030",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "thinking",
+      "prompt": "「外来生物」の説明として正しいものは？",
+      "choices": [
+        "湖や海に窒素やリンなどの栄養塩類が増えること（赤潮・アオコの原因）",
+        "人間の活動によって、本来の生息地以外から持ち込まれた生物",
+        "分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること",
+        "ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの"
+      ],
+      "answerIndex": 1,
+      "explanation": "外来生物：人間の活動によって、本来の生息地以外から持ち込まれた生物。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_031",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "knowledge",
+      "prompt": "外来生物法で指定され、許可なく飼育・運搬・野外へ放つことが禁止された生物。これを何という？",
+      "choices": [
+        "食物連鎖",
+        "特定外来生物",
+        "間接効果",
+        "食物網"
+      ],
+      "answerIndex": 1,
+      "explanation": "特定外来生物：外来生物法で指定され、許可なく飼育・運搬・野外へ放つことが禁止された生物。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_032",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "thinking",
+      "prompt": "「特定外来生物」の説明として正しいものは？",
+      "choices": [
+        "ある生物が、ほかの生物を介して別の生物に影響をおよぼすこと",
+        "食物連鎖が網の目のように複雑につながっている関係",
+        "外来生物法で指定され、許可なく飼育・運搬・野外へ放つことが禁止された生物",
+        "「食べる・食べられる」の関係が鎖のようにつながっていること"
+      ],
+      "answerIndex": 2,
+      "explanation": "特定外来生物：外来生物法で指定され、許可なく飼育・運搬・野外へ放つことが禁止された生物。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_033",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "knowledge",
+      "prompt": "絶滅のおそれがある生物の種。これを何という？",
+      "choices": [
+        "絶滅危惧種",
+        "エネルギー効率",
+        "自然浄化",
+        "消費者"
+      ],
+      "answerIndex": 0,
+      "explanation": "絶滅危惧種：絶滅のおそれがある生物の種。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_034",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "thinking",
+      "prompt": "「絶滅危惧種」の説明として正しいものは？",
+      "choices": [
+        "絶滅のおそれがある生物の種",
+        "ほかの生物を食べて有機物を得る生物",
+        "川などに流れこんだ少量の有機物が、微生物の分解などで取り除かれること",
+        "ある栄養段階の同化量を、1つ前の栄養段階の同化量で割った割合"
+      ],
+      "answerIndex": 0,
+      "explanation": "絶滅危惧種：絶滅のおそれがある生物の種。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_035",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "knowledge",
+      "prompt": "絶滅のおそれがある生物の種をまとめた一覧。これを何という？",
+      "choices": [
+        "自然浄化",
+        "生態系",
+        "生物濃縮",
+        "レッドリスト"
+      ],
+      "answerIndex": 3,
+      "explanation": "レッドリスト：絶滅のおそれがある生物の種をまとめた一覧。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_036",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "category": "thinking",
+      "prompt": "「レッドリスト」の説明として正しいものは？",
+      "choices": [
+        "分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること",
+        "川などに流れこんだ少量の有機物が、微生物の分解などで取り除かれること",
+        "絶滅のおそれがある生物の種をまとめた一覧",
+        "ある地域の生物と、それをとりまく非生物的環境をひとまとまりにしたもの"
+      ],
+      "answerIndex": 2,
+      "explanation": "レッドリスト：絶滅のおそれがある生物の種をまとめた一覧。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_037",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "knowledge",
+      "prompt": "空気中の窒素を、生物が利用できる窒素化合物に変えるはたらき。これを何という？",
+      "choices": [
+        "窒素固定",
+        "富栄養化",
+        "生物濃縮",
+        "消費者"
+      ],
+      "answerIndex": 0,
+      "explanation": "窒素固定：空気中の窒素を、生物が利用できる窒素化合物に変えるはたらき。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_038",
+      "unit": "science.biology.ecology.ecosystem",
+      "category": "thinking",
+      "prompt": "「窒素固定」の説明として正しいものは？",
+      "choices": [
+        "ほかの生物を食べて有機物を得る生物",
+        "分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること",
+        "空気中の窒素を、生物が利用できる窒素化合物に変えるはたらき",
+        "湖や海に窒素やリンなどの栄養塩類が増えること（赤潮・アオコの原因）"
+      ],
+      "answerIndex": 2,
+      "explanation": "窒素固定：空気中の窒素を、生物が利用できる窒素化合物に変えるはたらき。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_039",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "knowledge",
+      "prompt": "遺伝子・種・生態系のそれぞれのレベルでの、生物の多様さ。これを何という？",
+      "choices": [
+        "自然浄化",
+        "生物濃縮",
+        "特定外来生物",
+        "生物多様性"
+      ],
+      "answerIndex": 3,
+      "explanation": "生物多様性：遺伝子・種・生態系のそれぞれのレベルでの、生物の多様さ。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_terms_05_040",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "category": "thinking",
+      "prompt": "「生物多様性」の説明として正しいものは？",
+      "choices": [
+        "外来生物法で指定され、許可なく飼育・運搬・野外へ放つことが禁止された生物",
+        "分解・排出されにくい物質が、食物連鎖を通じて高い濃度で体内に蓄積すること",
+        "川などに流れこんだ少量の有機物が、微生物の分解などで取り除かれること",
+        "遺伝子・種・生態系のそれぞれのレベルでの、生物の多様さ"
+      ],
+      "answerIndex": 3,
+      "explanation": "生物多様性：遺伝子・種・生態系のそれぞれのレベルでの、生物の多様さ。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-chukan",
+        "biology_basic"
+      ]
+    }
+  ]
+}

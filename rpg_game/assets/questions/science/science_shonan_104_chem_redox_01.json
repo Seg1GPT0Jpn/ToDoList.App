@@ -1,0 +1,974 @@
+{
+  "setId": "science_shonan_104_chem_redox_01",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "science_shonan_104_chem_redox_01_001",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "物質が酸素と結びつくことを何という？",
+      "choices": [
+        "還元",
+        "中和",
+        "電離",
+        "酸化"
+      ],
+      "answerIndex": 3,
+      "explanation": "逆に、酸素を失うことを還元という。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_002",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "物質が水素を失うことは、酸化と還元のどちら？",
+      "choices": [
+        "還元",
+        "酸化",
+        "どちらでもない",
+        "中和"
+      ],
+      "answerIndex": 1,
+      "explanation": "水素を受け取ると還元。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_003",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "電子のやりとりで考えたとき、原子が電子を失うことを何という？",
+      "choices": [
+        "還元",
+        "電離",
+        "酸化",
+        "中和"
+      ],
+      "answerIndex": 2,
+      "explanation": "電子を受け取ることが還元。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_004",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "電子のやりとりで考えたとき、原子が電子を受け取ることを何という？",
+      "choices": [
+        "中和",
+        "燃焼",
+        "酸化",
+        "還元"
+      ],
+      "answerIndex": 3,
+      "explanation": "酸化と還元は、電子の受けわたしなので必ず同時に起こる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_005",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "酸化と還元が必ず同時に起こる理由として正しいものは？",
+      "choices": [
+        "水が必ずできるから",
+        "酸素は分解されないから",
+        "反応の前後で質量が変わらないから",
+        "一方が失った電子を、もう一方が受け取るから"
+      ],
+      "answerIndex": 3,
+      "explanation": "このような反応を酸化還元反応という。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_006",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "単体の中の原子の酸化数は？",
+      "choices": [
+        "+1",
+        "0",
+        "元素によって異なる",
+        "−1"
+      ],
+      "answerIndex": 1,
+      "explanation": "例：H₂、O₂、Cu の原子の酸化数はすべて0。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_007",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "化合物の中の水素原子の酸化数は、ふつういくつ？",
+      "choices": [
+        "+2",
+        "+1",
+        "−1",
+        "0"
+      ],
+      "answerIndex": 1,
+      "explanation": "例外：NaH などの金属の水素化物では−1。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_008",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "化合物の中の酸素原子の酸化数は、ふつういくつ？",
+      "choices": [
+        "−1",
+        "−2",
+        "0",
+        "+2"
+      ],
+      "answerIndex": 1,
+      "explanation": "例外：H₂O₂（過酸化水素）では−1。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_009",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "化合物全体の酸化数の合計はいくつ？",
+      "choices": [
+        "原子の数と同じ",
+        "+1",
+        "0",
+        "−1"
+      ],
+      "answerIndex": 2,
+      "explanation": "多原子イオンでは、酸化数の合計がイオンの電荷に等しくなる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_010",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "H₂SO₄ の中の硫黄原子 S の酸化数は？",
+      "choices": [
+        "+2",
+        "−2",
+        "+4",
+        "+6"
+      ],
+      "answerIndex": 3,
+      "explanation": "(+1)×2＋x＋(−2)×4＝0 より x＝+6。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_011",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "SO₂ の中の硫黄原子 S の酸化数は？",
+      "choices": [
+        "+6",
+        "−2",
+        "+2",
+        "+4"
+      ],
+      "answerIndex": 3,
+      "explanation": "x＋(−2)×2＝0 より x＝+4。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_012",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "KMnO₄ の中のマンガン原子 Mn の酸化数は？",
+      "choices": [
+        "+4",
+        "+7",
+        "+6",
+        "+2"
+      ],
+      "answerIndex": 1,
+      "explanation": "(+1)＋x＋(−2)×4＝0 より x＝+7。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_013",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "NH₃ の中の窒素原子 N の酸化数は？",
+      "choices": [
+        "+3",
+        "0",
+        "−3",
+        "+5"
+      ],
+      "answerIndex": 2,
+      "explanation": "x＋(+1)×3＝0 より x＝−3。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_014",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "HNO₃ の中の窒素原子 N の酸化数は？",
+      "choices": [
+        "+3",
+        "+4",
+        "+5",
+        "−3"
+      ],
+      "answerIndex": 2,
+      "explanation": "(+1)＋x＋(−2)×3＝0 より x＝+5。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_015",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "Cr₂O₇²⁻ の中のクロム原子 Cr の酸化数は？",
+      "choices": [
+        "+6",
+        "+3",
+        "+7",
+        "+12"
+      ],
+      "answerIndex": 0,
+      "explanation": "2x＋(−2)×7＝−2 より x＝+6。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_016",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "反応の前後で、ある原子の酸化数が増加した。その原子はどうなった？",
+      "choices": [
+        "酸化された",
+        "変化していない",
+        "中和された",
+        "還元された"
+      ],
+      "answerIndex": 0,
+      "explanation": "酸化数が増える＝酸化された、減る＝還元された。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_017",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "CuO ＋ H₂ → Cu ＋ H₂O の反応で、還元された物質は？",
+      "choices": [
+        "Cu",
+        "H₂",
+        "H₂O",
+        "CuO"
+      ],
+      "answerIndex": 3,
+      "explanation": "Cu の酸化数が +2 → 0 に減ったので、CuO は還元された（H₂ は酸化された）。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_018",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "相手の物質を酸化し、自分自身は還元される物質を何という？",
+      "choices": [
+        "酸化剤",
+        "触媒",
+        "指示薬",
+        "還元剤"
+      ],
+      "answerIndex": 0,
+      "explanation": "酸化剤は相手から電子を受け取る。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_019",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "相手の物質を還元し、自分自身は酸化される物質を何という？",
+      "choices": [
+        "触媒",
+        "酸化剤",
+        "中和剤",
+        "還元剤"
+      ],
+      "answerIndex": 3,
+      "explanation": "還元剤は相手に電子を与える。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_020",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "次のうち、酸化剤としてよく使われるものは？",
+      "choices": [
+        "ナトリウム",
+        "過マンガン酸カリウム",
+        "シュウ酸",
+        "硫化水素"
+      ],
+      "answerIndex": 1,
+      "explanation": "硫酸酸性の水溶液中では MnO₄⁻（赤紫色）が Mn²⁺（ほぼ無色）に変わる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_021",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "次のうち、還元剤としてよく使われるものは？",
+      "choices": [
+        "過マンガン酸カリウム",
+        "二クロム酸カリウム",
+        "シュウ酸",
+        "濃硝酸"
+      ],
+      "answerIndex": 2,
+      "explanation": "シュウ酸 (COOH)₂ は酸化されて CO₂ になる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_022",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "硫酸酸性の過マンガン酸カリウム水溶液が還元剤と反応すると、色はどう変わる？",
+      "choices": [
+        "無色から赤紫色になる",
+        "青色から無色になる",
+        "赤紫色からほぼ無色になる",
+        "黄色から赤色になる"
+      ],
+      "answerIndex": 2,
+      "explanation": "MnO₄⁻（赤紫色）→ Mn²⁺（ほぼ無色）。この色の変化で終点がわかる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_023",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "過酸化水素 H₂O₂ の性質として正しいものは？",
+      "choices": [
+        "いつも還元剤としてだけはたらく",
+        "いつも酸化剤としてだけはたらく",
+        "酸化還元反応をしない",
+        "相手によって酸化剤にも還元剤にもなる"
+      ],
+      "answerIndex": 3,
+      "explanation": "ふつうは酸化剤。KMnO₄ のような強い酸化剤と反応するときは還元剤になる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_024",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "二酸化硫黄 SO₂ が、硫化水素 H₂S と反応するときのはたらきは？",
+      "choices": [
+        "中和剤",
+        "還元剤",
+        "触媒",
+        "酸化剤"
+      ],
+      "answerIndex": 3,
+      "explanation": "SO₂ はふつう還元剤だが、H₂S のような強い還元剤に対しては酸化剤としてはたらく。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_025",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "酸化剤や還元剤が電子をやりとりするようすを、電子 e⁻ を使って表した式を何という？",
+      "choices": [
+        "構造式",
+        "半反応式（電子を含むイオン反応式）",
+        "組成式",
+        "熱化学方程式"
+      ],
+      "answerIndex": 1,
+      "explanation": "酸化剤と還元剤の半反応式から電子を消去すると、全体の反応式が得られる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_026",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "酸化剤と還元剤がちょうど反応するときに成り立つ関係は？",
+      "choices": [
+        "酸化剤と還元剤の物質量が必ず等しい",
+        "酸化剤が受け取る電子の物質量＝還元剤が与える電子の物質量",
+        "酸化剤と還元剤の体積が等しい",
+        "酸化剤と還元剤の質量が等しい"
+      ],
+      "answerIndex": 1,
+      "explanation": "この関係を使うのが酸化還元滴定。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_027",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "濃度のわかった酸化剤（または還元剤）を使って、相手の濃度を求める操作を何という？",
+      "choices": [
+        "再結晶",
+        "中和滴定",
+        "酸化還元滴定",
+        "蒸留"
+      ],
+      "answerIndex": 2,
+      "explanation": "過マンガン酸カリウムを使う滴定では、指示薬なしで色の変化から終点がわかる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_028",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "金属の単体が水溶液中で電子を失って陽イオンになろうとする性質を何という？",
+      "choices": [
+        "イオン化傾向",
+        "電子親和力",
+        "電気陰性度",
+        "イオン化エネルギー"
+      ],
+      "answerIndex": 0,
+      "explanation": "イオン化傾向が大きい金属ほど酸化されやすい（強い還元剤）。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_029",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "次のうち、イオン化傾向が最も大きい金属は？",
+      "choices": [
+        "カリウム K",
+        "金 Au",
+        "銀 Ag",
+        "銅 Cu"
+      ],
+      "answerIndex": 0,
+      "explanation": "K＞Ca＞Na＞Mg＞Al＞Zn＞Fe＞Ni＞Sn＞Pb＞(H₂)＞Cu＞Hg＞Ag＞Pt＞Au。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_030",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "次のうち、イオン化傾向が最も小さい金属は？",
+      "choices": [
+        "鉄 Fe",
+        "鉛 Pb",
+        "金 Au",
+        "亜鉛 Zn"
+      ],
+      "answerIndex": 2,
+      "explanation": "金や白金は王水にしか溶けない。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_031",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "硫酸銅(Ⅱ)水溶液に亜鉛板を入れたときに起こることは？",
+      "choices": [
+        "亜鉛が溶け、亜鉛板の表面に銅が析出する",
+        "何も起こらない",
+        "銅が溶けて亜鉛が析出する",
+        "水素が激しく発生する"
+      ],
+      "answerIndex": 0,
+      "explanation": "イオン化傾向 Zn＞Cu なので、Zn が電子を出して Zn²⁺ になり、Cu²⁺ が電子を受け取って Cu になる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_032",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "硝酸銀水溶液に銅線を入れると、銅線のまわりに銀が析出した。このことからわかるイオン化傾向の大小は？",
+      "choices": [
+        "比べられない",
+        "Cu＞Ag",
+        "Cu＝Ag",
+        "Ag＞Cu"
+      ],
+      "answerIndex": 1,
+      "explanation": "イオン化傾向の大きい金属が溶け、小さい金属のイオンが単体として出てくる（銀樹）。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_033",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "常温の水と激しく反応して水素を発生する金属は？",
+      "choices": [
+        "ナトリウム Na",
+        "鉄 Fe",
+        "銀 Ag",
+        "銅 Cu"
+      ],
+      "answerIndex": 0,
+      "explanation": "K・Ca・Na は常温の水と反応する。Mg は熱水、Al・Zn・Fe は高温の水蒸気と反応する。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_034",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "希塩酸や希硫酸と反応しても、水素を発生しない金属は？",
+      "choices": [
+        "マグネシウム Mg",
+        "銅 Cu",
+        "鉄 Fe",
+        "亜鉛 Zn"
+      ],
+      "answerIndex": 1,
+      "explanation": "水素よりイオン化傾向が小さい Cu・Hg・Ag は希酸に溶けない（Cu は硝酸や熱濃硫酸には溶ける）。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_035",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "濃硝酸に入れると表面にち密な酸化物の膜ができて、内部が反応しなくなる金属は？",
+      "choices": [
+        "銀 Ag",
+        "ナトリウム Na",
+        "銅 Cu",
+        "アルミニウム Al"
+      ],
+      "answerIndex": 3,
+      "explanation": "この状態を不動態という。Fe・Ni・Al で起こる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_036",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "酸化還元反応で放出されるエネルギーを、電気エネルギーとして取り出す装置は？",
+      "choices": [
+        "電気分解装置",
+        "触媒",
+        "変圧器",
+        "電池"
+      ],
+      "answerIndex": 3,
+      "explanation": "イオン化傾向の異なる2種類の金属を電解質の水溶液にひたすとつくれる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_037",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "電池で、電子が流れ出る側の電極を何という？",
+      "choices": [
+        "陰極",
+        "負極",
+        "正極",
+        "陽極"
+      ],
+      "answerIndex": 1,
+      "explanation": "負極では酸化反応、正極では還元反応が起こる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_038",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "亜鉛と銅を使った電池で、負極になるのは？",
+      "choices": [
+        "どちらにもなる",
+        "亜鉛",
+        "銅",
+        "電解液"
+      ],
+      "answerIndex": 1,
+      "explanation": "イオン化傾向の大きい亜鉛が電子を出して Zn²⁺ になる（酸化）ので負極。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_039",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "亜鉛板を硫酸亜鉛水溶液に、銅板を硫酸銅(Ⅱ)水溶液にひたし、素焼き板で仕切った電池を何という？",
+      "choices": [
+        "燃料電池",
+        "ダニエル電池",
+        "ボルタ電池",
+        "鉛蓄電池"
+      ],
+      "answerIndex": 1,
+      "explanation": "正極では Cu²⁺ ＋ 2e⁻ → Cu の反応が起こる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_040",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "充電してくり返し使える電池を何という？",
+      "choices": [
+        "乾電池",
+        "二次電池（蓄電池）",
+        "一次電池",
+        "燃料電池"
+      ],
+      "answerIndex": 1,
+      "explanation": "例：鉛蓄電池、リチウムイオン電池。充電できない電池は一次電池。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_041",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "鉄鉱石（酸化鉄）をコークスなどで還元して鉄を取り出すような、鉱石から金属を取り出す操作を何という？",
+      "choices": [
+        "再結晶",
+        "中和",
+        "製錬",
+        "精錬だけ"
+      ],
+      "answerIndex": 2,
+      "explanation": "溶鉱炉では、コークスから生じた一酸化炭素 CO が酸化鉄を還元する。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    },
+    {
+      "id": "science_shonan_104_chem_redox_01_042",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "アルミニウムを酸化アルミニウムから取り出すときに、炭素などで還元せずに溶融塩電解を使う理由は？",
+      "choices": [
+        "アルミニウムはイオン化傾向が大きく、還元しにくいから",
+        "アルミニウムは酸素と結びつかないから",
+        "酸化アルミニウムは水によく溶けるから",
+        "アルミニウムは貴金属だから"
+      ],
+      "answerIndex": 0,
+      "explanation": "イオン化傾向の大きい金属は、融解した塩を電気分解して取り出す。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "chemistry_basic",
+        "redox"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,928 @@
+{
+  "setId": "science_shonan_104_bio_eco_01",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "science_shonan_104_bio_eco_01_001",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "ある地域に生活するすべての生物と、それをとりまく非生物的環境をまとめて何という？",
+      "choices": [
+        "バイオーム",
+        "生物群集",
+        "個体群",
+        "生態系"
+      ],
+      "answerIndex": 3,
+      "explanation": "生物どうし、生物と環境が影響しあう1つのまとまりとしてとらえたもの。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_002",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "光・温度・水・大気・土壌など、生物をとりまく生物以外の環境を何という？",
+      "choices": [
+        "生物的環境",
+        "体内環境",
+        "非生物的環境",
+        "生物群集"
+      ],
+      "answerIndex": 2,
+      "explanation": "非生物的環境が生物に影響を与えることを作用、生物が環境に影響を与えることを環境形成作用という。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_003",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "生物が非生物的環境に影響を与えること（例：森林が林床を暗くする）を何という？",
+      "choices": [
+        "遷移",
+        "相互作用",
+        "環境形成作用",
+        "作用"
+      ],
+      "answerIndex": 2,
+      "explanation": "逆に、非生物的環境が生物に影響を与えることを作用という。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_004",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "光合成によって無機物から有機物をつくる生物を、生態系の中で何という？",
+      "choices": [
+        "捕食者",
+        "分解者",
+        "生産者",
+        "消費者"
+      ],
+      "answerIndex": 2,
+      "explanation": "植物や藻類、シアノバクテリアなど。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_005",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "ほかの生物がつくった有機物を取りこんで利用する生物を、生態系の中で何という？",
+      "choices": [
+        "生産者",
+        "分解者",
+        "独立栄養生物",
+        "消費者"
+      ],
+      "answerIndex": 3,
+      "explanation": "植物を食べる一次消費者、それを食べる二次消費者……と続く。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_006",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "遺体や排出物の有機物を無機物に分解するはたらきをもつ消費者を、特に何という？",
+      "choices": [
+        "分解者",
+        "生産者",
+        "一次消費者",
+        "高次消費者"
+      ],
+      "answerIndex": 0,
+      "explanation": "菌類（カビ・キノコ）や細菌など。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_007",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "植物を食べる動物（植物食性動物）は、消費者のうち何にあたる？",
+      "choices": [
+        "分解者",
+        "一次消費者",
+        "二次消費者",
+        "生産者"
+      ],
+      "answerIndex": 1,
+      "explanation": "一次消費者を食べる動物が二次消費者。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_008",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "生産者から始まり、高次の消費者へと段階的に並べたそれぞれの段階を何という？",
+      "choices": [
+        "食物網",
+        "生態ピラミッド",
+        "個体群",
+        "栄養段階"
+      ],
+      "answerIndex": 3,
+      "explanation": "生産者・一次消費者・二次消費者……のそれぞれの段階。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_009",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "「食べる・食べられる」の関係が1本の鎖のようにつながったものを何という？",
+      "choices": [
+        "食物網",
+        "物質循環",
+        "食物連鎖",
+        "栄養段階"
+      ],
+      "answerIndex": 2,
+      "explanation": "実際には、1種の生物が何種類もの生物を食べるので網の目のようになる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_010",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "食物連鎖が複雑にからみ合い、網の目のようになったものを何という？",
+      "choices": [
+        "食物網",
+        "生物群集",
+        "食物連鎖",
+        "生態ピラミッド"
+      ],
+      "answerIndex": 0,
+      "explanation": "多くの動物は複数の種を食べ、複数の種に食べられる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_011",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "栄養段階ごとの個体数や生物量を、下から積み上げて表した図を何という？",
+      "choices": [
+        "光合成曲線",
+        "系統樹",
+        "生態ピラミッド",
+        "食物網"
+      ],
+      "answerIndex": 2,
+      "explanation": "個体数ピラミッド・生物量ピラミッドなどがあり、ふつう上の段階ほど小さくなる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_012",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "食物網の上位にいて、生態系のバランスを保つのに大きな影響をもつ種を何という？",
+      "choices": [
+        "外来生物",
+        "キーストーン種",
+        "優占種",
+        "先駆種"
+      ],
+      "answerIndex": 1,
+      "explanation": "例：ラッコ。ラッコがいなくなるとウニが増え、ケルプ（海藻）の林が減る。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_013",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "ラッコが減った海で、ウニが増えて海藻の林（ケルプの森）が減った。この例から言えることは？",
+      "choices": [
+        "ウニは生産者である",
+        "ラッコは海藻を直接食べる",
+        "食物網は生態系に影響しない",
+        "捕食者が、直接食べない生物にも間接的に影響を与えることがある"
+      ],
+      "answerIndex": 3,
+      "explanation": "ラッコ→ウニ→海藻のように、ある生物の増減が別の生物に連鎖的に影響することを間接効果という。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_014",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "ある生物が、直接食べる・食べられる関係にない生物に、ほかの生物を通して影響を与えることを何という？",
+      "choices": [
+        "富栄養化",
+        "生物濃縮",
+        "間接効果",
+        "環境形成作用"
+      ],
+      "answerIndex": 2,
+      "explanation": "ラッコとケルプの関係など。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_015",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "ふつう生態ピラミッドが上の段階ほど小さくなる理由として最も適切なものは？",
+      "choices": [
+        "上の段階の生物ほど体が小さいから",
+        "上の段階の生物は光合成をするから",
+        "取りこんだエネルギーの多くが呼吸などで失われ、上の段階に渡る量が減るから",
+        "分解者が上の段階の生物だけを分解するから"
+      ],
+      "answerIndex": 2,
+      "explanation": "各段階で使われたり熱として失われたりするので、次の段階に渡るエネルギーは一部だけ。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_016",
+      "unit": "science.biology.ecology.ecosystem.cycle",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "炭素は、大気中では主にどのような形で存在する？",
+      "choices": [
+        "メタンだけ",
+        "二酸化炭素",
+        "グルコース",
+        "炭酸カルシウム"
+      ],
+      "answerIndex": 1,
+      "explanation": "生産者が光合成で取りこみ、呼吸や燃焼で大気にもどる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_017",
+      "unit": "science.biology.ecology.ecosystem.cycle",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "大気中の二酸化炭素を有機物に取りこむはたらきは？",
+      "choices": [
+        "光合成",
+        "燃焼",
+        "窒素固定",
+        "呼吸"
+      ],
+      "answerIndex": 0,
+      "explanation": "生産者が光エネルギーを使って行う。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_018",
+      "unit": "science.biology.ecology.ecosystem.cycle",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "生物が有機物を分解して二酸化炭素を大気にもどすはたらきは？",
+      "choices": [
+        "窒素固定",
+        "呼吸",
+        "脱窒",
+        "光合成"
+      ],
+      "answerIndex": 1,
+      "explanation": "生産者・消費者・分解者のすべてが行う。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_019",
+      "unit": "science.biology.ecology.ecosystem.cycle",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "炭素は生態系の中を循環するが、エネルギーは循環しない。エネルギーの流れとして正しいものは？",
+      "choices": [
+        "分解者が熱エネルギーを光エネルギーにもどす",
+        "熱エネルギーが生産者にもどって再び使われる",
+        "光エネルギーが化学エネルギーとして有機物に入り、最後は熱エネルギーとして生態系の外に出ていく",
+        "エネルギーは生態系の中でふえ続ける"
+      ],
+      "answerIndex": 2,
+      "explanation": "物質は循環するが、エネルギーは一方向に流れて熱として失われる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_020",
+      "unit": "science.biology.ecology.ecosystem.cycle",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "大気中の窒素（N₂）をアンモニウムイオンなどに変えるはたらきを何という？",
+      "choices": [
+        "窒素固定",
+        "光合成",
+        "硝化",
+        "脱窒"
+      ],
+      "answerIndex": 0,
+      "explanation": "根粒菌・アゾトバクター・一部のシアノバクテリアなどが行う。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_021",
+      "unit": "science.biology.ecology.ecosystem.cycle",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "マメ科植物の根にすみつき、窒素固定を行う細菌は？",
+      "choices": [
+        "根粒菌",
+        "乳酸菌",
+        "硝化菌",
+        "大腸菌"
+      ],
+      "answerIndex": 0,
+      "explanation": "植物から有機物を受け取り、窒素化合物を植物に渡す。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_022",
+      "unit": "science.biology.ecology.ecosystem.cycle",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "アンモニウムイオンを硝酸イオンに変える細菌をまとめて何という？",
+      "choices": [
+        "分解者だけ",
+        "硝化菌",
+        "脱窒素細菌",
+        "根粒菌"
+      ],
+      "answerIndex": 1,
+      "explanation": "亜硝酸菌と硝酸菌がはたらく。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_023",
+      "unit": "science.biology.ecology.ecosystem.cycle",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "植物が根から吸収した硝酸イオンなどを使って、タンパク質などの有機窒素化合物をつくるはたらきは？",
+      "choices": [
+        "炭酸同化",
+        "窒素固定",
+        "窒素同化",
+        "脱窒"
+      ],
+      "answerIndex": 2,
+      "explanation": "動物は植物などを食べて有機窒素化合物を得る。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_024",
+      "unit": "science.biology.ecology.ecosystem.cycle",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "土の中の硝酸イオンを窒素（N₂）にもどして大気中に放出するはたらきは？",
+      "choices": [
+        "窒素固定",
+        "硝化",
+        "窒素同化",
+        "脱窒"
+      ],
+      "answerIndex": 3,
+      "explanation": "脱窒素細菌のはたらき。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_025",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "生態系が、かく乱を受けても元に近い状態にもどろうとする性質を何という？",
+      "choices": [
+        "富栄養化",
+        "環境形成作用",
+        "生物濃縮",
+        "復元力"
+      ],
+      "answerIndex": 3,
+      "explanation": "かく乱が大きすぎると元にもどらず、別の生態系に変わることもある。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_026",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "台風・山火事・人間の開発などで、生態系の一部が破壊されることを何という？",
+      "choices": [
+        "自然浄化",
+        "遷移",
+        "環境形成作用",
+        "かく乱"
+      ],
+      "answerIndex": 3,
+      "explanation": "中規模のかく乱がときどき起こると、多様な種が共存しやすい（中規模かく乱説）。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_027",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "川や海に流れこんだ有機物が、微生物のはたらきや希釈によって減っていくことを何という？",
+      "choices": [
+        "窒素固定",
+        "自然浄化",
+        "富栄養化",
+        "生物濃縮"
+      ],
+      "answerIndex": 1,
+      "explanation": "流れこむ量が浄化の能力をこえると水質が悪くなる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_028",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "湖や内湾に窒素やリンなどの栄養塩類が増えすぎることを何という？",
+      "choices": [
+        "生物濃縮",
+        "酸性化",
+        "自然浄化",
+        "富栄養化"
+      ],
+      "answerIndex": 3,
+      "explanation": "植物プランクトンが大量に増え、アオコ（淡水）や赤潮（海）が発生する。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_029",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "富栄養化した海で植物プランクトンが大量発生し、海の色が変わる現象は？",
+      "choices": [
+        "赤潮",
+        "黒潮",
+        "アオコ",
+        "青潮"
+      ],
+      "answerIndex": 0,
+      "explanation": "湖沼などの淡水ではアオコ（水の華）という。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_030",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "分解されにくく体外に出にくい物質が、食物連鎖を通して高次の消費者ほど高い濃度でたまる現象は？",
+      "choices": [
+        "富栄養化",
+        "窒素固定",
+        "自然浄化",
+        "生物濃縮"
+      ],
+      "answerIndex": 3,
+      "explanation": "DDT・PCB・有機水銀など。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_031",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "生物濃縮で、最も高い濃度で物質がたまりやすいのはどの生物？",
+      "choices": [
+        "植物プランクトン",
+        "分解者の細菌",
+        "食物連鎖の上位にいる大型の鳥や魚",
+        "動物プランクトン"
+      ],
+      "answerIndex": 2,
+      "explanation": "食べるたびに物質がたまり、上の段階ほど濃くなる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_032",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "人間の活動によって、本来の生息地から別の地域に持ちこまれて定着した生物を何という？",
+      "choices": [
+        "キーストーン種",
+        "先駆種",
+        "外来生物",
+        "在来生物"
+      ],
+      "answerIndex": 2,
+      "explanation": "もとからそこにいた生物は在来生物という。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_033",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "外来生物のうち、生態系や農林水産業などに大きな被害を与えるものとして法律で指定され、飼育や輸入が規制されているものを何という？",
+      "choices": [
+        "天然記念物",
+        "特定外来生物",
+        "在来生物",
+        "絶滅危惧種"
+      ],
+      "answerIndex": 1,
+      "explanation": "例：オオクチバス（ブラックバス）、アライグマ、フイリマングースなど。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_034",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "沖縄でハブを退治するために持ちこまれたマングースについて、実際に起こったこととして正しいものは？",
+      "choices": [
+        "すぐに全滅して影響はなかった",
+        "ハブだけを食べて、ほかの生物には影響しなかった",
+        "ハブではなく、ヤンバルクイナなどの在来の生物を多く捕食して数を減らした",
+        "在来生物の数が増えた"
+      ],
+      "answerIndex": 2,
+      "explanation": "外来生物は、天敵がいないなどの理由で在来生物に大きな影響を与えることがある。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_035",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "絶滅のおそれがある生物をまとめた資料を何という？",
+      "choices": [
+        "レッドリスト（レッドデータブック）",
+        "系統樹",
+        "ハザードマップ",
+        "外来生物リスト"
+      ],
+      "answerIndex": 0,
+      "explanation": "環境省やIUCNが作成している。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_036",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "地球上に多様な生物が存在すること（生態系・種・遺伝子の多様性）を何という？",
+      "choices": [
+        "富栄養化",
+        "生物濃縮",
+        "環境形成作用",
+        "生物多様性"
+      ],
+      "answerIndex": 3,
+      "explanation": "生態系の多様性・種の多様性・遺伝的多様性の3つのレベルで考える。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_037",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "農地や雑木林など、人の手が適度に入ることで保たれてきた身近な自然を何という？",
+      "choices": [
+        "里山",
+        "干潟",
+        "極相林",
+        "原生林"
+      ],
+      "answerIndex": 0,
+      "explanation": "人が使わなくなると、遷移が進んで生物の種類が変わることがある。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_038",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "水や食料・木材の供給、水の浄化、気候の調節など、人間が生態系から受けている恵みを何という？",
+      "choices": [
+        "生物多様性",
+        "自然浄化",
+        "環境形成作用",
+        "生態系サービス"
+      ],
+      "answerIndex": 3,
+      "explanation": "供給・調整・文化・基盤の4つのサービスに分けられる。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_039",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "knowledge",
+      "prompt": "大気中の二酸化炭素などが増え、地表の熱が宇宙に逃げにくくなって気温が上がる現象を何という？",
+      "choices": [
+        "酸性雨",
+        "地球温暖化",
+        "オゾン層の破壊",
+        "富栄養化"
+      ],
+      "answerIndex": 1,
+      "explanation": "二酸化炭素やメタンなどを温室効果ガスという。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    },
+    {
+      "id": "science_shonan_104_bio_eco_01_040",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true,
+      "category": "thinking",
+      "prompt": "干潟が生態系の中で果たしている役割として適切なものは？",
+      "choices": [
+        "大気中の窒素を固定する",
+        "海水を淡水に変える",
+        "光合成をまったく行わない",
+        "多くの生物のすみかとなり、水中の有機物を分解して水を浄化する"
+      ],
+      "answerIndex": 3,
+      "explanation": "干潟の貝やゴカイ、微生物が有機物を取りこみ、水質の浄化に役立つ。",
+      "targetGrade": "1",
+      "phase": "teikiTest",
+      "tags": [
+        "shonan-hs-104",
+        "kouki-kimatsu",
+        "biology_basic",
+        "ecosystem"
+      ]
+    }
+  ]
+}
