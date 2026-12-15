@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:rpg_game/rpg_game.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../app/asset_path.dart';
 import '../app/services.dart';
 import '../vocab/vocab_home.dart';
 import '../vocab/vocab_store.dart';
@@ -103,8 +104,6 @@ class _G {
     Color(0xFF3FB6FF),
     Color(0xFF7A6BFF),
   ];
-  static const grass = Color(0xFF7ED957);
-  static const grassDark = Color(0xFF4CAF50);
   static const ink = Color(0xFF2A2350);
   static const soft = Color(0xFF7A7398);
   static const gold = Color(0xFFFFC93C);
@@ -139,6 +138,20 @@ class _G {
   CityBuildingType.port => (Icons.anchor_rounded, const Color(0xFF1E9BE0)),
   CityBuildingType.tower => (Icons.cell_tower_rounded, const Color(0xFFE0A100)),
 };
+
+/// 3Dで描いた建物の画像（台座つき）。null は空き地
+Widget _model(CityTile? t, double size) => Image.asset(
+  appAsset(
+    'assets/city/${t == null ? 'empty' : t.type.name}_${t == null ? 1 : t.level.clamp(1, t.type.maxLevel)}.png',
+  ),
+  width: size,
+  height: size,
+  fit: BoxFit.contain,
+  filterQuality: FilterQuality.medium,
+  errorBuilder: (_, _, _) => t == null
+      ? SizedBox(width: size, height: size)
+      : Icon(_look(t.type).$1, color: _look(t.type).$2, size: size * 0.6),
+);
 
 /// ライバル市長のアイコンと色
 (IconData, Color) _rivalLook(RivalMayor r) => switch (r) {
@@ -1153,7 +1166,7 @@ class _CityScreenState extends State<CityScreen> {
                               padding: const EdgeInsets.symmetric(vertical: 6),
                               child: Row(
                                 children: [
-                                  _Badge(_look(b).$1, _look(b).$2, size: 44),
+                                  _model(CityTile(b), 56),
                                   const SizedBox(width: 10),
                                   Expanded(
                                     child: Column(
@@ -1182,13 +1195,7 @@ class _CityScreenState extends State<CityScreen> {
                       }(),
                   ]
                 : [
-                    Center(
-                      child: _Badge(
-                        _look(t.type).$1,
-                        _look(t.type).$2,
-                        size: 72,
-                      ),
-                    ),
+                    Center(child: _model(t, 150)),
                     const SizedBox(height: 6),
                     Text(
                       '${t.type.label}　Lv.${t.level}',
@@ -1389,7 +1396,7 @@ class _CityScreenState extends State<CityScreen> {
                   Container(
                     padding: const EdgeInsets.all(8),
                     decoration: BoxDecoration(
-                      color: _G.grassDark,
+                      color: const Color(0xFFE9F6FF),
                       borderRadius: BorderRadius.circular(24),
                       border: Border.all(color: Colors.white, width: 4),
                       boxShadow: const [
@@ -1400,22 +1407,16 @@ class _CityScreenState extends State<CityScreen> {
                         ),
                       ],
                     ),
-                    child: AspectRatio(
-                      aspectRatio: 1,
-                      child: GridView.count(
-                        crossAxisCount: WordCity.size,
-                        physics: const NeverScrollableScrollPhysics(),
-                        mainAxisSpacing: 4,
-                        crossAxisSpacing: 4,
-                        children: [
-                          for (var i = 0; i < WordCity.cells; i++)
-                            _CityCell(
-                              key: ValueKey('city-cell-$i'),
-                              tile: c.tiles[i],
-                              bounce: _bounce == i,
-                              onTap: _locked ? null : () => _tile(i),
-                            ),
-                        ],
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(18),
+                      child: InteractiveViewer(
+                        minScale: 1,
+                        maxScale: 3,
+                        child: _IsoBoard(
+                          tiles: c.tiles,
+                          bounce: _bounce,
+                          onTap: _locked ? null : _tile,
+                        ),
                       ),
                     ),
                   ),
@@ -1471,7 +1472,7 @@ class _CityScreenState extends State<CityScreen> {
                   ),
                   const SizedBox(height: 10),
                   Text(
-                    '空き地をタップして建てよう！建物をタップするとレベルアップ',
+                    '空き地をタップして建てよう！建物をタップするとレベルアップ。2本指で拡大できます',
                     textAlign: TextAlign.center,
                     style: _G.bold(12, const Color(0xFF3D3670)),
                   ),
@@ -1485,79 +1486,109 @@ class _CityScreenState extends State<CityScreen> {
   }
 }
 
-class _CityCell extends StatelessWidget {
-  const _CityCell({
-    super.key,
-    required this.tile,
+/// 3Dの区画を、ななめ上から見たジオラマのように並べた盤。
+///
+/// 画像（256×256）は、2×2の台座を平行投影で描いたもの。隣の区画は画像の上で
+/// 右下へ（120.7, 64.0）、左下へ（−120.7, 64.0）ずれ、台座の中心は画像の（128, 175）にある。
+class _IsoBoard extends StatelessWidget {
+  const _IsoBoard({
+    required this.tiles,
     required this.bounce,
     required this.onTap,
   });
-  final CityTile? tile;
-  final bool bounce;
-  final VoidCallback? onTap;
+
+  final Map<int, CityTile> tiles;
+  final int? bounce;
+  final void Function(int cell)? onTap;
+
+  static const _img = 256.0;
+  static const _dx = 120.7;
+  static const _dy = 64.0;
+  static const _cx = 128.0;
+  static const _cy = 175.0;
+  static const _n = WordCity.size;
 
   @override
-  Widget build(BuildContext context) {
-    final t = tile;
-    final look = t == null ? null : _look(t.type);
-    return GestureDetector(
-      onTap: onTap,
-      child: Container(
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: t == null
-                ? const [Color(0xFF9BE870), _G.grass]
-                : const [Color(0xFFFFF6D6), Color(0xFFFFE2A0)],
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (_, box) {
+      final s = box.maxWidth / ((_n - 1) * 2 * _dx + _img);
+      final h = ((_n - 1) * 2 * _dy + _img) * s;
+      // 区画の左上（画像の位置）。列 c は右下へ、行 r は左下へ進む
+      Offset at(int c, int r) =>
+          Offset((c - r + _n - 1) * _dx * s, (c + r) * _dy * s);
+      // 奥（c+r が小さい）から順に描く
+      final order = [for (var i = 0; i < WordCity.cells; i++) i]
+        ..sort((a, b) {
+          final ka = a % _n + a ~/ _n, kb = b % _n + b ~/ _n;
+          return ka != kb ? ka - kb : a - b;
+        });
+      return GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTapUp: onTap == null
+            ? null
+            : (d) {
+                // 台座の中心（列0・行0）からのずれを、列と行に直す
+                final o = at(0, 0) + Offset(_cx * s, _cy * s);
+                final u = (d.localPosition.dx - o.dx) / (_dx * s);
+                final v = (d.localPosition.dy - o.dy) / (_dy * s);
+                final c = ((u + v) / 2).round(), r = ((v - u) / 2).round();
+                if (c < 0 || r < 0 || c >= _n || r >= _n) return;
+                onTap!(r * _n + c);
+              },
+        child: SizedBox(
+          height: h,
+          child: Stack(
+            clipBehavior: Clip.none,
+            children: [
+              for (final i in order)
+                () {
+                  final p = at(i % _n, i ~/ _n);
+                  final t = tiles[i];
+                  return Positioned(
+                    left: p.dx,
+                    top: p.dy,
+                    width: _img * s,
+                    height: _img * s,
+                    child: Stack(
+                      clipBehavior: Clip.none,
+                      children: [
+                        Positioned.fill(
+                          child: TweenAnimationBuilder<double>(
+                            key: ValueKey(
+                              '${t?.type.name}${t?.level}${bounce == i}',
+                            ),
+                            tween: Tween(begin: bounce == i ? 0.3 : 1, end: 1),
+                            duration: const Duration(milliseconds: 700),
+                            curve: Curves.elasticOut,
+                            builder: (_, v, child) => Transform.scale(
+                              scale: v,
+                              alignment: Alignment(
+                                0,
+                                (_cy - _img / 2) / (_img / 2),
+                              ),
+                              child: child,
+                            ),
+                            child: _model(t, _img * s),
+                          ),
+                        ),
+                        // タップの目じるし（テストで区画を見つけるため。タップは盤が受ける）
+                        Positioned(
+                          left: (_cx - 30) * s,
+                          top: (_cy - 16) * s,
+                          width: 60 * s,
+                          height: 32 * s,
+                          child: SizedBox(key: ValueKey('city-cell-$i')),
+                        ),
+                      ],
+                    ),
+                  );
+                }(),
+            ],
           ),
-          borderRadius: BorderRadius.circular(10),
-          boxShadow: const [
-            BoxShadow(color: Color(0x33000000), offset: Offset(0, 2)),
-          ],
         ),
-        child: Stack(
-          alignment: Alignment.center,
-          children: [
-            if (t == null)
-              const Icon(Icons.add_rounded, size: 16, color: Color(0x5532A852)),
-            if (t != null && look != null)
-              TweenAnimationBuilder<double>(
-                key: ValueKey('${t.type.name}${t.level}$bounce'),
-                tween: Tween(begin: bounce ? 0.2 : 1, end: 1),
-                duration: const Duration(milliseconds: 700),
-                curve: Curves.elasticOut,
-                builder: (_, v, child) =>
-                    Transform.scale(scale: v, child: child),
-                child: LayoutBuilder(
-                  builder: (_, box) => Icon(
-                    look.$1,
-                    color: look.$2,
-                    size: box.maxWidth * 0.62,
-                    shadows: const [
-                      Shadow(color: Color(0x55000000), offset: Offset(0, 2)),
-                    ],
-                  ),
-                ),
-              ),
-            if (t != null && t.type.maxLevel > 1)
-              Positioned(
-                right: 2,
-                bottom: 1,
-                child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 3),
-                  decoration: BoxDecoration(
-                    color: _G.purple,
-                    borderRadius: BorderRadius.circular(6),
-                  ),
-                  child: Text('${t.level}', style: _G.bold(9, Colors.white)),
-                ),
-              ),
-          ],
-        ),
-      ),
-    );
-  }
+      );
+    },
+  );
 }
 
 // ─────────────────────────────────────────────────────────────
