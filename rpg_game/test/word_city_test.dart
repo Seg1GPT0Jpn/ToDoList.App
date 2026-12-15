@@ -63,6 +63,10 @@ void main() {
     expect(c.bonus, 10);
     expect(c.earn(WordCity.spellingReward, 3), (35 * 110 ~/ 100) * 3);
     expect(c.solved, 3);
+    expect(
+      c.earn(WordCity.meaningReward, 1, partial: 0.5),
+      22 + (22 * 0.5).round(),
+    );
   });
 
   test('対戦に勝つと賞金と有利な貿易。決まった回数で市場の値段にもどる', () {
@@ -130,6 +134,15 @@ void main() {
     expect({for (final i in q.correct) q.options[i]}, {'労働組合', '合併', '連邦'});
     expect(q.check(q.correct), isTrue);
     expect(q.check({...q.correct}..remove(q.correct.first)), isFalse);
+    // 部分点：正解の一部だけなら割合、まちがいを1つでも選んだら 0
+    expect(q.score(q.correct), 1);
+    expect(q.score({q.correct.first}), closeTo(1 / 3, 1e-9));
+    final wrong = {
+      for (var i = 0; i < q.options.length; i++)
+        if (!q.correct.contains(i)) i,
+    }.first;
+    expect(q.score({...q.correct, wrong}), 0);
+    expect(q.score({}), 0);
     expect(q.options.toSet().length, q.options.length);
   });
 

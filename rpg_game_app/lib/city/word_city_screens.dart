@@ -864,14 +864,14 @@ class _CityScreenState extends State<CityScreen> {
   }
 
   /// 1回目の答えを学習記録に残す
-  void Function(VocabCard, bool) _recorder(
+  void Function(VocabCard, Rating) _recorder(
     BookProgress progress,
     VocabSkill skill,
-  ) => (card, ok) {
+  ) => (card, rating) {
     progress.record(
       cardId: card.id,
       skill: skill,
-      rating: ok ? Rating.good : Rating.again,
+      rating: rating,
       now: DateTime.now(),
       isNew: progress.cards[card.id]?.skills[skill] == null,
     );
@@ -896,7 +896,7 @@ class _CityScreenState extends State<CityScreen> {
     final reward = _city.reward(
       spelling ? WordCity.spellingReward : WordCity.meaningReward,
     );
-    final correct = await Navigator.of(context).push<int>(
+    final score = await Navigator.of(context).push<CityScore>(
       MaterialPageRoute(
         builder: (_) => spelling
             ? CitySpellingRound(
@@ -914,7 +914,8 @@ class _CityScreenState extends State<CityScreen> {
       ),
     );
     if (mem != null) await mem.$1.saveProgress(mem.$2);
-    if (correct == null || !mounted) return;
+    if (score == null || !mounted) return;
+    final correct = score.correct;
     unawaited(
       RpgServices.of(context).studyLog.add(
         'english',
@@ -926,6 +927,7 @@ class _CityScreenState extends State<CityScreen> {
     final got = _city.earn(
       spelling ? WordCity.spellingReward : WordCity.meaningReward,
       correct,
+      partial: score.partial,
     );
     final day = _city.endDay();
     await _save();
@@ -941,6 +943,8 @@ class _CityScreenState extends State<CityScreen> {
       title: '$correct / ${WordCity.roundSize} 問正解！',
       lines: [
         '問題の報酬 +$got コイン',
+        if (score.partial > 0)
+          '（部分点 ${score.partial.toStringAsFixed(1)}問ぶんをふくむ）',
         '収入 +${day.income} コイン',
         if (day.produced > 0) '資材 +${day.produced}',
       ],
@@ -1719,7 +1723,11 @@ class _QuizHud extends StatelessWidget {
   );
 }
 
-/// 意味編：あてはまる意味をすべて選ぶ（10問）。正解数を返す
+/// 1回の結果：全部正解した数と、部分点の合計
+typedef CityScore = ({int correct, double partial});
+
+/// 意味編：あてはまる意味をすべて選ぶ（10問）。
+/// 正解の一部だけ選べたら部分点（まちがいを1つでも選んだら0点）
 class CityMeaningRound extends StatefulWidget {
   const CityMeaningRound({
     super.key,
@@ -1734,7 +1742,7 @@ class CityMeaningRound extends StatefulWidget {
   final List<VocabCard>? words;
 
   /// 1回目の答え（出し直しはふくまない）。学習記録に残す
-  final void Function(VocabCard card, bool correct)? onAnswer;
+  final void Function(VocabCard card, Rating rating)? onAnswer;
 
   /// 1問正解の報酬（表示用）
   final int reward;
@@ -1753,30 +1761,47 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
   bool get _retry => _qs[_i].$2;
   var _i = 0;
   var _correct = 0;
+
+  /// 部分点の合計（正解の一部だけ選べた問題の割合）
+  var _partial = 0.0;
   var _combo = 0;
   final _chosen = <int>{};
   bool? _result;
 
-  void _check() => setState(() {
-    _result = _qs[_i].$1.check(_chosen);
-    _answered(_result!);
-  });
+  /// この問題の点数（0〜1）
+  var _score = 0.0;
 
-  /// 答えたあと：報酬は1回目の正解だけ。まちがえたら少しあとでもう一度出す
-  void _answered(bool ok) {
-    if (ok) {
+  void _check() => setState(() {
+    final q = _qs[_i].$1;
+    _score = q.score(_chosen);
+    _result = _score >= 1;
+    final full = _result!;
+    if (full) {
       _combo++;
-      if (!_retry) _correct++;
     } else {
       _combo = 0;
-      if (!_retry) _round.missed(_i);
     }
-    if (!_retry) widget.onAnswer?.call(_qs[_i].$1.card, ok);
-  }
+    if (_retry) return;
+    // 報酬は1回目だけ。ぜんぶ選べなかった語は少しあとでもう一度出す
+    if (full) {
+      _correct++;
+    } else {
+      _partial += _score;
+      _round.missed(_i);
+    }
+    widget.onAnswer?.call(
+      q.card,
+      full
+          ? Rating.good
+          : _score > 0
+          ? Rating.hard
+          : Rating.again,
+    );
+  });
 
   void _next() {
     if (_i + 1 >= _qs.length) {
-      Navigator.pop(context, _correct);
+      Navigator.pop<CityScore>(context, (correct: _correct, partial: _partial));
       return;
     }
     setState(() {
@@ -1813,7 +1838,8 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
               index: _i,
               total: _qs.length,
               combo: _combo,
-              earned: _correct * widget.reward,
+              earned:
+                  _correct * widget.reward + (_partial * widget.reward).round(),
               retry: _retry,
             ),
             Expanded(
@@ -1918,11 +1944,30 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
                               text: '正解！ +${widget.reward}コイン',
                               color: _G.green,
                             )
+                          : _score > 0
+                          ? _Pop(
+                              icon: Icons.change_history_rounded,
+                              text: _retry
+                                  ? 'おしい！ ${_chosen.length}/${q.correct.length}'
+                                  : 'おしい！ 部分点 +${(_score * widget.reward).round()}コイン',
+                              color: _G.orange,
+                            )
                           : const _Pop(
                               icon: Icons.close_rounded,
                               text: 'ざんねん…',
                               color: _G.red,
                             ),
+                    ),
+                  if (done && !_result!)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 6),
+                      child: Text(
+                        _score > 0
+                            ? '選んだ意味は合っています。あと${q.correct.length - _chosen.length}つ'
+                            : 'あてはまらない意味を選ぶと0点です',
+                        textAlign: TextAlign.center,
+                        style: _G.bold(13, Colors.white),
+                      ),
                     ),
                   const SizedBox(height: 10),
                   _GameButton(
@@ -1961,7 +2006,7 @@ class CitySpellingRound extends StatefulWidget {
   final List<VocabCard>? words;
 
   /// 1回目の答え（出し直しはふくまない）。学習記録に残す
-  final void Function(VocabCard card, bool correct)? onAnswer;
+  final void Function(VocabCard card, Rating rating)? onAnswer;
   final int reward;
 
   @override
@@ -2003,12 +2048,14 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
       _combo = 0;
       if (!_retry) _round.missed(_i);
     }
-    if (!_retry) widget.onAnswer?.call(_qs[_i].$1.card, ok);
+    if (!_retry) {
+      widget.onAnswer?.call(_qs[_i].$1.card, ok ? Rating.good : Rating.again);
+    }
   }
 
   void _next() {
     if (_i + 1 >= _qs.length) {
-      Navigator.pop(context, _correct);
+      Navigator.pop<CityScore>(context, (correct: _correct, partial: 0));
       return;
     }
     setState(() {
@@ -2157,7 +2204,7 @@ class CityBattleRound extends StatefulWidget {
   final CityQuiz quiz;
   final RivalMayor rival;
   final List<VocabCard>? words;
-  final void Function(VocabCard card, bool correct)? onAnswer;
+  final void Function(VocabCard card, Rating rating)? onAnswer;
 
   /// 相手の正解数（はじめに決まっている）
   final int theirs;
@@ -2185,7 +2232,7 @@ class _CityBattleRoundState extends State<CityBattleRound> {
       _picked = i;
       final ok = i == _qs[_i].answer;
       if (ok) _correct++;
-      widget.onAnswer?.call(_qs[_i].card, ok);
+      widget.onAnswer?.call(_qs[_i].card, ok ? Rating.good : Rating.again);
     });
     Future<void>.delayed(const Duration(milliseconds: 700), () {
       if (!mounted) return;

@@ -179,6 +179,30 @@ void main() {
     expect(t.takeException(), isNull);
   });
 
+  testWidgets('意味編：正解の一部だけ選ぶと部分点、まちがいを選ぶと0点', (t) async {
+    final cards = _book('leap', 'LEAP').cards;
+    final union = cards[4];
+    final ratings = <Rating>[];
+    await openScreen(
+      t,
+      CityMeaningRound(
+        quiz: CityQuiz(cards, random: Random(3)),
+        words: [union, cards[0]],
+        onAnswer: (_, r) => ratings.add(r),
+      ),
+      size: const Size(420, 1400),
+    );
+    // union（労働組合・合併・連邦）の1つだけ選ぶ
+    await t.tap(find.text('労働組合'));
+    await _frames(t, 3);
+    await _tapKey(t, 'city-q-go');
+    expect(find.textContaining('部分点 +7コイン'), findsOneWidget);
+    expect(find.textContaining('あと2つ'), findsOneWidget);
+    expect(ratings, [Rating.hard]);
+    expect(find.text('+7'), findsOneWidget);
+    expect(t.takeException(), isNull);
+  });
+
   test('シナリオで日数を使い切ると失敗（やりなおせる）', () {
     final c = WordCity.scenario(CityScenario.all.first);
     final rng = Random(1);

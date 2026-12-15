@@ -313,8 +313,10 @@ class WordCity {
   int reward(int base) => base * (100 + bonus) ~/ 100;
 
   /// 正解した問題の報酬を受け取る
-  int earn(int base, int correct) {
-    final got = reward(base) * correct;
+  ///
+  /// [partial] は意味編の部分点（正解の一部だけ選べた問題の割合の合計）
+  int earn(int base, int correct, {double partial = 0}) {
+    final got = reward(base) * correct + (reward(base) * partial).round();
     coins += got;
     solved += correct;
     return got;
@@ -489,6 +491,13 @@ class CityMeaningQuestion {
 
   bool check(Set<int> chosen) =>
       chosen.length == correct.length && chosen.containsAll(correct);
+
+  /// 点数（0〜1）。まちがいを1つでも選んだら 0。
+  /// まちがいがなければ、選べた正解の割合（部分点）
+  double score(Set<int> chosen) {
+    if (chosen.isEmpty || !correct.containsAll(chosen)) return 0;
+    return chosen.length / correct.length;
+  }
 }
 
 /// スペル編の問題：意味と例文（空欄つき）を見て単語を入力する
