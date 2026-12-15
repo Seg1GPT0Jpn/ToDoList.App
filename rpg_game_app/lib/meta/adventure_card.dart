@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:rpg_game/rpg_game.dart';
 
+import '../city/word_city_screens.dart';
 import '../classroom/classroom_screens.dart';
 import '../app/services.dart';
 import '../app/theme.dart';
@@ -644,6 +645,13 @@ class _MenuGroupsState extends State<_MenuGroups> {
             icon: Icons.emoji_events_outlined,
             label: '週替わり単語バトル（LEAP・EEVI）',
             builder: (_) => const ContestScreen(),
+          ),
+        if (!juniorEdition)
+          _MenuButton(
+            id: 'wordcity',
+            icon: Icons.location_city_outlined,
+            label: 'ワードシティ（英単語で街づくり）',
+            builder: (_) => const WordCityHomeScreen(),
           ),
         if (_cloud)
           _MenuButton(

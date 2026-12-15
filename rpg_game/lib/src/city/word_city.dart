@@ -1,0 +1,641 @@
+import 'dart:math';
+
+import '../vocab/vocab_book.dart';
+
+/// ワードシティ：英単語の問題を解いてお金をかせぎ、街を発展させるゲーム。
+///
+/// - 意味編（あてはまる意味をすべて選ぶ）・スペル編（例文の空欄に単語を入力）でお金をかせぐ
+/// - お金と資材で建物を建て、人口と収入をふやす
+/// - ライバル市長との対戦に勝つと、その市と有利な条件で貿易（資材の売り買い）ができる
+/// - クリア条件のあるシナリオと、制限のない自由モードがある
+///
+/// ここは画面と切りはなした計算だけ（保存は JSON）。
+enum CityBuildingType {
+  house('住宅', coins: 60, materials: 0, pop: 40),
+  apartment('マンション', coins: 180, materials: 15, pop: 140),
+  shop('商店街', coins: 120, materials: 5, pop: 10, income: 25),
+  factory('工場', coins: 160, materials: 0, pop: 15, produce: 6),
+  school('学校', coins: 200, materials: 10, pop: 20, bonus: 10),
+  park('公園', coins: 90, materials: 0, pop: 0, happy: 15),
+  port('港', coins: 300, materials: 30, pop: 30, income: 15),
+  tower('ランドマークタワー',
+      coins: 900, materials: 120, pop: 200, income: 60, happy: 30);
+
+  const CityBuildingType(
+    this.label, {
+    required this.coins,
+    required this.materials,
+    required this.pop,
+    this.income = 0,
+    this.produce = 0,
+    this.bonus = 0,
+    this.happy = 0,
+  });
+
+  final String label;
+
+  /// 建てるのに必要なお金・資材（レベル1）
+  final int coins;
+  final int materials;
+
+  /// レベル1の人口・1日の収入・1日にできる資材・問題の報酬の上乗せ（％）・人口の上乗せ（％）
+  final int pop;
+  final int income;
+  final int produce;
+  final int bonus;
+  final int happy;
+
+  /// 最大レベル（タワーは1つだけで、レベル1のみ）
+  int get maxLevel => this == tower ? 1 : 3;
+
+  /// [level] にするための費用（建てるときは level=1）
+  ({int coins, int materials}) costFor(int level) =>
+      (coins: coins * level, materials: materials * level);
+
+  String get effect => [
+        if (pop > 0) '人口+$pop',
+        if (income > 0) '収入+$income/日',
+        if (produce > 0) '資材+$produce/日',
+        if (bonus > 0) '問題の報酬+$bonus%',
+        if (happy > 0) '人口+$happy%',
+      ].join('・');
+}
+
+/// 区画に建っている建物
+class CityTile {
+  const CityTile(this.type, [this.level = 1]);
+  final CityBuildingType type;
+  final int level;
+
+  List<Object> toJson() => [type.name, level];
+
+  static CityTile? fromJson(Object? j) {
+    if (j is! List || j.length != 2) return null;
+    final t = CityBuildingType.values.where((v) => v.name == j[0]).firstOrNull;
+    final l = j[1];
+    if (t == null || l is! int) return null;
+    return CityTile(t, l.clamp(1, t.maxLevel));
+  }
+}
+
+/// ライバル市長（対戦の相手）
+enum RivalMayor {
+  minato('ミナト市', 'やさしい', accuracy: 0.55, buy: 9, sell: 8, trades: 3, prize: 40),
+  kasumi('カスミ市', 'ふつう', accuracy: 0.72, buy: 7, sell: 10, trades: 4, prize: 70),
+  ryugu('リュウグウ市', 'つよい',
+      accuracy: 0.88, buy: 5, sell: 12, trades: 5, prize: 120);
+
+  const RivalMayor(
+    this.city,
+    this.level, {
+    required this.accuracy,
+    required this.buy,
+    required this.sell,
+    required this.trades,
+    required this.prize,
+  });
+
+  final String city;
+  final String level;
+
+  /// 1問に正解する確率
+  final double accuracy;
+
+  /// 勝ったあとの貿易：資材1つを買う値段・売る値段、その条件で取引できる回数
+  final int buy;
+  final int sell;
+  final int trades;
+
+  /// 勝ったときの賞金
+  final int prize;
+
+  /// [n] 問の対戦で、相手が正解する数
+  int play(int n, Random rng) {
+    var c = 0;
+    for (var i = 0; i < n; i++) {
+      if (rng.nextDouble() < accuracy) c++;
+    }
+    return c;
+  }
+}
+
+/// 有利な貿易の条件（対戦に勝ったときにもらえる）
+class TradeDeal {
+  const TradeDeal(this.rival, this.remaining);
+  final RivalMayor rival;
+  final int remaining;
+
+  Map<String, Object> toJson() => {'r': rival.name, 'n': remaining};
+
+  static TradeDeal? fromJson(Object? j) {
+    if (j is! Map) return null;
+    final r = RivalMayor.values.where((v) => v.name == j['r']).firstOrNull;
+    final n = j['n'];
+    if (r == null || n is! int || n <= 0) return null;
+    return TradeDeal(r, n);
+  }
+}
+
+/// シナリオ（クリア条件つき）
+class CityScenario {
+  const CityScenario({
+    required this.id,
+    required this.title,
+    required this.goal,
+    required this.days,
+    required this.check,
+    this.startCoins = 300,
+    this.startMaterials = 10,
+  });
+
+  final String id;
+  final String title;
+
+  /// クリア条件の説明
+  final String goal;
+
+  /// この日数のうちに達成する
+  final int days;
+  final bool Function(WordCity c) check;
+  final int startCoins;
+  final int startMaterials;
+
+  static final all = <CityScenario>[
+    CityScenario(
+      id: 's1',
+      title: 'はじめての町',
+      goal: '人口 300人',
+      days: 10,
+      check: (c) => c.population >= 300,
+    ),
+    CityScenario(
+      id: 's2',
+      title: '工業の町',
+      goal: '工場を3つ建て、人口 600人',
+      days: 15,
+      check: (c) =>
+          c.count(CityBuildingType.factory) >= 3 && c.population >= 600,
+    ),
+    CityScenario(
+      id: 's3',
+      title: '港町の貿易',
+      goal: '港を建て、資材を 150 ためる',
+      days: 18,
+      check: (c) => c.count(CityBuildingType.port) >= 1 && c.materials >= 150,
+    ),
+    CityScenario(
+      id: 's4',
+      title: '学園都市',
+      goal: '学校をレベル3にし、人口 1000人',
+      days: 22,
+      check: (c) =>
+          c.tiles.values
+              .any((t) => t.type == CityBuildingType.school && t.level >= 3) &&
+          c.population >= 1000,
+    ),
+    CityScenario(
+      id: 's5',
+      title: 'ランドマークのある街',
+      goal: 'ランドマークタワーを建て、人口 1500人',
+      days: 30,
+      check: (c) =>
+          c.count(CityBuildingType.tower) >= 1 && c.population >= 1500,
+    ),
+  ];
+
+  static CityScenario? byId(String? id) =>
+      all.where((s) => s.id == id).firstOrNull;
+}
+
+/// 1つの街の状態
+class WordCity {
+  WordCity({
+    required this.id,
+    this.scenarioId,
+    this.coins = 300,
+    this.materials = 10,
+    this.day = 1,
+    Map<int, CityTile>? tiles,
+    this.deal,
+    this.solved = 0,
+    this.wins = 0,
+    this.clearedDay,
+  }) : tiles = tiles ?? {};
+
+  /// 自由モード
+  factory WordCity.free() => WordCity(id: 'free');
+
+  factory WordCity.scenario(CityScenario s) => WordCity(
+        id: s.id,
+        scenarioId: s.id,
+        coins: s.startCoins,
+        materials: s.startMaterials,
+      );
+
+  static const size = 6;
+  static const cells = size * size;
+
+  /// 1回の問題（ラウンド）の数
+  static const roundSize = 10;
+
+  /// 市場の値段（資材1つ）：対戦に勝つと、もっと有利な値段で取引できる
+  static const marketBuy = 12;
+  static const marketSell = 6;
+
+  /// 1問正解したときのお金（意味編・スペル編）
+  static const meaningReward = 20;
+  static const spellingReward = 35;
+
+  final String id;
+
+  /// シナリオ（自由モードは null）
+  final String? scenarioId;
+  int coins;
+  int materials;
+  int day;
+
+  /// 区画の番号（0〜35）→ 建物
+  final Map<int, CityTile> tiles;
+  TradeDeal? deal;
+
+  /// 正解した問題の数・対戦で勝った数
+  int solved;
+  int wins;
+
+  /// クリアした日（まだなら null）
+  int? clearedDay;
+
+  CityScenario? get scenario => CityScenario.byId(scenarioId);
+  bool get isFree => scenarioId == null;
+  bool get cleared => clearedDay != null;
+
+  /// シナリオで、日数を使い切ってクリアできなかった
+  bool get failed {
+    final s = scenario;
+    return s != null && !cleared && day > s.days;
+  }
+
+  int count(CityBuildingType t) =>
+      tiles.values.where((x) => x.type == t).length;
+
+  int _sum(int Function(CityTile t) f) =>
+      tiles.values.fold(0, (a, t) => a + f(t));
+
+  /// 人口の上乗せ（公園など、％）
+  int get happiness => _sum((t) => t.type.happy * t.level);
+
+  int get population =>
+      _sum((t) => t.type.pop * t.level) * (100 + happiness) ~/ 100;
+  int get income => _sum((t) => t.type.income * t.level) + population ~/ 20;
+  int get production => _sum((t) => t.type.produce * t.level);
+
+  /// 問題の報酬の上乗せ（学校。最大 +60%）
+  int get bonus => min(60, _sum((t) => t.type.bonus * t.level));
+
+  /// 港があると、市場でも少し安く買える
+  int get buyPrice =>
+      deal?.rival.buy ?? (marketBuy - min(3, count(CityBuildingType.port) * 2));
+  int get sellPrice => deal?.rival.sell ?? marketSell;
+
+  /// 街の規模（人口から）
+  String get rank => population >= 1500
+      ? '大都市'
+      : population >= 800
+          ? '都市'
+          : population >= 300
+              ? '町'
+              : '村';
+
+  /// 問題に正解したときのお金（学校の上乗せこみ）
+  int reward(int base) => base * (100 + bonus) ~/ 100;
+
+  /// 正解した問題の報酬を受け取る
+  int earn(int base, int correct) {
+    final got = reward(base) * correct;
+    coins += got;
+    solved += correct;
+    return got;
+  }
+
+  /// 建てられるか（できなければ理由）
+  String? canBuild(int cell, CityBuildingType t) {
+    if (cell < 0 || cell >= cells) return '区画がありません';
+    if (tiles.containsKey(cell)) return 'もう建物があります';
+    if (t == CityBuildingType.tower && count(t) > 0) return 'タワーは1つだけです';
+    final c = t.costFor(1);
+    if (coins < c.coins) return 'お金が足りません（${c.coins}）';
+    if (materials < c.materials) return '資材が足りません（${c.materials}）';
+    return null;
+  }
+
+  String? build(int cell, CityBuildingType t) {
+    final e = canBuild(cell, t);
+    if (e != null) return e;
+    final c = t.costFor(1);
+    coins -= c.coins;
+    materials -= c.materials;
+    tiles[cell] = CityTile(t);
+    _checkClear();
+    return null;
+  }
+
+  String? canUpgrade(int cell) {
+    final t = tiles[cell];
+    if (t == null) return '建物がありません';
+    if (t.level >= t.type.maxLevel) return 'これ以上あげられません';
+    final c = t.type.costFor(t.level + 1);
+    if (coins < c.coins) return 'お金が足りません（${c.coins}）';
+    if (materials < c.materials) return '資材が足りません（${c.materials}）';
+    return null;
+  }
+
+  String? upgrade(int cell) {
+    final e = canUpgrade(cell);
+    if (e != null) return e;
+    final t = tiles[cell]!;
+    final c = t.type.costFor(t.level + 1);
+    coins -= c.coins;
+    materials -= c.materials;
+    tiles[cell] = CityTile(t.type, t.level + 1);
+    _checkClear();
+    return null;
+  }
+
+  /// とりこわす（費用の半分のお金がもどる）
+  void demolish(int cell) {
+    final t = tiles.remove(cell);
+    if (t == null) return;
+    var back = 0;
+    for (var l = 1; l <= t.level; l++) {
+      back += t.type.costFor(l).coins;
+    }
+    coins += back ~/ 2;
+  }
+
+  /// 資材を [n] 個買う
+  String? buy(int n) {
+    if (n <= 0) return null;
+    final cost = buyPrice * n;
+    if (coins < cost) return 'お金が足りません（$cost）';
+    coins -= cost;
+    materials += n;
+    _useDeal();
+    _checkClear();
+    return null;
+  }
+
+  /// 資材を [n] 個売る
+  String? sell(int n) {
+    if (n <= 0) return null;
+    if (materials < n) return '資材が足りません';
+    coins += sellPrice * n;
+    materials -= n;
+    _useDeal();
+    return null;
+  }
+
+  void _useDeal() {
+    final d = deal;
+    if (d == null) return;
+    deal = d.remaining <= 1 ? null : TradeDeal(d.rival, d.remaining - 1);
+  }
+
+  /// 対戦の結果。勝てば賞金と、有利な貿易の条件をもらう
+  ({bool win, int prize}) battle(RivalMayor r, int mine, int theirs) {
+    final win = mine > theirs;
+    var prize = 0;
+    if (win) {
+      prize = r.prize;
+      coins += prize;
+      wins++;
+      deal = TradeDeal(r, r.trades);
+    } else {
+      // 負けても、正解した分だけ少しもらえる
+      prize = mine * 2;
+      coins += prize;
+    }
+    return (win: win, prize: prize);
+  }
+
+  /// 1日が終わる（問題を1ラウンド解くか、対戦すると1日進む）。収入と資材が入る
+  ({int income, int produced}) endDay() {
+    final i = income, p = production;
+    coins += i;
+    materials += p;
+    day++;
+    _checkClear();
+    return (income: i, produced: p);
+  }
+
+  void _checkClear() {
+    final s = scenario;
+    if (s == null || cleared || day > s.days) return;
+    if (s.check(this)) clearedDay = day;
+  }
+
+  Map<String, Object?> toJson() => {
+        'id': id,
+        's': scenarioId,
+        'c': coins,
+        'm': materials,
+        'd': day,
+        't': {for (final e in tiles.entries) '${e.key}': e.value.toJson()},
+        'deal': deal?.toJson(),
+        'ok': solved,
+        'w': wins,
+        'clr': clearedDay,
+      };
+
+  static WordCity? fromJson(Object? j) {
+    if (j is! Map) return null;
+    final id = j['id'];
+    if (id is! String) return null;
+    final tiles = <int, CityTile>{};
+    final t = j['t'];
+    if (t is Map) {
+      for (final e in t.entries) {
+        final k = int.tryParse('${e.key}');
+        final v = CityTile.fromJson(e.value);
+        if (k != null && k >= 0 && k < cells && v != null) tiles[k] = v;
+      }
+    }
+    int n(String k, int d) => (j[k] as num?)?.toInt() ?? d;
+    return WordCity(
+      id: id,
+      scenarioId: j['s'] as String?,
+      coins: n('c', 0),
+      materials: n('m', 0),
+      day: n('d', 1),
+      tiles: tiles,
+      deal: TradeDeal.fromJson(j['deal']),
+      solved: n('ok', 0),
+      wins: n('w', 0),
+      clearedDay: (j['clr'] as num?)?.toInt(),
+    );
+  }
+}
+
+/// 意味編の問題：あてはまる意味をすべて選ぶ
+class CityMeaningQuestion {
+  const CityMeaningQuestion(this.card, this.options, this.correct);
+  final VocabCard card;
+  final List<String> options;
+
+  /// 正しい選択肢の番号
+  final Set<int> correct;
+
+  bool check(Set<int> chosen) =>
+      chosen.length == correct.length && chosen.containsAll(correct);
+}
+
+/// スペル編の問題：意味と例文（空欄つき）を見て単語を入力する
+class CitySpellingQuestion {
+  const CitySpellingQuestion({
+    required this.card,
+    required this.meaning,
+    this.cloze,
+    this.ja = '',
+    this.surface,
+  });
+
+  final VocabCard card;
+
+  /// 出す意味（例文の語義、なければ短い意味）
+  final String meaning;
+
+  /// 空欄にした例文（なければ null）
+  final String? cloze;
+  final String ja;
+
+  /// 例文の中の形（活用したもの）
+  final String? surface;
+
+  /// 見出しの形でも、例文の中の形でも正解
+  bool check(String input) {
+    final a = input.trim().toLowerCase();
+    if (a.isEmpty) return false;
+    if (card.spellingMatches(a)) return true;
+    final s = surface?.toLowerCase();
+    return s != null && s == a;
+  }
+
+  /// 答え（例文があれば例文の中の形）
+  String get answer => surface ?? card.term;
+
+  /// ヒント：頭文字と文字数
+  String get hint {
+    final w = answer;
+    return '${w[0]}${List.filled(w.length - 1, '＿').join()}（${w.length}文字）';
+  }
+}
+
+/// 単語帳から問題を作る
+class CityQuiz {
+  CityQuiz(this.cards, {Random? random}) : rng = random ?? Random();
+
+  /// 出題する範囲の単語
+  final List<VocabCard> cards;
+  final Random rng;
+
+  static final _sense = RegExp(r'[①-⑳]');
+  static final _pos = RegExp(r'[\[［][^\]］]*[\]］]');
+
+  /// 語義の一覧（例文の語義があればそれを、なければ ①② で区切る）
+  static List<String> senses(VocabCard c) {
+    final out = <String>[];
+    void add(String s) {
+      final t = s
+          .replaceAll(_pos, '')
+          .replaceAll(RegExp(r'（[①-⑳]+は[^）]*）'), '')
+          .replaceAll(RegExp(r'〈[^〉]*〉'), '')
+          .replaceAll(RegExp(r'\s+'), ' ')
+          .trim()
+          .replaceAll(RegExp(r'^[,，、;；]+|[,，、;；]+$'), '')
+          .trim();
+      if (t.isNotEmpty && !out.contains(t)) out.add(t);
+    }
+
+    for (final x in c.examples) {
+      if (x.sense.trim().isNotEmpty) add(x.sense);
+    }
+    if (out.isEmpty) {
+      final parts = c.meaning.split(_sense);
+      if (parts.length > 1) {
+        for (final p in parts.skip(1)) {
+          add(p);
+        }
+      } else {
+        add(c.meaning);
+      }
+    }
+    return out.take(4).toList();
+  }
+
+  List<VocabCard> pick(int n) {
+    final list = [...cards]..shuffle(rng);
+    return list.take(n).toList();
+  }
+
+  CityMeaningQuestion meaning(VocabCard c) {
+    final right = senses(c);
+    final wrongPool = <String>{};
+    final others = [...cards]..shuffle(rng);
+    for (final o in others) {
+      if (o.id == c.id) continue;
+      for (final s in senses(o)) {
+        if (!right.contains(s)) wrongPool.add(s);
+      }
+      if (wrongPool.length >= 12) break;
+    }
+    final total = max(5, min(6, right.length + 3));
+    final wrong = wrongPool.toList()..shuffle(rng);
+    final options = [...right, ...wrong.take(total - right.length)]
+      ..shuffle(rng);
+    return CityMeaningQuestion(c, options, {
+      for (final (i, o) in options.indexed)
+        if (right.contains(o)) i,
+    });
+  }
+
+  CitySpellingQuestion spelling(VocabCard c) {
+    final ex = [
+      for (final x in c.examples)
+        if (VocabCard.clozeOf(x.en, c.term) != null) x,
+    ]..shuffle(rng);
+    if (ex.isEmpty) {
+      if (c.example.isNotEmpty &&
+          VocabCard.clozeOf(c.example, c.term) != null) {
+        return CitySpellingQuestion(
+          card: c,
+          meaning: c.shortMeaning,
+          cloze: VocabCard.clozeOf(c.example, c.term),
+          ja: c.exampleJa,
+          surface: VocabCard.clozeWord(c.example, c.term),
+        );
+      }
+      return CitySpellingQuestion(card: c, meaning: c.shortMeaning);
+    }
+    final x = ex.first;
+    return CitySpellingQuestion(
+      card: c,
+      meaning: x.sense.trim().isEmpty ? c.shortMeaning : x.sense,
+      cloze: VocabCard.clozeOf(x.en, c.term),
+      ja: x.ja,
+      surface: VocabCard.clozeWord(x.en, c.term),
+    );
+  }
+
+  /// 対戦用：意味を1つ選ぶ4択（速さ勝負なので1つだけ選ぶ）
+  ({VocabCard card, List<String> choices, int answer}) duel(VocabCard c) {
+    final right = c.shortMeaning;
+    final wrong = <String>[];
+    for (final o in [...cards]..shuffle(rng)) {
+      final m = o.shortMeaning;
+      if (o.id == c.id || m == right || wrong.contains(m)) continue;
+      wrong.add(m);
+      if (wrong.length == 3) break;
+    }
+    final choices = [right, ...wrong]..shuffle(rng);
+    return (card: c, choices: choices, answer: choices.indexOf(right));
+  }
+}

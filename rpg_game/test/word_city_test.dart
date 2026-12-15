@@ -1,0 +1,158 @@
+import 'dart:math';
+
+import 'package:rpg_game/rpg_game.dart';
+import 'package:test/test.dart';
+
+VocabCard _card(int n, String term, String meaning,
+        [List<VocabExample> xs = const []]) =>
+    VocabCard(id: '$n', number: n, term: term, meaning: meaning, examples: xs);
+
+final _cards = [
+  _card(1, 'firm', '[名] ①会社 [形] ②固い ③引き締まった', const [
+    VocabExample(
+        sense: '会社',
+        en: 'She works for a law firm in Tokyo.',
+        ja: '彼女は東京の法律事務所で働いている。'),
+    VocabExample(
+        sense: '固い',
+        en: 'He has a firm belief in hard work.',
+        ja: '彼は努力に固い信念を持っている。'),
+  ]),
+  _card(2, 'agree', '[自] ①賛成する ②意見が一致する', const [
+    VocabExample(
+        sense: '賛成する', en: 'I agreed with her plan.', ja: '私は彼女の計画に賛成した。'),
+  ]),
+  _card(3, 'oppose', '[他] ～に反対する'),
+  _card(4, 'advise', '[他] ～に忠告する'),
+  _card(5, 'union', '[名] ①労働組合 ②合併 ③連邦'),
+  _card(6, 'secretary', '[名] ①秘書 ②長官'),
+  _card(7, 'psychiatry', '[名] 精神科，精神医学'),
+];
+
+void main() {
+  test('建てる・レベルを上げる・とりこわすと、お金・資材・人口が変わる', () {
+    final c = WordCity.free();
+    expect(c.build(0, CityBuildingType.house), isNull);
+    expect(c.coins, 240);
+    expect(c.population, 40);
+    expect(c.build(0, CityBuildingType.house), 'もう建物があります');
+    expect(c.build(1, CityBuildingType.tower), contains('お金が足りません'));
+    expect(c.upgrade(0), isNull); // 120
+    expect(c.coins, 120);
+    expect(c.population, 80);
+    c.build(2, CityBuildingType.park); // 人口 +15%
+    expect(c.population, 92);
+    c.demolish(0); // (60+120)/2 = 90 もどる
+    expect(c.coins, 30 + 90);
+    expect(c.population, 0);
+  });
+
+  test('1日が終わると収入と資材が入り、学校があると問題の報酬がふえる', () {
+    final c = WordCity.free()
+      ..coins = 2000
+      ..materials = 100;
+    c.build(0, CityBuildingType.shop);
+    c.build(1, CityBuildingType.factory);
+    c.build(2, CityBuildingType.school);
+    final before = c.coins;
+    final r = c.endDay();
+    expect(r.income, 25 + c.population ~/ 20);
+    expect(r.produced, 6);
+    expect(c.coins, before + r.income);
+    expect(c.day, 2);
+    expect(c.bonus, 10);
+    expect(c.earn(WordCity.spellingReward, 3), (35 * 110 ~/ 100) * 3);
+    expect(c.solved, 3);
+  });
+
+  test('対戦に勝つと賞金と有利な貿易。決まった回数で市場の値段にもどる', () {
+    final c = WordCity.free()..coins = 1000;
+    expect(c.buyPrice, WordCity.marketBuy);
+    final r = c.battle(RivalMayor.kasumi, 8, 6);
+    expect(r.win, isTrue);
+    expect(c.coins, 1000 + RivalMayor.kasumi.prize);
+    expect(c.buyPrice, RivalMayor.kasumi.buy);
+    expect(c.sellPrice, RivalMayor.kasumi.sell);
+    for (var i = 0; i < RivalMayor.kasumi.trades; i++) {
+      expect(c.buy(1), isNull);
+    }
+    expect(c.deal, isNull);
+    expect(c.buyPrice, WordCity.marketBuy);
+    // 負けたら有利な貿易はなく、正解の分だけ少しもらえる
+    final lose = c.battle(RivalMayor.ryugu, 5, 5);
+    expect(lose.win, isFalse);
+    expect(lose.prize, 10);
+    expect(c.deal, isNull);
+  });
+
+  test('シナリオ：条件を満たすとクリア、日数を使い切ると失敗', () {
+    final s = CityScenario.byId('s1')!;
+    final c = WordCity.scenario(s)..coins = 10000;
+    for (var i = 0; i < 3; i++) {
+      c.build(i, CityBuildingType.house);
+      c.upgrade(i);
+    }
+    expect(c.population, 240);
+    expect(c.cleared, isFalse);
+    // 建てたとき・レベルを上げたときに判定される（4×80＝320人）
+    c.build(3, CityBuildingType.house);
+    c.upgrade(3);
+    expect(c.population, 320);
+    expect(c.cleared, isTrue);
+    expect(c.clearedDay, 1);
+
+    final slow = WordCity.scenario(s);
+    for (var i = 0; i < s.days; i++) {
+      slow.endDay();
+    }
+    expect(slow.failed, isTrue);
+    expect(WordCity.free().failed, isFalse);
+  });
+
+  test('保存して読みなおしても同じ', () {
+    final c = WordCity.scenario(CityScenario.all[1])..coins = 999;
+    c.build(5, CityBuildingType.factory);
+    c.battle(RivalMayor.minato, 9, 1);
+    final back = WordCity.fromJson(c.toJson())!;
+    expect(back.toJson(), c.toJson());
+    expect(back.tiles[5]!.type, CityBuildingType.factory);
+    expect(back.deal!.rival, RivalMayor.minato);
+  });
+
+  test('意味編：例文の語義（なければ①②）を正解にして、あてはまるものをすべて選ぶ', () {
+    expect(CityQuiz.senses(_cards[0]), ['会社', '固い']);
+    expect(CityQuiz.senses(_cards[4]), ['労働組合', '合併', '連邦']);
+    expect(CityQuiz.senses(_cards[6]), ['精神科，精神医学']);
+    final quiz = CityQuiz(_cards, random: Random(1));
+    final q = quiz.meaning(_cards[4]);
+    expect(q.options.length, 6);
+    expect(q.correct.length, 3);
+    expect({for (final i in q.correct) q.options[i]}, {'労働組合', '合併', '連邦'});
+    expect(q.check(q.correct), isTrue);
+    expect(q.check({...q.correct}..remove(q.correct.first)), isFalse);
+    expect(q.options.toSet().length, q.options.length);
+  });
+
+  test('スペル編：例文の空欄に入れる。見出しの形でも活用した形でも正解', () {
+    final quiz = CityQuiz(_cards, random: Random(2));
+    final q = quiz.spelling(_cards[1]);
+    expect(q.cloze, contains('＿＿＿＿'));
+    expect(q.meaning, '賛成する');
+    expect(q.check('agreed'), isTrue);
+    expect(q.check(' Agree '), isTrue);
+    expect(q.check('agre'), isFalse);
+    expect(q.hint, startsWith('a'));
+    final plain = quiz.spelling(_cards[2]);
+    expect(plain.cloze, isNull);
+    expect(plain.check('oppose'), isTrue);
+  });
+
+  test('対戦の4択は正解が1つで、ライバルの正解数は正確さに合う', () {
+    final quiz = CityQuiz(_cards, random: Random(3));
+    final d = quiz.duel(_cards[0]);
+    expect(d.choices.length, 4);
+    expect(d.choices[d.answer], _cards[0].shortMeaning);
+    final n = RivalMayor.ryugu.play(1000, Random(4));
+    expect(n, inInclusiveRange(830, 930));
+  });
+}

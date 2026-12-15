@@ -1,0 +1,177 @@
+import 'dart:convert';
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:rpg_game/rpg_game.dart';
+import 'package:rpg_game_app/city/word_city_screens.dart';
+
+import 'harness.dart';
+
+const _words = [
+  ['firm', '[名] ①会社 [形] ②固い'],
+  ['agree', '[自] ①賛成する ②意見が一致する'],
+  ['oppose', '[他] ～に反対する'],
+  ['advise', '[他] ～に忠告する'],
+  ['union', '[名] ①労働組合 ②合併 ③連邦'],
+  ['secretary', '[名] ①秘書 ②長官'],
+  ['profit', '[名] 利益，利潤'],
+  ['acute', '[形] ①深刻な ②鋭い ③急性の'],
+  ['judge', '[他] ①～を判断する [名] ②裁判官'],
+  ['futile', '[形] 無駄な'],
+  ['account', '[名] ①説明 ②口座'],
+  ['conscience', '[名] 良心'],
+];
+
+VocabBook _book(String id, String title) => VocabBook(
+  id: id,
+  title: title,
+  kind: VocabBookKind.protectedImport,
+  cards: [
+    for (var r = 0; r < 2; r++)
+      for (final (i, w) in _words.indexed)
+        VocabCard(
+          id: '${r * 100 + i + 1}',
+          number: r * 100 + i + 1,
+          term: r == 0 ? w[0] : '${w[0]}s',
+          meaning: w[1],
+          example: 'They ${r == 0 ? w[0] : '${w[0]}s'} it every day.',
+          exampleJa: '例文',
+        ),
+  ],
+);
+
+Map<String, Object> _prefs({bool eevi = false}) => {
+  'vocab_books': jsonEncode([
+    _book('leap', 'LEAP').toJson(),
+    if (eevi) _book('eevi', 'EEVI').toJson(),
+  ]),
+  'vocab_unlocked_books': ['leap', if (eevi) 'eevi'],
+};
+
+Future<void> _frames(WidgetTester t, [int n = 8]) async {
+  for (var i = 0; i < n; i++) {
+    await t.pump(const Duration(milliseconds: 100));
+  }
+}
+
+Future<void> _tapKey(WidgetTester t, String key) async {
+  final f = find.byKey(ValueKey(key));
+  await t.ensureVisible(f);
+  await t.pump();
+  await t.tap(f);
+  await _frames(t);
+}
+
+void main() {
+  testWidgets('LEAP を開いていないときは、単語帳を開くよう案内する', (t) async {
+    await openScreen(
+      t,
+      const WordCityHomeScreen(),
+      size: const Size(420, 1200),
+    );
+    expect(find.byKey(const ValueKey('city-need-leap')), findsOneWidget);
+    expect(find.byKey(const ValueKey('city-free')), findsNothing);
+    expect(t.takeException(), isNull);
+  });
+
+  testWidgets('自由モード：建てる → 意味編で稼いで1日進む → 対戦 → 貿易', (t) async {
+    final services = await openScreen(
+      t,
+      const WordCityHomeScreen(),
+      prefs: _prefs(),
+      size: const Size(420, 1400),
+    );
+    expect(find.byKey(const ValueKey('city-range')), findsOneWidget);
+    expect(find.textContaining('LEAP 1〜112'), findsOneWidget);
+    await _tapKey(t, 'city-free');
+    expect(find.textContaining('自由モード'), findsOneWidget);
+    // 住宅を建てる
+    await _tapKey(t, 'city-cell-0');
+    await _tapKey(t, 'city-build-house');
+    await _frames(t, 10);
+    expect(find.text('240'), findsOneWidget);
+    final store = WordCityStore(services.personalBooks.prefs);
+    expect(store.load('free')!.tiles[0]!.type, CityBuildingType.house);
+
+    // 意味編：10問（最初の選択肢を選んで答える）
+    await _tapKey(t, 'city-meaning');
+    for (var i = 0; i < WordCity.roundSize; i++) {
+      expect(find.byKey(const ValueKey('city-q-term')), findsOneWidget);
+      await _tapKey(t, 'city-opt-0');
+      await _tapKey(t, 'city-q-go');
+      expect(find.byKey(const ValueKey('city-q-result')), findsOneWidget);
+      await _tapKey(t, 'city-q-go');
+    }
+    await _frames(t, 10);
+    expect(find.byKey(const ValueKey('city-day-report')), findsOneWidget);
+    await _tapKey(t, 'city-day-ok');
+    var city = store.load('free')!;
+    expect(city.day, 2);
+    expect(city.coins, greaterThanOrEqualTo(240));
+
+    // スペル編：例文の空欄に入力
+    await _tapKey(t, 'city-spelling');
+    expect(find.byKey(const ValueKey('city-sp-cloze')), findsOneWidget);
+    for (var i = 0; i < WordCity.roundSize; i++) {
+      await t.enterText(find.byKey(const ValueKey('city-sp-input')), 'xx');
+      await _tapKey(t, 'city-sp-go');
+      expect(find.byKey(const ValueKey('city-sp-result')), findsOneWidget);
+      await _tapKey(t, 'city-sp-go');
+    }
+    await _frames(t, 10);
+    await _tapKey(t, 'city-day-ok');
+    expect(store.load('free')!.day, 3);
+
+    // 対戦
+    await _tapKey(t, 'city-battle');
+    await _tapKey(t, 'city-rival-minato');
+    for (var i = 0; i < WordCity.roundSize; i++) {
+      expect(find.byKey(const ValueKey('city-duel-term')), findsOneWidget);
+      await _tapKey(t, 'city-duel-0');
+    }
+    await _frames(t, 10);
+    expect(find.byKey(const ValueKey('city-day-report')), findsOneWidget);
+    await _tapKey(t, 'city-day-ok');
+    city = store.load('free')!;
+    expect(city.day, 4);
+
+    // 貿易：資材を1つ買う
+    final before = city.materials;
+    await _tapKey(t, 'city-trade');
+    expect(find.byKey(const ValueKey('city-trade-deal')), findsOneWidget);
+    await _tapKey(t, 'city-buy-1');
+    expect(store.load('free')!.materials, before + 1);
+    expect(t.takeException(), isNull);
+  });
+
+  testWidgets('EEVI に切りかえると、街は単語帳ごとに別になる。シナリオはクリア条件が見える', (t) async {
+    final services = await openScreen(
+      t,
+      const WordCityHomeScreen(),
+      prefs: _prefs(eevi: true),
+      size: const Size(420, 1400),
+    );
+    await _tapKey(t, 'city-book-eevi');
+    expect(find.textContaining('EEVI 1〜112'), findsOneWidget);
+    await _tapKey(t, 'city-scenario-s1');
+    expect(find.byKey(const ValueKey('city-goal')), findsOneWidget);
+    expect(find.textContaining('人口 300人'), findsOneWidget);
+    final store = WordCityStore(services.personalBooks.prefs);
+    expect(store.book, CityBook.eevi);
+    expect(store.load('s1'), isNotNull);
+    await store.setBook(CityBook.leap);
+    expect(store.load('s1'), isNull);
+    expect(t.takeException(), isNull);
+  });
+
+  test('シナリオで日数を使い切ると失敗（やりなおせる）', () {
+    final c = WordCity.scenario(CityScenario.all.first);
+    final rng = Random(1);
+    for (var i = 0; i < 10; i++) {
+      c.battle(RivalMayor.ryugu, 0, RivalMayor.ryugu.play(10, rng));
+      c.endDay();
+    }
+    expect(c.failed, isTrue);
+  });
+}

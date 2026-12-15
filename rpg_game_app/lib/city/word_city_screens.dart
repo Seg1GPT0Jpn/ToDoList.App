@@ -1,0 +1,2172 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+import 'package:rpg_game/rpg_game.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../app/services.dart';
+import '../vocab/vocab_home.dart';
+import '../vocab/vocab_store.dart';
+
+// ─────────────────────────────────────────────────────────────
+// 保存
+// ─────────────────────────────────────────────────────────────
+
+/// ワードシティで使える単語帳（名前とパスワードで開いたもの）
+enum CityBook {
+  leap('leap', 'LEAP'),
+  eevi('eevi', 'EEVI');
+
+  const CityBook(this.id, this.label);
+  final String id;
+  final String label;
+}
+
+/// ワードシティの保存先（この端末の中）。街は単語帳ごとに別々に持つ
+class WordCityStore {
+  WordCityStore(this._prefs);
+
+  final SharedPreferences _prefs;
+  static const _key = 'word_city_v1';
+  static const _bookKey = 'word_city_book';
+
+  Map<String, dynamic> get _all {
+    final raw = _prefs.getString(_key);
+    if (raw == null) return {};
+    try {
+      return Map<String, dynamic>.from(jsonDecode(raw) as Map);
+    } catch (_) {
+      return {};
+    }
+  }
+
+  CityBook get book =>
+      CityBook.values
+          .where((b) => b.id == _prefs.getString(_bookKey))
+          .firstOrNull ??
+      CityBook.leap;
+
+  Future<void> setBook(CityBook b) => _prefs.setString(_bookKey, b.id);
+
+  String _slot(String id) => book == CityBook.leap ? id : '${book.id}:$id';
+
+  WordCity? load(String id) => WordCity.fromJson(_all[_slot(id)]);
+
+  Future<void> save(WordCity c) =>
+      _prefs.setString(_key, jsonEncode({..._all, _slot(c.id): c.toJson()}));
+
+  /// 出題する番号の範囲（単語帳ごと）
+  (int, int) range(int last) {
+    final v = _prefs.getStringList('word_city_range_${book.id}');
+    final a = int.tryParse(v?.firstOrNull ?? '') ?? 1;
+    final b = int.tryParse(v?.lastOrNull ?? '') ?? last;
+    return (a.clamp(1, last), b.clamp(1, last));
+  }
+
+  Future<void> setRange(int a, int b) =>
+      _prefs.setStringList('word_city_range_${book.id}', ['$a', '$b']);
+}
+
+class WordCityText {
+  const WordCityText._();
+  static const title = 'ワードシティ';
+  static String needBook(String b) =>
+      'ワードシティは $b で遊びます。単語帳の画面で「$b」を名前とパスワードで開いてから、もう一度来てください。';
+  static const howTo =
+      '問題を解いてコインをかせぎ、建物を建てて街を大きくしよう！問題を1回（10問）解くか対戦すると1日が進み、'
+      '建物から収入と資材が入ります。ライバル市長に勝つと、その市と有利な値段で資材を売り買いできます。';
+}
+
+VocabBook? _open(VocabStore store, CityBook b) => store.visibleBooks
+    .where((x) => x.id == b.id && x.cards.isNotEmpty)
+    .firstOrNull;
+
+int _last(VocabBook book) => book.cards.map((c) => c.number ?? 0).fold(0, max);
+
+// ─────────────────────────────────────────────────────────────
+// ゲームらしい見た目の部品
+// ─────────────────────────────────────────────────────────────
+
+class _G {
+  const _G._();
+  static const sky = [Color(0xFF6EC8FF), Color(0xFFB8F0FF), Color(0xFFDFFFE0)];
+  static const night = [
+    Color(0xFF2B2E6B),
+    Color(0xFF5B3FA0),
+    Color(0xFF8C4FB8),
+  ];
+  static const quiz = [Color(0xFFFFB86B), Color(0xFFFF7EB3), Color(0xFF9D7BFF)];
+  static const spell = [
+    Color(0xFF5EE7B0),
+    Color(0xFF3FB6FF),
+    Color(0xFF7A6BFF),
+  ];
+  static const grass = Color(0xFF7ED957);
+  static const grassDark = Color(0xFF4CAF50);
+  static const ink = Color(0xFF2A2350);
+  static const soft = Color(0xFF7A7398);
+  static const gold = Color(0xFFFFC93C);
+  static const coin = Color(0xFFF5A300);
+  static const brick = Color(0xFFC0673A);
+  static const red = Color(0xFFFF5C7A);
+  static const green = Color(0xFF2ECC71);
+  static const orange = Color(0xFFFF8A3D);
+  static const blue = Color(0xFF3FB6FF);
+  static const purple = Color(0xFF7A5CFF);
+  static const pink = Color(0xFFE0457B);
+
+  static TextStyle bold(double size, [Color color = ink]) => TextStyle(
+    fontSize: size,
+    fontWeight: FontWeight.w900,
+    color: color,
+    height: 1.2,
+  );
+}
+
+/// 建物のアイコンと色
+(IconData, Color) _look(CityBuildingType t) => switch (t) {
+  CityBuildingType.house => (Icons.house_rounded, const Color(0xFFFF7A59)),
+  CityBuildingType.apartment => (
+    Icons.apartment_rounded,
+    const Color(0xFF5C8DFF),
+  ),
+  CityBuildingType.shop => (Icons.storefront_rounded, const Color(0xFFFF4F9A)),
+  CityBuildingType.factory => (Icons.factory_rounded, const Color(0xFF8D7B68)),
+  CityBuildingType.school => (Icons.school_rounded, const Color(0xFF7A5CFF)),
+  CityBuildingType.park => (Icons.park_rounded, const Color(0xFF2EAD5B)),
+  CityBuildingType.port => (Icons.anchor_rounded, const Color(0xFF1E9BE0)),
+  CityBuildingType.tower => (Icons.cell_tower_rounded, const Color(0xFFE0A100)),
+};
+
+/// ライバル市長のアイコンと色
+(IconData, Color) _rivalLook(RivalMayor r) => switch (r) {
+  RivalMayor.minato => (Icons.sailing_rounded, const Color(0xFF2ECC71)),
+  RivalMayor.kasumi => (Icons.business_center_rounded, const Color(0xFFFF8A3D)),
+  RivalMayor.ryugu => (Icons.whatshot_rounded, const Color(0xFFE0457B)),
+};
+
+/// 丸い色つきのアイコン
+class _Badge extends StatelessWidget {
+  const _Badge(this.icon, this.color, {this.size = 40});
+  final IconData icon;
+  final Color color;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) => Container(
+    width: size,
+    height: size,
+    decoration: BoxDecoration(
+      shape: BoxShape.circle,
+      gradient: LinearGradient(
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+        colors: [Color.lerp(color, Colors.white, 0.35)!, color],
+      ),
+      border: Border.all(color: Colors.white, width: size / 14),
+      boxShadow: const [
+        BoxShadow(
+          color: Color(0x33000000),
+          blurRadius: 3,
+          offset: Offset(0, 2),
+        ),
+      ],
+    ),
+    child: Icon(icon, color: Colors.white, size: size * 0.58),
+  );
+}
+
+/// グラデーションの背景
+class _GameBg extends StatelessWidget {
+  const _GameBg({required this.colors, required this.child});
+  final List<Color> colors;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      gradient: LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: colors,
+      ),
+    ),
+    child: SafeArea(child: child),
+  );
+}
+
+/// 上の帯（戻る・題名）
+class _TopBar extends StatelessWidget {
+  const _TopBar({
+    required this.title,
+    this.icon,
+    this.trailing,
+    this.light = false,
+  });
+  final String title;
+  final IconData? icon;
+  final Widget? trailing;
+  final bool light;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = light ? Colors.white : _G.ink;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(4, 4, 8, 4),
+      child: Row(
+        children: [
+          IconButton(
+            tooltip: 'もどる',
+            icon: Icon(Icons.arrow_back_rounded, color: c),
+            onPressed: () => Navigator.maybePop(context),
+          ),
+          if (icon != null) ...[Icon(icon, color: c), const SizedBox(width: 6)],
+          Expanded(
+            child: Text(
+              title,
+              style: _G.bold(20, c),
+              overflow: TextOverflow.ellipsis,
+            ),
+          ),
+          ?trailing,
+        ],
+      ),
+    );
+  }
+}
+
+/// 白いふちの丸いパネル
+class _Panel extends StatelessWidget {
+  const _Panel({
+    required this.child,
+    this.color = Colors.white,
+    this.padding = 14,
+  });
+  final Widget child;
+  final Color color;
+  final double padding;
+
+  @override
+  Widget build(BuildContext context) => Container(
+    padding: EdgeInsets.all(padding),
+    decoration: BoxDecoration(
+      color: color,
+      borderRadius: BorderRadius.circular(22),
+      border: Border.all(color: Colors.white, width: 3),
+      boxShadow: const [
+        BoxShadow(
+          color: Color(0x33000000),
+          blurRadius: 10,
+          offset: Offset(0, 5),
+        ),
+      ],
+    ),
+    child: child,
+  );
+}
+
+/// コイン・人口などの丸い表示
+class _Chip extends StatelessWidget {
+  const _Chip(this.icon, this.color, this.text, {super.key});
+  final IconData icon;
+  final Color color;
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Container(
+    padding: const EdgeInsets.fromLTRB(4, 4, 10, 4),
+    decoration: BoxDecoration(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(30),
+      border: Border.all(color: _G.gold, width: 2.5),
+      boxShadow: const [
+        BoxShadow(
+          color: Color(0x22000000),
+          blurRadius: 4,
+          offset: Offset(0, 2),
+        ),
+      ],
+    ),
+    child: Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        _Badge(icon, color, size: 24),
+        const SizedBox(width: 5),
+        Text(text, style: _G.bold(15)),
+      ],
+    ),
+  );
+}
+
+/// 押すと沈む、立体的な大きいボタン
+class _GameButton extends StatefulWidget {
+  const _GameButton({
+    super.key,
+    required this.label,
+    required this.onTap,
+    this.icon,
+    this.color = _G.orange,
+    this.sub,
+  });
+
+  final String label;
+  final IconData? icon;
+  final String? sub;
+  final Color color;
+  final VoidCallback? onTap;
+
+  @override
+  State<_GameButton> createState() => _GameButtonState();
+}
+
+class _GameButtonState extends State<_GameButton> {
+  var _down = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final on = widget.onTap != null;
+    final c = on ? widget.color : Colors.grey;
+    final dark = Color.lerp(c, Colors.black, 0.3)!;
+    const shadow = [Shadow(color: Color(0x66000000), offset: Offset(0, 2))];
+    return Semantics(
+      button: true,
+      enabled: on,
+      label: widget.label,
+      child: GestureDetector(
+        onTapDown: on ? (_) => setState(() => _down = true) : null,
+        onTapCancel: () => setState(() => _down = false),
+        onTapUp: on ? (_) => setState(() => _down = false) : null,
+        onTap: widget.onTap,
+        child: AnimatedContainer(
+          duration: const Duration(milliseconds: 80),
+          margin: EdgeInsets.only(top: _down ? 5 : 0, bottom: _down ? 0 : 5),
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [Color.lerp(c, Colors.white, 0.25)!, c],
+            ),
+            borderRadius: BorderRadius.circular(18),
+            border: Border.all(color: Colors.white, width: 2.5),
+            boxShadow: [
+              BoxShadow(color: dark, offset: Offset(0, _down ? 0 : 5)),
+            ],
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              if (widget.icon != null) ...[
+                Icon(
+                  widget.icon,
+                  color: Colors.white,
+                  size: 24,
+                  shadows: shadow,
+                ),
+                const SizedBox(width: 8),
+              ],
+              Flexible(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      widget.label,
+                      textAlign: TextAlign.center,
+                      style: _G
+                          .bold(17, Colors.white)
+                          .copyWith(shadows: shadow),
+                    ),
+                    if (widget.sub != null)
+                      Text(
+                        widget.sub!,
+                        textAlign: TextAlign.center,
+                        style: _G.bold(
+                          11,
+                          Colors.white.withValues(alpha: 0.92),
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// 正解・不正解のときに飛び出す文字
+class _Pop extends StatelessWidget {
+  const _Pop({required this.text, required this.color, required this.icon});
+  final String text;
+  final Color color;
+  final IconData icon;
+
+  @override
+  Widget build(BuildContext context) => TweenAnimationBuilder<double>(
+    tween: Tween(begin: 0, end: 1),
+    duration: const Duration(milliseconds: 600),
+    curve: Curves.elasticOut,
+    builder: (_, t, child) =>
+        Transform.scale(scale: 0.4 + 0.6 * t, child: child),
+    child: Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Icon(icon, color: color, size: 36),
+        const SizedBox(width: 6),
+        Flexible(
+          child: Text(
+            text,
+            textAlign: TextAlign.center,
+            style: _G
+                .bold(26, color)
+                .copyWith(
+                  shadows: const [
+                    Shadow(color: Colors.white, offset: Offset(2, 2)),
+                    Shadow(color: Colors.white, offset: Offset(-2, -2)),
+                  ],
+                ),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+/// ゲームらしい結果ダイアログ
+Future<void> _gameDialog(
+  BuildContext context, {
+  required IconData icon,
+  required Color color,
+  required String title,
+  required List<String> lines,
+  bool party = false,
+}) => showDialog<void>(
+  context: context,
+  builder: (c) => Dialog(
+    backgroundColor: Colors.transparent,
+    child: _Panel(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (party)
+            const Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Icon(Icons.star_rounded, color: _G.gold, size: 26),
+                Icon(Icons.auto_awesome, color: _G.pink, size: 22),
+                Icon(Icons.star_rounded, color: _G.gold, size: 26),
+              ],
+            ),
+          TweenAnimationBuilder<double>(
+            tween: Tween(begin: 0, end: 1),
+            duration: const Duration(milliseconds: 700),
+            curve: Curves.elasticOut,
+            builder: (_, t, child) => Transform.scale(scale: t, child: child),
+            child: _Badge(icon, color, size: 76),
+          ),
+          const SizedBox(height: 6),
+          Text(title, textAlign: TextAlign.center, style: _G.bold(22)),
+          const SizedBox(height: 8),
+          Text(
+            lines.join('\n'),
+            key: const ValueKey('city-day-report'),
+            textAlign: TextAlign.center,
+            style: _G.bold(15, const Color(0xFF5B5480)),
+          ),
+          const SizedBox(height: 14),
+          _GameButton(
+            key: const ValueKey('city-day-ok'),
+            label: 'OK!',
+            color: _G.green,
+            onTap: () => Navigator.pop(c),
+          ),
+        ],
+      ),
+    ),
+  ),
+);
+
+// ─────────────────────────────────────────────────────────────
+// はじめの画面
+// ─────────────────────────────────────────────────────────────
+
+/// ワードシティのはじめの画面：単語帳・範囲・モード（シナリオ・自由モード）を選ぶ
+class WordCityHomeScreen extends StatefulWidget {
+  const WordCityHomeScreen({super.key});
+
+  @override
+  State<WordCityHomeScreen> createState() => _WordCityHomeScreenState();
+}
+
+class _WordCityHomeScreenState extends State<WordCityHomeScreen> {
+  WordCityStore get _store =>
+      WordCityStore(RpgServices.of(context).personalBooks.prefs);
+
+  VocabStore get _vocab => VocabStore.of(RpgServices.of(context).personalBooks);
+
+  Future<void> _go(String id, WordCity Function() create) async {
+    final store = _store;
+    await store.save(store.load(id) ?? create());
+    if (!mounted) return;
+    await Navigator.of(context)
+        .push(MaterialPageRoute<void>(builder: (_) => CityScreen(cityId: id)));
+    if (mounted) setState(() {});
+  }
+
+  Future<void> _editRange(int last) async {
+    final (a, b) = _store.range(last);
+    final from = TextEditingController(text: '$a');
+    final to = TextEditingController(text: '$b');
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: Text('出題する ${_store.book.label} の範囲'),
+        content: Row(
+          children: [
+            Expanded(
+              child: TextField(
+                key: const ValueKey('city-range-from'),
+                controller: from,
+                keyboardType: TextInputType.number,
+                decoration: const InputDecoration(labelText: 'から'),
+              ),
+            ),
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 8),
+              child: Text('〜'),
+            ),
+            Expanded(
+              child: TextField(
+                key: const ValueKey('city-range-to'),
+                controller: to,
+                keyboardType: TextInputType.number,
+                decoration: InputDecoration(labelText: 'まで（最大 $last）'),
+              ),
+            ),
+          ],
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(c, false),
+            child: const Text('やめる'),
+          ),
+          FilledButton(
+            key: const ValueKey('city-range-ok'),
+            onPressed: () => Navigator.pop(c, true),
+            child: const Text('決める'),
+          ),
+        ],
+      ),
+    );
+    if (ok != true) return;
+    final x = int.tryParse(from.text) ?? 1, y = int.tryParse(to.text) ?? last;
+    await _store.setRange(min(x, y).clamp(1, last), max(x, y).clamp(1, last));
+    if (mounted) setState(() {});
+  }
+
+  static const _stageLooks = [
+    (Icons.grass_rounded, Color(0xFF2EAD5B)),
+    (Icons.factory_rounded, Color(0xFF8D7B68)),
+    (Icons.anchor_rounded, Color(0xFF1E9BE0)),
+    (Icons.school_rounded, Color(0xFF7A5CFF)),
+    (Icons.cell_tower_rounded, Color(0xFFE0A100)),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    final store = _store;
+    final which = store.book;
+    final book = _open(_vocab, which);
+    return Scaffold(
+      body: _GameBg(
+        colors: _G.sky,
+        child: Column(
+          children: [
+            const _TopBar(
+              title: WordCityText.title,
+              icon: Icons.location_city_rounded,
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.fromLTRB(16, 4, 16, 32),
+                children: [
+                  _Panel(
+                    child: Text(
+                      WordCityText.howTo,
+                      style: _G.bold(13, const Color(0xFF5B5480)),
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                  Row(
+                    children: [
+                      for (final b in CityBook.values)
+                        Expanded(
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 4),
+                            child: _GameButton(
+                              key: ValueKey('city-book-${b.id}'),
+                              label: b.label,
+                              icon: Icons.menu_book_rounded,
+                              sub: _open(_vocab, b) == null ? '未開放' : null,
+                              color: b == which
+                                  ? _G.purple
+                                  : const Color(0xFFB5ACD6),
+                              onTap: () async {
+                                await store.setBook(b);
+                                setState(() {});
+                              },
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+                  if (book == null) ...[
+                    _Panel(
+                      child: Text(
+                        WordCityText.needBook(which.label),
+                        key: const ValueKey('city-need-leap'),
+                        style: _G.bold(14),
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+                    _GameButton(
+                      label: '単語帳を開く',
+                      icon: Icons.key_rounded,
+                      color: _G.blue,
+                      onTap: () => Navigator.of(context)
+                          .push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => VocabHome(
+                                books: RpgServices.of(context).personalBooks,
+                              ),
+                            ),
+                          )
+                          .then((_) => setState(() {})),
+                    ),
+                  ] else ...[
+                    () {
+                      final last = _last(book);
+                      final (a, b) = store.range(last);
+                      return _GameButton(
+                        key: const ValueKey('city-range'),
+                        label: '出題範囲：${which.label} $a〜$b',
+                        sub: 'タップで変える（20語以上）',
+                        icon: Icons.track_changes_rounded,
+                        color: _G.blue,
+                        onTap: () => _editRange(last),
+                      );
+                    }(),
+                    const SizedBox(height: 16),
+                    const _Heading(Icons.all_inclusive_rounded, '自由モード（無制限）'),
+                    _CityCard(
+                      key: const ValueKey('city-free'),
+                      icon: Icons.all_inclusive_rounded,
+                      color: _G.orange,
+                      title: '自由に街をつくる',
+                      subtitle: '日数の制限なし。どこまで大きくできるか！',
+                      city: store.load('free'),
+                      onTap: () => _go('free', WordCity.free),
+                    ),
+                    const SizedBox(height: 16),
+                    const _Heading(Icons.emoji_events_rounded, 'シナリオ（クリア条件つき）'),
+                    for (final (i, s) in CityScenario.all.indexed)
+                      _CityCard(
+                        key: ValueKey('city-scenario-${s.id}'),
+                        icon: _stageLooks[i % 5].$1,
+                        color: _stageLooks[i % 5].$2,
+                        title: 'STAGE ${i + 1}　${s.title}',
+                        subtitle: '${s.goal}（${s.days}日以内）',
+                        city: store.load(s.id),
+                        onTap: () => _go(s.id, () => WordCity.scenario(s)),
+                      ),
+                  ],
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _Heading extends StatelessWidget {
+  const _Heading(this.icon, this.text);
+  final IconData icon;
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 6),
+    child: Row(
+      children: [
+        Icon(icon, color: _G.ink),
+        const SizedBox(width: 6),
+        Text(text, style: _G.bold(18)),
+      ],
+    ),
+  );
+}
+
+class _CityCard extends StatelessWidget {
+  const _CityCard({
+    super.key,
+    required this.icon,
+    required this.color,
+    required this.title,
+    required this.subtitle,
+    required this.city,
+    required this.onTap,
+  });
+
+  final IconData icon;
+  final Color color;
+  final String title;
+  final String subtitle;
+  final WordCity? city;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = city;
+    final (status, statusColor) = c == null
+        ? ('NEW!', _G.orange)
+        : c.cleared
+        ? ('CLEAR（${c.clearedDay}日目）', _G.green)
+        : c.failed
+        ? ('日数切れ…やりなおせる', _G.red)
+        : ('${c.day}日目・人口${c.population}', _G.blue);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: GestureDetector(
+        onTap: onTap,
+        child: _Panel(
+          padding: 12,
+          child: Row(
+            children: [
+              _Badge(icon, color, size: 52),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(title, style: _G.bold(16)),
+                    Text(subtitle, style: _G.bold(12, _G.soft)),
+                    const SizedBox(height: 4),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 8,
+                        vertical: 2,
+                      ),
+                      decoration: BoxDecoration(
+                        color: statusColor,
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      child: Text(status, style: _G.bold(11, Colors.white)),
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(
+                Icons.play_circle_fill_rounded,
+                color: _G.orange,
+                size: 36,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+// ─────────────────────────────────────────────────────────────
+// 街の画面
+// ─────────────────────────────────────────────────────────────
+
+/// 街の画面
+class CityScreen extends StatefulWidget {
+  const CityScreen({super.key, required this.cityId, this.random});
+
+  final String cityId;
+
+  /// テスト用
+  final Random? random;
+
+  @override
+  State<CityScreen> createState() => _CityScreenState();
+}
+
+class _CityScreenState extends State<CityScreen> {
+  late WordCity _city;
+  var _loaded = false;
+  late final Random _rng = widget.random ?? Random();
+  var _shownClear = false;
+
+  /// さっき建てた・レベルを上げた区画（はずむ演出）
+  int? _bounce;
+
+  WordCityStore get _store =>
+      WordCityStore(RpgServices.of(context).personalBooks.prefs);
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_loaded) return;
+    _loaded = true;
+    _city = _store.load(widget.cityId) ?? WordCity.free();
+    // 前にクリアした街を開いたときは、クリアの演出を出さない
+    _shownClear = _city.cleared;
+  }
+
+  List<VocabCard> get _cards {
+    final store = _store;
+    final book = _open(
+      VocabStore.of(RpgServices.of(context).personalBooks),
+      store.book,
+    );
+    if (book == null) return const [];
+    final (a, b) = store.range(_last(book));
+    final inRange = [
+      for (final c in book.cards)
+        if ((c.number ?? 0) >= a && (c.number ?? 0) <= b) c,
+    ];
+    return inRange.length >= 20 ? inRange : book.cards;
+  }
+
+  Future<void> _save() => _store.save(_city);
+
+  bool get _locked => _city.failed;
+
+  Future<void> _play(bool spelling) async {
+    final cards = _cards;
+    if (cards.length < 6) return;
+    final quiz = CityQuiz(cards, random: _rng);
+    final started = DateTime.now();
+    final reward = _city.reward(
+      spelling ? WordCity.spellingReward : WordCity.meaningReward,
+    );
+    final correct = await Navigator.of(context).push<int>(
+      MaterialPageRoute(
+        builder: (_) => spelling
+            ? CitySpellingRound(quiz: quiz, reward: reward)
+            : CityMeaningRound(quiz: quiz, reward: reward),
+      ),
+    );
+    if (correct == null || !mounted) return;
+    unawaited(
+      RpgServices.of(context).studyLog.add(
+        'english',
+        spent: DateTime.now().difference(started),
+        answered: WordCity.roundSize,
+        correct: correct,
+      ),
+    );
+    final got = _city.earn(
+      spelling ? WordCity.spellingReward : WordCity.meaningReward,
+      correct,
+    );
+    final day = _city.endDay();
+    await _save();
+    if (!mounted) return;
+    setState(() {});
+    await _report(
+      icon: correct >= 8
+          ? Icons.star_rounded
+          : correct >= 5
+          ? Icons.monetization_on_rounded
+          : Icons.fitness_center_rounded,
+      color: correct >= 5 ? _G.coin : _G.blue,
+      title: '$correct / ${WordCity.roundSize} 問正解！',
+      lines: [
+        '問題の報酬 +$got コイン',
+        '収入 +${day.income} コイン',
+        if (day.produced > 0) '資材 +${day.produced}',
+      ],
+    );
+  }
+
+  Future<void> _battle() async {
+    final rival = await showModalBottomSheet<RivalMayor>(
+      context: context,
+      backgroundColor: Colors.transparent,
+      builder: (c) => _Panel(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text('ライバル市長に挑戦', style: _G.bold(20), textAlign: TextAlign.center),
+            Text(
+              '意味の4択10問。正解数が多いほうの勝ち！勝つと有利な値段で貿易できる',
+              style: _G.bold(12, _G.soft),
+              textAlign: TextAlign.center,
+            ),
+            const SizedBox(height: 10),
+            for (final r in RivalMayor.values)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: _GameButton(
+                  key: ValueKey('city-rival-${r.name}'),
+                  icon: _rivalLook(r).$1,
+                  label: '${r.city}（${r.level}）',
+                  sub:
+                      '勝つと 賞金${r.prize}・資材を${r.buy}で買える/${r.sell}で売れる×${r.trades}回',
+                  color: _rivalLook(r).$2,
+                  onTap: () => Navigator.pop(c, r),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+    if (rival == null || !mounted) return;
+    final quiz = CityQuiz(_cards, random: _rng);
+    final theirs = rival.play(WordCity.roundSize, _rng);
+    final mine = await Navigator.of(context).push<int>(
+      MaterialPageRoute(
+        builder: (_) =>
+            CityBattleRound(quiz: quiz, rival: rival, theirs: theirs),
+      ),
+    );
+    if (mine == null || !mounted) return;
+    final r = _city.battle(rival, mine, theirs);
+    final day = _city.endDay();
+    await _save();
+    if (!mounted) return;
+    setState(() {});
+    await _report(
+      icon: r.win
+          ? Icons.emoji_events_rounded
+          : Icons.sentiment_dissatisfied_rounded,
+      color: r.win ? _G.coin : _G.soft,
+      title: r.win ? 'WIN!! ${rival.city}に勝利！' : 'LOSE… ${rival.city}に負けた',
+      party: r.win,
+      lines: [
+        'あなた $mine 問 vs ${rival.city} $theirs 問',
+        r.win
+            ? '賞金 +${r.prize} コイン・有利な貿易 ${rival.trades}回'
+            : '参加賞 +${r.prize} コイン',
+        '収入 +${day.income} コイン',
+        if (day.produced > 0) '資材 +${day.produced}',
+      ],
+    );
+  }
+
+  Future<void> _report({
+    required IconData icon,
+    required Color color,
+    required String title,
+    required List<String> lines,
+    bool party = false,
+  }) async {
+    await _gameDialog(
+      context,
+      icon: icon,
+      color: color,
+      title: title,
+      party: party,
+      lines: [
+        ...lines,
+        '→ ${_city.day}日目へ',
+        if (_city.failed) '\n日数を使い切りました…右上のボタンでやりなおせます',
+      ],
+    );
+    if (mounted) await _celebrate();
+  }
+
+  /// シナリオをクリアした瞬間だけ出す
+  Future<void> _celebrate() async {
+    if (!_city.cleared || _city.scenario == null || _shownClear) return;
+    _shownClear = true;
+    await _gameDialog(
+      context,
+      icon: Icons.emoji_events_rounded,
+      color: _G.coin,
+      title: 'STAGE CLEAR!!',
+      party: true,
+      lines: [
+        '「${_city.scenario!.title}」をクリア！',
+        '${_city.clearedDay}日目で達成',
+        'このまま街づくりを続けられます',
+      ],
+    );
+  }
+
+  Future<void> _trade() async {
+    await showModalBottomSheet<void>(
+      context: context,
+      backgroundColor: Colors.transparent,
+      builder: (c) => StatefulBuilder(
+        builder: (c, set) {
+          final d = _city.deal;
+          Widget row(
+            IconData icon,
+            String label,
+            String? Function(int n) act,
+            String key,
+            Color color,
+          ) => Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: Row(
+              children: [
+                _Badge(icon, color, size: 34),
+                const SizedBox(width: 8),
+                Expanded(child: Text(label, style: _G.bold(14))),
+                for (final n in [1, 10])
+                  Padding(
+                    padding: const EdgeInsets.only(left: 6),
+                    child: _GameButton(
+                      key: ValueKey('$key-$n'),
+                      label: '×$n',
+                      color: color,
+                      onTap: () {
+                        final e = act(n);
+                        if (e != null) {
+                          ScaffoldMessenger.of(context)
+                            ..hideCurrentSnackBar()
+                            ..showSnackBar(SnackBar(content: Text(e)));
+                        }
+                        unawaited(_save());
+                        set(() {});
+                        setState(() {});
+                      },
+                    ),
+                  ),
+              ],
+            ),
+          );
+          return _Panel(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    const Icon(Icons.directions_boat_rounded, color: _G.blue),
+                    const SizedBox(width: 6),
+                    Text('貿易', style: _G.bold(22)),
+                  ],
+                ),
+                const SizedBox(height: 4),
+                Container(
+                  padding: const EdgeInsets.all(8),
+                  decoration: BoxDecoration(
+                    color: d == null
+                        ? const Color(0xFFF1EEFF)
+                        : const Color(0xFFFFF1C9),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Text(
+                    d == null
+                        ? '市場の値段で売り買い。ライバル市長に勝つと、もっと有利な値段に！'
+                        : '${d.rival.city}との有利な貿易（あと${d.remaining}回）',
+                    key: const ValueKey('city-trade-deal'),
+                    style: _G.bold(13),
+                    textAlign: TextAlign.center,
+                  ),
+                ),
+                const SizedBox(height: 10),
+                Wrap(
+                  alignment: WrapAlignment.center,
+                  spacing: 8,
+                  children: [
+                    _Chip(
+                      Icons.monetization_on_rounded,
+                      _G.coin,
+                      '${_city.coins}',
+                    ),
+                    _Chip(
+                      Icons.view_in_ar_rounded,
+                      _G.brick,
+                      '${_city.materials}',
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 10),
+                row(
+                  Icons.shopping_cart_rounded,
+                  '資材を買う（1つ ${_city.buyPrice}コイン）',
+                  _city.buy,
+                  'city-buy',
+                  _G.blue,
+                ),
+                row(
+                  Icons.sell_rounded,
+                  '資材を売る（1つ ${_city.sellPrice}コイン）',
+                  _city.sell,
+                  'city-sell',
+                  _G.orange,
+                ),
+              ],
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  Future<void> _tile(int cell) async {
+    final t = _city.tiles[cell];
+    String costText(({int coins, int materials}) c) =>
+        '${c.coins}コイン${c.materials > 0 ? '・資材${c.materials}' : ''}';
+    final changed = await showModalBottomSheet<bool>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (c) => ConstrainedBox(
+        constraints: BoxConstraints(
+          maxHeight: MediaQuery.of(c).size.height * 0.8,
+        ),
+        child: _Panel(
+          child: ListView(
+            shrinkWrap: true,
+            children: t == null
+                ? [
+                    Text(
+                      'なにを建てる？',
+                      style: _G.bold(20),
+                      textAlign: TextAlign.center,
+                    ),
+                    const SizedBox(height: 8),
+                    for (final b in CityBuildingType.values)
+                      () {
+                        final err = _city.canBuild(cell, b);
+                        return Opacity(
+                          opacity: err == null ? 1 : 0.45,
+                          child: InkWell(
+                            key: ValueKey('city-build-${b.name}'),
+                            borderRadius: BorderRadius.circular(16),
+                            onTap: err != null
+                                ? null
+                                : () {
+                                    _city.build(cell, b);
+                                    Navigator.pop(c, true);
+                                  },
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 6),
+                              child: Row(
+                                children: [
+                                  _Badge(_look(b).$1, _look(b).$2, size: 44),
+                                  const SizedBox(width: 10),
+                                  Expanded(
+                                    child: Column(
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      children: [
+                                        Text(b.label, style: _G.bold(16)),
+                                        Text(
+                                          b.effect,
+                                          style: _G.bold(11, _G.soft),
+                                        ),
+                                        if (err != null)
+                                          Text(err, style: _G.bold(11, _G.red)),
+                                      ],
+                                    ),
+                                  ),
+                                  Text(
+                                    costText(b.costFor(1)),
+                                    style: _G.bold(12),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+                        );
+                      }(),
+                  ]
+                : [
+                    Center(
+                      child: _Badge(
+                        _look(t.type).$1,
+                        _look(t.type).$2,
+                        size: 72,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      '${t.type.label}　Lv.${t.level}',
+                      style: _G.bold(20),
+                      textAlign: TextAlign.center,
+                    ),
+                    Text(
+                      t.type.effect,
+                      style: _G.bold(12, _G.soft),
+                      textAlign: TextAlign.center,
+                    ),
+                    const SizedBox(height: 12),
+                    if (t.level < t.type.maxLevel)
+                      () {
+                        final err = _city.canUpgrade(cell);
+                        return _GameButton(
+                          key: const ValueKey('city-upgrade'),
+                          icon: Icons.upgrade_rounded,
+                          label: 'Lv.${t.level + 1} にする',
+                          sub:
+                              '${costText(t.type.costFor(t.level + 1))}${err == null ? '' : '　$err'}',
+                          color: _G.green,
+                          onTap: err != null
+                              ? null
+                              : () {
+                                  _city.upgrade(cell);
+                                  Navigator.pop(c, true);
+                                },
+                        );
+                      }(),
+                    const SizedBox(height: 8),
+                    _GameButton(
+                      key: const ValueKey('city-demolish'),
+                      icon: Icons.delete_forever_rounded,
+                      label: 'とりこわす',
+                      sub: '費用の半分がもどる',
+                      color: _G.red,
+                      onTap: () {
+                        _city.demolish(cell);
+                        Navigator.pop(c, false);
+                      },
+                    ),
+                  ],
+          ),
+        ),
+      ),
+    );
+    await _save();
+    if (!mounted) return;
+    setState(() => _bounce = changed == true ? cell : null);
+    await _celebrate();
+  }
+
+  Future<void> _restart() async {
+    final s = _city.scenario;
+    _city = s == null ? WordCity.free() : WordCity.scenario(s);
+    _shownClear = false;
+    await _save();
+    if (mounted) setState(() {});
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final c = _city;
+    final s = c.scenario;
+    return Scaffold(
+      body: _GameBg(
+        colors: _G.sky,
+        child: Column(
+          children: [
+            _TopBar(
+              title: s == null ? '自由モード' : s.title,
+              icon: s == null
+                  ? Icons.all_inclusive_rounded
+                  : Icons.emoji_events_rounded,
+              trailing: IconButton(
+                tooltip: 'はじめからやりなおす',
+                icon: const Icon(Icons.restart_alt_rounded, color: _G.ink),
+                onPressed: () async {
+                  final ok = await showDialog<bool>(
+                    context: context,
+                    builder: (d) => AlertDialog(
+                      content: const Text('この街をはじめからやりなおしますか？'),
+                      actions: [
+                        TextButton(
+                          onPressed: () => Navigator.pop(d, false),
+                          child: const Text('やめる'),
+                        ),
+                        FilledButton(
+                          key: const ValueKey('city-restart-ok'),
+                          onPressed: () => Navigator.pop(d, true),
+                          child: const Text('やりなおす'),
+                        ),
+                      ],
+                    ),
+                  );
+                  if (ok == true) await _restart();
+                },
+              ),
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.fromLTRB(12, 0, 12, 32),
+                children: [
+                  Wrap(
+                    spacing: 6,
+                    runSpacing: 6,
+                    alignment: WrapAlignment.center,
+                    children: [
+                      _Chip(
+                        Icons.monetization_on_rounded,
+                        _G.coin,
+                        '${c.coins}',
+                        key: const ValueKey('city-coins'),
+                      ),
+                      _Chip(
+                        Icons.view_in_ar_rounded,
+                        _G.brick,
+                        '${c.materials}',
+                        key: const ValueKey('city-materials'),
+                      ),
+                      _Chip(
+                        Icons.groups_rounded,
+                        _G.pink,
+                        '${c.population}（${c.rank}）',
+                        key: const ValueKey('city-pop'),
+                      ),
+                      _Chip(
+                        Icons.calendar_month_rounded,
+                        _G.blue,
+                        s == null ? '${c.day}日目' : '${c.day}/${s.days}日',
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    '1日の収入 ${c.income}コイン・資材 ${c.production}・報酬 +${c.bonus}%'
+                    '${c.deal == null ? '' : '・${c.deal!.rival.city}と有利な貿易あと${c.deal!.remaining}回'}',
+                    textAlign: TextAlign.center,
+                    style: _G.bold(11, const Color(0xFF3D3670)),
+                  ),
+                  if (s != null) ...[
+                    const SizedBox(height: 6),
+                    _Panel(
+                      padding: 10,
+                      color: c.cleared
+                          ? const Color(0xFFD8FFE4)
+                          : c.failed
+                          ? const Color(0xFFFFE0E6)
+                          : Colors.white,
+                      child: Column(
+                        key: const ValueKey('city-goal'),
+                        children: [
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              const Icon(
+                                Icons.flag_rounded,
+                                color: _G.red,
+                                size: 20,
+                              ),
+                              const SizedBox(width: 4),
+                              Flexible(
+                                child: Text(
+                                  'クリア条件：${s.goal}',
+                                  style: _G.bold(14),
+                                  textAlign: TextAlign.center,
+                                ),
+                              ),
+                            ],
+                          ),
+                          const SizedBox(height: 4),
+                          if (c.cleared)
+                            Text(
+                              '${c.clearedDay}日目にクリア！このまま続けられます',
+                              style: _G.bold(12, _G.green),
+                            )
+                          else if (c.failed)
+                            Text(
+                              '日数を使い切りました…右上のボタンでやりなおせます',
+                              style: _G.bold(12, _G.red),
+                            )
+                          else
+                            ClipRRect(
+                              borderRadius: BorderRadius.circular(8),
+                              child: LinearProgressIndicator(
+                                value: (c.day - 1) / s.days,
+                                minHeight: 10,
+                                color: _G.orange,
+                                backgroundColor: const Color(0xFFFFE6CF),
+                              ),
+                            ),
+                        ],
+                      ),
+                    ),
+                  ],
+                  const SizedBox(height: 10),
+                  Container(
+                    padding: const EdgeInsets.all(8),
+                    decoration: BoxDecoration(
+                      color: _G.grassDark,
+                      borderRadius: BorderRadius.circular(24),
+                      border: Border.all(color: Colors.white, width: 4),
+                      boxShadow: const [
+                        BoxShadow(
+                          color: Color(0x44000000),
+                          blurRadius: 12,
+                          offset: Offset(0, 6),
+                        ),
+                      ],
+                    ),
+                    child: AspectRatio(
+                      aspectRatio: 1,
+                      child: GridView.count(
+                        crossAxisCount: WordCity.size,
+                        physics: const NeverScrollableScrollPhysics(),
+                        mainAxisSpacing: 4,
+                        crossAxisSpacing: 4,
+                        children: [
+                          for (var i = 0; i < WordCity.cells; i++)
+                            _CityCell(
+                              key: ValueKey('city-cell-$i'),
+                              tile: c.tiles[i],
+                              bounce: _bounce == i,
+                              onTap: _locked ? null : () => _tile(i),
+                            ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: _GameButton(
+                          key: const ValueKey('city-meaning'),
+                          icon: Icons.checklist_rounded,
+                          label: '意味編',
+                          sub: '1問 ${c.reward(WordCity.meaningReward)}コイン',
+                          color: _G.orange,
+                          onTap: _locked ? null : () => _play(false),
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: _GameButton(
+                          key: const ValueKey('city-spelling'),
+                          icon: Icons.keyboard_rounded,
+                          label: 'スペル編',
+                          sub: '1問 ${c.reward(WordCity.spellingReward)}コイン',
+                          color: _G.purple,
+                          onTap: _locked ? null : () => _play(true),
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 8),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: _GameButton(
+                          key: const ValueKey('city-battle'),
+                          icon: Icons.sports_martial_arts_rounded,
+                          label: '対戦',
+                          color: _G.pink,
+                          onTap: _locked ? null : _battle,
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: _GameButton(
+                          key: const ValueKey('city-trade'),
+                          icon: Icons.directions_boat_rounded,
+                          label: '貿易',
+                          color: _G.blue,
+                          onTap: _locked ? null : _trade,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 10),
+                  Text(
+                    '空き地をタップして建てよう！建物をタップするとレベルアップ',
+                    textAlign: TextAlign.center,
+                    style: _G.bold(12, const Color(0xFF3D3670)),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _CityCell extends StatelessWidget {
+  const _CityCell({
+    super.key,
+    required this.tile,
+    required this.bounce,
+    required this.onTap,
+  });
+  final CityTile? tile;
+  final bool bounce;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = tile;
+    final look = t == null ? null : _look(t.type);
+    return GestureDetector(
+      onTap: onTap,
+      child: Container(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: t == null
+                ? const [Color(0xFF9BE870), _G.grass]
+                : const [Color(0xFFFFF6D6), Color(0xFFFFE2A0)],
+          ),
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: const [
+            BoxShadow(color: Color(0x33000000), offset: Offset(0, 2)),
+          ],
+        ),
+        child: Stack(
+          alignment: Alignment.center,
+          children: [
+            if (t == null)
+              const Icon(Icons.add_rounded, size: 16, color: Color(0x5532A852)),
+            if (t != null && look != null)
+              TweenAnimationBuilder<double>(
+                key: ValueKey('${t.type.name}${t.level}$bounce'),
+                tween: Tween(begin: bounce ? 0.2 : 1, end: 1),
+                duration: const Duration(milliseconds: 700),
+                curve: Curves.elasticOut,
+                builder: (_, v, child) =>
+                    Transform.scale(scale: v, child: child),
+                child: LayoutBuilder(
+                  builder: (_, box) => Icon(
+                    look.$1,
+                    color: look.$2,
+                    size: box.maxWidth * 0.62,
+                    shadows: const [
+                      Shadow(color: Color(0x55000000), offset: Offset(0, 2)),
+                    ],
+                  ),
+                ),
+              ),
+            if (t != null && t.type.maxLevel > 1)
+              Positioned(
+                right: 2,
+                bottom: 1,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 3),
+                  decoration: BoxDecoration(
+                    color: _G.purple,
+                    borderRadius: BorderRadius.circular(6),
+                  ),
+                  child: Text('${t.level}', style: _G.bold(9, Colors.white)),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+// ─────────────────────────────────────────────────────────────
+// 問題
+// ─────────────────────────────────────────────────────────────
+
+/// 問題の上の帯：何問目・コンボ・かせいだコイン
+class _QuizHud extends StatelessWidget {
+  const _QuizHud({
+    required this.index,
+    required this.total,
+    required this.combo,
+    required this.earned,
+  });
+  final int index;
+  final int total;
+  final int combo;
+  final int earned;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(horizontal: 16),
+    child: Column(
+      children: [
+        Row(
+          children: [
+            _Chip(Icons.help_rounded, _G.purple, '${index + 1}/$total'),
+            const Spacer(),
+            if (combo >= 2)
+              TweenAnimationBuilder<double>(
+                key: ValueKey(combo),
+                tween: Tween(begin: 1.6, end: 1),
+                duration: const Duration(milliseconds: 400),
+                curve: Curves.easeOutBack,
+                builder: (_, v, child) =>
+                    Transform.scale(scale: v, child: child),
+                child: Row(
+                  children: [
+                    const Icon(
+                      Icons.local_fire_department_rounded,
+                      color: Color(0xFFFFF36B),
+                    ),
+                    Text(
+                      '$combo COMBO',
+                      style: _G.bold(18, const Color(0xFFFFF36B)),
+                    ),
+                  ],
+                ),
+              ),
+            const Spacer(),
+            _Chip(Icons.monetization_on_rounded, _G.coin, '+$earned'),
+          ],
+        ),
+        const SizedBox(height: 8),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(8),
+          child: LinearProgressIndicator(
+            value: index / total,
+            minHeight: 10,
+            color: _G.gold,
+            backgroundColor: Colors.white.withValues(alpha: 0.5),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+/// 意味編：あてはまる意味をすべて選ぶ（10問）。正解数を返す
+class CityMeaningRound extends StatefulWidget {
+  const CityMeaningRound({
+    super.key,
+    required this.quiz,
+    this.reward = WordCity.meaningReward,
+  });
+  final CityQuiz quiz;
+
+  /// 1問正解の報酬（表示用）
+  final int reward;
+
+  @override
+  State<CityMeaningRound> createState() => _CityMeaningRoundState();
+}
+
+class _CityMeaningRoundState extends State<CityMeaningRound> {
+  late final List<CityMeaningQuestion> _qs = [
+    for (final c in widget.quiz.pick(WordCity.roundSize))
+      widget.quiz.meaning(c),
+  ];
+  var _i = 0;
+  var _correct = 0;
+  var _combo = 0;
+  final _chosen = <int>{};
+  bool? _result;
+
+  void _check() => setState(() {
+    _result = _qs[_i].check(_chosen);
+    if (_result!) {
+      _correct++;
+      _combo++;
+    } else {
+      _combo = 0;
+    }
+  });
+
+  void _next() {
+    if (_i + 1 >= _qs.length) {
+      Navigator.pop(context, _correct);
+      return;
+    }
+    setState(() {
+      _i++;
+      _chosen.clear();
+      _result = null;
+    });
+  }
+
+  static const _optColors = [
+    _G.orange,
+    _G.blue,
+    _G.green,
+    _G.pink,
+    _G.purple,
+    Color(0xFFFFB300),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    final q = _qs[_i];
+    final done = _result != null;
+    return Scaffold(
+      body: _GameBg(
+        colors: _G.quiz,
+        child: Column(
+          children: [
+            const _TopBar(
+              title: '意味編',
+              icon: Icons.checklist_rounded,
+              light: true,
+            ),
+            _QuizHud(
+              index: _i,
+              total: _qs.length,
+              combo: _combo,
+              earned: _correct * widget.reward,
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(16),
+                children: [
+                  _Panel(
+                    child: Column(
+                      children: [
+                        Text(
+                          q.card.term,
+                          key: const ValueKey('city-q-term'),
+                          style: _G.bold(34),
+                          textAlign: TextAlign.center,
+                        ),
+                        Text('あてはまる意味を ぜんぶ 選ぼう！', style: _G.bold(13, _G.soft)),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  for (final (i, o) in q.options.indexed)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 8),
+                      child: GestureDetector(
+                        key: ValueKey('city-opt-$i'),
+                        onTap: done
+                            ? null
+                            : () => setState(
+                                () => _chosen.contains(i)
+                                    ? _chosen.remove(i)
+                                    : _chosen.add(i),
+                              ),
+                        child: AnimatedContainer(
+                          duration: const Duration(milliseconds: 150),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 14,
+                            vertical: 12,
+                          ),
+                          decoration: BoxDecoration(
+                            color: done
+                                ? (q.correct.contains(i)
+                                      ? const Color(0xFFD8FFE4)
+                                      : _chosen.contains(i)
+                                      ? const Color(0xFFFFE0E6)
+                                      : Colors.white)
+                                : _chosen.contains(i)
+                                ? _optColors[i % _optColors.length]
+                                : Colors.white,
+                            borderRadius: BorderRadius.circular(16),
+                            border: Border.all(
+                              color: _optColors[i % _optColors.length],
+                              width: 3,
+                            ),
+                            boxShadow: const [
+                              BoxShadow(
+                                color: Color(0x33000000),
+                                offset: Offset(0, 3),
+                              ),
+                            ],
+                          ),
+                          child: Row(
+                            children: [
+                              Icon(
+                                done
+                                    ? (q.correct.contains(i)
+                                          ? Icons.check_circle
+                                          : Icons.circle_outlined)
+                                    : (_chosen.contains(i)
+                                          ? Icons.check_box
+                                          : Icons.check_box_outline_blank),
+                                color: done
+                                    ? (q.correct.contains(i)
+                                          ? _G.green
+                                          : Colors.black26)
+                                    : (_chosen.contains(i)
+                                          ? Colors.white
+                                          : _optColors[i % _optColors.length]),
+                              ),
+                              const SizedBox(width: 10),
+                              Expanded(
+                                child: Text(
+                                  o,
+                                  style: _G.bold(
+                                    15,
+                                    !done && _chosen.contains(i)
+                                        ? Colors.white
+                                        : _G.ink,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                  if (done)
+                    Center(
+                      key: const ValueKey('city-q-result'),
+                      child: _result!
+                          ? _Pop(
+                              icon: Icons.circle_outlined,
+                              text: '正解！ +${widget.reward}コイン',
+                              color: _G.green,
+                            )
+                          : const _Pop(
+                              icon: Icons.close_rounded,
+                              text: 'ざんねん…',
+                              color: _G.red,
+                            ),
+                    ),
+                  const SizedBox(height: 10),
+                  _GameButton(
+                    key: const ValueKey('city-q-go'),
+                    label: done
+                        ? (_i + 1 >= _qs.length ? '結果を見る！' : '次へ')
+                        : 'これで答える！',
+                    icon: done ? Icons.arrow_forward_rounded : null,
+                    color: done ? _G.purple : _G.green,
+                    onTap: !done && _chosen.isEmpty
+                        ? null
+                        : (done ? _next : _check),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// スペル編：意味と例文の空欄から単語を入力する（10問）。正解数を返す
+class CitySpellingRound extends StatefulWidget {
+  const CitySpellingRound({
+    super.key,
+    required this.quiz,
+    this.reward = WordCity.spellingReward,
+  });
+  final CityQuiz quiz;
+  final int reward;
+
+  @override
+  State<CitySpellingRound> createState() => _CitySpellingRoundState();
+}
+
+class _CitySpellingRoundState extends State<CitySpellingRound> {
+  late final List<CitySpellingQuestion> _qs = [
+    for (final c in widget.quiz.pick(WordCity.roundSize))
+      widget.quiz.spelling(c),
+  ];
+  var _i = 0;
+  var _correct = 0;
+  var _combo = 0;
+  final _input = TextEditingController();
+  bool? _result;
+  var _hint = false;
+
+  @override
+  void dispose() {
+    _input.dispose();
+    super.dispose();
+  }
+
+  void _check() => setState(() {
+    _result = _qs[_i].check(_input.text);
+    if (_result!) {
+      _correct++;
+      _combo++;
+    } else {
+      _combo = 0;
+    }
+  });
+
+  void _next() {
+    if (_i + 1 >= _qs.length) {
+      Navigator.pop(context, _correct);
+      return;
+    }
+    setState(() {
+      _i++;
+      _input.clear();
+      _result = null;
+      _hint = false;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final q = _qs[_i];
+    final done = _result != null;
+    return Scaffold(
+      body: _GameBg(
+        colors: _G.spell,
+        child: Column(
+          children: [
+            const _TopBar(
+              title: 'スペル編',
+              icon: Icons.keyboard_rounded,
+              light: true,
+            ),
+            _QuizHud(
+              index: _i,
+              total: _qs.length,
+              combo: _combo,
+              earned: _correct * widget.reward,
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(16),
+                children: [
+                  _Panel(
+                    child: Column(
+                      children: [
+                        Text(
+                          q.meaning,
+                          key: const ValueKey('city-sp-meaning'),
+                          style: _G.bold(22),
+                          textAlign: TextAlign.center,
+                        ),
+                        if (q.cloze != null) ...[
+                          const Divider(height: 20),
+                          Text(
+                            q.cloze!,
+                            key: const ValueKey('city-sp-cloze'),
+                            style: _G.bold(17, const Color(0xFF3D3670)),
+                            textAlign: TextAlign.center,
+                          ),
+                          if (q.ja.isNotEmpty)
+                            Text(
+                              q.ja,
+                              style: _G.bold(12, _G.soft),
+                              textAlign: TextAlign.center,
+                            ),
+                        ],
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  _Panel(
+                    padding: 8,
+                    child: TextField(
+                      key: const ValueKey('city-sp-input'),
+                      controller: _input,
+                      enabled: !done,
+                      autocorrect: false,
+                      enableSuggestions: false,
+                      textAlign: TextAlign.center,
+                      style: _G.bold(24),
+                      textInputAction: TextInputAction.done,
+                      onSubmitted: (_) => done ? null : _check(),
+                      decoration: InputDecoration(
+                        border: InputBorder.none,
+                        hintText: 'スペルを入力',
+                        helperText: _hint ? 'ヒント：${q.hint}' : null,
+                      ),
+                    ),
+                  ),
+                  if (!done && !_hint)
+                    Center(
+                      child: TextButton.icon(
+                        key: const ValueKey('city-sp-hint'),
+                        onPressed: () => setState(() => _hint = true),
+                        icon: const Icon(
+                          Icons.lightbulb_rounded,
+                          color: Color(0xFFFFF36B),
+                        ),
+                        label: Text(
+                          'ヒント（頭文字）',
+                          style: _G.bold(14, Colors.white),
+                        ),
+                      ),
+                    ),
+                  if (done)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 10),
+                      child: Center(
+                        key: const ValueKey('city-sp-result'),
+                        child: _result!
+                            ? _Pop(
+                                icon: Icons.circle_outlined,
+                                text: '${q.answer}！ +${widget.reward}コイン',
+                                color: _G.green,
+                              )
+                            : _Pop(
+                                icon: Icons.close_rounded,
+                                text: '正解は ${q.answer}',
+                                color: _G.red,
+                              ),
+                      ),
+                    ),
+                  const SizedBox(height: 10),
+                  _GameButton(
+                    key: const ValueKey('city-sp-go'),
+                    label: done
+                        ? (_i + 1 >= _qs.length ? '結果を見る！' : '次へ')
+                        : 'これで答える！',
+                    icon: done ? Icons.arrow_forward_rounded : null,
+                    color: done ? _G.purple : _G.orange,
+                    onTap: done ? _next : _check,
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// 対戦：意味の4択10問。正解数を返す（相手の正解は、1問ごとに少しずつ見えてくる）
+class CityBattleRound extends StatefulWidget {
+  const CityBattleRound({
+    super.key,
+    required this.quiz,
+    required this.rival,
+    required this.theirs,
+  });
+  final CityQuiz quiz;
+  final RivalMayor rival;
+
+  /// 相手の正解数（はじめに決まっている）
+  final int theirs;
+
+  @override
+  State<CityBattleRound> createState() => _CityBattleRoundState();
+}
+
+class _CityBattleRoundState extends State<CityBattleRound> {
+  late final _qs = [
+    for (final c in widget.quiz.pick(WordCity.roundSize)) widget.quiz.duel(c),
+  ];
+  var _i = 0;
+  var _correct = 0;
+  int? _picked;
+
+  /// 相手のここまでの正解（全体の数を、問題数にならして見せる）
+  int get _theirsSoFar => (widget.theirs * _answered / _qs.length).round();
+  int get _answered => _i + (_picked == null ? 0 : 1);
+
+  void _pick(int i) {
+    if (_picked != null) return;
+    setState(() {
+      _picked = i;
+      if (i == _qs[_i].answer) _correct++;
+    });
+    Future<void>.delayed(const Duration(milliseconds: 700), () {
+      if (!mounted) return;
+      if (_i + 1 >= _qs.length) {
+        Navigator.pop(context, _correct);
+        return;
+      }
+      setState(() {
+        _i++;
+        _picked = null;
+      });
+    });
+  }
+
+  Widget _side(IconData icon, Color color, String name, int score, Color bar) =>
+      Expanded(
+        child: Column(
+          children: [
+            _Badge(icon, color, size: 56),
+            const SizedBox(height: 2),
+            Text(
+              name,
+              style: _G.bold(13, Colors.white),
+              overflow: TextOverflow.ellipsis,
+            ),
+            const SizedBox(height: 4),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: LinearProgressIndicator(
+                value: score / _qs.length,
+                minHeight: 12,
+                color: bar,
+                backgroundColor: Colors.white24,
+              ),
+            ),
+            Text('$score', style: _G.bold(22, Colors.white)),
+          ],
+        ),
+      );
+
+  static const _colors = [_G.orange, _G.blue, _G.green, _G.pink];
+
+  @override
+  Widget build(BuildContext context) {
+    final q = _qs[_i];
+    final look = _rivalLook(widget.rival);
+    return Scaffold(
+      body: _GameBg(
+        colors: _G.night,
+        child: Column(
+          children: [
+            _TopBar(
+              title: 'VS ${widget.rival.city}　${_i + 1}/${_qs.length}',
+              icon: Icons.sports_martial_arts_rounded,
+              light: true,
+            ),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              child: Row(
+                children: [
+                  _side(
+                    Icons.person_rounded,
+                    _G.blue,
+                    'あなた',
+                    _correct,
+                    _G.gold,
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 8),
+                    child: Text(
+                      'VS',
+                      style: _G.bold(30, const Color(0xFFFFF36B)),
+                    ),
+                  ),
+                  _side(
+                    look.$1,
+                    look.$2,
+                    widget.rival.city,
+                    _theirsSoFar,
+                    _G.red,
+                  ),
+                ],
+              ),
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(16),
+                children: [
+                  _Panel(
+                    child: Text(
+                      q.card.term,
+                      key: const ValueKey('city-duel-term'),
+                      style: _G.bold(34),
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  for (final (i, ch) in q.choices.indexed)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 8),
+                      child: _GameButton(
+                        key: ValueKey('city-duel-$i'),
+                        label: ch,
+                        color: _picked == null
+                            ? _colors[i % 4]
+                            : i == q.answer
+                            ? _G.green
+                            : i == _picked
+                            ? _G.red
+                            : Colors.grey,
+                        onTap: () => _pick(i),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
