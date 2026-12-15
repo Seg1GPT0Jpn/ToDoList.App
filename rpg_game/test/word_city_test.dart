@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:math';
 
 import 'package:rpg_game/rpg_game.dart';
@@ -240,5 +241,53 @@ void main() {
     final q = CityQuiz(cards, random: Random(3)).duel(cards[0]);
     final verbs = q.choices.where((c) => !c.startsWith('名詞')).length;
     expect(verbs, 4); // 正解＋まちがい3つとも動詞
+  });
+
+  test('コンボで倍率アップ（5コンボで FEVER）、1回目で全問正解なら PERFECT ボーナス', () {
+    expect(WordCity.comboRate(1), 1.0);
+    expect(WordCity.comboRate(3), 1.2);
+    expect(WordCity.comboRate(5), 1.5);
+    expect(WordCity.comboRate(9), 2.0);
+    expect(WordCity.fever(4), isFalse);
+    expect(WordCity.fever(5), isTrue);
+    expect(WordCity.comboReward(20, 5), 30);
+    final c = WordCity.free();
+    final got = c.earn(WordCity.meaningReward, 10, combo: 50, best: 10);
+    expect(got, 20 * 10 + 50 + WordCity.perfectBonus);
+    expect(c.perfects, 1);
+    expect(c.bestCombo, 10);
+    c.earn(WordCity.meaningReward, 9, best: 4);
+    expect(c.perfects, 1);
+    expect(c.bestCombo, 10);
+  });
+
+  test('ミッション：達成したら1回だけ受け取れる。街の規模が上がる', () {
+    final c = WordCity.free();
+    final build1 = CityMission.all.firstWhere((m) => m.id == 'build1');
+    expect(c.claimable, isEmpty);
+    expect(c.claim(build1), isNotNull);
+    expect(c.rank, '村');
+    expect(c.nextRank, (300, '町'));
+    c.build(0, CityBuildingType.house);
+    expect(c.claimable.map((m) => m.id), contains('build1'));
+    final before = c.coins;
+    expect(c.claim(build1), isNull);
+    expect(c.coins, before + build1.coins);
+    expect(c.claim(build1), isNotNull);
+    expect(c.claimable.map((m) => m.id), isNot(contains('build1')));
+    // 保存してもどしても同じ
+    final back = WordCity.fromJson(jsonDecode(jsonEncode(c.toJson())))!;
+    expect(back.claimed, {'build1'});
+    c.earn(WordCity.meaningReward, 10, best: 7);
+    final back2 = WordCity.fromJson(jsonDecode(jsonEncode(c.toJson())))!;
+    expect((back2.bestCombo, back2.perfects), (7, 1));
+    // 人口で規模が上がる
+    for (var i = 1; i < 20; i++) {
+      c.coins = 99999;
+      c.materials = 999;
+      c.build(i, CityBuildingType.apartment);
+    }
+    expect(c.rankLevel, greaterThanOrEqualTo(1));
+    expect(c.rank, WordCity.ranks[c.rankLevel].$2);
   });
 }

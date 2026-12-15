@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:rpg_game/rpg_game.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -104,6 +105,13 @@ class _G {
     Color(0xFF3FB6FF),
     Color(0xFF7A6BFF),
   ];
+
+  /// FEVER 中の背景
+  static const fever = [
+    Color(0xFFFFE259),
+    Color(0xFFFF8A3D),
+    Color(0xFFFF3D7F),
+  ];
   static const ink = Color(0xFF2A2350);
   static const soft = Color(0xFF7A7398);
   static const gold = Color(0xFFFFC93C);
@@ -123,6 +131,12 @@ class _G {
     height: 1.2,
   );
 }
+
+/// 明るい背景の上でも読めるように、文字をふちどる
+const _outline = [
+  Shadow(color: Color(0xAA5B2A00), offset: Offset(1.5, 1.5)),
+  Shadow(color: Color(0xAA5B2A00), offset: Offset(-1, -1)),
+];
 
 /// 建物のアイコンと色
 (IconData, Color) _look(CityBuildingType t) => switch (t) {
@@ -198,7 +212,8 @@ class _GameBg extends StatelessWidget {
   final Widget child;
 
   @override
-  Widget build(BuildContext context) => DecoratedBox(
+  Widget build(BuildContext context) => AnimatedContainer(
+    duration: const Duration(milliseconds: 500),
     decoration: BoxDecoration(
       gradient: LinearGradient(
         begin: Alignment.topCenter,
@@ -282,10 +297,13 @@ class _Panel extends StatelessWidget {
 
 /// コイン・人口などの丸い表示
 class _Chip extends StatelessWidget {
-  const _Chip(this.icon, this.color, this.text, {super.key});
+  const _Chip(this.icon, this.color, this.text, {super.key, this.count});
   final IconData icon;
   final Color color;
   final String text;
+
+  /// 数えあげて見せる数（あれば text のかわりに出す）
+  final int? count;
 
   @override
   Widget build(BuildContext context) => Container(
@@ -307,7 +325,10 @@ class _Chip extends StatelessWidget {
       children: [
         _Badge(icon, color, size: 24),
         const SizedBox(width: 5),
-        Text(text, style: _G.bold(15)),
+        if (count case final n?)
+          _CountUp(n, from: n, style: _G.bold(15))
+        else
+          Text(text, style: _G.bold(15)),
       ],
     ),
   );
@@ -458,6 +479,8 @@ Future<void> _gameDialog(
   required String title,
   required List<String> lines,
   bool party = false,
+  int? stars,
+  List<(String, int)> counts = const [],
 }) => showDialog<void>(
   context: context,
   builder: (c) => Dialog(
@@ -482,9 +505,42 @@ Future<void> _gameDialog(
             builder: (_, t, child) => Transform.scale(scale: t, child: child),
             child: _Badge(icon, color, size: 76),
           ),
+          if (stars != null) _Stars(stars),
           const SizedBox(height: 6),
           Text(title, textAlign: TextAlign.center, style: _G.bold(22)),
           const SizedBox(height: 8),
+          for (final (i, (label, n)) in counts.indexed)
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 2),
+              child: Row(
+                children: [
+                  Expanded(child: Text(label, style: _G.bold(15, _G.soft))),
+                  _CountUp(
+                    n,
+                    delay: i * 0.15,
+                    prefix: '+',
+                    style: _G.bold(18, _G.coin),
+                  ),
+                ],
+              ),
+            ),
+          if (counts.length > 1) ...[
+            const Divider(),
+            Row(
+              children: [
+                Expanded(child: Text('合計', style: _G.bold(17))),
+                const Icon(Icons.monetization_on_rounded, color: _G.gold),
+                const SizedBox(width: 4),
+                _CountUp(
+                  counts.fold(0, (a, e) => a + e.$2),
+                  delay: counts.length * 0.15,
+                  prefix: '+',
+                  style: _G.bold(26, _G.coin),
+                ),
+              ],
+            ),
+            const SizedBox(height: 6),
+          ],
           Text(
             lines.join('\n'),
             key: const ValueKey('city-day-report'),
@@ -503,6 +559,71 @@ Future<void> _gameDialog(
     ),
   ),
 );
+
+/// 星（0〜3）を1つずつはずませて出す
+class _Stars extends StatelessWidget {
+  const _Stars(this.n);
+  final int n;
+
+  @override
+  Widget build(BuildContext context) => TweenAnimationBuilder<double>(
+    key: const ValueKey('city-stars'),
+    tween: Tween(begin: 0, end: 1),
+    duration: const Duration(milliseconds: 1200),
+    builder: (_, t, _) => Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        for (var i = 0; i < 3; i++)
+          () {
+            final local = ((t - i * 0.25) / 0.4).clamp(0.0, 1.0);
+            final on = i < n;
+            return Transform.translate(
+              offset: Offset(0, i == 1 ? -8 : 0),
+              child: Transform.scale(
+                scale: on ? Curves.elasticOut.transform(local) : 1,
+                child: Icon(
+                  Icons.star_rounded,
+                  size: i == 1 ? 54 : 42,
+                  color: on ? _G.gold : const Color(0xFFDDD8EE),
+                  shadows: on
+                      ? const [Shadow(color: Color(0x55FF8A3D), blurRadius: 8)]
+                      : null,
+                ),
+              ),
+            );
+          }(),
+      ],
+    ),
+  );
+}
+
+/// 数を 0 から数えあげて見せる（値が変わったら、前の値から数える）
+class _CountUp extends StatelessWidget {
+  const _CountUp(
+    this.value, {
+    required this.style,
+    this.delay = 0,
+    this.prefix = '',
+    this.from,
+  });
+  final int value;
+  final TextStyle style;
+
+  /// 始まるまでの割合（0〜1、全体 1.2 秒の中で）
+  final double delay;
+  final String prefix;
+
+  /// はじめの値（null なら 0）
+  final int? from;
+
+  @override
+  Widget build(BuildContext context) => TweenAnimationBuilder<double>(
+    tween: Tween(begin: (from ?? 0).toDouble(), end: value.toDouble()),
+    duration: const Duration(milliseconds: 1200),
+    curve: Interval(delay.clamp(0, 0.8), 1, curve: Curves.easeOutCubic),
+    builder: (_, v, _) => Text('$prefix${v.round()}', style: style),
+  );
+}
 
 // ─────────────────────────────────────────────────────────────
 // はじめの画面
@@ -825,6 +946,34 @@ class _CityScreenState extends State<CityScreen> {
   /// さっき建てた・レベルを上げた区画（はずむ演出）
   int? _bounce;
 
+  /// もう見せた街の規模（上がったら演出）・受け取れるミッションの数
+  var _rankSeen = 0;
+  var _claimSeen = 0;
+
+  /// 画面の上に出る短いお知らせ
+  ({int n, IconData icon, Color color, String text})? _toast;
+
+  DateTime? _toastAt;
+
+  /// お知らせを出す（すぐあとに続いたときは、前のお知らせの下に足す）
+  void _say(String text, IconData icon, Color color) {
+    final now = DateTime.now();
+    final prev = _toast;
+    final join =
+        prev != null &&
+        _toastAt != null &&
+        now.difference(_toastAt!) < const Duration(milliseconds: 1500);
+    _toastAt = now;
+    setState(
+      () => _toast = (
+        n: (prev?.n ?? 0) + 1,
+        icon: join ? prev.icon : icon,
+        color: join ? prev.color : color,
+        text: join ? '${prev.text}\n$text' : text,
+      ),
+    );
+  }
+
   WordCityStore get _store =>
       WordCityStore(RpgServices.of(context).personalBooks.prefs);
 
@@ -836,6 +985,38 @@ class _CityScreenState extends State<CityScreen> {
     _city = _store.load(widget.cityId) ?? WordCity.free();
     // 前にクリアした街を開いたときは、クリアの演出を出さない
     _shownClear = _city.cleared;
+    _rankSeen = _city.rankLevel;
+    _claimSeen = _city.claimable.length;
+  }
+
+  /// 街が変わったあと：クリア・規模アップ・ミッション達成を知らせる
+  Future<void> _afterChange() async {
+    await _celebrate();
+    if (!mounted) return;
+    final r = _city.rankLevel;
+    if (r > _rankSeen) {
+      final from = WordCity.ranks[_rankSeen].$2;
+      _rankSeen = r;
+      unawaited(HapticFeedback.heavyImpact());
+      await _gameDialog(
+        context,
+        icon: Icons.location_city_rounded,
+        color: _G.purple,
+        title: 'RANK UP!!',
+        party: true,
+        lines: [
+          '$from → ${_city.rank}',
+          '人口 ${_city.population}人',
+          if (_city.nextRank case (final p, final name)) '次は「$name」（人口$p人）',
+        ],
+      );
+      if (!mounted) return;
+    }
+    final m = _city.claimable.length;
+    if (m > _claimSeen) {
+      _say('ミッション達成！ごほうびを受け取ろう', Icons.flag_rounded, _G.green);
+    }
+    _claimSeen = m;
   }
 
   List<VocabCard> get _cards {
@@ -924,28 +1105,52 @@ class _CityScreenState extends State<CityScreen> {
         correct: correct,
       ),
     );
-    final got = _city.earn(
+    final base = _city.reward(
+      spelling ? WordCity.spellingReward : WordCity.meaningReward,
+    );
+    final best = _city.bestCombo;
+    _city.earn(
       spelling ? WordCity.spellingReward : WordCity.meaningReward,
       correct,
       partial: score.partial,
+      combo: score.combo,
+      best: score.best,
     );
+    final perfect = correct >= WordCity.roundSize;
     final day = _city.endDay();
     await _save();
     if (!mounted) return;
     setState(() {});
+    unawaited(
+      perfect ? HapticFeedback.heavyImpact() : HapticFeedback.mediumImpact(),
+    );
     await _report(
-      icon: correct >= 8
+      icon: perfect
+          ? Icons.workspace_premium_rounded
+          : correct >= 8
           ? Icons.star_rounded
           : correct >= 5
           ? Icons.monetization_on_rounded
           : Icons.fitness_center_rounded,
       color: correct >= 5 ? _G.coin : _G.blue,
-      title: '$correct / ${WordCity.roundSize} 問正解！',
+      title: perfect ? 'PERFECT!!' : '$correct / ${WordCity.roundSize} 問正解！',
+      party: perfect,
+      stars: perfect
+          ? 3
+          : correct >= 8
+          ? 2
+          : correct >= 5
+          ? 1
+          : 0,
+      counts: [
+        ('正解の報酬', base * correct),
+        if (score.partial > 0) ('部分点', (base * score.partial).round()),
+        if (score.combo > 0) ('コンボボーナス', score.combo),
+        if (perfect) ('PERFECTボーナス', WordCity.perfectBonus),
+        ('1日の収入', day.income),
+      ],
       lines: [
-        '問題の報酬 +$got コイン',
-        if (score.partial > 0)
-          '（部分点 ${score.partial.toStringAsFixed(1)}問ぶんをふくむ）',
-        '収入 +${day.income} コイン',
+        if (score.best > best && score.best >= 3) '最長コンボ更新！ ${score.best}コンボ',
         if (day.produced > 0) '資材 +${day.produced}',
       ],
     );
@@ -1035,6 +1240,8 @@ class _CityScreenState extends State<CityScreen> {
     required String title,
     required List<String> lines,
     bool party = false,
+    int? stars,
+    List<(String, int)> counts = const [],
   }) async {
     await _gameDialog(
       context,
@@ -1042,13 +1249,15 @@ class _CityScreenState extends State<CityScreen> {
       color: color,
       title: title,
       party: party,
+      stars: stars,
+      counts: counts,
       lines: [
         ...lines,
         '→ ${_city.day}日目へ',
         if (_city.failed) '\n日数を使い切りました…右上のボタンでやりなおせます',
       ],
     );
-    if (mounted) await _celebrate();
+    if (mounted) await _afterChange();
   }
 
   /// シナリオをクリアした瞬間だけ出す
@@ -1185,6 +1394,7 @@ class _CityScreenState extends State<CityScreen> {
 
   Future<void> _tile(int cell) async {
     final t = _city.tiles[cell];
+    final pop = _city.population, income = _city.income;
     String costText(({int coins, int materials}) c) =>
         '${c.coins}コイン${c.materials > 0 ? '・資材${c.materials}' : ''}';
     final changed = await showModalBottomSheet<bool>(
@@ -1304,13 +1514,94 @@ class _CityScreenState extends State<CityScreen> {
     await _save();
     if (!mounted) return;
     setState(() => _bounce = changed == true ? cell : null);
-    await _celebrate();
+    if (changed == true) {
+      unawaited(HapticFeedback.mediumImpact());
+      final dp = _city.population - pop, di = _city.income - income;
+      _say(
+        [
+          t == null ? '完成！' : 'レベルアップ！',
+          if (dp > 0) '人口 +$dp',
+          if (di > 0) '収入 +$di',
+        ].join('　'),
+        Icons.construction_rounded,
+        _G.orange,
+      );
+    }
+    await _afterChange();
+  }
+
+  /// ミッションの一覧。達成したものはごほうびを受け取れる
+  Future<void> _missions() async {
+    await showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (c) => StatefulBuilder(
+        builder: (c, set) => ConstrainedBox(
+          constraints: BoxConstraints(
+            maxHeight: MediaQuery.of(c).size.height * 0.85,
+          ),
+          child: _Panel(
+            child: ListView(
+              shrinkWrap: true,
+              children: [
+                Text('ミッション', style: _G.bold(22), textAlign: TextAlign.center),
+                Text(
+                  '${_city.claimed.length} / ${CityMission.all.length} 達成',
+                  style: _G.bold(12, _G.soft),
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: 8),
+                for (final m in [
+                  // 受け取れるもの → まだのもの → 受け取ったもの
+                  ..._city.claimable,
+                  for (final m in CityMission.all)
+                    if (!m.done(_city) && !_city.claimed.contains(m.id)) m,
+                  for (final m in CityMission.all)
+                    if (_city.claimed.contains(m.id)) m,
+                ])
+                  _MissionRow(
+                    mission: m,
+                    city: _city,
+                    onClaim: () async {
+                      if (_city.claim(m) != null) return;
+                      unawaited(HapticFeedback.heavyImpact());
+                      await _save();
+                      _claimSeen = _city.claimable.length;
+                      set(() {});
+                      if (mounted) setState(() {});
+                      if (!c.mounted) return;
+                      await _gameDialog(
+                        c,
+                        icon: Icons.redeem_rounded,
+                        color: _G.green,
+                        title: 'MISSION CLEAR!',
+                        party: true,
+                        counts: [('ごほうび', m.coins)],
+                        lines: [
+                          m.title,
+                          if (m.materials > 0) '資材 +${m.materials}',
+                        ],
+                      );
+                    },
+                  ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+    if (!mounted) return;
+    setState(() {});
+    await _afterChange();
   }
 
   Future<void> _restart() async {
     final s = _city.scenario;
     _city = s == null ? WordCity.free() : WordCity.scenario(s);
     _shownClear = false;
+    _rankSeen = 0;
+    _claimSeen = 0;
     await _save();
     if (mounted) setState(() {});
   }
@@ -1319,8 +1610,33 @@ class _CityScreenState extends State<CityScreen> {
   Widget build(BuildContext context) {
     final c = _city;
     final s = c.scenario;
+    final toast = _toast;
     return Scaffold(
-      body: _GameBg(
+      body: Stack(
+        children: [
+          _cityBody(c, s),
+          if (toast != null)
+            Positioned(
+              top: MediaQuery.of(context).padding.top + 60,
+              left: 16,
+              right: 16,
+              child: IgnorePointer(
+                child: _Toast(
+                  key: ValueKey('city-toast-${toast.n}'),
+                  icon: toast.icon,
+                  color: toast.color,
+                  text: toast.text,
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+
+  Widget _cityBody(WordCity c, CityScenario? s) {
+    return Builder(
+      builder: (context) => _GameBg(
         colors: _G.sky,
         child: Column(
           children: [
@@ -1367,12 +1683,14 @@ class _CityScreenState extends State<CityScreen> {
                         Icons.monetization_on_rounded,
                         _G.coin,
                         '${c.coins}',
+                        count: c.coins,
                         key: const ValueKey('city-coins'),
                       ),
                       _Chip(
                         Icons.view_in_ar_rounded,
                         _G.brick,
                         '${c.materials}',
+                        count: c.materials,
                         key: const ValueKey('city-materials'),
                       ),
                       _Chip(
@@ -1395,6 +1713,19 @@ class _CityScreenState extends State<CityScreen> {
                     textAlign: TextAlign.center,
                     style: _G.bold(11, const Color(0xFF3D3670)),
                   ),
+                  if (c.nextRank case (final need, final name)) ...[
+                    const SizedBox(height: 6),
+                    _RankBar(
+                      key: const ValueKey('city-rank'),
+                      rank: c.rank,
+                      next: name,
+                      value: () {
+                        final from = WordCity.ranks[c.rankLevel].$1;
+                        return (c.population - from) / (need - from);
+                      }(),
+                      left: need - c.population,
+                    ),
+                  ],
                   if (s != null) ...[
                     const SizedBox(height: 6),
                     _Panel(
@@ -1528,6 +1859,51 @@ class _CityScreenState extends State<CityScreen> {
                       ),
                     ],
                   ),
+                  const SizedBox(height: 8),
+                  Stack(
+                    clipBehavior: Clip.none,
+                    children: [
+                      SizedBox(
+                        width: double.infinity,
+                        child: _GameButton(
+                          key: const ValueKey('city-missions'),
+                          icon: Icons.flag_rounded,
+                          label: 'ミッション',
+                          sub: c.claimable.isEmpty
+                              ? '${c.claimed.length} / ${CityMission.all.length} 達成'
+                              : 'ごほうびを受け取れます！',
+                          color: _G.green,
+                          onTap: _missions,
+                        ),
+                      ),
+                      if (c.claimable.isNotEmpty)
+                        Positioned(
+                          right: -4,
+                          top: -8,
+                          child: _Pulse(
+                            child: Container(
+                              key: const ValueKey('city-missions-badge'),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 9,
+                                vertical: 3,
+                              ),
+                              decoration: BoxDecoration(
+                                color: _G.red,
+                                borderRadius: BorderRadius.circular(20),
+                                border: Border.all(
+                                  color: Colors.white,
+                                  width: 2.5,
+                                ),
+                              ),
+                              child: Text(
+                                '${c.claimable.length}',
+                                style: _G.bold(15, Colors.white),
+                              ),
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
                   const SizedBox(height: 10),
                   Text(
                     '空き地をタップして建てよう！建物をタップするとレベルアップ。2本指で拡大できます',
@@ -1539,6 +1915,224 @@ class _CityScreenState extends State<CityScreen> {
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// 次の街の規模までのバー
+class _RankBar extends StatelessWidget {
+  const _RankBar({
+    required this.rank,
+    required this.next,
+    required this.value,
+    required this.left,
+    super.key,
+  });
+  final String rank;
+  final String next;
+  final double value;
+  final int left;
+
+  @override
+  Widget build(BuildContext context) => Row(
+    children: [
+      _Chip(Icons.location_city_rounded, _G.purple, rank),
+      const SizedBox(width: 8),
+      Expanded(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              '「$next」まで人口あと$left人',
+              style: _G.bold(11, const Color(0xFF3D3670)),
+            ),
+            const SizedBox(height: 3),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(end: value.clamp(0, 1)),
+                duration: const Duration(milliseconds: 800),
+                curve: Curves.easeOutCubic,
+                builder: (_, v, _) => LinearProgressIndicator(
+                  value: v,
+                  minHeight: 12,
+                  color: _G.purple,
+                  backgroundColor: Colors.white.withValues(alpha: 0.7),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    ],
+  );
+}
+
+/// ゆっくり大きく・小さくなる（目立たせたいバッジ）
+class _Pulse extends StatelessWidget {
+  const _Pulse({required this.child});
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => TweenAnimationBuilder<double>(
+    tween: Tween(begin: 0.6, end: 1),
+    duration: const Duration(milliseconds: 700),
+    curve: Curves.elasticOut,
+    builder: (_, v, c) => Transform.scale(scale: v, child: c),
+    child: child,
+  );
+}
+
+/// 画面の上に出て、少しして消えるお知らせ
+class _Toast extends StatelessWidget {
+  const _Toast({
+    required this.icon,
+    required this.color,
+    required this.text,
+    super.key,
+  });
+  final IconData icon;
+  final Color color;
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => TweenAnimationBuilder<double>(
+    tween: Tween(begin: 0, end: 1),
+    duration: const Duration(milliseconds: 2200),
+    builder: (_, t, child) {
+      // 0〜0.15 で入ってきて、0.8〜1 で消える
+      final inT = Curves.easeOutBack.transform((t / 0.15).clamp(0, 1));
+      final out = ((1 - t) / 0.2).clamp(0.0, 1.0);
+      return Opacity(
+        opacity: out,
+        child: Transform.translate(
+          offset: Offset(0, -30 * (1 - inT)),
+          child: child,
+        ),
+      );
+    },
+    child: Center(
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+        decoration: BoxDecoration(
+          color: color,
+          borderRadius: BorderRadius.circular(30),
+          border: Border.all(color: Colors.white, width: 3),
+          boxShadow: const [
+            BoxShadow(
+              color: Color(0x44000000),
+              blurRadius: 10,
+              offset: Offset(0, 4),
+            ),
+          ],
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(icon, color: Colors.white),
+            const SizedBox(width: 6),
+            Flexible(
+              child: Text(
+                text,
+                style: _G.bold(15, Colors.white),
+                textAlign: TextAlign.center,
+              ),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
+/// ミッション1つ（進みぐあい・ごほうび・受け取るボタン）
+class _MissionRow extends StatelessWidget {
+  const _MissionRow({
+    required this.mission,
+    required this.city,
+    required this.onClaim,
+  });
+  final CityMission mission;
+  final WordCity city;
+  final VoidCallback onClaim;
+
+  @override
+  Widget build(BuildContext context) {
+    final m = mission;
+    final got = city.claimed.contains(m.id);
+    final done = m.done(city);
+    final reward = [
+      '${m.coins}コイン',
+      if (m.materials > 0) '資材${m.materials}',
+    ].join('・');
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      padding: const EdgeInsets.all(10),
+      decoration: BoxDecoration(
+        color: got
+            ? const Color(0xFFF1EFF8)
+            : done
+            ? const Color(0xFFFFF6D6)
+            : Colors.white,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(
+          color: done && !got ? _G.gold : const Color(0xFFE3DFF2),
+          width: 2.5,
+        ),
+      ),
+      child: Row(
+        children: [
+          Icon(
+            got
+                ? Icons.check_circle_rounded
+                : done
+                ? Icons.redeem_rounded
+                : Icons.flag_outlined,
+            color: got
+                ? _G.green
+                : done
+                ? _G.coin
+                : _G.soft,
+            size: 30,
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(m.title, style: _G.bold(14)),
+                Text('ごほうび：$reward', style: _G.bold(11, _G.soft)),
+                if (!got) ...[
+                  const SizedBox(height: 4),
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(6),
+                    child: LinearProgressIndicator(
+                      value: m.value(city) / m.target,
+                      minHeight: 8,
+                      color: done ? _G.coin : _G.blue,
+                      backgroundColor: const Color(0xFFE9E6F5),
+                    ),
+                  ),
+                  Text(
+                    '${m.value(city)} / ${m.target}',
+                    style: _G.bold(10, _G.soft),
+                  ),
+                ],
+              ],
+            ),
+          ),
+          if (done && !got)
+            Padding(
+              padding: const EdgeInsets.only(left: 6),
+              child: FilledButton(
+                key: ValueKey('city-claim-${m.id}'),
+                style: FilledButton.styleFrom(backgroundColor: _G.coin),
+                onPressed: onClaim,
+                child: const Text('受け取る'),
+              ),
+            ),
+        ],
       ),
     );
   }
@@ -1691,16 +2285,32 @@ class _QuizHud extends StatelessWidget {
                 curve: Curves.easeOutBack,
                 builder: (_, v, child) =>
                     Transform.scale(scale: v, child: child),
-                child: Row(
+                child: Column(
                   children: [
-                    const Icon(
-                      Icons.local_fire_department_rounded,
-                      color: Color(0xFFFFF36B),
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        const Icon(
+                          Icons.local_fire_department_rounded,
+                          color: Color(0xFFFFF36B),
+                        ),
+                        Text(
+                          '$combo COMBO',
+                          style: _G
+                              .bold(18, const Color(0xFFFFF36B))
+                              .copyWith(shadows: _outline),
+                        ),
+                      ],
                     ),
-                    Text(
-                      '$combo COMBO',
-                      style: _G.bold(18, const Color(0xFFFFF36B)),
-                    ),
+                    if (WordCity.comboRate(combo) > 1)
+                      Text(
+                        '${WordCity.fever(combo) ? 'FEVER ' : ''}'
+                        'コイン×${WordCity.comboRate(combo)}',
+                        key: const ValueKey('city-combo-rate'),
+                        style: _G
+                            .bold(12, Colors.white)
+                            .copyWith(shadows: _outline),
+                      ),
                   ],
                 ),
               ),
@@ -1723,8 +2333,123 @@ class _QuizHud extends StatelessWidget {
   );
 }
 
-/// 1回の結果：全部正解した数と、部分点の合計
-typedef CityScore = ({int correct, double partial});
+/// 1回の結果：全部正解した数、部分点の合計、コンボで上乗せされたお金、いちばん長いコンボ
+typedef CityScore = ({int correct, double partial, int combo, int best});
+
+/// コンボ・FEVER の計算と手ごたえ（意味編・スペル編で共通）
+mixin _ComboRound<T extends StatefulWidget> on State<T> {
+  var _combo = 0;
+  var _best = 0;
+
+  /// コンボで上乗せされたお金
+  var _comboBonus = 0;
+
+  /// さっきの問題でもらったお金（演出用）
+  var _gain = 0;
+
+  /// FEVER に入った瞬間
+  var _feverStart = false;
+
+  bool get _fever => WordCity.fever(_combo);
+
+  /// 正解。1回目ならコンボの倍率をかけたお金をもらう
+  void _hit(int reward, {required bool first}) {
+    final was = _fever;
+    _combo++;
+    _best = max(_best, _combo);
+    _feverStart = _fever && !was;
+    _gain = 0;
+    if (first) {
+      _gain = WordCity.comboReward(reward, _combo);
+      _comboBonus += _gain - reward;
+    }
+    unawaited(
+      _feverStart ? HapticFeedback.heavyImpact() : HapticFeedback.lightImpact(),
+    );
+  }
+
+  /// まちがい：コンボが切れる
+  void _miss() {
+    _combo = 0;
+    _gain = 0;
+    _feverStart = false;
+    unawaited(HapticFeedback.selectionClick());
+  }
+
+  /// 正解・不正解の文字に、コインが飛び散る演出と FEVER の文字をかさねる
+  Widget _burst(Widget pop, {required int index}) => Stack(
+    alignment: Alignment.center,
+    clipBehavior: Clip.none,
+    children: [
+      pop,
+      if (_gain > 0)
+        IgnorePointer(child: _CoinBurst(key: ValueKey('burst-$index'))),
+      if (_feverStart)
+        Positioned(
+          top: -46,
+          child: IgnorePointer(
+            // 少しして消える（下の選択肢を隠したままにしない）
+            child: TweenAnimationBuilder<double>(
+              key: ValueKey('fever-$index'),
+              tween: Tween(begin: 1, end: 0),
+              duration: const Duration(milliseconds: 1600),
+              curve: const Interval(0.6, 1),
+              builder: (_, o, child) => Opacity(opacity: o, child: child),
+              child: const _Pop(
+                icon: Icons.local_fire_department_rounded,
+                text: 'FEVER!! コイン×1.5',
+                color: Color(0xFFFF3D7F),
+              ),
+            ),
+          ),
+        ),
+    ],
+  );
+}
+
+/// 正解したときに、コインがはじけて飛ぶ
+class _CoinBurst extends StatelessWidget {
+  const _CoinBurst({super.key});
+
+  @override
+  Widget build(BuildContext context) => TweenAnimationBuilder<double>(
+    tween: Tween(begin: 0, end: 1),
+    duration: const Duration(milliseconds: 900),
+    curve: Curves.easeOutCubic,
+    builder: (_, t, _) => SizedBox(
+      width: 1,
+      height: 1,
+      child: Stack(
+        clipBehavior: Clip.none,
+        children: [
+          for (var k = 0; k < 10; k++)
+            () {
+              final a = k * pi * 2 / 10 + 0.3;
+              final r = 30 + 90 * t;
+              return Positioned(
+                left: cos(a) * r - 12,
+                top: sin(a) * r - 12 - 40 * t + 60 * t * t,
+                child: Opacity(
+                  opacity: (1 - t).clamp(0, 1),
+                  child: Transform.rotate(
+                    angle: t * 6 + k,
+                    child: const Icon(
+                      Icons.monetization_on_rounded,
+                      color: _G.gold,
+                      size: 24,
+                      shadows: [
+                        Shadow(color: Color(0x66000000), offset: Offset(1, 2)),
+                      ],
+                    ),
+                  ),
+                ),
+              );
+            }(),
+        ],
+      ),
+    ),
+  );
+}
 
 /// 意味編：あてはまる意味をすべて選ぶ（10問）。
 /// 正解の一部だけ選べたら部分点（まちがいを1つでも選んだら0点）
@@ -1751,7 +2476,7 @@ class CityMeaningRound extends StatefulWidget {
   State<CityMeaningRound> createState() => _CityMeaningRoundState();
 }
 
-class _CityMeaningRoundState extends State<CityMeaningRound> {
+class _CityMeaningRoundState extends State<CityMeaningRound> with _ComboRound {
   /// まちがえた語は、少しあとでもう一度出す
   late final _round = CityRound<CityMeaningQuestion>([
     for (final c in widget.words ?? widget.quiz.pick(WordCity.roundSize))
@@ -1764,7 +2489,6 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
 
   /// 部分点の合計（正解の一部だけ選べた問題の割合）
   var _partial = 0.0;
-  var _combo = 0;
   final _chosen = <int>{};
   bool? _result;
 
@@ -1777,9 +2501,9 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
     _result = _score >= 1;
     final full = _result!;
     if (full) {
-      _combo++;
+      _hit(widget.reward, first: !_retry);
     } else {
-      _combo = 0;
+      _miss();
     }
     if (_retry) return;
     // 報酬は1回目だけ。ぜんぶ選べなかった語は少しあとでもう一度出す
@@ -1801,7 +2525,12 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
 
   void _next() {
     if (_i + 1 >= _qs.length) {
-      Navigator.pop<CityScore>(context, (correct: _correct, partial: _partial));
+      Navigator.pop<CityScore>(context, (
+        correct: _correct,
+        partial: _partial,
+        combo: _comboBonus,
+        best: _best,
+      ));
       return;
     }
     setState(() {
@@ -1826,7 +2555,7 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
     final done = _result != null;
     return Scaffold(
       body: _GameBg(
-        colors: _G.quiz,
+        colors: _fever ? _G.fever : _G.quiz,
         child: Column(
           children: [
             const _TopBar(
@@ -1839,7 +2568,9 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
               total: _qs.length,
               combo: _combo,
               earned:
-                  _correct * widget.reward + (_partial * widget.reward).round(),
+                  _correct * widget.reward +
+                  (_partial * widget.reward).round() +
+                  _comboBonus,
               retry: _retry,
             ),
             Expanded(
@@ -1939,10 +2670,13 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
                     Center(
                       key: const ValueKey('city-q-result'),
                       child: _result!
-                          ? _Pop(
-                              icon: Icons.circle_outlined,
-                              text: '正解！ +${widget.reward}コイン',
-                              color: _G.green,
+                          ? _burst(
+                              _Pop(
+                                icon: Icons.circle_outlined,
+                                text: _gain > 0 ? '正解！ +$_gainコイン' : '正解！',
+                                color: _G.green,
+                              ),
+                              index: _i,
                             )
                           : _score > 0
                           ? _Pop(
@@ -2013,7 +2747,8 @@ class CitySpellingRound extends StatefulWidget {
   State<CitySpellingRound> createState() => _CitySpellingRoundState();
 }
 
-class _CitySpellingRoundState extends State<CitySpellingRound> {
+class _CitySpellingRoundState extends State<CitySpellingRound>
+    with _ComboRound {
   /// まちがえた語は、少しあとでもう一度出す
   late final _round = CityRound<CitySpellingQuestion>([
     for (final c in widget.words ?? widget.quiz.pick(WordCity.roundSize))
@@ -2023,7 +2758,6 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
   bool get _retry => _qs[_i].$2;
   var _i = 0;
   var _correct = 0;
-  var _combo = 0;
   final _input = TextEditingController();
   bool? _result;
   var _hint = false;
@@ -2042,10 +2776,10 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
   /// 答えたあと：報酬は1回目の正解だけ。まちがえたら少しあとでもう一度出す
   void _answered(bool ok) {
     if (ok) {
-      _combo++;
+      _hit(widget.reward, first: !_retry);
       if (!_retry) _correct++;
     } else {
-      _combo = 0;
+      _miss();
       if (!_retry) _round.missed(_i);
     }
     if (!_retry) {
@@ -2055,7 +2789,12 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
 
   void _next() {
     if (_i + 1 >= _qs.length) {
-      Navigator.pop<CityScore>(context, (correct: _correct, partial: 0));
+      Navigator.pop<CityScore>(context, (
+        correct: _correct,
+        partial: 0,
+        combo: _comboBonus,
+        best: _best,
+      ));
       return;
     }
     setState(() {
@@ -2072,7 +2811,7 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
     final done = _result != null;
     return Scaffold(
       body: _GameBg(
-        colors: _G.spell,
+        colors: _fever ? _G.fever : _G.spell,
         child: Column(
           children: [
             const _TopBar(
@@ -2084,7 +2823,7 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
               index: _i,
               total: _qs.length,
               combo: _combo,
-              earned: _correct * widget.reward,
+              earned: _correct * widget.reward + _comboBonus,
               retry: _retry,
             ),
             Expanded(
@@ -2159,10 +2898,15 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
                       child: Center(
                         key: const ValueKey('city-sp-result'),
                         child: _result!
-                            ? _Pop(
-                                icon: Icons.circle_outlined,
-                                text: '${q.answer}！ +${widget.reward}コイン',
-                                color: _G.green,
+                            ? _burst(
+                                _Pop(
+                                  icon: Icons.circle_outlined,
+                                  text: _gain > 0
+                                      ? '${q.answer}！ +$_gainコイン'
+                                      : '${q.answer}！',
+                                  color: _G.green,
+                                ),
+                                index: _i,
                               )
                             : _Pop(
                                 icon: Icons.close_rounded,

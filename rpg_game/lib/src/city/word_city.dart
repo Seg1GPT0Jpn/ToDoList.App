@@ -223,7 +223,11 @@ class WordCity {
     this.solved = 0,
     this.wins = 0,
     this.clearedDay,
-  }) : tiles = tiles ?? {};
+    this.bestCombo = 0,
+    this.perfects = 0,
+    Set<String>? claimed,
+  })  : tiles = tiles ?? {},
+        claimed = claimed ?? {};
 
   /// 自由モード
   factory WordCity.free() => WordCity(id: 'free');
@@ -249,6 +253,34 @@ class WordCity {
   static const meaningReward = 20;
   static const spellingReward = 35;
 
+  /// 1回目で全問正解したときのボーナス
+  static const perfectBonus = 100;
+
+  /// コンボの倍率：3コンボで×1.2、5コンボで FEVER ×1.5、8コンボで ×2
+  static double comboRate(int combo) => combo >= 8
+      ? 2.0
+      : combo >= 5
+          ? 1.5
+          : combo >= 3
+              ? 1.2
+              : 1.0;
+
+  /// FEVER（5コンボ以上）
+  static bool fever(int combo) => combo >= 5;
+
+  /// コンボの倍率をかけた1問のお金
+  static int comboReward(int reward, int combo) =>
+      (reward * comboRate(combo)).round();
+
+  /// 街の規模（人口の目安と名前）
+  static const ranks = [
+    (0, '村'),
+    (300, '町'),
+    (800, '都市'),
+    (1500, '大都市'),
+    (3000, 'メガシティ'),
+  ];
+
   final String id;
 
   /// シナリオ（自由モードは null）
@@ -267,6 +299,13 @@ class WordCity {
 
   /// クリアした日（まだなら null）
   int? clearedDay;
+
+  /// いちばん長いコンボ・1回目で全問正解した回数
+  int bestCombo;
+  int perfects;
+
+  /// 受け取ったミッションの id
+  final Set<String> claimed;
 
   CityScenario? get scenario => CityScenario.byId(scenarioId);
   bool get isFree => scenarioId == null;
@@ -300,26 +339,63 @@ class WordCity {
       deal?.rival.buy ?? (marketBuy - min(3, count(CityBuildingType.port) * 2));
   int get sellPrice => deal?.rival.sell ?? marketSell;
 
-  /// 街の規模（人口から）
-  String get rank => population >= 1500
-      ? '大都市'
-      : population >= 800
-          ? '都市'
-          : population >= 300
-              ? '町'
-              : '村';
+  /// 街の規模（0＝村 … 4＝メガシティ）
+  int get rankLevel {
+    final p = population;
+    var l = 0;
+    for (var i = 0; i < ranks.length; i++) {
+      if (p >= ranks[i].$1) l = i;
+    }
+    return l;
+  }
+
+  String get rank => ranks[rankLevel].$2;
+
+  /// 次の規模（いちばん上なら null）
+  (int, String)? get nextRank =>
+      rankLevel + 1 < ranks.length ? ranks[rankLevel + 1] : null;
 
   /// 問題に正解したときのお金（学校の上乗せこみ）
   int reward(int base) => base * (100 + bonus) ~/ 100;
 
   /// 正解した問題の報酬を受け取る
   ///
-  /// [partial] は意味編の部分点（正解の一部だけ選べた問題の割合の合計）
-  int earn(int base, int correct, {double partial = 0}) {
-    final got = reward(base) * correct + (reward(base) * partial).round();
+  /// [partial] は意味編の部分点（正解の一部だけ選べた問題の割合の合計）、
+  /// [combo] はコンボで上乗せされたお金、[best] はその回のいちばん長いコンボ。
+  /// 1回目で全問正解なら PERFECT ボーナスも入る
+  int earn(
+    int base,
+    int correct, {
+    double partial = 0,
+    int combo = 0,
+    int best = 0,
+  }) {
+    final perfect = correct >= roundSize;
+    final got = reward(base) * correct +
+        (reward(base) * partial).round() +
+        combo +
+        (perfect ? perfectBonus : 0);
     coins += got;
     solved += correct;
+    if (perfect) perfects++;
+    bestCombo = max(bestCombo, best);
     return got;
+  }
+
+  /// まだ受け取っていない、達成したミッション
+  List<CityMission> get claimable => [
+        for (final m in CityMission.all)
+          if (!claimed.contains(m.id) && m.done(this)) m,
+      ];
+
+  /// ミッションのごほうびを受け取る（できなければ理由）
+  String? claim(CityMission m) {
+    if (claimed.contains(m.id)) return 'もう受け取りました';
+    if (!m.done(this)) return 'まだ達成していません';
+    claimed.add(m.id);
+    coins += m.coins;
+    materials += m.materials;
+    return null;
   }
 
   /// 建てられるか（できなければ理由）
@@ -449,6 +525,9 @@ class WordCity {
         'ok': solved,
         'w': wins,
         'clr': clearedDay,
+        'bc': bestCombo,
+        'pf': perfects,
+        'cl': claimed.toList(),
       };
 
   static WordCity? fromJson(Object? j) {
@@ -476,8 +555,75 @@ class WordCity {
       solved: n('ok', 0),
       wins: n('w', 0),
       clearedDay: (j['clr'] as num?)?.toInt(),
+      bestCombo: n('bc', 0),
+      perfects: n('pf', 0),
+      claimed: {
+        if (j['cl'] case final List l)
+          for (final x in l)
+            if (x is String) x,
+      },
     );
   }
+}
+
+/// ミッション：達成するとごほうび（コイン・資材）を受け取れる
+class CityMission {
+  const CityMission(
+    this.id,
+    this.title,
+    this.target,
+    this._value, {
+    this.coins = 0,
+    this.materials = 0,
+  });
+
+  final String id;
+  final String title;
+  final int target;
+  final int Function(WordCity c) _value;
+  final int coins;
+  final int materials;
+
+  /// いまの値（目標で頭打ち）
+  int value(WordCity c) => min(target, _value(c));
+  bool done(WordCity c) => _value(c) >= target;
+
+  static int _lv3(WordCity c) =>
+      c.tiles.values.where((t) => t.level >= 3).length;
+
+  static final all = <CityMission>[
+    CityMission('build1', 'はじめての建物を建てる', 1, (c) => c.tiles.length, coins: 50),
+    CityMission('build5', '建物を5つ建てる', 5, (c) => c.tiles.length, coins: 150),
+    CityMission('build12', '建物を12こ建てる', 12, (c) => c.tiles.length,
+        coins: 300, materials: 10),
+    CityMission('build24', '建物を24こ建てる', 24, (c) => c.tiles.length,
+        coins: 800, materials: 20),
+    CityMission('lv3', 'Lv.3の建物をつくる', 1, _lv3, coins: 200),
+    CityMission('lv3x5', 'Lv.3の建物を5つ', 5, _lv3, coins: 600, materials: 15),
+    CityMission('tower', 'タワーを建てる', 1, (c) => c.count(CityBuildingType.tower),
+        coins: 500),
+    CityMission('town', '町になる（人口300）', 300, (c) => c.population, coins: 200),
+    CityMission('city', '都市になる（人口800）', 800, (c) => c.population,
+        coins: 400, materials: 10),
+    CityMission('metro', '大都市になる（人口1500）', 1500, (c) => c.population,
+        coins: 800, materials: 20),
+    CityMission('mega', 'メガシティになる（人口3000）', 3000, (c) => c.population,
+        coins: 1500, materials: 30),
+    CityMission('solve30', '30問正解する', 30, (c) => c.solved, coins: 100),
+    CityMission('solve100', '100問正解する', 100, (c) => c.solved, coins: 300),
+    CityMission('solve300', '300問正解する', 300, (c) => c.solved,
+        coins: 800, materials: 20),
+    CityMission('solve1000', '1000問正解する', 1000, (c) => c.solved,
+        coins: 2000, materials: 50),
+    CityMission('combo5', '5コンボ（FEVER）を出す', 5, (c) => c.bestCombo, coins: 100),
+    CityMission('combo10', '10コンボを出す', 10, (c) => c.bestCombo, coins: 300),
+    CityMission('perfect1', 'PERFECT（1回目で全問正解）', 1, (c) => c.perfects,
+        coins: 200),
+    CityMission('perfect5', 'PERFECTを5回', 5, (c) => c.perfects,
+        coins: 600, materials: 10),
+    CityMission('win1', '対戦で1回勝つ', 1, (c) => c.wins, coins: 100),
+    CityMission('win5', '対戦で5回勝つ', 5, (c) => c.wins, coins: 400, materials: 10),
+  ];
 }
 
 /// 意味編の問題：あてはまる意味をすべて選ぶ

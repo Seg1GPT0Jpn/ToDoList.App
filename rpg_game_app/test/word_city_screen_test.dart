@@ -203,6 +203,65 @@ void main() {
     expect(t.takeException(), isNull);
   });
 
+  testWidgets('意味編：5問つづけて正解すると FEVER（コイン×1.5）、コインが飛ぶ', (t) async {
+    final cards = _book('leap', 'LEAP').cards;
+    // 意味が1つの語
+    final one = [cards[2], cards[3], cards[6], cards[9], cards[11]];
+    await openScreen(
+      t,
+      CityMeaningRound(
+        quiz: CityQuiz(cards, random: Random(5)),
+        words: one,
+      ),
+      size: const Size(420, 1400),
+    );
+    var feverShown = false;
+    for (final c in one) {
+      await t.tap(find.text(CityQuiz.senses(c).single).first);
+      await _frames(t, 2);
+      await _tapKey(t, 'city-q-go');
+      expect(find.textContaining('正解！'), findsOneWidget);
+      if (find.textContaining('FEVER!!').evaluate().isNotEmpty) {
+        feverShown = true;
+      }
+      if (c != one.last) await _tapKey(t, 'city-q-go');
+    }
+    expect(feverShown, isTrue);
+    expect(find.textContaining('FEVER コイン×1.5'), findsOneWidget);
+    // 20 + 20 + 24 + 24 + 30
+    expect(find.text('+118'), findsOneWidget);
+    expect(t.takeException(), isNull);
+  });
+
+  testWidgets('ミッション：建物を建てると達成、ごほうびを受け取れる', (t) async {
+    final services = await openScreen(
+      t,
+      const CityScreen(cityId: 'free'),
+      prefs: _prefs(),
+      size: const Size(420, 1600),
+    );
+    expect(find.byKey(const ValueKey('city-rank')), findsOneWidget);
+    expect(find.byKey(const ValueKey('city-missions-badge')), findsNothing);
+    await _tapKey(t, 'city-cell-0');
+    await _tapKey(t, 'city-build-house');
+    await _frames(t, 10);
+    expect(find.textContaining('完成！'), findsOneWidget);
+    expect(find.textContaining('ミッション達成！'), findsOneWidget);
+    await _frames(t, 25);
+    expect(find.byKey(const ValueKey('city-missions-badge')), findsOneWidget);
+    final store = WordCityStore(services.personalBooks.prefs);
+    final before = store.load('free')!.coins;
+    await _tapKey(t, 'city-missions');
+    await _tapKey(t, 'city-claim-build1');
+    await _frames(t, 15);
+    expect(find.text('MISSION CLEAR!'), findsOneWidget);
+    await _tapKey(t, 'city-day-ok');
+    final city = store.load('free')!;
+    expect(city.coins, before + 50);
+    expect(city.claimed, {'build1'});
+    expect(t.takeException(), isNull);
+  });
+
   test('シナリオで日数を使い切ると失敗（やりなおせる）', () {
     final c = WordCity.scenario(CityScenario.all.first);
     final rng = Random(1);
