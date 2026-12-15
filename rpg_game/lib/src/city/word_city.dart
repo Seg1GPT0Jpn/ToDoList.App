@@ -1,6 +1,9 @@
 import 'dart:math';
 
+import '../vocab/fsrs.dart';
+import '../vocab/similar_choices.dart';
 import '../vocab/vocab_book.dart';
+import '../vocab/vocab_progress.dart';
 
 /// ワードシティ：英単語の問題を解いてお金をかせぎ、街を発展させるゲーム。
 ///
@@ -571,26 +574,83 @@ class CityQuiz {
     return out.take(4).toList();
   }
 
-  List<VocabCard> pick(int n) {
+  /// 出題する単語を選ぶ。
+  ///
+  /// 学習記録（[progress]）があれば、研究でいちばん効果の大きい「間隔をあけた復習」になるよう、
+  /// ① 忘れかけている語（復習の時期が来た語。思い出せる見込みの低い順）
+  /// ② まちがえたままの語 ③ まだ練習していない語（1回に [maxNew] 語まで）④ そのほか
+  /// の順に選ぶ。スペル編（[skill] が spelling）は、意味を一度練習した語を先にする
+  /// （意味がわかる → 書ける、の順に）。
+  List<VocabCard> pick(
+    int n, {
+    BookProgress? progress,
+    DateTime? now,
+    VocabSkill skill = VocabSkill.meaning,
+    int maxNew = 4,
+  }) {
     final list = [...cards]..shuffle(rng);
-    return list.take(n).toList();
+    if (progress == null) return list.take(n).toList();
+    final t = now ?? DateTime.now();
+    final due = <(VocabCard, double)>[];
+    final missed = <VocabCard>[];
+    final fresh = <VocabCard>[];
+    final rest = <VocabCard>[];
+    for (final c in list) {
+      final p = progress.cards[c.id];
+      final st = p?.skills[skill];
+      if (st == null) {
+        // スペル編では、意味を練習した語を「新しい語」より先に出す
+        final knowsMeaning = (p?.skills[VocabSkill.meaning]?.reps ?? 0) > 0;
+        (skill == VocabSkill.spelling && knowsMeaning ? missed : fresh).add(c);
+      } else if (!st.due.isAfter(t)) {
+        due.add((c, Fsrs.retrievabilityAt(st, t)));
+      } else if (st.streak == 0) {
+        missed.add(c);
+      } else {
+        rest.add(c);
+      }
+    }
+    due.sort((a, b) => a.$2.compareTo(b.$2));
+    final out = <VocabCard>[
+      for (final d in due) d.$1,
+      ...missed,
+    ].take(n).toList();
+    if (out.length < n) out.addAll(fresh.take(min(maxNew, n - out.length)));
+    if (out.length < n) out.addAll(rest.take(n - out.length));
+    if (out.length < n) {
+      out.addAll(fresh.skip(maxNew).take(n - out.length));
+    }
+    return out..shuffle(rng);
+  }
+
+  /// まぎらわしい（品詞・番号・漢字が近い）単語から順に
+  List<VocabCard> _similar(VocabCard c) {
+    final ranked = SimilarChoices.rank(c, cards, random: rng);
+    // 近い順を保ったまま、3語ずつの中で入れかえる（毎回まったく同じ選択肢にならないように）
+    return [
+      for (var i = 0; i < ranked.length; i += 3)
+        ...(ranked.sublist(i, min(i + 3, ranked.length))..shuffle(rng)),
+    ];
   }
 
   CityMeaningQuestion meaning(VocabCard c) {
     final right = senses(c);
-    final wrongPool = <String>{};
-    final others = [...cards]..shuffle(rng);
-    for (final o in others) {
-      if (o.id == c.id) continue;
-      for (final s in senses(o)) {
-        if (!right.contains(s)) wrongPool.add(s);
-      }
-      if (wrongPool.length >= 12) break;
-    }
     final total = max(5, min(6, right.length + 3));
-    final wrong = wrongPool.toList()..shuffle(rng);
-    final options = [...right, ...wrong.take(total - right.length)]
-      ..shuffle(rng);
+    // まちがいの選択肢は、意味の近い（まぎらわしい）単語の語義から。
+    // まぎらわしい選択肢のほうが、見分ける力と関連する知識が強まる（Little ほか 2012）
+    final wrong = <String>[];
+    for (final o in [
+      ..._similar(c),
+      ...([...cards]..shuffle(rng))
+    ]) {
+      if (o.id == c.id) continue;
+      final ss = senses(o)..shuffle(rng);
+      for (final x in ss.take(1)) {
+        if (!right.contains(x) && !wrong.contains(x)) wrong.add(x);
+      }
+      if (wrong.length >= total - right.length) break;
+    }
+    final options = [...right, ...wrong]..shuffle(rng);
     return CityMeaningQuestion(c, options, {
       for (final (i, o) in options.indexed)
         if (right.contains(o)) i,
@@ -629,7 +689,10 @@ class CityQuiz {
   ({VocabCard card, List<String> choices, int answer}) duel(VocabCard c) {
     final right = c.shortMeaning;
     final wrong = <String>[];
-    for (final o in [...cards]..shuffle(rng)) {
+    for (final o in [
+      ..._similar(c),
+      ...([...cards]..shuffle(rng))
+    ]) {
       final m = o.shortMeaning;
       if (o.id == c.id || m == right || wrong.contains(m)) continue;
       wrong.add(m);
@@ -637,5 +700,30 @@ class CityQuiz {
     }
     final choices = [right, ...wrong]..shuffle(rng);
     return (card: c, choices: choices, answer: choices.indexOf(right));
+  }
+}
+
+/// 1回（ラウンド）の出題の順番。まちがえた語は、少しあとでもう一度出す
+/// （同じ回の中で、もう一度思い出す練習をすると定着しやすい。Nakata 2017・Karpicke & Roediger 2008）
+class CityRound<Q> {
+  CityRound(List<Q> first) : items = [for (final q in first) (q, false)];
+
+  /// 問題と、出し直しかどうか
+  final List<(Q, bool)> items;
+
+  /// 出し直すのは1回に何問まで
+  static const maxRetries = 3;
+  var _retries = 0;
+
+  /// [index] 番目をまちがえたとき、あとでもう一度出す（出し直しの出し直しはしない）
+  void missed(int index) {
+    final (q, retry) = items[index];
+    if (retry || _retries >= maxRetries) return;
+    // 少し間をあけて出す。最後の問題のときは、すぐ後になってしまうので出し直さない
+    final at = VocabTask.retrySlot(items.length, index) ??
+        (index + 1 < items.length ? items.length : null);
+    if (at == null) return;
+    items.insert(at, (q, true));
+    _retries++;
   }
 }

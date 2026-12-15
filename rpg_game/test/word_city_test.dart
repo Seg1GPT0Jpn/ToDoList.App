@@ -155,4 +155,77 @@ void main() {
     final n = RivalMayor.ryugu.play(1000, Random(4));
     expect(n, inInclusiveRange(830, 930));
   });
+
+  test('出題：忘れかけの語・まちがえた語を先に、新しい語は1回に4語まで', () {
+    final now = DateTime(2026, 12, 20, 12);
+    final cards = [
+      for (var i = 1; i <= 30; i++)
+        VocabCard(id: '$i', number: i, term: 'w$i', meaning: '[名] 意味$i'),
+    ];
+    final p = BookProgress();
+    // 1〜3：復習の時期が来た語（1日前が期日）
+    for (final id in ['1', '2', '3']) {
+      p.record(
+          cardId: id,
+          skill: VocabSkill.meaning,
+          rating: Rating.good,
+          now: now.subtract(const Duration(days: 30)));
+    }
+    // 4：さっきまちがえた語
+    p.record(
+        cardId: '4', skill: VocabSkill.meaning, rating: Rating.again, now: now);
+    // 5〜20：覚えていて、まだ期日の来ない語
+    for (var i = 5; i <= 20; i++) {
+      p.record(
+          cardId: '$i',
+          skill: VocabSkill.meaning,
+          rating: Rating.easy,
+          now: now);
+    }
+    final picked = CityQuiz(cards, random: Random(1))
+        .pick(10, progress: p, now: now)
+        .map((c) => c.id)
+        .toSet();
+    expect(picked, containsAll(['1', '2', '3', '4']));
+    final fresh = picked.where((id) => int.parse(id) > 20).length;
+    expect(fresh, 4);
+    expect(picked.length, 10);
+
+    // スペル編：意味を練習した語を、まだ何もしていない語より先に
+    final sp = CityQuiz(cards, random: Random(2))
+        .pick(10, progress: p, now: now, skill: VocabSkill.spelling, maxNew: 0)
+        .map((c) => int.parse(c.id));
+    expect(sp.every((n) => n <= 20), isTrue);
+  });
+
+  test('まちがえた語は少しあとでもう一度出す（出し直しの出し直しはしない・最後の問題は出さない）', () {
+    final r = CityRound([for (var i = 0; i < 10; i++) i]);
+    r.missed(0);
+    expect(r.items.length, 11);
+    expect(r.items[6], (0, true));
+    r.missed(6); // 出し直しをまちがえても、もう出さない
+    expect(r.items.length, 11);
+    r.missed(10); // 最後
+    expect(r.items.length, 11);
+    r.missed(8); // 残りが少ないときは最後に
+    expect(r.items.last, (7, true));
+    r.missed(1);
+    r.missed(2);
+    expect(r.items.where((e) => e.$2).length, CityRound.maxRetries);
+  });
+
+  test('まちがいの選択肢は、品詞が同じなど まぎらわしい語から選ぶ', () {
+    final cards = [
+      VocabCard(id: '1', number: 1, term: 'increase', meaning: '[動] 増える，～を増やす'),
+      VocabCard(id: '2', number: 2, term: 'decrease', meaning: '[動] 減る，～を減らす'),
+      VocabCard(id: '3', number: 3, term: 'reduce', meaning: '[動] ～を減少させる'),
+      VocabCard(id: '4', number: 4, term: 'expand', meaning: '[動] 拡大する'),
+      VocabCard(id: '5', number: 5, term: 'grow', meaning: '[動] 成長する'),
+      for (var i = 6; i <= 40; i++)
+        VocabCard(id: '$i', number: 500 + i, term: 'n$i', meaning: '[名] 名詞$i'),
+    ];
+    final q = CityQuiz(cards, random: Random(3)).duel(cards[0]);
+    final verbs = q.choices.where((c) => !c.startsWith('名詞')).length;
+    expect(verbs, 4); // 正解＋まちがい3つとも動詞
+  });
 }

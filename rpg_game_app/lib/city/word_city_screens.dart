@@ -855,6 +855,28 @@ class _CityScreenState extends State<CityScreen> {
 
   Future<void> _save() => _store.save(_city);
 
+  /// 単語帳の学習記録（そろそろ忘れそうな語・まちがえた語を先に出し、答えを残す）
+  (VocabStore, String, BookProgress)? _memory() {
+    final vs = VocabStore.of(RpgServices.of(context).personalBooks);
+    final book = _open(vs, _store.book);
+    if (book == null) return null;
+    return (vs, book.id, vs.progress(book.id));
+  }
+
+  /// 1回目の答えを学習記録に残す
+  void Function(VocabCard, bool) _recorder(
+    BookProgress progress,
+    VocabSkill skill,
+  ) => (card, ok) {
+    progress.record(
+      cardId: card.id,
+      skill: skill,
+      rating: ok ? Rating.good : Rating.again,
+      now: DateTime.now(),
+      isNew: progress.cards[card.id]?.skills[skill] == null,
+    );
+  };
+
   bool get _locked => _city.failed;
 
   Future<void> _play(bool spelling) async {
@@ -862,16 +884,36 @@ class _CityScreenState extends State<CityScreen> {
     if (cards.length < 6) return;
     final quiz = CityQuiz(cards, random: _rng);
     final started = DateTime.now();
+    final skill = spelling ? VocabSkill.spelling : VocabSkill.meaning;
+    final mem = _memory();
+    final words = quiz.pick(
+      WordCity.roundSize,
+      progress: mem?.$3,
+      now: started,
+      skill: skill,
+    );
+    final onAnswer = mem == null ? null : _recorder(mem.$3, skill);
     final reward = _city.reward(
       spelling ? WordCity.spellingReward : WordCity.meaningReward,
     );
     final correct = await Navigator.of(context).push<int>(
       MaterialPageRoute(
         builder: (_) => spelling
-            ? CitySpellingRound(quiz: quiz, reward: reward)
-            : CityMeaningRound(quiz: quiz, reward: reward),
+            ? CitySpellingRound(
+                quiz: quiz,
+                reward: reward,
+                words: words,
+                onAnswer: onAnswer,
+              )
+            : CityMeaningRound(
+                quiz: quiz,
+                reward: reward,
+                words: words,
+                onAnswer: onAnswer,
+              ),
       ),
     );
+    if (mem != null) await mem.$1.saveProgress(mem.$2);
     if (correct == null || !mounted) return;
     unawaited(
       RpgServices.of(context).studyLog.add(
@@ -941,12 +983,24 @@ class _CityScreenState extends State<CityScreen> {
     if (rival == null || !mounted) return;
     final quiz = CityQuiz(_cards, random: _rng);
     final theirs = rival.play(WordCity.roundSize, _rng);
+    final mem = _memory();
+    final words = quiz.pick(
+      WordCity.roundSize,
+      progress: mem?.$3,
+      now: DateTime.now(),
+    );
     final mine = await Navigator.of(context).push<int>(
       MaterialPageRoute(
-        builder: (_) =>
-            CityBattleRound(quiz: quiz, rival: rival, theirs: theirs),
+        builder: (_) => CityBattleRound(
+          quiz: quiz,
+          rival: rival,
+          theirs: theirs,
+          words: words,
+          onAnswer: mem == null ? null : _recorder(mem.$3, VocabSkill.meaning),
+        ),
       ),
     );
+    if (mem != null) await mem.$1.saveProgress(mem.$2);
     if (mine == null || !mounted) return;
     final r = _city.battle(rival, mine, theirs);
     final day = _city.endDay();
@@ -1602,11 +1656,15 @@ class _QuizHud extends StatelessWidget {
     required this.total,
     required this.combo,
     required this.earned,
+    this.retry = false,
   });
   final int index;
   final int total;
   final int combo;
   final int earned;
+
+  /// まちがえた語の出し直し
+  final bool retry;
 
   @override
   Widget build(BuildContext context) => Padding(
@@ -1616,6 +1674,10 @@ class _QuizHud extends StatelessWidget {
         Row(
           children: [
             _Chip(Icons.help_rounded, _G.purple, '${index + 1}/$total'),
+            if (retry) ...[
+              const SizedBox(width: 6),
+              const _Chip(Icons.replay_rounded, _G.pink, 'もう一度'),
+            ],
             const Spacer(),
             if (combo >= 2)
               TweenAnimationBuilder<double>(
@@ -1663,8 +1725,16 @@ class CityMeaningRound extends StatefulWidget {
     super.key,
     required this.quiz,
     this.reward = WordCity.meaningReward,
+    this.words,
+    this.onAnswer,
   });
   final CityQuiz quiz;
+
+  /// 出す単語（null なら [quiz] から選ぶ）
+  final List<VocabCard>? words;
+
+  /// 1回目の答え（出し直しはふくまない）。学習記録に残す
+  final void Function(VocabCard card, bool correct)? onAnswer;
 
   /// 1問正解の報酬（表示用）
   final int reward;
@@ -1674,10 +1744,13 @@ class CityMeaningRound extends StatefulWidget {
 }
 
 class _CityMeaningRoundState extends State<CityMeaningRound> {
-  late final List<CityMeaningQuestion> _qs = [
-    for (final c in widget.quiz.pick(WordCity.roundSize))
+  /// まちがえた語は、少しあとでもう一度出す
+  late final _round = CityRound<CityMeaningQuestion>([
+    for (final c in widget.words ?? widget.quiz.pick(WordCity.roundSize))
       widget.quiz.meaning(c),
-  ];
+  ]);
+  List<(CityMeaningQuestion, bool)> get _qs => _round.items;
+  bool get _retry => _qs[_i].$2;
   var _i = 0;
   var _correct = 0;
   var _combo = 0;
@@ -1685,14 +1758,21 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
   bool? _result;
 
   void _check() => setState(() {
-    _result = _qs[_i].check(_chosen);
-    if (_result!) {
-      _correct++;
+    _result = _qs[_i].$1.check(_chosen);
+    _answered(_result!);
+  });
+
+  /// 答えたあと：報酬は1回目の正解だけ。まちがえたら少しあとでもう一度出す
+  void _answered(bool ok) {
+    if (ok) {
       _combo++;
+      if (!_retry) _correct++;
     } else {
       _combo = 0;
+      if (!_retry) _round.missed(_i);
     }
-  });
+    if (!_retry) widget.onAnswer?.call(_qs[_i].$1.card, ok);
+  }
 
   void _next() {
     if (_i + 1 >= _qs.length) {
@@ -1717,7 +1797,7 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
 
   @override
   Widget build(BuildContext context) {
-    final q = _qs[_i];
+    final q = _qs[_i].$1;
     final done = _result != null;
     return Scaffold(
       body: _GameBg(
@@ -1734,6 +1814,7 @@ class _CityMeaningRoundState extends State<CityMeaningRound> {
               total: _qs.length,
               combo: _combo,
               earned: _correct * widget.reward,
+              retry: _retry,
             ),
             Expanded(
               child: ListView(
@@ -1871,8 +1952,16 @@ class CitySpellingRound extends StatefulWidget {
     super.key,
     required this.quiz,
     this.reward = WordCity.spellingReward,
+    this.words,
+    this.onAnswer,
   });
   final CityQuiz quiz;
+
+  /// 出す単語（null なら [quiz] から選ぶ）
+  final List<VocabCard>? words;
+
+  /// 1回目の答え（出し直しはふくまない）。学習記録に残す
+  final void Function(VocabCard card, bool correct)? onAnswer;
   final int reward;
 
   @override
@@ -1880,10 +1969,13 @@ class CitySpellingRound extends StatefulWidget {
 }
 
 class _CitySpellingRoundState extends State<CitySpellingRound> {
-  late final List<CitySpellingQuestion> _qs = [
-    for (final c in widget.quiz.pick(WordCity.roundSize))
+  /// まちがえた語は、少しあとでもう一度出す
+  late final _round = CityRound<CitySpellingQuestion>([
+    for (final c in widget.words ?? widget.quiz.pick(WordCity.roundSize))
       widget.quiz.spelling(c),
-  ];
+  ]);
+  List<(CitySpellingQuestion, bool)> get _qs => _round.items;
+  bool get _retry => _qs[_i].$2;
   var _i = 0;
   var _correct = 0;
   var _combo = 0;
@@ -1898,14 +1990,21 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
   }
 
   void _check() => setState(() {
-    _result = _qs[_i].check(_input.text);
-    if (_result!) {
-      _correct++;
+    _result = _qs[_i].$1.check(_input.text);
+    _answered(_result!);
+  });
+
+  /// 答えたあと：報酬は1回目の正解だけ。まちがえたら少しあとでもう一度出す
+  void _answered(bool ok) {
+    if (ok) {
       _combo++;
+      if (!_retry) _correct++;
     } else {
       _combo = 0;
+      if (!_retry) _round.missed(_i);
     }
-  });
+    if (!_retry) widget.onAnswer?.call(_qs[_i].$1.card, ok);
+  }
 
   void _next() {
     if (_i + 1 >= _qs.length) {
@@ -1922,7 +2021,7 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
 
   @override
   Widget build(BuildContext context) {
-    final q = _qs[_i];
+    final q = _qs[_i].$1;
     final done = _result != null;
     return Scaffold(
       body: _GameBg(
@@ -1939,6 +2038,7 @@ class _CitySpellingRoundState extends State<CitySpellingRound> {
               total: _qs.length,
               combo: _combo,
               earned: _correct * widget.reward,
+              retry: _retry,
             ),
             Expanded(
               child: ListView(
@@ -2051,9 +2151,13 @@ class CityBattleRound extends StatefulWidget {
     required this.quiz,
     required this.rival,
     required this.theirs,
+    this.words,
+    this.onAnswer,
   });
   final CityQuiz quiz;
   final RivalMayor rival;
+  final List<VocabCard>? words;
+  final void Function(VocabCard card, bool correct)? onAnswer;
 
   /// 相手の正解数（はじめに決まっている）
   final int theirs;
@@ -2064,7 +2168,8 @@ class CityBattleRound extends StatefulWidget {
 
 class _CityBattleRoundState extends State<CityBattleRound> {
   late final _qs = [
-    for (final c in widget.quiz.pick(WordCity.roundSize)) widget.quiz.duel(c),
+    for (final c in widget.words ?? widget.quiz.pick(WordCity.roundSize))
+      widget.quiz.duel(c),
   ];
   var _i = 0;
   var _correct = 0;
@@ -2078,7 +2183,9 @@ class _CityBattleRoundState extends State<CityBattleRound> {
     if (_picked != null) return;
     setState(() {
       _picked = i;
-      if (i == _qs[_i].answer) _correct++;
+      final ok = i == _qs[_i].answer;
+      if (ok) _correct++;
+      widget.onAnswer?.call(_qs[_i].card, ok);
     });
     Future<void>.delayed(const Duration(milliseconds: 700), () {
       if (!mounted) return;

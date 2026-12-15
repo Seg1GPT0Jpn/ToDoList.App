@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rpg_game/rpg_game.dart';
 import 'package:rpg_game_app/city/word_city_screens.dart';
+import 'package:rpg_game_app/vocab/vocab_store.dart';
 
 import 'harness.dart';
 
@@ -94,31 +95,44 @@ void main() {
     final store = WordCityStore(services.personalBooks.prefs);
     expect(store.load('free')!.tiles[0]!.type, CityBuildingType.house);
 
-    // 意味編：10問（最初の選択肢を選んで答える）
+    // 意味編：10問（最初の選択肢を選んで答える）。まちがえた語はもう一度出る
     await _tapKey(t, 'city-meaning');
-    for (var i = 0; i < WordCity.roundSize; i++) {
+    var asked = 0;
+    while (find.byKey(const ValueKey('city-q-term')).evaluate().isNotEmpty) {
+      asked++;
       expect(find.byKey(const ValueKey('city-q-term')), findsOneWidget);
       await _tapKey(t, 'city-opt-0');
       await _tapKey(t, 'city-q-go');
       expect(find.byKey(const ValueKey('city-q-result')), findsOneWidget);
       await _tapKey(t, 'city-q-go');
     }
+    expect(asked, inInclusiveRange(WordCity.roundSize, WordCity.roundSize + 3));
     await _frames(t, 10);
     expect(find.byKey(const ValueKey('city-day-report')), findsOneWidget);
     await _tapKey(t, 'city-day-ok');
     var city = store.load('free')!;
     expect(city.day, 2);
     expect(city.coins, greaterThanOrEqualTo(240));
+    // 答えは単語帳の学習記録にも残る（1回目の答えだけ）
+    final memory = VocabStore.of(services.personalBooks).progress('leap');
+    expect(
+      memory.cards.values.where((c) => c.skills[VocabSkill.meaning] != null),
+      hasLength(WordCity.roundSize),
+    );
 
     // スペル編：例文の空欄に入力
     await _tapKey(t, 'city-spelling');
     expect(find.byKey(const ValueKey('city-sp-cloze')), findsOneWidget);
-    for (var i = 0; i < WordCity.roundSize; i++) {
+    // ぜんぶまちがえると、3語がもう一度出る
+    var again = 0;
+    for (var i = 0; i < WordCity.roundSize + 3; i++) {
+      again += find.text('もう一度').evaluate().length;
       await t.enterText(find.byKey(const ValueKey('city-sp-input')), 'xx');
       await _tapKey(t, 'city-sp-go');
       expect(find.byKey(const ValueKey('city-sp-result')), findsOneWidget);
       await _tapKey(t, 'city-sp-go');
     }
+    expect(again, 3);
     await _frames(t, 10);
     await _tapKey(t, 'city-day-ok');
     expect(store.load('free')!.day, 3);
