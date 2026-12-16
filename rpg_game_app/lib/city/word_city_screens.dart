@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 import 'package:rpg_game/rpg_game.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -13,6 +14,7 @@ import '../vocab/vocab_home.dart';
 import '../vocab/vocab_store.dart';
 
 part 'block_editor.dart';
+part 'city_life.dart';
 
 // ─────────────────────────────────────────────────────────────
 // 保存
@@ -2463,54 +2465,76 @@ class _IsoBoard extends StatelessWidget {
               },
         child: SizedBox(
           height: h,
-          child: Stack(
-            clipBehavior: Clip.none,
-            children: [
-              for (final i in order)
-                () {
-                  final p = at(i % _st, i ~/ _st);
-                  final t = tiles[i];
-                  final mask = city.connections(i);
-                  return Positioned(
-                    left: p.dx,
-                    top: p.dy,
-                    width: _img * s,
-                    height: _img * s,
-                    child: Stack(
-                      clipBehavior: Clip.none,
-                      children: [
-                        Positioned.fill(
-                          child: TweenAnimationBuilder<double>(
-                            key: ValueKey(
-                              '${t?.type.name}${t?.level}${bounce == i}$mask${t?.flip}${t?.blocks?.hashCode}',
-                            ),
-                            tween: Tween(begin: bounce == i ? 0.3 : 1, end: 1),
-                            duration: const Duration(milliseconds: 700),
-                            curve: Curves.elasticOut,
-                            builder: (_, v, child) => Transform.scale(
-                              scale: v,
-                              alignment: Alignment(
-                                0,
-                                (_cy - _img / 2) / (_img / 2),
+          child: _CityClock(
+            city: city,
+            builder: (crowd) => Stack(
+              clipBehavior: Clip.none,
+              children: [
+                for (final i in order) ...[
+                  () {
+                    final p = at(i % _st, i ~/ _st);
+                    final t = tiles[i];
+                    final mask = city.connections(i);
+                    return Positioned(
+                      left: p.dx,
+                      top: p.dy,
+                      width: _img * s,
+                      height: _img * s,
+                      child: Stack(
+                        clipBehavior: Clip.none,
+                        children: [
+                          Positioned.fill(
+                            child: TweenAnimationBuilder<double>(
+                              key: ValueKey(
+                                '${t?.type.name}${t?.level}${bounce == i}$mask${t?.flip}${t?.blocks?.hashCode}',
                               ),
-                              child: child,
+                              tween: Tween(
+                                begin: bounce == i ? 0.3 : 1,
+                                end: 1,
+                              ),
+                              duration: const Duration(milliseconds: 700),
+                              curve: Curves.elasticOut,
+                              builder: (_, v, child) => Transform.scale(
+                                scale: v,
+                                alignment: Alignment(
+                                  0,
+                                  (_cy - _img / 2) / (_img / 2),
+                                ),
+                                child: child,
+                              ),
+                              child: _model(t, _img * s, mask: mask),
                             ),
-                            child: _model(t, _img * s, mask: mask),
                           ),
+                          // タップの目じるし（テストで区画を見つけるため。タップは盤が受ける）
+                          Positioned(
+                            left: (_cx - 30) * s,
+                            top: (_cy - 16) * s,
+                            width: 60 * s,
+                            height: 32 * s,
+                            child: SizedBox(key: ValueKey('city-cell-$i')),
+                          ),
+                        ],
+                      ),
+                    );
+                  }(),
+                  // この区画にいる人・車・船
+                  () {
+                    final p = at(i % _st, i ~/ _st);
+                    return Positioned(
+                      left: p.dx,
+                      top: p.dy,
+                      width: _img * s,
+                      height: _img * s,
+                      child: IgnorePointer(
+                        child: CustomPaint(
+                          painter: _LifePainter(crowd, i, p, s, n),
                         ),
-                        // タップの目じるし（テストで区画を見つけるため。タップは盤が受ける）
-                        Positioned(
-                          left: (_cx - 30) * s,
-                          top: (_cy - 16) * s,
-                          width: 60 * s,
-                          height: 32 * s,
-                          child: SizedBox(key: ValueKey('city-cell-$i')),
-                        ),
-                      ],
-                    ),
-                  );
-                }(),
-            ],
+                      ),
+                    );
+                  }(),
+                ],
+              ],
+            ),
           ),
         ),
       );
