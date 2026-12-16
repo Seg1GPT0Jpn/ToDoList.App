@@ -262,6 +262,96 @@ void main() {
     expect(t.takeException(), isNull);
   });
 
+  testWidgets('すぐ置く：道路をつづけて置くとつながる。消す・向きを変える・土地を広げる', (t) async {
+    final services = await openScreen(
+      t,
+      const CityScreen(cityId: 'free'),
+      prefs: {
+        ..._prefs(),
+        'word_city_v1': jsonEncode({
+          'free': (WordCity.free()..coins = 2000).toJson(),
+        }),
+      },
+      size: const Size(420, 1800),
+    );
+    final store = WordCityStore(services.personalBooks.prefs);
+    await _tapKey(t, 'city-brush-road');
+    for (final cell in [0, 1, 2]) {
+      await _tapKey(t, 'city-cell-$cell');
+    }
+    var city = store.load('free')!;
+    expect(city.connections(1), 8 | 2);
+    // 消す
+    await _tapKey(t, 'city-brush-erase');
+    await _tapKey(t, 'city-cell-2');
+    expect(store.load('free')!.tiles.containsKey(2), isFalse);
+    // 建物の向きを変える
+    await _tapKey(t, 'city-brush-house');
+    await _tapKey(t, 'city-cell-14');
+    await _tapKey(t, 'city-brush-off');
+    await _tapKey(t, 'city-cell-14');
+    await _tapKey(t, 'city-flip');
+    await _frames(t, 10);
+    expect(store.load('free')!.tiles[14]!.flip, isTrue);
+    // 土地を広げる
+    await _tapKey(t, 'city-expand');
+    await _frames(t, 10);
+    expect(find.text('土地が広がった！'), findsOneWidget);
+    await _tapKey(t, 'city-day-ok');
+    city = store.load('free')!;
+    expect(city.size, 8);
+    expect(find.byKey(const ValueKey('city-cell-7')), findsOneWidget);
+    expect(t.takeException(), isNull);
+  });
+
+  testWidgets('ブロック建築：置く・高さを変える・ひな形・保存で代金をはらう', (t) async {
+    final services = await openScreen(
+      t,
+      const CityScreen(cityId: 'free'),
+      prefs: _prefs(),
+      size: const Size(420, 1800),
+    );
+    final store = WordCityStore(services.personalBooks.prefs);
+    await _tapKey(t, 'city-cell-0');
+    await _tapKey(t, 'city-build-custom');
+    await _frames(t, 10);
+    // ブロック建築の画面が開く
+    expect(find.byKey(const ValueKey('block-layer')), findsOneWidget);
+    await _tapKey(t, 'block-pick-brick');
+    await _tapKey(t, 'block-cell-0-0');
+    await _tapKey(t, 'block-cell-1-0');
+    await _tapKey(t, 'block-up');
+    expect(find.text('高さ 2 / 12'), findsOneWidget);
+    await _tapKey(t, 'block-pick-gold');
+    await _tapKey(t, 'block-cell-0-0');
+    expect(find.text('ブロック 3 こ・人口+1'), findsOneWidget);
+    await _tapKey(t, 'block-undo');
+    expect(find.text('ブロック 2 こ・人口+0'), findsOneWidget);
+    await _tapKey(t, 'block-template-house');
+    expect(
+      find.textContaining('ブロック ${CityBlocks.count(CityBlocks.house)} こ'),
+      findsOneWidget,
+    );
+    await _tapKey(t, 'block-undo');
+    await _tapKey(t, 'block-rotate');
+    await _tapKey(t, 'block-save');
+    await _frames(t, 10);
+    final city = store.load('free')!;
+    final tile = city.tiles[0]!;
+    expect(tile.type, CityBuildingType.custom);
+    expect(tile.blockCount, 2);
+    // レンガ2つ（2コインずつ）
+    expect(city.coins, 300 - 50 - 4);
+    expect(find.textContaining('ブロック建築を保存！'), findsOneWidget);
+    // もう一度開いて編集できる
+    await _frames(t, 30);
+    await _tapKey(t, 'city-cell-0');
+    await _tapKey(t, 'city-edit-blocks');
+    await _frames(t, 10);
+    expect(find.byKey(const ValueKey('block-layer')), findsOneWidget);
+    expect(t.takeException(), isNull);
+  });
+
   test('シナリオで日数を使い切ると失敗（やりなおせる）', () {
     final c = WordCity.scenario(CityScenario.all.first);
     final rng = Random(1);

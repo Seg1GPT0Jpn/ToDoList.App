@@ -290,4 +290,88 @@ void main() {
     expect(c.rankLevel, greaterThanOrEqualTo(1));
     expect(c.rank, WordCity.ranks[c.rankLevel].$2);
   });
+
+  test('土地を広げる（6→8→10→12）。区画の番号は行×12＋列', () {
+    final c = WordCity.free()..coins = 99999;
+    c.materials = 999;
+    expect(c.inside(5), isTrue);
+    expect(c.inside(6), isFalse);
+    expect(c.inside(12), isTrue);
+    expect(c.build(6, CityBuildingType.house), '区画がありません');
+    expect(c.expand(), isNull);
+    expect(c.size, 8);
+    expect(c.build(7, CityBuildingType.house), isNull);
+    c.expand();
+    c.expand();
+    expect(c.size, 12);
+    expect(c.expand(), isNotNull);
+    expect(c.inside(143), isTrue);
+  });
+
+  test('前の形（6×6）で保存した街も読める', () {
+    final old = {
+      'id': 'free',
+      'c': 100,
+      't': {
+        '7': ['house', 2],
+        '35': ['park', 1],
+      },
+    };
+    final c = WordCity.fromJson(old)!;
+    expect(c.tiles[1 * 12 + 1]!.level, 2);
+    expect(c.tiles[5 * 12 + 5]!.type, CityBuildingType.park);
+    expect(c.size, 6);
+  });
+
+  test('道路・川はとなりとつながる。飾りは建物の数に入らない。向きを変えられる', () {
+    final c = WordCity.free()..coins = 9999;
+    for (final cell in [0, 1, 13, 12 * 2 + 1]) {
+      c.build(cell, CityBuildingType.road);
+    }
+    // 区画1（列1・行0）：左（列0）と下（行1）の道路につながる
+    expect(c.connections(1), 8 | 4);
+    expect(c.connections(13), 1 | 4);
+    expect(c.buildings, 0);
+    c.build(2, CityBuildingType.house);
+    expect(c.buildings, 1);
+    c.flip(2);
+    final back = WordCity.fromJson(jsonDecode(jsonEncode(c.toJson())))!;
+    expect(back.tiles[2]!.flip, isTrue);
+    expect(back.size, 6);
+  });
+
+  test('ブロック建築：ブロックの代金をはらう・へらすともどる。数で人口がふえる', () {
+    final c = WordCity.free()..coins = 1000;
+    expect(c.build(0, CityBuildingType.custom), isNull);
+    expect(c.coins, 950);
+    final house = CityBlocks.house;
+    final cost = CityBlocks.cost(house);
+    expect(c.saveBlocks(0, house), isNull);
+    expect(c.coins, 950 - cost);
+    final t = c.tiles[0]!;
+    expect(t.blockCount, CityBlocks.count(house));
+    expect(t.pop, min(CityBuildingType.customMaxPop, t.blockCount ~/ 3));
+    expect(c.population, greaterThan(0));
+    // 全部消すと代金がもどる
+    expect(c.saveBlocks(0, CityBlocks.empty), isNull);
+    expect(c.coins, 950);
+    // お金が足りないと保存できない
+    c.coins = 0;
+    expect(c.saveBlocks(0, house), contains('お金が足りません'));
+    // 保存してもどしても同じ・回すと4回でもとにもどる
+    c.coins = 9999;
+    c.saveBlocks(0, house);
+    final back = WordCity.fromJson(jsonDecode(jsonEncode(c.toJson())))!;
+    expect(back.tiles[0]!.blocks, house);
+    var r = house;
+    for (var i = 0; i < 4; i++) {
+      r = CityBlocks.rotate(r);
+    }
+    expect(r, house);
+    expect(CityBlocks.rotate(house), isNot(house));
+    // とりこわすと、ブロックの代金は全部もどる
+    final before = c.coins;
+    c.demolish(0);
+    expect(c.coins, before + 25 + cost);
+  });
 }

@@ -4,6 +4,7 @@
   CITY_SIZE=256 CITY_SAMPLES=64 python tool/city_buildings_3d.py assets/city [建物名 ...]
 
 建物ごと・レベルごとに、草地の台座の上に建物を組み立て、斜め上からの平行投影で描く。
+道路と川は、となりとつながる向き（0〜15）ごとに描く（road_0.png 〜 road_15.png）。
 """
 import math
 import os
@@ -62,8 +63,9 @@ def _finish(obj, m, bevel):
         b.width = bevel
         b.segments = 3
         b.limit_method = 'ANGLE'
+    # 角を丸めない箱はなめらかにすると面が黒ずむので、平らにぬる
     for f in obj.data.polygons:
-        f.use_smooth = True
+        f.use_smooth = bevel > 0
     return obj
 
 
@@ -351,11 +353,182 @@ def empty(level):
     base()
 
 
+# ── 飾り・地面（level は使わない。道路と川は、つながる向き mask で形が変わる）
+# mask：1＝奥右（行−1、+y）、2＝手前右（列+1、+x）、4＝手前左（行+1、−y）、8＝奥左（列−1、−x）
+DIRS = [(1, (0, 1)), (2, (1, 0)), (4, (0, -1)), (8, (-1, 0))]
+
+
+def road(mask):
+    base()
+    w = 0.86
+    box((0, 0, 0.13), (w, w, 0.03), 'darkgray', bevel=0.0)
+    for bit, (ux, uy) in DIRS:
+        if not mask & bit:
+            continue
+        # 中央の四角のふちから、台座のふちまで（重ねると黒くなるので重ねない）
+        ln = 1.0 - w / 2
+        mid = w / 2 + ln / 2
+        cx, cy = ux * mid, uy * mid
+        sx, sy = (ln, w) if ux else (w, ln)
+        box((cx, cy, 0.13), (sx, sy, 0.03), 'darkgray', bevel=0.0)
+        # 歩道
+        for side in (-1, 1):
+            ox, oy = (0, side * (w / 2 + 0.07)) if ux else (side * (w / 2 + 0.07), 0)
+            box((cx + ox, cy + oy, 0.135), (sx if ux else 0.14, 0.14 if ux else sy, 0.04), 'path', bevel=0.01)
+        # 中央の線（点線）
+        for k in range(2):
+            t = 0.55 + k * 0.3
+            box((ux * t, uy * t, 0.148), (0.22 if ux else 0.04, 0.04 if ux else 0.22, 0.005), 'yellow', bevel=0.002)
+    if mask:
+        # 歩道の角
+        o = w / 2 + 0.07
+        for (x, y) in [(o, o), (o, -o), (-o, o), (-o, -o)]:
+            near = (2 if x > 0 else 8) | (1 if y > 0 else 4)
+            if mask & near:
+                box((x, y, 0.136), (0.14, 0.14, 0.042), 'path', bevel=0.0)
+    if mask in (0, 1, 2, 4, 8):
+        # 行き止まり・ひとつだけ：まるい広場
+        cyl((0, 0, 0.14), 0.36, 0.03, 'gray', bevel=0.01)
+        tree(0, 0, 0.55)
+    if bin(mask).count('1') >= 3:
+        # 交差点：横断歩道
+        for bit, (ux, uy) in DIRS:
+            if mask & bit:
+                for k in range(-2, 3):
+                    o = k * 0.15
+                    x, y = (ux * 0.36, o) if ux else (o, uy * 0.36)
+                    box((x, y, 0.149), (0.08 if ux else 0.09, 0.09 if ux else 0.08, 0.005), 'white', bevel=0.002)
+
+
+def water(mask):
+    base()
+    w = 1.2
+    if mask == 0:
+        cyl((0, 0, 0.12), 0.78, 0.05, 'water', bevel=0.02, glossy=True, verts=48)
+        cyl((0.3, -0.25, 0.15), 0.1, 0.01, 'leaf2', bevel=0.003, verts=16)
+        cyl((-0.25, 0.3, 0.15), 0.08, 0.01, 'leaf2', bevel=0.003, verts=16)
+        sphere((-0.6, -0.55, 0.16), 0.08, 'gray', scale=(1.2, 1, 0.6))
+        return
+    box((0, 0, 0.12), (w, w, 0.05), 'water', bevel=0.0, glossy=True)
+    for bit, (ux, uy) in DIRS:
+        if mask & bit:
+            ln = 1.0 - w / 2
+            mid = w / 2 + ln / 2
+            sx, sy = (ln, w) if ux else (w, ln)
+            box((ux * mid, uy * mid, 0.12), (sx, sy, 0.05), 'water', bevel=0.0, glossy=True)
+    # 岸の石
+    for bit, (ux, uy) in DIRS:
+        if not mask & bit:
+            x, y = ux * 0.72, uy * 0.72
+            sphere((x + uy * 0.3, y + ux * 0.3, 0.15), 0.06, 'gray', scale=(1.3, 1, 0.6))
+
+
+def plaza(level):
+    base()
+    for i in range(4):
+        for j in range(4):
+            col = 'white' if (i + j) % 2 else 'cream'
+            box((-0.69 + i * 0.46, -0.69 + j * 0.46, 0.135), (0.44, 0.44, 0.03), col, bevel=0.01)
+    # 街灯とベンチ
+    for (x, y) in [(-0.7, -0.7), (0.7, 0.7)]:
+        cyl((x, y, 0.12 + 0.3), 0.02, 0.6, 'navy', bevel=0.005, verts=8)
+        sphere((x, y, 0.12 + 0.62), 0.06, 'yellow')
+    box((0.55, -0.55, 0.2), (0.34, 0.12, 0.03), 'wood', bevel=0.01)
+    box((0.55, -0.6, 0.26), (0.34, 0.02, 0.1), 'wood', bevel=0.01)
+    box((-0.55, 0.55, 0.2), (0.12, 0.34, 0.03), 'wood', bevel=0.01)
+    box((-0.6, 0.55, 0.26), (0.02, 0.34, 0.1), 'wood', bevel=0.01)
+    cyl((0, 0, 0.16), 0.24, 0.05, 'pink', bevel=0.02)
+    sphere((0, 0, 0.22), 0.16, 'leaf2', scale=(1, 1, 0.6))
+
+
+def forest(level):
+    base()
+    random.seed(7)
+    spots = [(-0.6, -0.55), (0.1, -0.65), (0.65, -0.3), (-0.65, 0.2), (-0.05, 0.05),
+             (0.55, 0.45), (-0.3, 0.65), (0.25, 0.7)]
+    for i, (x, y) in enumerate(spots):
+        if i % 3 == 0:
+            # 針葉樹
+            cyl((x, y, 0.12 + 0.1), 0.04, 0.2, 'wood', bevel=0.01, verts=10)
+            cyl((x, y, 0.12 + 0.4), 0.22, 0.45, 'green', bevel=0.02, r2=0.0, verts=24)
+        else:
+            tree(x, y, 0.85 + 0.3 * random.random(), 'leaf' if i % 2 else 'leaf2')
+    sphere((0.3, -0.15, 0.15), 0.07, 'gray', scale=(1.3, 1, 0.7))
+    sphere((-0.3, -0.2, 0.15), 0.05, 'red')
+
+
+def flowers(level):
+    base()
+    cols = ['pink', 'yellow', 'red', 'purple', 'orange', 'white']
+    for row in range(6):
+        y = -0.72 + row * 0.29
+        box((0, y, 0.135), (1.7, 0.2, 0.03), 'wooddark', bevel=0.01)
+        for k in range(9):
+            x = -0.76 + k * 0.19
+            sphere((x, y, 0.19), 0.06, cols[row % len(cols)])
+            sphere((x + 0.05, y + 0.04, 0.17), 0.035, 'leaf2')
+    # 風車小屋（小さく）
+    box((0.78, 0.78, 0.3), (0.2, 0.2, 0.36), 'white', bevel=0.02)
+
+
+def farm(level):
+    base()
+    for row in range(5):
+        y = -0.7 + row * 0.33
+        box((-0.2, y, 0.14), (1.4, 0.22, 0.05), 'wooddark', bevel=0.02)
+        for k in range(7):
+            x = -0.8 + k * 0.2
+            col = 'leaf2' if row % 2 else 'green'
+            sphere((x, y, 0.2), 0.065, col, scale=(1, 1, 1.3))
+            if row == 2:
+                sphere((x, y - 0.02, 0.27), 0.035, 'orange')
+    # 小屋
+    box((0.75, 0.0, 0.32), (0.32, 0.5, 0.4), 'red', bevel=0.02)
+    gable((0.75, 0.0, 0.52), 0.38, 0.56, 0.16, 'white', axis='y', bevel=0.015)
+
+
+def fountain(level):
+    base()
+    cyl((0, 0, 0.13), 0.95, 0.03, 'cream', bevel=0.01, verts=48)
+    cyl((0, 0, 0.19), 0.7, 0.12, 'white', bevel=0.03, verts=48)
+    cyl((0, 0, 0.245), 0.63, 0.02, 'water', bevel=0.005, glossy=True, verts=48)
+    cyl((0, 0, 0.38), 0.08, 0.3, 'white', bevel=0.02, verts=20)
+    cyl((0, 0, 0.53), 0.32, 0.05, 'white', bevel=0.02, verts=32)
+    cyl((0, 0, 0.555), 0.27, 0.015, 'water', bevel=0.004, glossy=True, verts=32)
+    cyl((0, 0, 0.66), 0.05, 0.2, 'white', bevel=0.01, verts=16)
+    sphere((0, 0, 0.8), 0.09, 'lightblue')
+    for i in range(8):
+        a = i * math.pi / 4
+        sphere((0.42 * math.cos(a), 0.42 * math.sin(a), 0.3), 0.04, 'lightblue')
+    for (x, y) in [(-0.8, 0.8), (0.8, -0.8)]:
+        tree(x, y, 0.6)
+
+
+def statue(level):
+    base()
+    box((0, 0, 0.14), (1.4, 1.4, 0.04), 'cream', bevel=0.02)
+    box((0, 0, 0.3), (0.5, 0.5, 0.3), 'white', bevel=0.03)
+    box((0, 0, 0.47), (0.58, 0.58, 0.05), 'white', bevel=0.02)
+    # 人の像（金）
+    cyl((0, 0, 0.7), 0.1, 0.4, 'gold', bevel=0.03, verts=20, r2=0.13)
+    sphere((0, 0, 0.98), 0.09, 'gold')
+    box((0.08, -0.08, 0.98), (0.05, 0.05, 0.3), 'gold', bevel=0.02, rot=0.6)
+    sphere((0.16, -0.16, 1.14), 0.06, 'yellow')
+    for (x, y, c) in [(-0.55, -0.55, 'pink'), (0.55, 0.55, 'yellow'), (-0.55, 0.55, 'red'), (0.55, -0.55, 'purple')]:
+        cyl((x, y, 0.19), 0.12, 0.06, 'wooddark', bevel=0.01, verts=16)
+        sphere((x, y, 0.24), 0.09, c, scale=(1, 1, 0.7))
+
+
 BUILDINGS = {
     'empty': (empty, 1),
     'house': (house, 3), 'apartment': (apartment, 3), 'shop': (shop, 3), 'factory': (factory, 3),
     'school': (school, 3), 'park': (park, 3), 'port': (port, 3), 'tower': (tower, 1),
+    'plaza': (plaza, 1), 'forest': (forest, 1), 'flowers': (flowers, 1), 'farm': (farm, 1),
+    'fountain': (fountain, 1), 'statue': (statue, 1),
 }
+
+# つながる向きで形が変わるもの（road_0.png 〜 road_15.png）
+CONNECTED = {'road': road, 'water': water}
 
 
 def scene_setup():
@@ -404,7 +577,7 @@ def scene_setup():
 
 def render(name, level, path):
     scene_setup()
-    fn, _ = BUILDINGS[name]
+    fn = CONNECTED[name] if name in CONNECTED else BUILDINGS[name][0]
     fn(level)
     bpy.context.scene.render.filepath = path
     bpy.ops.render.render(write_still=True)
@@ -418,4 +591,11 @@ if __name__ == '__main__':
         for lv in range(1, levels + 1):
             p = os.path.join(OUT, f'{name}_{lv}.png')
             render(name, lv, p)
+            print('wrote', p, flush=True)
+    for name in CONNECTED:
+        if ONLY and name not in ONLY:
+            continue
+        for mask in range(16):
+            p = os.path.join(OUT, f'{name}_{mask}.png')
+            render(name, mask, p)
             print('wrote', p, flush=True)

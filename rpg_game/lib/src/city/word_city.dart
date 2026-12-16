@@ -22,7 +22,20 @@ enum CityBuildingType {
   park('公園', coins: 90, materials: 0, pop: 0, happy: 15),
   port('港', coins: 300, materials: 30, pop: 30, income: 15),
   tower('ランドマークタワー',
-      coins: 900, materials: 120, pop: 200, income: 60, happy: 30);
+      coins: 900, materials: 120, pop: 200, income: 60, happy: 30),
+
+  // ── 飾り・地面（レベルなし。人口の上乗せが少しある）
+  road('道路', coins: 10, materials: 0, pop: 0, decor: true),
+  water('川・池', coins: 20, materials: 0, pop: 0, happy: 1, decor: true),
+  plaza('広場', coins: 30, materials: 0, pop: 0, happy: 2, decor: true),
+  forest('森', coins: 25, materials: 0, pop: 0, happy: 3, decor: true),
+  flowers('花畑', coins: 30, materials: 0, pop: 0, happy: 3, decor: true),
+  farm('畑', coins: 40, materials: 0, pop: 0, income: 3, decor: true),
+  fountain('噴水', coins: 80, materials: 0, pop: 0, happy: 6, decor: true),
+  statue('銅像', coins: 150, materials: 10, pop: 0, happy: 10, decor: true),
+
+  /// ブロックを積んで自由につくる建物（人口・上乗せはブロックの数と種類で決まる）
+  custom('ブロック建築', coins: 50, materials: 0, pop: 0);
 
   const CityBuildingType(
     this.label, {
@@ -33,9 +46,19 @@ enum CityBuildingType {
     this.produce = 0,
     this.bonus = 0,
     this.happy = 0,
+    this.decor = false,
   });
 
   final String label;
+
+  /// 飾り・地面（建物の数には入れない）
+  final bool decor;
+
+  /// ブロック建築の人口の上限
+  static const customMaxPop = 160;
+
+  /// となりの同じものとつながって見えるもの（道路・川）
+  bool get connects => this == road || this == water;
 
   /// 建てるのに必要なお金・資材（レベル1）
   final int coins;
@@ -48,14 +71,18 @@ enum CityBuildingType {
   final int bonus;
   final int happy;
 
-  /// 最大レベル（タワーは1つだけで、レベル1のみ）
-  int get maxLevel => this == tower ? 1 : 3;
+  /// 最大レベル（タワー・飾り・ブロック建築はレベル1のみ）
+  int get maxLevel => this == tower || decor || this == custom ? 1 : 3;
 
   /// [level] にするための費用（建てるときは level=1）
   ({int coins, int materials}) costFor(int level) =>
       (coins: coins * level, materials: materials * level);
 
   String get effect => [
+        if (this == custom)
+          'ブロックを積んで自由につくる。ブロック3つで人口+1（最大$customMaxPop）・種類ごとに人口+1%',
+        if (this == road) '道。となりの道路とつながる',
+        if (this == water) 'となりの川・池とつながる',
         if (pop > 0) '人口+$pop',
         if (income > 0) '収入+$income/日',
         if (produce > 0) '資材+$produce/日',
@@ -66,18 +93,197 @@ enum CityBuildingType {
 
 /// 区画に建っている建物
 class CityTile {
-  const CityTile(this.type, [this.level = 1]);
+  const CityTile(this.type, [this.level = 1, this.flip = false, this.blocks]);
   final CityBuildingType type;
   final int level;
 
-  List<Object> toJson() => [type.name, level];
+  /// 左右を反対向きにする
+  final bool flip;
+
+  /// ブロック建築のブロック（[CityBlocks] の形。ほかの建物は null）
+  final String? blocks;
+
+  CityTile copyWith({int? level, bool? flip, String? blocks}) => CityTile(
+      type, level ?? this.level, flip ?? this.flip, blocks ?? this.blocks);
+
+  /// ブロックの数と種類
+  int get blockCount => CityBlocks.count(blocks);
+  int get blockKinds => CityBlocks.kinds(blocks);
+
+  int get pop => type == CityBuildingType.custom
+      ? min(CityBuildingType.customMaxPop, blockCount ~/ 3)
+      : type.pop * level;
+  int get happy => type == CityBuildingType.custom
+      ? min(12, blockKinds)
+      : type.happy * level;
+  int get income => type.income * level;
+  int get produce => type.produce * level;
+  int get bonus => type.bonus * level;
+
+  List<Object> toJson() => [
+        type.name,
+        level,
+        if (flip || blocks != null) flip ? 1 : 0,
+        if (blocks != null) blocks!,
+      ];
 
   static CityTile? fromJson(Object? j) {
-    if (j is! List || j.length != 2) return null;
+    if (j is! List || j.length < 2) return null;
     final t = CityBuildingType.values.where((v) => v.name == j[0]).firstOrNull;
     final l = j[1];
     if (t == null || l is! int) return null;
-    return CityTile(t, l.clamp(1, t.maxLevel));
+    final b = j.length > 3 && j[3] is String ? j[3] as String : null;
+    return CityTile(
+      t,
+      l.clamp(1, t.maxLevel),
+      j.length > 2 && j[2] == 1,
+      b == null ? null : CityBlocks.clean(b),
+    );
+  }
+}
+
+/// ブロック建築のブロック（1区画に 8×8、高さ 12）。
+///
+/// 文字列の1文字が1マス（'.' は空）。並びは 高さ k → 行 j → 列 i。
+/// 列 i は盤の「列」と同じ向き（右下へ）、行 j は「行」と同じ向き（左下へ）。
+enum CityBlock {
+  grass('g', '草', 1),
+  dirt('d', '土', 1),
+  stone('s', '石', 1),
+  cobble('c', '石れんが', 2),
+  planks('p', '木の板', 2),
+  log('l', '丸太', 2),
+  leaves('f', '葉', 1),
+  brick('b', 'レンガ', 2),
+  roof('t', '屋根がわら', 2),
+  white('w', '白', 2),
+  black('k', '黒', 2),
+  red('r', '赤', 2),
+  orange('o', 'オレンジ', 2),
+  yellow('y', '黄', 2),
+  lime('e', '黄緑', 2),
+  blue('u', '青', 2),
+  pink('m', 'ピンク', 2),
+  purple('v', 'むらさき', 2),
+  sand('n', '砂', 1),
+  water('a', '水', 3),
+  glass('i', 'ガラス', 3),
+  lamp('h', 'ランプ', 5),
+  gold('x', '金', 10);
+
+  const CityBlock(this.char, this.label, this.cost);
+  final String char;
+  final String label;
+
+  /// 1つ置くのにかかるお金（取りのぞくともどる）
+  final int cost;
+
+  static final _byChar = {for (final b in values) b.char: b};
+  static CityBlock? of(String c) => _byChar[c];
+}
+
+/// ブロック建築の計算
+class CityBlocks {
+  const CityBlocks._();
+  static const w = 8;
+  static const h = 12;
+  static const length = w * w * h;
+
+  static String get empty => List.filled(length, '.').join();
+
+  static int index(int i, int j, int k) => (k * w + j) * w + i;
+
+  /// 知らない文字や長さのちがいを直す
+  static String clean(String s) {
+    final b = StringBuffer();
+    for (var x = 0; x < length; x++) {
+      final c = x < s.length ? s[x] : '.';
+      b.write(CityBlock.of(c) == null ? '.' : c);
+    }
+    return b.toString();
+  }
+
+  static int count(String? s) {
+    if (s == null) return 0;
+    var n = 0;
+    for (var x = 0; x < s.length; x++) {
+      if (s.codeUnitAt(x) != 46) n++;
+    }
+    return n;
+  }
+
+  static int kinds(String? s) {
+    if (s == null) return 0;
+    return {
+      for (var x = 0; x < s.length; x++)
+        if (s.codeUnitAt(x) != 46) s[x],
+    }.length;
+  }
+
+  /// ブロックの代金の合計
+  static int cost(String? s) {
+    if (s == null) return 0;
+    var n = 0;
+    for (var x = 0; x < s.length; x++) {
+      n += CityBlock.of(s[x])?.cost ?? 0;
+    }
+    return n;
+  }
+
+  /// 上から見て、右回りに90度まわす
+  static String rotate(String s) {
+    final out = List.filled(length, '.');
+    for (var k = 0; k < h; k++) {
+      for (var j = 0; j < w; j++) {
+        for (var i = 0; i < w; i++) {
+          out[index(w - 1 - j, i, k)] = s[index(i, j, k)];
+        }
+      }
+    }
+    return out.join();
+  }
+
+  /// ひな形：小さな家
+  static String get house {
+    final b = empty.split('');
+    void put(int i, int j, int k, String c) => b[index(i, j, k)] = c;
+    for (var i = 0; i < w; i++) {
+      for (var j = 0; j < w; j++) {
+        put(i, j, 0, 'g');
+      }
+    }
+    for (var k = 1; k <= 3; k++) {
+      for (var i = 1; i <= 6; i++) {
+        for (var j = 1; j <= 6; j++) {
+          final wall = i == 1 || i == 6 || j == 1 || j == 6;
+          if (!wall) continue;
+          final corner = (i == 1 || i == 6) && (j == 1 || j == 6);
+          final window =
+              k == 2 && !corner && (i == 3 || i == 4 || j == 3 || j == 4);
+          put(
+              i,
+              j,
+              k,
+              corner
+                  ? 'l'
+                  : window
+                      ? 'i'
+                      : 'p');
+        }
+      }
+    }
+    put(3, 6, 1, '.');
+    put(3, 6, 2, '.');
+    for (var k = 4; k <= 6; k++) {
+      final d = k - 4;
+      for (var i = 1 + d; i <= 6 - d; i++) {
+        for (var j = 1; j <= 6; j++) {
+          put(i, j, k, 't');
+        }
+      }
+    }
+    put(6, 7, 1, 'h');
+    return b.join();
   }
 }
 
@@ -226,6 +432,7 @@ class WordCity {
     this.bestCombo = 0,
     this.perfects = 0,
     Set<String>? claimed,
+    this.size = startSize,
   })  : tiles = tiles ?? {},
         claimed = claimed ?? {};
 
@@ -239,8 +446,20 @@ class WordCity {
         materials: s.startMaterials,
       );
 
-  static const size = 6;
-  static const cells = size * size;
+  /// 土地の広さ：はじめは 6×6、広げると最大 12×12。
+  /// 区画の番号は「行×12＋列」（広げても番号は変わらない）
+  static const startSize = 6;
+  static const maxSize = 12;
+  static const stride = maxSize;
+  static const cells = maxSize * maxSize;
+
+  /// 次の広さにするための費用（もう広げられなければ null）
+  ({int size, int coins, int materials})? get nextLand => switch (size) {
+        6 => (size: 8, coins: 400, materials: 0),
+        8 => (size: 10, coins: 1200, materials: 20),
+        10 => (size: 12, coins: 3000, materials: 60),
+        _ => null,
+      };
 
   /// 1回の問題（ラウンド）の数
   static const roundSize = 10;
@@ -307,6 +526,67 @@ class WordCity {
   /// 受け取ったミッションの id
   final Set<String> claimed;
 
+  /// いまの土地の広さ（size×size）
+  int size;
+
+  /// 区画が土地の中か
+  bool inside(int cell) =>
+      cell >= 0 &&
+      cell < cells &&
+      cell % stride < size &&
+      cell ~/ stride < size;
+
+  /// 土地を広げる（できなければ理由）
+  String? expand() {
+    final n = nextLand;
+    if (n == null) return 'これ以上広げられません';
+    if (coins < n.coins) return 'お金が足りません（${n.coins}）';
+    if (materials < n.materials) return '資材が足りません（${n.materials}）';
+    coins -= n.coins;
+    materials -= n.materials;
+    size = n.size;
+    return null;
+  }
+
+  /// 建物の数（飾り・地面は入れない）
+  int get buildings => tiles.values.where((t) => !t.type.decor).length;
+
+  /// 道路・川のつながり（1＝奥右、2＝手前右、4＝手前左、8＝奥左）
+  int connections(int cell) {
+    final t = tiles[cell]?.type;
+    if (t == null || !t.connects) return 0;
+    final c = cell % stride, r = cell ~/ stride;
+    bool same(int cc, int rr) =>
+        cc >= 0 &&
+        rr >= 0 &&
+        cc < size &&
+        rr < size &&
+        tiles[rr * stride + cc]?.type == t;
+    return (same(c, r - 1) ? 1 : 0) |
+        (same(c + 1, r) ? 2 : 0) |
+        (same(c, r + 1) ? 4 : 0) |
+        (same(c - 1, r) ? 8 : 0);
+  }
+
+  /// 向きを変える
+  void flip(int cell) {
+    final t = tiles[cell];
+    if (t != null) tiles[cell] = t.copyWith(flip: !t.flip);
+  }
+
+  /// ブロック建築のブロックを保存する。ふえたブロックの代金をはらい、へったらもどす
+  String? saveBlocks(int cell, String blocks) {
+    final t = tiles[cell];
+    if (t == null || t.type != CityBuildingType.custom) return 'ブロック建築がありません';
+    final b = CityBlocks.clean(blocks);
+    final diff = CityBlocks.cost(b) - CityBlocks.cost(t.blocks);
+    if (diff > coins) return 'お金が足りません（あと${diff - coins}）';
+    coins -= diff;
+    tiles[cell] = t.copyWith(blocks: b);
+    _checkClear();
+    return null;
+  }
+
   CityScenario? get scenario => CityScenario.byId(scenarioId);
   bool get isFree => scenarioId == null;
   bool get cleared => clearedDay != null;
@@ -323,16 +603,15 @@ class WordCity {
   int _sum(int Function(CityTile t) f) =>
       tiles.values.fold(0, (a, t) => a + f(t));
 
-  /// 人口の上乗せ（公園など、％）
-  int get happiness => _sum((t) => t.type.happy * t.level);
+  /// 人口の上乗せ（公園・飾りなど、％。最大 +150%）
+  int get happiness => min(150, _sum((t) => t.happy));
 
-  int get population =>
-      _sum((t) => t.type.pop * t.level) * (100 + happiness) ~/ 100;
-  int get income => _sum((t) => t.type.income * t.level) + population ~/ 20;
-  int get production => _sum((t) => t.type.produce * t.level);
+  int get population => _sum((t) => t.pop) * (100 + happiness) ~/ 100;
+  int get income => _sum((t) => t.income) + population ~/ 20;
+  int get production => _sum((t) => t.produce);
 
   /// 問題の報酬の上乗せ（学校。最大 +60%）
-  int get bonus => min(60, _sum((t) => t.type.bonus * t.level));
+  int get bonus => min(60, _sum((t) => t.bonus));
 
   /// 港があると、市場でも少し安く買える
   int get buyPrice =>
@@ -400,7 +679,7 @@ class WordCity {
 
   /// 建てられるか（できなければ理由）
   String? canBuild(int cell, CityBuildingType t) {
-    if (cell < 0 || cell >= cells) return '区画がありません';
+    if (!inside(cell)) return '区画がありません';
     if (tiles.containsKey(cell)) return 'もう建物があります';
     if (t == CityBuildingType.tower && count(t) > 0) return 'タワーは1つだけです';
     final c = t.costFor(1);
@@ -415,7 +694,12 @@ class WordCity {
     final c = t.costFor(1);
     coins -= c.coins;
     materials -= c.materials;
-    tiles[cell] = CityTile(t);
+    tiles[cell] = CityTile(
+      t,
+      1,
+      false,
+      t == CityBuildingType.custom ? CityBlocks.empty : null,
+    );
     _checkClear();
     return null;
   }
@@ -437,7 +721,7 @@ class WordCity {
     final c = t.type.costFor(t.level + 1);
     coins -= c.coins;
     materials -= c.materials;
-    tiles[cell] = CityTile(t.type, t.level + 1);
+    tiles[cell] = t.copyWith(level: t.level + 1);
     _checkClear();
     return null;
   }
@@ -450,7 +734,8 @@ class WordCity {
     for (var l = 1; l <= t.level; l++) {
       back += t.type.costFor(l).coins;
     }
-    coins += back ~/ 2;
+    // ブロックの代金は全部もどる
+    coins += back ~/ 2 + CityBlocks.cost(t.blocks);
   }
 
   /// 資材を [n] 個買う
@@ -528,6 +813,8 @@ class WordCity {
         'bc': bestCombo,
         'pf': perfects,
         'cl': claimed.toList(),
+        'v': 2,
+        'sz': size,
       };
 
   static WordCity? fromJson(Object? j) {
@@ -536,11 +823,18 @@ class WordCity {
     if (id is! String) return null;
     final tiles = <int, CityTile>{};
     final t = j['t'];
+    // 前の形（6×6、区画の番号は 行×6＋列）は、いまの番号になおす
+    final old = j['v'] == null;
     if (t is Map) {
       for (final e in t.entries) {
-        final k = int.tryParse('${e.key}');
+        var k = int.tryParse('${e.key}');
         final v = CityTile.fromJson(e.value);
-        if (k != null && k >= 0 && k < cells && v != null) tiles[k] = v;
+        if (k == null || v == null) continue;
+        if (old) {
+          if (k < 0 || k >= 36) continue;
+          k = k ~/ 6 * stride + k % 6;
+        }
+        if (k >= 0 && k < cells) tiles[k] = v;
       }
     }
     int n(String k, int d) => (j[k] as num?)?.toInt() ?? d;
@@ -555,6 +849,7 @@ class WordCity {
       solved: n('ok', 0),
       wins: n('w', 0),
       clearedDay: (j['clr'] as num?)?.toInt(),
+      size: n('sz', startSize).clamp(startSize, maxSize),
       bestCombo: n('bc', 0),
       perfects: n('pf', 0),
       claimed: {
@@ -592,11 +887,11 @@ class CityMission {
       c.tiles.values.where((t) => t.level >= 3).length;
 
   static final all = <CityMission>[
-    CityMission('build1', 'はじめての建物を建てる', 1, (c) => c.tiles.length, coins: 50),
-    CityMission('build5', '建物を5つ建てる', 5, (c) => c.tiles.length, coins: 150),
-    CityMission('build12', '建物を12こ建てる', 12, (c) => c.tiles.length,
+    CityMission('build1', 'はじめての建物を建てる', 1, (c) => c.buildings, coins: 50),
+    CityMission('build5', '建物を5つ建てる', 5, (c) => c.buildings, coins: 150),
+    CityMission('build12', '建物を12こ建てる', 12, (c) => c.buildings,
         coins: 300, materials: 10),
-    CityMission('build24', '建物を24こ建てる', 24, (c) => c.tiles.length,
+    CityMission('build24', '建物を24こ建てる', 24, (c) => c.buildings,
         coins: 800, materials: 20),
     CityMission('lv3', 'Lv.3の建物をつくる', 1, _lv3, coins: 200),
     CityMission('lv3x5', 'Lv.3の建物を5つ', 5, _lv3, coins: 600, materials: 15),
@@ -623,6 +918,21 @@ class CityMission {
         coins: 600, materials: 10),
     CityMission('win1', '対戦で1回勝つ', 1, (c) => c.wins, coins: 100),
     CityMission('win5', '対戦で5回勝つ', 5, (c) => c.wins, coins: 400, materials: 10),
+    CityMission(
+        'decor10', '飾り・道路を10こ置く', 10, (c) => c.tiles.length - c.buildings,
+        coins: 100),
+    CityMission(
+        'decor40', '飾り・道路を40こ置く', 40, (c) => c.tiles.length - c.buildings,
+        coins: 400),
+    CityMission('blocks50', 'ブロック建築でブロックを50こ積む', 50,
+        (c) => c.tiles.values.fold(0, (a, t) => a + t.blockCount),
+        coins: 150),
+    CityMission('blocks300', 'ブロックを300こ積む', 300,
+        (c) => c.tiles.values.fold(0, (a, t) => a + t.blockCount),
+        coins: 500, materials: 10),
+    CityMission('land8', '土地を 8×8 に広げる', 8, (c) => c.size, coins: 150),
+    CityMission('land12', '土地を 12×12 に広げる', 12, (c) => c.size,
+        coins: 1000, materials: 30),
   ];
 }
 

@@ -12,6 +12,8 @@ import '../app/services.dart';
 import '../vocab/vocab_home.dart';
 import '../vocab/vocab_store.dart';
 
+part 'block_editor.dart';
+
 // ─────────────────────────────────────────────────────────────
 // 保存
 // ─────────────────────────────────────────────────────────────
@@ -151,21 +153,40 @@ const _outline = [
   CityBuildingType.park => (Icons.park_rounded, const Color(0xFF2EAD5B)),
   CityBuildingType.port => (Icons.anchor_rounded, const Color(0xFF1E9BE0)),
   CityBuildingType.tower => (Icons.cell_tower_rounded, const Color(0xFFE0A100)),
+  CityBuildingType.road => (Icons.add_road_rounded, const Color(0xFF6B7280)),
+  CityBuildingType.water => (Icons.water_rounded, const Color(0xFF1E9BE0)),
+  CityBuildingType.plaza => (Icons.deck_rounded, const Color(0xFFB89B72)),
+  CityBuildingType.forest => (Icons.forest_rounded, const Color(0xFF2E8B57)),
+  CityBuildingType.flowers => (Icons.local_florist_rounded, _G.pink),
+  CityBuildingType.farm => (Icons.agriculture_rounded, const Color(0xFF8D6E3F)),
+  CityBuildingType.fountain => (Icons.water_drop_rounded, _G.blue),
+  CityBuildingType.statue => (Icons.emoji_people_rounded, _G.coin),
+  CityBuildingType.custom => (Icons.view_in_ar_rounded, _G.purple),
 };
 
-/// 3Dで描いた建物の画像（台座つき）。null は空き地
-Widget _model(CityTile? t, double size) => Image.asset(
-  appAsset(
-    'assets/city/${t == null ? 'empty' : t.type.name}_${t == null ? 1 : t.level.clamp(1, t.type.maxLevel)}.png',
-  ),
-  width: size,
-  height: size,
-  fit: BoxFit.contain,
-  filterQuality: FilterQuality.medium,
-  errorBuilder: (_, _, _) => t == null
-      ? SizedBox(width: size, height: size)
-      : Icon(_look(t.type).$1, color: _look(t.type).$2, size: size * 0.6),
-);
+/// 3Dで描いた建物の画像（台座つき）。null は空き地。
+/// 道路・川は、となりとのつながり [mask] で形が変わる
+Widget _model(CityTile? t, double size, {int mask = 0}) {
+  if (t != null && t.type == CityBuildingType.custom) {
+    return _BlockModel(t.blocks ?? CityBlocks.empty, size: size);
+  }
+  final name = t == null
+      ? 'empty_1'
+      : t.type.connects
+      ? '${t.type.name}_$mask'
+      : '${t.type.name}_${t.level.clamp(1, t.type.maxLevel)}';
+  final img = Image.asset(
+    appAsset('assets/city/$name.png'),
+    width: size,
+    height: size,
+    fit: BoxFit.contain,
+    filterQuality: FilterQuality.medium,
+    errorBuilder: (_, _, _) => t == null
+        ? SizedBox(width: size, height: size)
+        : Icon(_look(t.type).$1, color: _look(t.type).$2, size: size * 0.6),
+  );
+  return t != null && t.flip ? Transform.flip(flipX: true, child: img) : img;
+}
 
 /// ライバル市長のアイコンと色
 (IconData, Color) _rivalLook(RivalMayor r) => switch (r) {
@@ -1397,7 +1418,7 @@ class _CityScreenState extends State<CityScreen> {
     final pop = _city.population, income = _city.income;
     String costText(({int coins, int materials}) c) =>
         '${c.coins}コイン${c.materials > 0 ? '・資材${c.materials}' : ''}';
-    final changed = await showModalBottomSheet<bool>(
+    final changed = await showModalBottomSheet<Object>(
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
@@ -1416,7 +1437,14 @@ class _CityScreenState extends State<CityScreen> {
                       textAlign: TextAlign.center,
                     ),
                     const SizedBox(height: 8),
-                    for (final b in CityBuildingType.values)
+                    for (final b in CityBuildingType.values) ...[
+                      if (b == CityBuildingType.road)
+                        const _Heading(Icons.park_rounded, '飾り・地面'),
+                      if (b == CityBuildingType.custom)
+                        const _Heading(
+                          Icons.view_in_ar_rounded,
+                          'ブロック建築（自由につくる）',
+                        ),
                       () {
                         final err = _city.canBuild(cell, b);
                         return Opacity(
@@ -1461,12 +1489,17 @@ class _CityScreenState extends State<CityScreen> {
                           ),
                         );
                       }(),
+                    ],
                   ]
                 : [
                     Center(child: _model(t, 150)),
                     const SizedBox(height: 6),
                     Text(
-                      '${t.type.label}　Lv.${t.level}',
+                      t.type.maxLevel > 1
+                          ? '${t.type.label}　Lv.${t.level}'
+                          : t.type == CityBuildingType.custom
+                          ? '${t.type.label}（${t.blockCount}こ）'
+                          : t.type.label,
                       style: _G.bold(20),
                       textAlign: TextAlign.center,
                     ),
@@ -1494,12 +1527,37 @@ class _CityScreenState extends State<CityScreen> {
                                 },
                         );
                       }(),
+                    if (t.type == CityBuildingType.custom)
+                      _GameButton(
+                        key: const ValueKey('city-edit-blocks'),
+                        icon: Icons.view_in_ar_rounded,
+                        label: 'ブロックでつくる',
+                        sub: '人口+${t.pop}・人口+${t.happy}%',
+                        color: _G.purple,
+                        onTap: () => Navigator.pop(c, 'blocks'),
+                      ),
+                    if (!t.type.connects &&
+                        t.type != CityBuildingType.custom) ...[
+                      const SizedBox(height: 8),
+                      _GameButton(
+                        key: const ValueKey('city-flip'),
+                        icon: Icons.flip_rounded,
+                        label: '向きを変える',
+                        color: _G.blue,
+                        onTap: () {
+                          _city.flip(cell);
+                          Navigator.pop(c, 'flip');
+                        },
+                      ),
+                    ],
                     const SizedBox(height: 8),
                     _GameButton(
                       key: const ValueKey('city-demolish'),
                       icon: Icons.delete_forever_rounded,
                       label: 'とりこわす',
-                      sub: '費用の半分がもどる',
+                      sub: t.type == CityBuildingType.custom
+                          ? '費用の半分と、ブロックの代金がもどる'
+                          : '費用の半分がもどる',
                       color: _G.red,
                       onTap: () {
                         _city.demolish(cell);
@@ -1513,7 +1571,17 @@ class _CityScreenState extends State<CityScreen> {
     );
     await _save();
     if (!mounted) return;
-    setState(() => _bounce = changed == true ? cell : null);
+    setState(
+      () => _bounce = changed == true || changed == 'flip' ? cell : null,
+    );
+    final now = _city.tiles[cell];
+    if (changed == 'blocks' ||
+        (changed == true &&
+            t == null &&
+            now?.type == CityBuildingType.custom)) {
+      await _editBlocks(cell);
+      return;
+    }
     if (changed == true) {
       unawaited(HapticFeedback.mediumImpact());
       final dp = _city.population - pop, di = _city.income - income;
@@ -1528,6 +1596,193 @@ class _CityScreenState extends State<CityScreen> {
       );
     }
     await _afterChange();
+  }
+
+  /// ブロック建築の画面を開き、保存したらブロックの代金をはらう
+  Future<void> _editBlocks(int cell) async {
+    final t = _city.tiles[cell];
+    if (t == null || t.type != CityBuildingType.custom) return;
+    final pop = _city.population;
+    final b = await Navigator.of(context).push<String>(
+      MaterialPageRoute(
+        builder: (_) => CityBlockEditor(
+          blocks: t.blocks ?? CityBlocks.empty,
+          coins: _city.coins,
+        ),
+      ),
+    );
+    if (b == null || !mounted) return;
+    final err = _city.saveBlocks(cell, b);
+    if (err != null) {
+      _say(err, Icons.error_outline_rounded, _G.red);
+      return;
+    }
+    await _save();
+    if (!mounted) return;
+    setState(() => _bounce = cell);
+    unawaited(HapticFeedback.mediumImpact());
+    final dp = _city.population - pop;
+    _say(
+      ['ブロック建築を保存！', if (dp > 0) '人口 +$dp'].join('　'),
+      Icons.view_in_ar_rounded,
+      _G.purple,
+    );
+    await _afterChange();
+  }
+
+  /// すぐ置くモード：選んだものを、空き地をタップするだけで置く
+  CityBuildingType? _brush;
+  var _eraser = false;
+
+  Future<void> _tapCell(int cell) async {
+    final t = _city.tiles[cell];
+    if (_eraser) {
+      if (t == null) return;
+      _city.demolish(cell);
+      await _save();
+      if (mounted) setState(() {});
+      return;
+    }
+    final b = _brush;
+    if (b == null || t != null) return _tile(cell);
+    final pop = _city.population;
+    final err = _city.build(cell, b);
+    if (err != null) {
+      _say(err, Icons.error_outline_rounded, _G.red);
+      return;
+    }
+    await _save();
+    if (!mounted) return;
+    setState(() => _bounce = cell);
+    unawaited(HapticFeedback.lightImpact());
+    if (b == CityBuildingType.custom) {
+      await _editBlocks(cell);
+      return;
+    }
+    final dp = _city.population - pop;
+    if (dp > 0) _say('人口 +$dp', Icons.groups_rounded, _G.pink);
+    await _afterChange();
+  }
+
+  /// 土地を広げる
+  Future<void> _expand() async {
+    final err = _city.expand();
+    if (err != null) {
+      _say(err, Icons.error_outline_rounded, _G.red);
+      return;
+    }
+    await _save();
+    if (!mounted) return;
+    setState(() {});
+    unawaited(HapticFeedback.heavyImpact());
+    await _gameDialog(
+      context,
+      icon: Icons.landscape_rounded,
+      color: _G.green,
+      title: '土地が広がった！',
+      party: true,
+      lines: ['${_city.size}×${_city.size} になりました', '新しい土地に街を広げよう'],
+    );
+    if (mounted) await _afterChange();
+  }
+
+  /// すぐ置くモードのボタン
+  Widget _brushBar() {
+    Widget chip(
+      String key,
+      Widget icon,
+      String label,
+      bool on,
+      VoidCallback tap, {
+      String? sub,
+    }) => Padding(
+      padding: const EdgeInsets.only(right: 6),
+      child: GestureDetector(
+        key: ValueKey(key),
+        onTap: tap,
+        child: AnimatedContainer(
+          duration: const Duration(milliseconds: 150),
+          width: 66,
+          padding: const EdgeInsets.symmetric(vertical: 4),
+          decoration: BoxDecoration(
+            color: on ? const Color(0xFFFFF1B8) : Colors.white,
+            borderRadius: BorderRadius.circular(14),
+            border: Border.all(
+              color: on ? _G.coin : const Color(0xFFE3DFF2),
+              width: 2.5,
+            ),
+          ),
+          child: Column(
+            children: [
+              SizedBox(height: 40, child: icon),
+              Text(label, style: _G.bold(10), maxLines: 1),
+              if (sub != null) Text(sub, style: _G.bold(9, _G.soft)),
+            ],
+          ),
+        ),
+      ),
+    );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          _eraser
+              ? '消すモード：建物をタップすると とりこわす'
+              : _brush == null
+              ? 'すぐ置く：選んでから空き地をタップ'
+              : 'すぐ置く：「${_brush!.label}」を空き地をタップして置く',
+          style: _G.bold(12, const Color(0xFF3D3670)),
+          textAlign: TextAlign.center,
+        ),
+        const SizedBox(height: 4),
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              chip(
+                'city-brush-off',
+                const Icon(Icons.touch_app_rounded, size: 32, color: _G.ink),
+                'えらぶ',
+                _brush == null && !_eraser,
+                () => setState(() {
+                  _brush = null;
+                  _eraser = false;
+                }),
+              ),
+              chip(
+                'city-brush-erase',
+                const Icon(Icons.delete_rounded, size: 32, color: _G.red),
+                '消す',
+                _eraser,
+                () => setState(() {
+                  _brush = null;
+                  _eraser = true;
+                }),
+              ),
+              for (final b in [
+                for (final b in CityBuildingType.values)
+                  if (b.decor) b,
+                CityBuildingType.custom,
+                for (final b in CityBuildingType.values)
+                  if (!b.decor && b != CityBuildingType.custom) b,
+              ])
+                chip(
+                  'city-brush-${b.name}',
+                  _model(CityTile(b), 40),
+                  b.label,
+                  _brush == b,
+                  () => setState(() {
+                    _brush = b;
+                    _eraser = false;
+                  }),
+                  sub: '${b.coins}コイン',
+                ),
+            ],
+          ),
+        ),
+      ],
+    );
   }
 
   /// ミッションの一覧。達成したものはごほうびを受け取れる
@@ -1800,15 +2055,29 @@ class _CityScreenState extends State<CityScreen> {
                       borderRadius: BorderRadius.circular(18),
                       child: InteractiveViewer(
                         minScale: 1,
-                        maxScale: 3,
+                        maxScale: 3 + (c.size - WordCity.startSize) / 2,
                         child: _IsoBoard(
-                          tiles: c.tiles,
+                          city: c,
                           bounce: _bounce,
-                          onTap: _locked ? null : _tile,
+                          onTap: _locked ? null : _tapCell,
                         ),
                       ),
                     ),
                   ),
+                  const SizedBox(height: 8),
+                  if (!_locked) _brushBar(),
+                  if (c.nextLand case final n? when !_locked) ...[
+                    const SizedBox(height: 6),
+                    _GameButton(
+                      key: const ValueKey('city-expand'),
+                      icon: Icons.landscape_rounded,
+                      label: '土地を広げる（${n.size}×${n.size}）',
+                      sub:
+                          '${n.coins}コイン${n.materials > 0 ? '・資材${n.materials}' : ''}',
+                      color: const Color(0xFF8D6E3F),
+                      onTap: _expand,
+                    ),
+                  ],
                   const SizedBox(height: 14),
                   Row(
                     children: [
@@ -1906,7 +2175,7 @@ class _CityScreenState extends State<CityScreen> {
                   ),
                   const SizedBox(height: 10),
                   Text(
-                    '空き地をタップして建てよう！建物をタップするとレベルアップ。2本指で拡大できます',
+                    '空き地をタップして建てよう！建物をタップするとレベルアップ・向きを変えられます。2本指で拡大できます',
                     textAlign: TextAlign.center,
                     style: _G.bold(12, const Color(0xFF3D3670)),
                   ),
@@ -2144,12 +2413,13 @@ class _MissionRow extends StatelessWidget {
 /// 右下へ（120.7, 64.0）、左下へ（−120.7, 64.0）ずれ、台座の中心は画像の（128, 175）にある。
 class _IsoBoard extends StatelessWidget {
   const _IsoBoard({
-    required this.tiles,
+    required this.city,
     required this.bounce,
     required this.onTap,
   });
 
-  final Map<int, CityTile> tiles;
+  final WordCity city;
+  Map<int, CityTile> get tiles => city.tiles;
   final int? bounce;
   final void Function(int cell)? onTap;
 
@@ -2158,22 +2428,26 @@ class _IsoBoard extends StatelessWidget {
   static const _dy = 64.0;
   static const _cx = 128.0;
   static const _cy = 175.0;
-  static const _n = WordCity.size;
+  static const _st = WordCity.stride;
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (_, box) {
-      final s = box.maxWidth / ((_n - 1) * 2 * _dx + _img);
-      final h = ((_n - 1) * 2 * _dy + _img) * s;
+      final n = city.size;
+      final s = box.maxWidth / ((n - 1) * 2 * _dx + _img);
+      final h = ((n - 1) * 2 * _dy + _img) * s;
       // 区画の左上（画像の位置）。列 c は右下へ、行 r は左下へ進む
       Offset at(int c, int r) =>
-          Offset((c - r + _n - 1) * _dx * s, (c + r) * _dy * s);
+          Offset((c - r + n - 1) * _dx * s, (c + r) * _dy * s);
       // 奥（c+r が小さい）から順に描く
-      final order = [for (var i = 0; i < WordCity.cells; i++) i]
-        ..sort((a, b) {
-          final ka = a % _n + a ~/ _n, kb = b % _n + b ~/ _n;
-          return ka != kb ? ka - kb : a - b;
-        });
+      final order =
+          [
+            for (var r = 0; r < n; r++)
+              for (var c = 0; c < n; c++) r * _st + c,
+          ]..sort((a, b) {
+            final ka = a % _st + a ~/ _st, kb = b % _st + b ~/ _st;
+            return ka != kb ? ka - kb : a - b;
+          });
       return GestureDetector(
         behavior: HitTestBehavior.opaque,
         onTapUp: onTap == null
@@ -2184,8 +2458,8 @@ class _IsoBoard extends StatelessWidget {
                 final u = (d.localPosition.dx - o.dx) / (_dx * s);
                 final v = (d.localPosition.dy - o.dy) / (_dy * s);
                 final c = ((u + v) / 2).round(), r = ((v - u) / 2).round();
-                if (c < 0 || r < 0 || c >= _n || r >= _n) return;
-                onTap!(r * _n + c);
+                if (c < 0 || r < 0 || c >= n || r >= n) return;
+                onTap!(r * _st + c);
               },
         child: SizedBox(
           height: h,
@@ -2194,8 +2468,9 @@ class _IsoBoard extends StatelessWidget {
             children: [
               for (final i in order)
                 () {
-                  final p = at(i % _n, i ~/ _n);
+                  final p = at(i % _st, i ~/ _st);
                   final t = tiles[i];
+                  final mask = city.connections(i);
                   return Positioned(
                     left: p.dx,
                     top: p.dy,
@@ -2207,7 +2482,7 @@ class _IsoBoard extends StatelessWidget {
                         Positioned.fill(
                           child: TweenAnimationBuilder<double>(
                             key: ValueKey(
-                              '${t?.type.name}${t?.level}${bounce == i}',
+                              '${t?.type.name}${t?.level}${bounce == i}$mask${t?.flip}${t?.blocks?.hashCode}',
                             ),
                             tween: Tween(begin: bounce == i ? 0.3 : 1, end: 1),
                             duration: const Duration(milliseconds: 700),
@@ -2220,7 +2495,7 @@ class _IsoBoard extends StatelessWidget {
                               ),
                               child: child,
                             ),
-                            child: _model(t, _img * s),
+                            child: _model(t, _img * s, mask: mask),
                           ),
                         ),
                         // タップの目じるし（テストで区画を見つけるため。タップは盤が受ける）
