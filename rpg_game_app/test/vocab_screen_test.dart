@@ -6,6 +6,7 @@ import 'package:rpg_game/rpg_game.dart';
 import 'package:rpg_game_app/app/services.dart';
 import 'package:rpg_game_app/vocab/speech.dart';
 import 'package:rpg_game_app/vocab/vocab_home.dart';
+import 'package:rpg_game_app/vocab/vocab_book_screen.dart';
 import 'package:rpg_game_app/vocab/vocab_session_screen.dart';
 import 'package:rpg_game_app/vocab/vocab_store.dart';
 
@@ -172,6 +173,60 @@ void main() {
     expect(find.byKey(const ValueKey('vocab-finish-early')), findsNothing);
     final p = store.progress(book.id);
     expect(p.cards.keys, ['1']);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('前回の途中から再開できる（単語帳の画面に「前回の続き」が出る）', (tester) async {
+    await openScreen(tester, const SizedBox(), size: const Size(420, 1400));
+    final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);
+    final book = await store.createBook('自作');
+    book.merge(VocabParser.parse(_words));
+    final nav = tester.state<NavigatorState>(find.byType(Navigator));
+    nav.push(
+      MaterialPageRoute<void>(
+        builder: (_) => VocabBookScreen(store: store, book: book),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('vocab-resume')), findsNothing);
+    await tester.tap(find.byKey(const ValueKey('vocab-today')));
+    await tester.pumpAndSettle();
+    final total = int.parse(
+      RegExp(r'1 / (\d+)')
+          .firstMatch((tester.widget<Text>(find.textContaining('1 / ')).data)!)!
+          .group(1)!,
+    );
+    // 1問答えて、ここで終わる
+    await tester.tap(find.byKey(const ValueKey('flash-reveal')));
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('rate-good')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('vocab-finish-early')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('vocab-finish-ok')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('前回の続きから」で再開できます'), findsOneWidget);
+    expect(store.paused(book.id)!.tasks, hasLength(total - 1));
+    // 単語帳の画面にもどると「前回の続き」
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('「今日の最適学習」の残り ${total - 1}問'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('vocab-resume-go')));
+    await tester.pumpAndSettle();
+    expect(find.text('1 / ${total - 1}'), findsOneWidget);
+    // 途中で戻るボタンで閉じても、残りを覚えている
+    await tester.tap(find.byKey(const ValueKey('flash-reveal')));
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('rate-good')));
+    await tester.pumpAndSettle();
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(store.paused(book.id)!.tasks, hasLength(total - 2));
+    // 「やめる」で消せる
+    await tester.tap(find.byKey(const ValueKey('vocab-resume-drop')));
+    await tester.pumpAndSettle();
+    expect(store.paused(book.id), isNull);
+    expect(find.byKey(const ValueKey('vocab-resume')), findsNothing);
     expect(tester.takeException(), isNull);
   });
 

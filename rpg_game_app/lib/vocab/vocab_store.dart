@@ -332,8 +332,55 @@ class VocabStore {
     }
     _progress.remove(id);
     await _prefs.remove('$_progressPrefix$id');
+    await clearPaused(id);
     await saveBooks();
   }
+
+  /// 途中で終わった練習の残り（単語帳ごと。前回の続きから再開できる）
+  static const _pausedPrefix = 'vocab_paused_';
+
+  ({String title, List<VocabTask> tasks})? paused(String bookId) {
+    final raw = _prefs.getString('$_pausedPrefix$bookId');
+    if (raw == null) return null;
+    try {
+      final j = jsonDecode(raw) as Map<String, dynamic>;
+      final b = book(bookId);
+      final tasks = <VocabTask>[
+        for (final t in j['tasks'] as List)
+          if (t is List && t.length >= 2)
+            if (VocabMode.values.where((m) => m.name == t[1]).firstOrNull
+                case final m?)
+              if (b?.card('${t[0]}') != null)
+                VocabTask(
+                  '${t[0]}',
+                  m,
+                  isNew: t.length > 2 && t[2] == 1,
+                  relearn: t.length > 3 && t[3] == 1,
+                ),
+      ];
+      if (tasks.isEmpty) return null;
+      return (title: '${j['title'] ?? '練習'}', tasks: tasks);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> savePaused(String bookId, String title, List<VocabTask> tasks) =>
+      tasks.isEmpty
+      ? clearPaused(bookId)
+      : _prefs.setString(
+          '$_pausedPrefix$bookId',
+          jsonEncode({
+            'title': title,
+            'tasks': [
+              for (final t in tasks)
+                [t.cardId, t.mode.name, t.isNew ? 1 : 0, t.relearn ? 1 : 0],
+            ],
+          }),
+        );
+
+  Future<void> clearPaused(String bookId) =>
+      _prefs.remove('$_pausedPrefix$bookId');
 
   /// 単語帳ごとに、最後に選んだ練習の範囲（番号）
   (int, int)? rangeOf(String bookId) {

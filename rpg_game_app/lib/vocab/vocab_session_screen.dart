@@ -29,7 +29,11 @@ class VocabSessionScreen extends StatefulWidget {
     required this.title,
     this.random,
     this.onFinished,
+    this.resumable = false,
   });
+
+  /// 途中でやめたら残りを覚えておき、単語帳の画面から「前回の続き」で再開できるようにする
+  final bool resumable;
 
   final VocabStore store;
   final VocabBook book;
@@ -127,8 +131,24 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
     );
   }
 
+  /// 残りの問題を覚えておく（全部終わったら消す）
+  void _keepRest() {
+    if (!widget.resumable) return;
+    final id = widget.book.id;
+    if (_done) {
+      unawaited(widget.store.clearPaused(id));
+      return;
+    }
+    // 1問も答えずに閉じたときは、前に覚えた続きをそのままにする
+    if (_answered == 0) return;
+    unawaited(
+      widget.store.savePaused(id, widget.title, _queue.sublist(_index)),
+    );
+  }
+
   @override
   void dispose() {
+    if (_leftOver == 0) _keepRest();
     _report();
     _input.dispose();
     _guess.dispose();
@@ -182,6 +202,7 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
       return;
     }
     speaker.stop();
+    _keepRest();
     setState(() {
       _leftOver = _queue.length - _index;
       _queue.removeRange(_index, _queue.length);
@@ -360,7 +381,10 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
       _index++;
       _prepare();
     });
-    if (_done) _report();
+    if (_done) {
+      _keepRest();
+      _report();
+    }
   }
 
   @override
@@ -983,7 +1007,7 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
           child: Text(
             '$_answered問　正答率 $pct%　${secs ~/ 60}分${secs % 60}秒　+$_xp XP'
             '${_skipped > 0 ? '\n（リスニング $_skipped 問をとばしました）' : ''}'
-            '${_leftOver > 0 ? '\n途中で終わりました（残りの$_leftOver問は、次の練習で出ます）' : ''}',
+            '${_leftOver > 0 ? (widget.resumable ? '\n途中で終わりました（残りの$_leftOver問は、単語帳の画面の「前回の続きから」で再開できます）' : '\n途中で終わりました（残りの$_leftOver問は、次の練習で出ます）') : ''}',
             style: TextStyle(color: TsuzuriColors.inkSoft),
           ),
         ),
