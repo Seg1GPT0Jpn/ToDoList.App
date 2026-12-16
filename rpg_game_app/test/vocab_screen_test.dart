@@ -128,6 +128,53 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('途中で終わりにできる：答えた分は保存され、結果が出る', (tester) async {
+    await openScreen(tester, const SizedBox());
+    final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);
+    final book = await store.createBook('自作');
+    book.merge(VocabParser.parse(_words));
+    final nav = tester.state<NavigatorState>(find.byType(Navigator));
+    nav.push(
+      MaterialPageRoute<void>(
+        builder: (_) => VocabSessionScreen(
+          store: store,
+          book: book,
+          title: '練習',
+          random: Random(1),
+          tasks: [
+            for (final id in ['1', '2', '3', '4', '5'])
+              VocabTask(id, VocabMode.flashcard, isNew: true),
+          ],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    // 1問だけ答える
+    await tester.tap(find.byKey(const ValueKey('flash-reveal')));
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('rate-good')));
+    await tester.pumpAndSettle();
+    // 「ここで終わる」→「つづける」なら、そのまま
+    await tester.tap(find.byKey(const ValueKey('vocab-finish-early')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('答えた1問は保存されています'), findsOneWidget);
+    await tester.tap(find.text('つづける'));
+    await tester.pumpAndSettle();
+    expect(find.text('2 / 5'), findsOneWidget);
+    // 終わりにする
+    await tester.tap(find.byKey(const ValueKey('vocab-finish-early')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('vocab-finish-ok')));
+    await tester.pumpAndSettle();
+    expect(find.text('おつかれさま！'), findsOneWidget);
+    expect(find.textContaining('1問　正答率 100%'), findsOneWidget);
+    expect(find.textContaining('残りの4問は、次の練習で出ます'), findsOneWidget);
+    expect(find.byKey(const ValueKey('vocab-finish-early')), findsNothing);
+    final p = store.progress(book.id);
+    expect(p.cards.keys, ['1']);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('フラッシュカード：わからない→少しあとに選択肢なしで出し直し、正解でも覚えた扱いにしない', (tester) async {
     await openScreen(tester, const SizedBox());
     final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);

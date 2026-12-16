@@ -142,6 +142,53 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
   /// とばしたリスニングの数
   int _skipped = 0;
 
+  /// 途中で終わりにしたときの、残りの数（終わりにしていなければ 0）
+  int _leftOver = 0;
+
+  /// ここで終わりにする（答えた分はもう保存してある。残りは次の練習で出る）
+  Future<void> _finishEarly() async {
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (d) => AlertDialog(
+        title: const Text('ここで終わりにしますか？'),
+        content: Text(
+          _answered == 0
+              ? 'まだ1問も答えていません。'
+              : 'ここまでに答えた$_answered問は保存されています。'
+                    '残りの${widget.book.noun}は、次の練習でまた出ます。',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(d, false),
+            child: const Text('つづける'),
+          ),
+          FilledButton(
+            key: const ValueKey('vocab-finish-ok'),
+            onPressed: () => Navigator.pop(d, true),
+            child: const Text('終わりにする'),
+          ),
+        ],
+      ),
+    );
+    if (ok != true || !mounted || _done) return;
+    // 答えて結果が出ている問題は、記録してから終わる
+    final r = _autoRating;
+    if (_wasCorrect != null && r != null) {
+      await _next(r);
+      if (!mounted || _done) return;
+    }
+    if (_answered == 0) {
+      Navigator.of(context).pop();
+      return;
+    }
+    speaker.stop();
+    setState(() {
+      _leftOver = _queue.length - _index;
+      _queue.removeRange(_index, _queue.length);
+    });
+    _report();
+  }
+
   /// リスニングを記録せずにとばす（[all] ならこの回のリスニングをすべて）
   void _skip({bool all = false}) {
     speaker.stop();
@@ -322,6 +369,15 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
       appBar: AppBar(
         backgroundColor: TsuzuriColors.paper,
         title: Text(widget.title, style: serif(17)),
+        actions: [
+          if (!_done)
+            TextButton.icon(
+              key: const ValueKey('vocab-finish-early'),
+              onPressed: _finishEarly,
+              icon: const Icon(Icons.flag_outlined),
+              label: const Text('ここで終わる'),
+            ),
+        ],
       ),
       body: NotebookPaper(
         child: SafeArea(top: false, child: _done ? _summary() : _question()),
@@ -926,7 +982,8 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
         Center(
           child: Text(
             '$_answered問　正答率 $pct%　${secs ~/ 60}分${secs % 60}秒　+$_xp XP'
-            '${_skipped > 0 ? '\n（リスニング $_skipped 問をとばしました）' : ''}',
+            '${_skipped > 0 ? '\n（リスニング $_skipped 問をとばしました）' : ''}'
+            '${_leftOver > 0 ? '\n途中で終わりました（残りの$_leftOver問は、次の練習で出ます）' : ''}',
             style: TextStyle(color: TsuzuriColors.inkSoft),
           ),
         ),
