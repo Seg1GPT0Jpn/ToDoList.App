@@ -224,15 +224,87 @@ class DayStat {
   int reviews = 0;
   int news = 0;
 
-  Map<String, dynamic> toJson() =>
-      {'s': seconds, 'a': answered, 'c': correct, 'r': reviews, 'n': news};
+  /// その日に答えた単語（番号。答えた順）・まちがえた単語
+  final Set<String> words = {};
+  final Set<String> missed = {};
 
-  factory DayStat.fromJson(Map<String, dynamic> j) => DayStat()
-    ..seconds = (j['s'] as num?)?.toInt() ?? 0
-    ..answered = (j['a'] as num?)?.toInt() ?? 0
-    ..correct = (j['c'] as num?)?.toInt() ?? 0
-    ..reviews = (j['r'] as num?)?.toInt() ?? 0
-    ..news = (j['n'] as num?)?.toInt() ?? 0;
+  /// その日の最後に答えた時刻
+  DateTime? last;
+
+  Map<String, dynamic> toJson() => {
+        's': seconds,
+        'a': answered,
+        'c': correct,
+        'r': reviews,
+        'n': news,
+        if (words.isNotEmpty) 'w': words.toList(),
+        if (missed.isNotEmpty) 'x': missed.toList(),
+        if (last != null) 't': last!.millisecondsSinceEpoch,
+      };
+
+  factory DayStat.fromJson(Map<String, dynamic> j) {
+    final d = DayStat()
+      ..seconds = (j['s'] as num?)?.toInt() ?? 0
+      ..answered = (j['a'] as num?)?.toInt() ?? 0
+      ..correct = (j['c'] as num?)?.toInt() ?? 0
+      ..reviews = (j['r'] as num?)?.toInt() ?? 0
+      ..news = (j['n'] as num?)?.toInt() ?? 0;
+    for (final w in j['w'] as List? ?? const []) {
+      d.words.add('$w');
+    }
+    for (final w in j['x'] as List? ?? const []) {
+      d.missed.add('$w');
+    }
+    final t = j['t'];
+    if (t is num) d.last = DateTime.fromMillisecondsSinceEpoch(t.toInt());
+    return d;
+  }
+}
+
+/// 学習履歴の1日ぶん
+class VocabHistoryDay {
+  VocabHistoryDay({
+    required this.date,
+    required this.stat,
+    required this.learned,
+    required this.reviewed,
+    required this.missed,
+  });
+
+  final DateTime date;
+
+  /// その日の記録（はじめて覚えた日だけわかる古い日は null のことがある）
+  final DayStat? stat;
+
+  /// その日にはじめて覚えた・復習した・まちがえた単語（番号の順）
+  final List<VocabCard> learned;
+  final List<VocabCard> reviewed;
+  final List<VocabCard> missed;
+
+  /// 番号を「121〜130・135」のようにまとめる（番号のない単語は数えない）。
+  /// とびとびで [max] こより多くに分かれるときは「101〜119 の中から」
+  static String ranges(List<VocabCard> cards, {int max = 4}) {
+    final ns = {
+      for (final c in cards)
+        if (c.number != null) c.number!,
+    }.toList()
+      ..sort();
+    if (ns.isEmpty) return '';
+    final parts = <String>[];
+    var a = ns.first, b = ns.first;
+    for (final n in ns.skip(1)) {
+      if (n == b + 1) {
+        b = n;
+        continue;
+      }
+      parts.add(a == b ? '$a' : '$a〜$b');
+      a = b = n;
+    }
+    parts.add(a == b ? '$a' : '$a〜$b');
+    if (parts.length <= max) return parts.join('・');
+    // とびとびのときは、範囲だけ
+    return '${ns.first}〜${ns.last} の中から';
+  }
 }
 
 /// 出題のしかた
@@ -382,8 +454,15 @@ class BookProgress {
       }
     }
     final d = today(now);
+    if (d.answered == 0) _pruneWords(now);
     d.answered++;
-    if (correct) d.correct++;
+    d.words.add(cardId);
+    d.last = now;
+    if (correct) {
+      d.correct++;
+    } else {
+      d.missed.add(cardId);
+    }
     if (isNew) {
       d.news++;
     } else {
@@ -430,6 +509,74 @@ class BookProgress {
       }
     }
     return changed;
+  }
+
+  /// 日ごとの単語の記録を残す日数（それより前は、数だけ残す。クラウドの文書を大きくしすぎない）
+  static const keepWordsDays = 90;
+
+  void _pruneWords(DateTime now) {
+    final old = dayKey(now.subtract(const Duration(days: keepWordsDays)));
+    for (final e in days.entries) {
+      if (e.key.compareTo(old) < 0) {
+        e.value.words.clear();
+        e.value.missed.clear();
+      }
+    }
+  }
+
+  /// 学習履歴（新しい日から [limit] 日ぶん。学習しなかった日はのぞく）。
+  ///
+  /// はじめて覚えた単語は、前の記録（答えた単語を日ごとに残していなかったころ）でもわかる
+  List<VocabHistoryDay> history(VocabBook book, {int limit = 30}) {
+    final byId = {for (final c in book.cards) c.id: c};
+    final learned = <String, List<VocabCard>>{};
+    for (final e in cards.entries) {
+      final t = e.value.introduced;
+      final c = byId[e.key];
+      if (t == null || c == null) continue;
+      (learned[dayKey(t)] ??= []).add(c);
+    }
+    final keys = {
+      for (final e in days.entries)
+        if (e.value.answered > 0) e.key,
+      ...learned.keys,
+    }.toList()
+      ..sort((a, b) => b.compareTo(a));
+    int order(VocabCard a, VocabCard b) =>
+        (a.number ?? 1 << 30).compareTo(b.number ?? 1 << 30);
+    return [
+      for (final k in keys.take(limit))
+        () {
+          final d = days[k];
+          final news = [...?learned[k]]..sort(order);
+          final newIds = {for (final c in news) c.id};
+          final p = k.split('-').map(int.parse).toList();
+          return VocabHistoryDay(
+            date: DateTime(p[0], p[1], p[2]),
+            stat: d,
+            learned: news,
+            reviewed: [
+              for (final id in d?.words ?? const <String>{})
+                if (!newIds.contains(id) && byId[id] != null) byId[id]!,
+            ]..sort(order),
+            missed: [
+              for (final id in d?.missed ?? const <String>{})
+                if (byId[id] != null) byId[id]!,
+            ]..sort(order),
+          );
+        }(),
+    ];
+  }
+
+  /// はじめて覚えた単語のうち、いちばん大きい番号（どこまで進んだか）
+  int? learnedUpTo(VocabBook book) {
+    int? top;
+    for (final c in book.cards) {
+      final n = c.number;
+      if (n == null || cards[c.id]?.introduced == null) continue;
+      if (top == null || n > top) top = n;
+    }
+    return top;
   }
 
   /// 連続で学習した日数（今日まだなら昨日まで）

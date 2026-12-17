@@ -230,6 +230,66 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('分析の下に学習履歴：昨日どこまでやったかがわかる', (tester) async {
+    await openScreen(tester, const SizedBox(), size: const Size(420, 2400));
+    final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);
+    final book = await store.createBook('自作');
+    book.merge(VocabParser.parse(_words));
+    final p = store.progress(book.id);
+    final now = DateTime.now();
+    final yesterday = DateTime(now.year, now.month, now.day - 1, 21, 5);
+    for (final id in ['1', '2', '3']) {
+      p.record(
+        cardId: id,
+        skill: VocabSkill.meaning,
+        rating: Rating.good,
+        now: yesterday,
+        isNew: true,
+      );
+    }
+    p.record(
+      cardId: '1',
+      skill: VocabSkill.meaning,
+      rating: Rating.again,
+      now: now,
+    );
+    p.record(
+      cardId: '4',
+      skill: VocabSkill.meaning,
+      rating: Rating.good,
+      now: now,
+      isNew: true,
+    );
+    final nav = tester.state<NavigatorState>(find.byType(Navigator));
+    nav.push(
+      MaterialPageRoute<void>(
+        builder: (_) => VocabBookScreen(store: store, book: book),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('分析'));
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('vocab-history')),
+      300,
+      scrollable: find.byType(Scrollable).last,
+    );
+    expect(find.text('新しい単語は No.4 まで進みました'), findsOneWidget);
+    expect(find.textContaining('昨日'), findsWidgets);
+    expect(find.text('新しく覚えた 3語：No.1〜3'), findsOneWidget);
+    expect(find.text('最後に答えた時刻 21:05'), findsOneWidget);
+    expect(find.text('新しく覚えた 1語：No.4'), findsOneWidget);
+    expect(find.text('まちがえた 1語：agree'), findsOneWidget);
+    expect(find.text('復習 1語：No.1'), findsOneWidget);
+    // タップすると単語の一覧
+    final key = ValueKey('vocab-day-${BookProgress.dayKey(yesterday)}');
+    await tester.ensureVisible(find.byKey(key));
+    await tester.tap(find.byKey(key));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('No.2　oppose'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('フラッシュカード：わからない→少しあとに選択肢なしで出し直し、正解でも覚えた扱いにしない', (tester) async {
     await openScreen(tester, const SizedBox());
     final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);

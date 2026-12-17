@@ -870,7 +870,192 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
             child: const Text('比較問題で練習'),
           ),
         ],
+        const SizedBox(height: 18),
+        ..._history(now),
       ],
+    );
+  }
+
+  /// 学習履歴に出す日数（「もっと見る」でふやす）・ひらいている日
+  var _historyDays = 14;
+  final _openDays = <DateTime>{};
+
+  static const _week = ['月', '火', '水', '木', '金', '土', '日'];
+
+  String _dayLabel(DateTime d, DateTime now) {
+    final today = DateTime(now.year, now.month, now.day);
+    final ago = today.difference(d).inDays;
+    final rel = switch (ago) {
+      0 => '　今日',
+      1 => '　昨日',
+      2 => '　おととい',
+      _ => '',
+    };
+    return '${d.month}/${d.day}（${_week[d.weekday - 1]}）$rel';
+  }
+
+  String _hm(DateTime t) => '${t.hour}:${t.minute.toString().padLeft(2, '0')}';
+
+  /// 番号の範囲（番号がなければ、はじめのいくつかの単語）
+  String _which(List<VocabCard> cards) {
+    final r = VocabHistoryDay.ranges(cards);
+    if (r.isNotEmpty) return 'No.$r';
+    final t = cards.take(4).map((c) => c.term).join('・');
+    return cards.length > 4 ? '$t ほか' : t;
+  }
+
+  /// 学習履歴：日ごとに、何をどこまでやったか
+  List<Widget> _history(DateTime now) {
+    final days = progress.history(book, limit: _historyDays + 1);
+    final more = days.length > _historyDays;
+    final shown = days.take(_historyDays).toList();
+    final upTo = progress.learnedUpTo(book);
+    final last = shown.isEmpty ? null : shown.first;
+    return [
+      Text('学習履歴', key: const ValueKey('vocab-history'), style: serif(16)),
+      const SizedBox(height: 4),
+      if (shown.isEmpty)
+        Text(
+          'まだ記録がありません。練習すると、ここに日ごとの記録が出ます。',
+          style: TextStyle(color: TsuzuriColors.inkSoft),
+        )
+      else ...[
+        if (upTo != null)
+          Text(
+            '新しい${book.noun}は No.$upTo まで進みました',
+            key: const ValueKey('vocab-history-upto'),
+            style: const TextStyle(fontWeight: FontWeight.bold),
+          ),
+        if (last != null)
+          Text(
+            '前回の学習：${_dayLabel(last.date, now).replaceAll('　', ' ')}'
+            '${last.stat?.last == null ? '' : ' ${_hm(last.stat!.last!)}'}',
+            style: TextStyle(color: TsuzuriColors.inkSoft, fontSize: 13),
+          ),
+        const SizedBox(height: 8),
+        for (final d in shown) _historyCard(d, now),
+        if (more)
+          TextButton(
+            key: const ValueKey('vocab-history-more'),
+            onPressed: () => setState(() => _historyDays += 30),
+            child: const Text('もっと前の記録を見る'),
+          ),
+      ],
+    ];
+  }
+
+  Widget _historyCard(VocabHistoryDay d, DateTime now) {
+    final s = d.stat;
+    final open = _openDays.contains(d.date);
+    final pct = s == null || s.answered == 0
+        ? null
+        : (s.correct * 100 / s.answered).round();
+    final soft = TextStyle(color: TsuzuriColors.inkSoft, fontSize: 12);
+    Widget line(IconData icon, Color color, String text) => Padding(
+      padding: const EdgeInsets.only(top: 3),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(icon, size: 16, color: color),
+          const SizedBox(width: 6),
+          Expanded(child: Text(text, style: const TextStyle(fontSize: 13))),
+        ],
+      ),
+    );
+    Widget words(String title, List<VocabCard> cards) => Padding(
+      padding: const EdgeInsets.only(top: 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(title, style: serif(13)),
+          for (final c in cards)
+            Text(
+              '${c.number == null ? '' : 'No.${c.number}　'}${c.term}　${book.meaningOf(c)}',
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(fontSize: 12),
+            ),
+        ],
+      ),
+    );
+    final hasWords =
+        d.learned.isNotEmpty || d.reviewed.isNotEmpty || d.missed.isNotEmpty;
+    return Card(
+      key: ValueKey('vocab-day-${BookProgress.dayKey(d.date)}'),
+      margin: const EdgeInsets.only(bottom: 8),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(12),
+        onTap: !hasWords
+            ? null
+            : () => setState(
+                () => open ? _openDays.remove(d.date) : _openDays.add(d.date),
+              ),
+        child: Padding(
+          padding: const EdgeInsets.all(12),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Expanded(
+                    child: Text(_dayLabel(d.date, now), style: serif(15)),
+                  ),
+                  if (s != null && s.answered > 0)
+                    Text(
+                      '${s.answered}問・$pct%・${s.seconds ~/ 60}分',
+                      style: soft,
+                    ),
+                  if (hasWords)
+                    Icon(
+                      open ? Icons.expand_less : Icons.expand_more,
+                      size: 20,
+                      color: TsuzuriColors.inkSoft,
+                    ),
+                ],
+              ),
+              if (d.learned.isNotEmpty)
+                line(
+                  Icons.fiber_new_outlined,
+                  const Color(0xFF2E7D32),
+                  '新しく覚えた ${d.learned.length}${book.unit}：${_which(d.learned)}',
+                ),
+              if (d.reviewed.isNotEmpty)
+                line(
+                  Icons.replay,
+                  const Color(0xFF1565C0),
+                  '復習 ${d.reviewed.length}${book.unit}：${_which(d.reviewed)}',
+                ),
+              if (d.missed.isNotEmpty)
+                line(
+                  Icons.close,
+                  const Color(0xFFC62828),
+                  'まちがえた ${d.missed.length}${book.unit}：'
+                  '${d.missed.take(5).map((c) => c.term).join('・')}'
+                  '${d.missed.length > 5 ? ' ほか' : ''}',
+                ),
+              if (s != null &&
+                  s.words.isEmpty &&
+                  s.answered > 0 &&
+                  d.learned.isEmpty)
+                Padding(
+                  padding: const EdgeInsets.only(top: 3),
+                  child: Text('（この日の単語は記録されていません）', style: soft),
+                ),
+              if (s?.last != null)
+                Padding(
+                  padding: const EdgeInsets.only(top: 3),
+                  child: Text('最後に答えた時刻 ${_hm(s!.last!)}', style: soft),
+                ),
+              if (open) ...[
+                if (d.learned.isNotEmpty)
+                  words('新しく覚えた${book.noun}', d.learned),
+                if (d.missed.isNotEmpty) words('まちがえた${book.noun}', d.missed),
+                if (d.reviewed.isNotEmpty)
+                  words('復習した${book.noun}', d.reviewed),
+              ],
+            ],
+          ),
+        ),
+      ),
     );
   }
 

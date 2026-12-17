@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:math';
 
 import 'package:rpg_game/rpg_game.dart';
@@ -448,5 +449,74 @@ void main() {
     );
     expect(p.cards['a']!.mistakes, isEmpty);
     expect(p.cards['a']!.skills[VocabSkill.meaning], isNotNull);
+  });
+
+  test('学習履歴：日ごとに、はじめて覚えた・復習した・まちがえた単語がわかる', () {
+    final book = VocabBook(
+      id: 'b',
+      title: 'b',
+      kind: VocabBookKind.custom,
+      cards: [
+        for (var i = 1; i <= 20; i++)
+          VocabCard(id: '$i', number: 100 + i, term: 'w$i', meaning: 'm$i'),
+      ],
+    );
+    final p = BookProgress();
+    final d1 = DateTime(2026, 12, 15, 20);
+    final d2 = DateTime(2026, 12, 16, 21, 30);
+    for (var i = 1; i <= 10; i++) {
+      p.record(
+        cardId: '$i',
+        skill: VocabSkill.meaning,
+        rating: Rating.good,
+        now: d1,
+        isNew: true,
+      );
+    }
+    for (var i = 11; i <= 13; i++) {
+      p.record(
+        cardId: '$i',
+        skill: VocabSkill.meaning,
+        rating: Rating.good,
+        now: d2,
+        isNew: true,
+      );
+    }
+    p.record(
+      cardId: '2',
+      skill: VocabSkill.meaning,
+      rating: Rating.again,
+      now: d2,
+    );
+    p.record(
+        cardId: '3', skill: VocabSkill.meaning, rating: Rating.good, now: d2);
+    final h = p.history(book);
+    expect(
+        h.map((d) => d.date), [DateTime(2026, 12, 16), DateTime(2026, 12, 15)]);
+    expect(VocabHistoryDay.ranges(h[0].learned), '111〜113');
+    expect(VocabHistoryDay.ranges(h[1].learned), '101〜110');
+    expect(h[0].reviewed.map((c) => c.id), ['2', '3']);
+    expect(h[0].missed.map((c) => c.id), ['2']);
+    expect(h[0].stat!.last, d2);
+    expect(p.learnedUpTo(book), 113);
+    // 保存してもどしても同じ
+    final back = BookProgress.fromJson(
+      jsonDecode(jsonEncode(p.toJson())) as Map<String, dynamic>,
+    );
+    expect(back.history(book)[0].missed.map((c) => c.id), ['2']);
+    // 前の記録（日ごとの単語がない）でも、はじめて覚えた単語はわかる
+    back.days.values.first.words.clear();
+    expect(VocabHistoryDay.ranges(back.history(book)[1].learned), '101〜110');
+    expect(
+      VocabHistoryDay.ranges(
+          [book.cards[0], book.cards[2], book.cards[3], book.cards[9]]),
+      '101・103〜104・110',
+    );
+    expect(
+      VocabHistoryDay.ranges([
+        for (var i = 0; i < 20; i += 2) book.cards[i],
+      ]),
+      '101〜119 の中から',
+    );
   });
 }
