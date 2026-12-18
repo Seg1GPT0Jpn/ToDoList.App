@@ -35,14 +35,50 @@
   <title>つづりクエスト</title>
   <link rel="manifest" href="manifest.json">
   <script>
-    // 古い版を覚えてしまう Service Worker を外す（更新がすぐ反映されるように）
+    // ネットがなくても起動できるように、アプリ本体を Service Worker（sw.js）に入れておく
+    // （学校の Wi-Fi が弱くても使えるように）。新しい版は裏で入り、次に開いたときに切りかえる
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.getRegistrations().then(function (rs) {
-        // つづりクエストLight（/light/）の Service Worker は残す（Light をネットなしで使うため）
-        rs.forEach(function (r) {
-          if (r.scope.indexOf('/light/') < 0) r.unregister();
-        });
+      var switching = false;
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (switching) location.reload();
       });
+      var startedAt = Date.now();
+      // 開いてすぐ（まだ何もしていない）ならそのまま読みなおし、使っている途中なら
+      // 「新しい版があります」の帯を出して、タップしたときに読みなおす
+      var offer = function (worker) {
+        if (!worker || !navigator.serviceWorker.controller) return;
+        if (Date.now() - startedAt < 8000) {
+          switching = true;
+          worker.postMessage('skipWaiting');
+          return;
+        }
+        if (document.getElementById('tq-update')) return;
+        var bar = document.createElement('div');
+        bar.id = 'tq-update';
+        bar.textContent = '新しい版があります（タップで更新）';
+        bar.style.cssText = 'position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9999;'
+          + 'background:#6D4C41;color:#fff;padding:10px 16px;border-radius:20px;font:14px sans-serif;'
+          + 'box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer';
+        bar.onclick = function () {
+          switching = true;
+          worker.postMessage('skipWaiting');
+        };
+        document.body.appendChild(bar);
+      };
+      navigator.serviceWorker.register('sw.js').then(function (reg) {
+        if (reg.waiting) offer(reg.waiting);
+        reg.addEventListener('updatefound', function () {
+          var w = reg.installing;
+          if (!w) return;
+          w.addEventListener('statechange', function () {
+            if (w.state === 'installed') offer(w);
+          });
+        });
+        // 開いたまま（ホーム画面から何日も）でも、前に出てきたときに新しい版を確かめる
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'visible') reg.update().catch(function () {});
+        });
+      }).catch(function () {});
     }
   </script>
 </head>
@@ -76,6 +112,13 @@
     window.addEventListener('flutter-first-frame', function () {
       var el = document.getElementById('loading');
       if (el) el.remove();
+      // はじめて開いたときに読んだファイルも Service Worker に入れてもらう
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.ready.then(function (reg) {
+          var loaded = performance.getEntriesByType('resource').map(function (e) { return e.name; });
+          if (reg.active) reg.active.postMessage({ loaded: loaded });
+        });
+      }
     });
   </script>
   <script src="flutter_bootstrap.js" async></script>

@@ -178,7 +178,7 @@ Widget _model(CityTile? t, double size, {int mask = 0}) {
       ? '${t.type.name}_$mask'
       : '${t.type.name}_${t.level.clamp(1, t.type.maxLevel)}';
   final img = Image.asset(
-    appAsset('assets/city/$name.png'),
+    appAsset('assets/city/$name.webp'),
     width: size,
     height: size,
     fit: BoxFit.contain,

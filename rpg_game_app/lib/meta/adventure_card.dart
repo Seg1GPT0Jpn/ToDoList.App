@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:rpg_game/rpg_game.dart';
 
+import '../search/offline_search_screen.dart';
 import '../city/word_city_screens.dart';
 import '../classroom/classroom_screens.dart';
 import '../app/services.dart';
@@ -512,6 +513,60 @@ class _LookPainter extends CustomPainter {
   bool shouldRepaint(_LookPainter old) => false;
 }
 
+/// ワードシティ（英単語で街づくり）の入口。ホームのまとまりの上に大きく出す
+class _WordCityBanner extends StatelessWidget {
+  const _WordCityBanner();
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: Space.s),
+    child: Material(
+      borderRadius: BorderRadius.circular(16),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        key: const ValueKey('home-wordcity'),
+        onTap: () => Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => const WordCityHomeScreen()),
+        ),
+        child: Ink(
+          decoration: const BoxDecoration(
+            gradient: LinearGradient(
+              colors: [Color(0xFF6EC8FF), Color(0xFF7A5CFF)],
+            ),
+          ),
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+          child: const Row(
+            children: [
+              Icon(Icons.location_city, color: Colors.white, size: 34),
+              SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'ワードシティ',
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontSize: 18,
+                        fontWeight: FontWeight.w900,
+                      ),
+                    ),
+                    Text(
+                      '英単語を解いて、自分の街をつくろう（LEAP・EEVI）',
+                      style: TextStyle(color: Colors.white, fontSize: 12),
+                    ),
+                  ],
+                ),
+              ),
+              Icon(Icons.chevron_right, color: Colors.white),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
 /// ホームの入口のまとまり
 enum _Group {
   rpg('RPG', Icons.shield_outlined),
@@ -646,13 +701,6 @@ class _MenuGroupsState extends State<_MenuGroups> {
             label: '週替わり単語バトル（LEAP・EEVI）',
             builder: (_) => const ContestScreen(),
           ),
-        if (!juniorEdition)
-          _MenuButton(
-            id: 'wordcity',
-            icon: Icons.location_city_outlined,
-            label: 'ワードシティ（英単語で街づくり）',
-            builder: (_) => const WordCityHomeScreen(),
-          ),
         if (_cloud)
           _MenuButton(
             id: 'duel',
@@ -697,6 +745,13 @@ class _MenuGroupsState extends State<_MenuGroups> {
             label: '実績・称号',
             builder: (_) => const AchievementsScreen(),
           ),
+        // ネットがなくても使える辞書・百科事典・翻訳（設定のとなり）
+        _MenuButton(
+          id: 'offline_search',
+          icon: Icons.travel_explore,
+          label: 'オフライン検索（辞書・百科事典・翻訳）',
+          builder: (_) => const OfflineSearchScreen(),
+        ),
         if (has(HomeFeature.settings))
           _MenuButton(
             feature: HomeFeature.settings,
@@ -723,6 +778,8 @@ class _MenuGroupsState extends State<_MenuGroups> {
       children: [
         // LEAP・EEVI のバトルの日は、どのまとまりを見ていても出す
         if (store.unlocked) ContestEntryButton(store: store, onlyActive: true),
+        // ワードシティは、どのまとまりを見ていても目に入るところに出す
+        if (!juniorEdition) const _WordCityBanner(),
         Wrap(
           spacing: Space.xs,
           runSpacing: Space.xs,

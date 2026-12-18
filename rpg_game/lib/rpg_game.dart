@@ -102,6 +102,7 @@ export 'src/world/terrain.dart';
 export 'src/vocab/fsrs.dart';
 export 'src/vocab/tsuzutan.dart';
 export 'src/city/word_city.dart';
+export 'src/search/offline_search.dart';
 export 'src/vocab/vocab_book.dart';
 export 'src/vocab/vocab_progress.dart';
 export 'src/vocab/vocab_vault.dart';

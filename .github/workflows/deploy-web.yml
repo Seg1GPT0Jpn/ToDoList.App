@@ -36,7 +36,14 @@ jobs:
         working-directory: rpg_game_app
         run: |
           flutter pub get
-          flutter build web --wasm --release --pwa-strategy=none
+          # 描画エンジンも同じサイトに置く（Service Worker に入れて、ネットなしで起動できるように）
+          flutter build web --wasm --release --pwa-strategy=none --no-web-resources-cdn
+          # Service Worker の版：アプリ本体（単語帳・問題などのファイルをのぞく）の中身から決める。
+          # 描画エンジンの版は canvaskit/ の中身から（Flutter を上げたときだけ変わる）
+          V=$(cd build/web && find . -type f ! -name sw.js ! -path './assets/assets/*' ! -path './assets/packages/*' ! -path './canvaskit/*' -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)
+          E=$(cd build/web && find ./canvaskit -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)
+          sed -i "s/__TSUZURI_VERSION__/$V/; s/__TSUZURI_ENGINE__/$E/" build/web/sw.js
+          grep -q "$V" build/web/sw.js && grep -q "$E" build/web/sw.js
       # つづりクエストLight は同じサイトの /light/ に置く（同じ保存場所・同じログインを使う）
       - name: Light版をビルド
         if: env.HAS_KEY == 'true'
@@ -104,7 +111,12 @@ jobs:
           (cd rpg_game && dart pub get && dart test test/junior_data_test.dart)
           cd rpg_game_app
           flutter pub get
-          flutter build web --wasm --release --pwa-strategy=none --dart-define=TSUZURI_JUNIOR=true
+          flutter build web --wasm --release --pwa-strategy=none --no-web-resources-cdn --dart-define=TSUZURI_JUNIOR=true
+          # Service Worker の版（高校生版と同じ決め方）
+          V=$(cd build/web && find . -type f ! -name sw.js ! -path './assets/assets/*' ! -path './assets/packages/*' ! -path './canvaskit/*' -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)
+          E=$(cd build/web && find ./canvaskit -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)
+          sed -i "s/__TSUZURI_VERSION__/$V/; s/__TSUZURI_ENGINE__/$E/" build/web/sw.js
+          grep -q "$V" build/web/sw.js && grep -q "$E" build/web/sw.js
       # Firestore のルールも高校生版と同じものを反映する（鍵に権限がなければ失敗するが、公開は続ける）
       - name: Firestore のルールを反映
         if: env.HAS_KEY == 'true'

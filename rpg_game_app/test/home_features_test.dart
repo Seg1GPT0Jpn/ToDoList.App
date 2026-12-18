@@ -31,6 +31,9 @@ void main() {
     );
     expect(find.byKey(const ValueKey('home-feature-contest')), findsOneWidget);
     expect(find.byKey(const ValueKey('home-feature-versus')), findsNothing);
+    // ワードシティは、まとまりの中ではなく上に大きく出る
+    expect(find.byKey(const ValueKey('home-feature-wordcity')), findsNothing);
+    expect(find.byKey(const ValueKey('home-wordcity')), findsOneWidget);
     await t.tap(find.byKey(const ValueKey('home-group-records')));
     await _frames(t, 2);
     expect(find.byKey(const ValueKey('home-feature-settings')), findsOneWidget);

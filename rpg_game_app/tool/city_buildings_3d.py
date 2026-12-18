@@ -1,10 +1,10 @@
 """ワードシティの建物を、Blender（bpy）でポップな3Dのジオラマ風に描いて PNG にする。
 
-  pip install bpy pillow   （Blender 5 を Python から使う）
+  pip install bpy pillow   （Blender 5 を Python から使う。描いた PNG は WebP にして置く）
   CITY_SIZE=256 CITY_SAMPLES=64 python tool/city_buildings_3d.py assets/city [建物名 ...]
 
 建物ごと・レベルごとに、草地の台座の上に建物を組み立て、斜め上からの平行投影で描く。
-道路と川は、となりとつながる向き（0〜15）ごとに描く（road_0.png 〜 road_15.png）。
+道路と川は、となりとつながる向き（0〜15）ごとに描く（road_0.webp 〜 road_15.webp）。
 """
 import math
 import os
@@ -527,7 +527,7 @@ BUILDINGS = {
     'fountain': (fountain, 1), 'statue': (statue, 1),
 }
 
-# つながる向きで形が変わるもの（road_0.png 〜 road_15.png）
+# つながる向きで形が変わるもの（road_0.webp 〜 road_15.webp）
 CONNECTED = {'road': road, 'water': water}
 
 
@@ -581,6 +581,10 @@ def render(name, level, path):
     fn(level)
     bpy.context.scene.render.filepath = path
     bpy.ops.render.render(write_still=True)
+    # アプリでは WebP を使う（PNG の 1/10 くらいの大きさで、見た目は同じ）
+    from PIL import Image
+    Image.open(path).save(path[:-4] + '.webp', 'WEBP', quality=88, method=6)
+    os.remove(path)
 
 
 if __name__ == '__main__':

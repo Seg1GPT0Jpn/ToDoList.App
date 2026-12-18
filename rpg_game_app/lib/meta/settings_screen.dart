@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:rpg_game/rpg_game.dart';
 
+import '../search/offline_search_screen.dart';
 import '../app/edition.dart';
 import '../app/services.dart';
 import '../app/settings.dart';
@@ -286,6 +287,18 @@ class SettingsScreen extends StatelessWidget {
                 ),
               ],
               const SectionTitle('データ'),
+              ListTile(
+                key: const ValueKey('settings-offline-search'),
+                leading: const Icon(Icons.travel_explore),
+                title: const Text('オフライン検索（辞書・百科事典・翻訳）'),
+                subtitle: const Text('ネットがなくても使える検索。データのダウンロード・削除'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const OfflineSearchScreen(),
+                  ),
+                ),
+              ),
               ListTile(
                 key: const ValueKey('reset-data-open'),
                 leading: const Icon(Icons.delete_outline),
