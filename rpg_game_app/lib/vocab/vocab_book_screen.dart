@@ -897,8 +897,8 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
   String _hm(DateTime t) => '${t.hour}:${t.minute.toString().padLeft(2, '0')}';
 
   /// 番号の範囲（番号がなければ、はじめのいくつかの単語）
-  String _which(List<VocabCard> cards) {
-    final r = VocabHistoryDay.ranges(cards);
+  String _which(List<VocabCard> cards, {int max = 4}) {
+    final r = VocabHistoryDay.ranges(cards, max: max);
     if (r.isNotEmpty) return 'No.$r';
     final t = cards.take(4).map((c) => c.term).join('・');
     return cards.length > 4 ? '$t ほか' : t;
@@ -909,7 +909,6 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
     final days = progress.history(book, limit: _historyDays + 1);
     final more = days.length > _historyDays;
     final shown = days.take(_historyDays).toList();
-    final upTo = progress.learnedUpTo(book);
     final last = shown.isEmpty ? null : shown.first;
     return [
       Text('学習履歴', key: const ValueKey('vocab-history'), style: serif(16)),
@@ -920,18 +919,19 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
           style: TextStyle(color: TsuzuriColors.inkSoft),
         )
       else ...[
-        if (upTo != null)
-          Text(
-            '新しい${book.noun}は No.$upTo まで進みました',
-            key: const ValueKey('vocab-history-upto'),
-            style: const TextStyle(fontWeight: FontWeight.bold),
-          ),
-        if (last != null)
+        if (last != null) ...[
           Text(
             '前回の学習：${_dayLabel(last.date, now).replaceAll('　', ' ')}'
             '${last.stat?.last == null ? '' : ' ${_hm(last.stat!.last!)}'}',
             style: TextStyle(color: TsuzuriColors.inkSoft, fontSize: 13),
           ),
+          if (last.done.isNotEmpty)
+            Text(
+              '前回やった範囲：${_which(last.done, max: 6)}',
+              key: const ValueKey('vocab-history-last'),
+              style: const TextStyle(fontWeight: FontWeight.bold),
+            ),
+        ],
         const SizedBox(height: 8),
         for (final d in shown) _historyCard(d, now),
         if (more)
@@ -1012,18 +1012,43 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
                     ),
                 ],
               ),
-              if (d.learned.isNotEmpty)
-                line(
-                  Icons.fiber_new_outlined,
-                  const Color(0xFF2E7D32),
-                  '新しく覚えた ${d.learned.length}${book.unit}：${_which(d.learned)}',
+              if (d.done.isNotEmpty) ...[
+                Padding(
+                  padding: const EdgeInsets.only(top: 4),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Icon(
+                        Icons.menu_book_outlined,
+                        size: 18,
+                        color: Color(0xFF6D4C41),
+                      ),
+                      const SizedBox(width: 6),
+                      Expanded(
+                        child: Text(
+                          'やった範囲 ${d.done.length}${book.unit}：${_which(d.done, max: 6)}',
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
-              if (d.reviewed.isNotEmpty)
-                line(
-                  Icons.replay,
-                  const Color(0xFF1565C0),
-                  '復習 ${d.reviewed.length}${book.unit}：${_which(d.reviewed)}',
+                Padding(
+                  padding: const EdgeInsets.only(left: 24, top: 1),
+                  child: Text(
+                    [
+                      if (d.learned.isNotEmpty)
+                        '新しく ${d.learned.length}${book.unit}',
+                      if (d.reviewed.isNotEmpty)
+                        '復習 ${d.reviewed.length}${book.unit}',
+                    ].join('・'),
+                    style: soft,
+                  ),
                 ),
+              ],
               if (d.missed.isNotEmpty)
                 line(
                   Icons.close,
@@ -1046,11 +1071,8 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
                   child: Text('最後に答えた時刻 ${_hm(s!.last!)}', style: soft),
                 ),
               if (open) ...[
-                if (d.learned.isNotEmpty)
-                  words('新しく覚えた${book.noun}', d.learned),
+                if (d.done.isNotEmpty) words('やった${book.noun}', d.done),
                 if (d.missed.isNotEmpty) words('まちがえた${book.noun}', d.missed),
-                if (d.reviewed.isNotEmpty)
-                  words('復習した${book.noun}', d.reviewed),
               ],
             ],
           ),

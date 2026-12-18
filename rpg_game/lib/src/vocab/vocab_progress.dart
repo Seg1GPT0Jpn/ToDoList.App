@@ -281,6 +281,10 @@ class VocabHistoryDay {
   final List<VocabCard> reviewed;
   final List<VocabCard> missed;
 
+  /// その日にやった単語（新しく覚えた＋復習。番号の順）
+  List<VocabCard> get done => [...learned, ...reviewed]
+    ..sort((a, b) => (a.number ?? 1 << 30).compareTo(b.number ?? 1 << 30));
+
   /// 番号を「121〜130・135」のようにまとめる（番号のない単語は数えない）。
   /// とびとびで [max] こより多くに分かれるときは「101〜119 の中から」
   static String ranges(List<VocabCard> cards, {int max = 4}) {

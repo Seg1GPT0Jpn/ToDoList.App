@@ -230,7 +230,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('分析の下に学習履歴：昨日どこまでやったかがわかる', (tester) async {
+  testWidgets('分析の下に学習履歴：昨日どの範囲をやったかがわかる', (tester) async {
     await openScreen(tester, const SizedBox(), size: const Size(420, 2400));
     final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);
     final book = await store.createBook('自作');
@@ -274,13 +274,15 @@ void main() {
       300,
       scrollable: find.byType(Scrollable).last,
     );
-    expect(find.text('新しい単語は No.4 まで進みました'), findsOneWidget);
+    // 前回（今日）やった範囲：復習した1と、新しく覚えた4
+    expect(find.text('前回やった範囲：No.1・4'), findsOneWidget);
     expect(find.textContaining('昨日'), findsWidgets);
-    expect(find.text('新しく覚えた 3語：No.1〜3'), findsOneWidget);
+    expect(find.text('やった範囲 3語：No.1〜3'), findsOneWidget);
+    expect(find.text('新しく 3語'), findsOneWidget);
     expect(find.text('最後に答えた時刻 21:05'), findsOneWidget);
-    expect(find.text('新しく覚えた 1語：No.4'), findsOneWidget);
+    expect(find.text('やった範囲 2語：No.1・4'), findsOneWidget);
+    expect(find.text('新しく 1語・復習 1語'), findsOneWidget);
     expect(find.text('まちがえた 1語：agree'), findsOneWidget);
-    expect(find.text('復習 1語：No.1'), findsOneWidget);
     // タップすると単語の一覧
     final key = ValueKey('vocab-day-${BookProgress.dayKey(yesterday)}');
     await tester.ensureVisible(find.byKey(key));

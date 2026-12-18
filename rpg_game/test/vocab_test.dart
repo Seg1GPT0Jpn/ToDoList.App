@@ -497,6 +497,7 @@ void main() {
     expect(VocabHistoryDay.ranges(h[1].learned), '101〜110');
     expect(h[0].reviewed.map((c) => c.id), ['2', '3']);
     expect(h[0].missed.map((c) => c.id), ['2']);
+    expect(VocabHistoryDay.ranges(h[0].done), '102〜103・111〜113');
     expect(h[0].stat!.last, d2);
     expect(p.learnedUpTo(book), 113);
     // 保存してもどしても同じ
