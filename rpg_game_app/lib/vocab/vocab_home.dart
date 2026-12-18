@@ -13,6 +13,7 @@ import '../app/edition.dart';
 import '../versus/duel_screens.dart';
 import 'vocab_book_screen.dart';
 import 'vocab_import_screen.dart';
+import 'resume_card.dart';
 import 'vocab_session_screen.dart';
 import 'vocab_store.dart';
 import 'weak_cards_screen.dart';
@@ -115,6 +116,13 @@ class _VocabHomeState extends State<VocabHome> {
       padding: const EdgeInsets.fromLTRB(40, 12, 16, 24),
       children: [
         const AddToHomeHint(),
+        ResumeCard(
+          store: store,
+          books: books,
+          onChanged: () {
+            if (mounted) setState(() {});
+          },
+        ),
         Card(
           color: TsuzuriColors.tint(0xFFFFF8E1),
           child: Padding(
@@ -141,6 +149,7 @@ class _VocabHomeState extends State<VocabHome> {
                           store: store,
                           book: b,
                           title: '${b.title} 今日の最適学習',
+                          resumable: true,
                           tasks: VocabPlanner.today(
                             b,
                             store.progress(b.id),

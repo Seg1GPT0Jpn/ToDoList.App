@@ -52,6 +52,7 @@ Future<void> startTsuzuriPrep(
         book: book,
         title: '${test.title}（${range.$1}〜${range.$2}）',
         tasks: tasks,
+        resumable: true,
       ),
     );
   } else if (world != null) {

@@ -174,6 +174,9 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
         content: Text(
           _answered == 0
               ? 'まだ1問も答えていません。'
+              : widget.resumable
+              ? 'ここまでに答えた$_answered問は保存されています。'
+                    '「前回の続き」の「続きから」で、ここから再開できます。'
               : 'ここまでに答えた$_answered問は保存されています。'
                     '残りの${widget.book.noun}は、次の練習でまた出ます。',
         ),
@@ -1007,7 +1010,7 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
           child: Text(
             '$_answered問　正答率 $pct%　${secs ~/ 60}分${secs % 60}秒　+$_xp XP'
             '${_skipped > 0 ? '\n（リスニング $_skipped 問をとばしました）' : ''}'
-            '${_leftOver > 0 ? (widget.resumable ? '\n途中で終わりました（残りの$_leftOver問は、単語帳の画面の「前回の続きから」で再開できます）' : '\n途中で終わりました（残りの$_leftOver問は、次の練習で出ます）') : ''}',
+            '${_leftOver > 0 ? (widget.resumable ? '\n途中で終わりました（残りの$_leftOver問は、「前回の続き」の「続きから」で再開できます）' : '\n途中で終わりました（残りの$_leftOver問は、次の練習で出ます）') : ''}',
             style: TextStyle(color: TsuzuriColors.inkSoft),
           ),
         ),

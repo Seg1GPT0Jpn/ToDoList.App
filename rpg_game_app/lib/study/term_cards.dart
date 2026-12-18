@@ -7,6 +7,7 @@ import 'package:rpg_game/rpg_game.dart';
 import '../app/services.dart';
 import '../app/theme.dart';
 import '../vocab/vocab_book_screen.dart';
+import '../vocab/resume_card.dart';
 import '../vocab/vocab_session_screen.dart';
 import '../vocab/vocab_store.dart';
 import '../vocab/weak_cards_screen.dart';
@@ -148,7 +149,16 @@ class _TermCardsTabState extends State<TermCardsTab> {
               ),
             ),
           ),
-        if (owned && store != null && books.isNotEmpty) _today(store, books),
+        if (owned && store != null && books.isNotEmpty) ...[
+          ResumeCard(
+            store: store,
+            books: books,
+            onChanged: () {
+              if (mounted) setState(() {});
+            },
+          ),
+          _today(store, books),
+        ],
         if (store != null)
           for (final b in unlocked)
             Card(
@@ -234,6 +244,7 @@ class _TermCardsTabState extends State<TermCardsTab> {
                       store: store,
                       book: b,
                       title: '${b.title} 今日の最適学習',
+                      resumable: true,
                       tasks: VocabPlanner.today(
                         b,
                         store.progress(b.id),

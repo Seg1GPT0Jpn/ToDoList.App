@@ -276,6 +276,7 @@ class _TodayPlanCardState extends State<TodayPlanCard> {
                 store: store,
                 book: best!,
                 title: '今日の3分',
+                resumable: true,
                 tasks: bestTasks.take(todayVocabCount).toList(),
               ),
             ),

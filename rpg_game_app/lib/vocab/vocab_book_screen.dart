@@ -8,6 +8,7 @@ import '../art/paper.dart';
 import '../app/edition.dart';
 import 'speech.dart';
 import 'vocab_import_screen.dart';
+import 'resume_card.dart';
 import 'vocab_session_screen.dart';
 import 'vocab_store.dart';
 import 'status_dots.dart';
@@ -75,50 +76,6 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
         tasks: tasks,
         title: title,
         resumable: true,
-      ),
-    );
-  }
-
-  /// 前回、途中で終わった練習の続き
-  Widget? _resumeCard() {
-    final p = store.paused(book.id);
-    if (p == null) return null;
-    return Card(
-      key: const ValueKey('vocab-resume'),
-      color: TsuzuriColors.tint(0xFFE3F2FD),
-      child: Padding(
-        padding: const EdgeInsets.all(14),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text('前回の続き', style: serif(17)),
-            const SizedBox(height: 4),
-            Text(
-              '「${p.title}」の残り ${p.tasks.length}問',
-              style: TextStyle(color: TsuzuriColors.inkSoft),
-            ),
-            const SizedBox(height: 8),
-            Row(
-              children: [
-                FilledButton.icon(
-                  key: const ValueKey('vocab-resume-go'),
-                  onPressed: () => _start(p.title, p.tasks),
-                  icon: const Icon(Icons.play_arrow),
-                  label: const Text('前回の続きから'),
-                ),
-                const SizedBox(width: 8),
-                TextButton(
-                  key: const ValueKey('vocab-resume-drop'),
-                  onPressed: () async {
-                    await store.clearPaused(book.id);
-                    if (mounted) setState(() {});
-                  },
-                  child: const Text('やめる'),
-                ),
-              ],
-            ),
-          ],
-        ),
       ),
     );
   }
@@ -231,7 +188,13 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
     return ListView(
       padding: const EdgeInsets.fromLTRB(40, 12, 16, 24),
       children: [
-        ?_resumeCard(),
+        ResumeCard(
+          store: store,
+          books: [book],
+          onChanged: () {
+            if (mounted) setState(() {});
+          },
+        ),
         Card(
           color: TsuzuriColors.tint(0xFFFFF8E1),
           child: Padding(

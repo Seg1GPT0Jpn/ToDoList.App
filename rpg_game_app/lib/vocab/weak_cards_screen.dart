@@ -40,6 +40,7 @@ class _WeakCardsScreenState extends State<WeakCardsScreen> {
           book: b,
           title: '${b.title} 苦手克服',
           tasks: tasks,
+          resumable: true,
         ),
       ),
     );
