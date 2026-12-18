@@ -10,6 +10,7 @@
 //   つながらない・返事が遅いときは手元のものを出す。
 // - つづりクエストLight（light/）は Light の Service Worker にまかせる。ほかのサイトにも手を出さない。
 // - オフライン検索のデータ（tsuzuri-offline-search-*）はアプリが自分で入れるので、ここでは消さない。
+// - 足りない字のフォント（Google Fonts）は、一度読んだら残しておく（韓国語・中国語の翻訳をネットなしで見るため）。
 const VERSION = '__TSUZURI_VERSION__';
 const ENGINE = '__TSUZURI_ENGINE__';
 const SHELL = 'tq-shell-' + VERSION;
@@ -19,6 +20,9 @@ const SCOPE = self.registration.scope;
 const LIGHT = SCOPE + 'light/';
 const DATA_PREFIXES = [SCOPE + 'assets/assets/', SCOPE + 'assets/packages/'];
 const ENGINE_PREFIX = SCOPE + 'canvaskit/';
+// 足りない字（韓国語・中国語など）のフォントは Google から読む。一度読んだら残しておき、ネットなしでも使う
+const FONTS = 'tq-fonts-v1';
+const FONT_HOSTS = ['https://fonts.gstatic.com/', 'https://fonts.googleapis.com/'];
 
 // 起動に必ず使うもの（入れるときに先に読んでおく）
 const CORE = [
@@ -84,6 +88,10 @@ async function remember(url) {
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
+  if (req.method === 'GET' && FONT_HOSTS.some((h) => req.url.startsWith(h))) {
+    event.respondWith(font(req));
+    return;
+  }
   if (req.method !== 'GET' || !inScope(req.url)) return;
   // プライバシーポリシーなどの別のページはそのまま
   if (req.mode === 'navigate') {
@@ -138,4 +146,14 @@ async function data(req, event) {
     if (res && res.ok) return res;
   } catch (_) {}
   return hit;
+}
+
+// フォント：手元にあればそれを出す。なければ読んで入れる（フォントのファイルは変わらない）
+async function font(req) {
+  const cache = await caches.open(FONTS);
+  const hit = await cache.match(req.url);
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (res.ok) await cache.put(req.url, res.clone());
+  return res;
 }

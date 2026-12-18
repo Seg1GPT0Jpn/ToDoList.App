@@ -13,6 +13,9 @@ const SHELL = 'light-shell-' + VERSION;
 const DATA = 'light-data-v1';
 const SCOPE = self.registration.scope;
 const DATA_PREFIX = SCOPE + 'assets/packages/';
+// 足りない字（韓国語・中国語など）のフォントは Google から読む。一度読んだら残しておき、ネットなしでも使う
+const FONTS = 'light-fonts-v1';
+const FONT_HOSTS = ['https://fonts.gstatic.com/', 'https://fonts.googleapis.com/'];
 
 // 起動に必ず使うもの（入れるときに先に読んでおく）
 const CORE = [
@@ -73,6 +76,10 @@ async function remember(url) {
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
+  if (req.method === 'GET' && FONT_HOSTS.some((h) => req.url.startsWith(h))) {
+    event.respondWith(font(req));
+    return;
+  }
   if (req.method !== 'GET' || !inScope(req.url)) return;
   if (req.mode === 'navigate') {
     event.respondWith(page(req));
@@ -124,4 +131,14 @@ async function data(req, event) {
     if (res && res.ok) return res;
   } catch (_) {}
   return hit;
+}
+
+// フォント：手元にあればそれを出す。なければ読んで入れる（フォントのファイルは変わらない）
+async function font(req) {
+  const cache = await caches.open(FONTS);
+  const hit = await cache.match(req.url);
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (res.ok) await cache.put(req.url, res.clone());
+  return res;
 }
