@@ -143,6 +143,14 @@ class LightHome extends StatelessWidget {
                 subtitle: '教科ごとの正解率と、学習した日',
                 onTap: () => openPage(context, () => pages.status()),
               ),
+              // ネットがなくても使える辞書・百科事典・翻訳（つづりクエストと同じもの）
+              _Entry(
+                id: 'search',
+                icon: Icons.travel_explore,
+                title: 'オフライン検索',
+                subtitle: '辞書・百科事典・翻訳。学校の Wi-Fi が弱くても使える',
+                onTap: () => openPage(context, () => pages.search()),
+              ),
               if (kIsWeb) ...[
                 const SizedBox(height: 12),
                 TextButton.icon(

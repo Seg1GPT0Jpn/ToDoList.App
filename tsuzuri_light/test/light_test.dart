@@ -68,7 +68,15 @@ void main() {
       await t.pageBack();
       await _frames(t);
     }
-    for (final id in ['sea', 'exam', 'vocab', 'class', 'review', 'status']) {
+    for (final id in [
+      'sea',
+      'exam',
+      'vocab',
+      'class',
+      'review',
+      'status',
+      'search',
+    ]) {
       await t.scrollUntilVisible(
         find.byKey(ValueKey('light-$id')),
         200,
