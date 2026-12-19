@@ -76,6 +76,7 @@ void main() {
       'review',
       'status',
       'search',
+      'money',
     ]) {
       await t.scrollUntilVisible(
         find.byKey(ValueKey('light-$id')),

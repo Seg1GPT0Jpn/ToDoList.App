@@ -6,6 +6,7 @@ import '../app/theme.dart';
 import '../city/word_city_screens.dart';
 import '../classroom/classroom_screens.dart';
 import '../cloud/cloud_sync.dart';
+import '../money/pocket_money.dart';
 import '../planner/planner_screen.dart';
 import '../search/offline_search_screen.dart';
 import '../study/common_test_screens.dart';
@@ -44,7 +45,7 @@ enum HomeSection {
     Color(0xFFD9822B),
   ),
   records('記録・設定', 'ステータス・成長・設定', Icons.insights, Color(0xFF4A8C8C)),
-  tools('便利グッズ', 'つづり・オフライン検索', Icons.handyman_outlined, Color(0xFF8C6D3F));
+  tools('便利グッズ', 'つづり・おこづかい帳・検索', Icons.handyman_outlined, Color(0xFF8C6D3F));
 
   const HomeSection(this.label, this.hint, this.icon, this.color);
   final String label;
@@ -328,6 +329,13 @@ class _HomeSectionsState extends State<HomeSections> {
                 '学校生活アプリ「つづり」の全機能。つづりと同じ Google アカウントで、これまでのデータがそのまま使えます',
             builder: (_) => const TsuzuriPlannerScreen(),
           ),
+        HomeMenuButton(
+          id: 'pocket_money',
+          icon: Icons.savings_outlined,
+          label: 'おこづかい帳',
+          description: '金額を押して「使った」「もらった」を押すだけ。ログインなしですぐ使える',
+          builder: (_) => const PocketMoneyScreen(),
+        ),
         // ネットがなくても使える辞書・百科事典・翻訳
         HomeMenuButton(
           id: 'offline_search',

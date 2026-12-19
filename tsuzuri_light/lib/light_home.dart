@@ -151,6 +151,13 @@ class LightHome extends StatelessWidget {
                 subtitle: '辞書・百科事典・翻訳。学校の Wi-Fi が弱くても使える',
                 onTap: () => openPage(context, () => pages.search()),
               ),
+              _Entry(
+                id: 'money',
+                icon: Icons.savings_outlined,
+                title: 'おこづかい帳',
+                subtitle: '金額を押して「使った」「もらった」を押すだけ',
+                onTap: () => openPage(context, () => pages.money()),
+              ),
               if (kIsWeb) ...[
                 const SizedBox(height: 12),
                 TextButton.icon(
