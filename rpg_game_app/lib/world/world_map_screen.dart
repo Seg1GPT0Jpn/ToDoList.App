@@ -23,6 +23,7 @@ import '../art/paper.dart';
 import '../battle/battle_screen.dart';
 import '../field/field_screen.dart';
 import '../meta/adventure_card.dart';
+import '../meta/home_sections.dart';
 import '../study/realm_style.dart';
 import '../study/sea_home_screen.dart';
 import '../study/sky_home_screen.dart';
@@ -71,26 +72,9 @@ class WorldMapScreen extends StatelessWidget {
                 builder: (context, _) => CustomScrollView(
                   slivers: [
                     SliverPadding(
-                      padding: const EdgeInsets.fromLTRB(44, 20, 16, 8),
+                      padding: const EdgeInsets.fromLTRB(44, 20, 16, 32),
                       sliver: SliverToBoxAdapter(
                         child: _header(context, progress),
-                      ),
-                    ),
-                    SliverPadding(
-                      padding: const EdgeInsets.fromLTRB(40, 8, 12, 24),
-                      // 横に広い画面でもカードが縦に伸びすぎないよう、高さを決めておく
-                      sliver: SliverGrid(
-                        gridDelegate:
-                            const SliverGridDelegateWithMaxCrossAxisExtent(
-                              maxCrossAxisExtent: 260,
-                              mainAxisExtent: 176,
-                              mainAxisSpacing: 12,
-                              crossAxisSpacing: 12,
-                            ),
-                        delegate: SliverChildListDelegate([
-                          for (final (i, w) in RpgCatalog.worlds.indexed)
-                            _WorldCard(world: w, progress: progress, index: i),
-                        ]),
                       ),
                     ),
                   ],
@@ -298,54 +282,89 @@ class WorldMapScreen extends StatelessWidget {
         const SizedBox(height: 14),
         const AddToHomeHint(),
         AdventureCard(progress: progress),
-        const SizedBox(height: 14),
-        _RealmBanner(
-          realm: StudyRealm.sea,
-          subtitle: juniorEdition
-              ? '学年・単元ごとに定期テスト対策。船で進み、最後は潜水艦で深海へ'
-              : '単元ごとに文法・単語・熟語をチェック。船で進み、最後は潜水艦で深海へ',
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(
-              builder: (_) => MusicScope(
-                music: 'field_science',
-                child: SeaHomeScreen(personalBooks: services.personalBooks),
-              ),
-            ),
-          ),
-        ),
-        if (HomeFeature.sky.openFor(progress) ||
-            services.settings.value.allFeatures) ...[
-          const SizedBox(height: 10),
-          _RealmBanner(
-            realm: StudyRealm.sky,
-            subtitle: juniorEdition
-                ? '高校入試レベルの上級者向け。飛行船で雲の上へ、最後はロケットで宇宙へ'
-                : '海よりさらに難しい上級者向け。飛行船で雲の上へ、最後はロケットで宇宙へ',
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(
-                builder: (_) => const MusicScope(
-                  music: 'field_information',
-                  child: SkyHomeScreen(),
+        const SizedBox(height: 18),
+        HomeSections(
+          progress: progress,
+          examTop: [
+            _RealmBanner(
+              realm: StudyRealm.sea,
+              subtitle: juniorEdition
+                  ? '学年・単元ごとに定期テスト対策。船で進み、最後は潜水艦で深海へ'
+                  : '単元ごとに文法・単語・熟語をチェック。船で進み、最後は潜水艦で深海へ',
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => MusicScope(
+                    music: 'field_science',
+                    child: SeaHomeScreen(personalBooks: services.personalBooks),
+                  ),
                 ),
               ),
             ),
+            if (HomeFeature.sky.openFor(progress) ||
+                services.settings.value.allFeatures)
+              _RealmBanner(
+                realm: StudyRealm.sky,
+                feature: HomeFeature.sky,
+                subtitle: juniorEdition
+                    ? '高校入試レベルの上級者向け。飛行船で雲の上へ、最後はロケットで宇宙へ'
+                    : '海よりさらに難しい上級者向け。飛行船で雲の上へ、最後はロケットで宇宙へ',
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const MusicScope(
+                      music: 'field_information',
+                      child: SkyHomeScreen(),
+                    ),
+                  ),
+                ),
+              ),
+          ],
+          // 追加コンテンツ：ノートの世界とは別の場所（資格試験）
+          rpgTop: [if (!juniorEdition) const GateBanner()],
+          rpgMap: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('ノートの世界', style: serif(16)),
+              Text(
+                '国をタップすると旅立てます',
+                style: TextStyle(fontSize: 12, color: TsuzuriColors.inkSoft),
+              ),
+              const SizedBox(height: 8),
+              WorldAtlas(
+                progress: progress,
+                onOpen: (w) => _openWorld(context, w, progress),
+              ),
+              const SizedBox(height: 18),
+              Text('冒険の行き先をえらぶ', style: serif(16)),
+              const SizedBox(height: 8),
+              // 横に広い画面でもカードが縦に伸びすぎないよう、高さを決めておく
+              LayoutBuilder(
+                builder: (context, box) {
+                  final cols = max(
+                    1,
+                    ((box.maxWidth + 12) / (260 + 12)).ceil(),
+                  );
+                  final w = (box.maxWidth - 12 * (cols - 1)) / cols;
+                  return Wrap(
+                    spacing: 12,
+                    runSpacing: 12,
+                    children: [
+                      for (final (i, world) in RpgCatalog.worlds.indexed)
+                        SizedBox(
+                          width: w,
+                          height: 176,
+                          child: _WorldCard(
+                            world: world,
+                            progress: progress,
+                            index: i,
+                          ),
+                        ),
+                    ],
+                  );
+                },
+              ),
+            ],
           ),
-        ],
-        // 追加コンテンツ：ノートの世界とは別の場所（資格試験）
-        if (!juniorEdition) ...[const SizedBox(height: 10), const GateBanner()],
-        const SizedBox(height: 16),
-        Text('ノートの世界', style: serif(16)),
-        Text(
-          '国をタップすると旅立てます',
-          style: TextStyle(fontSize: 12, color: TsuzuriColors.inkSoft),
         ),
-        const SizedBox(height: 8),
-        WorldAtlas(
-          progress: progress,
-          onOpen: (w) => _openWorld(context, w, progress),
-        ),
-        const SizedBox(height: 18),
-        Text('冒険の行き先をえらぶ', style: serif(16)),
       ],
     );
   }
@@ -780,7 +799,11 @@ class _RealmBanner extends StatelessWidget {
     required this.realm,
     required this.subtitle,
     required this.onTap,
+    this.feature,
   });
+
+  /// NEW を消す機能（いつも出ている海は null）
+  final HomeFeature? feature;
   final StudyRealm realm;
   final String subtitle;
   final VoidCallback onTap;
@@ -791,8 +814,14 @@ class _RealmBanner extends StatelessWidget {
       borderRadius: BorderRadius.circular(16),
       color: realm.paper,
       child: InkWell(
+        key: ValueKey('home-feature-${feature?.name ?? realm.name}'),
         borderRadius: BorderRadius.circular(16),
-        onTap: onTap,
+        onTap: () {
+          if (feature != null) {
+            RpgServices.of(context).homeFeatures.markSeen(feature!);
+          }
+          onTap();
+        },
         child: Container(
           padding: const EdgeInsets.all(14),
           decoration: BoxDecoration(
