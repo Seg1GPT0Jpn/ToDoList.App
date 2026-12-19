@@ -51,16 +51,14 @@ class FirebaseTsuzuriBackend implements TsuzuriBackend {
 
   FirebaseApp? _app;
 
-  Future<FirebaseApp> _ensure() async {
-    final app = _app;
-    if (app != null) return app;
+  Future<FirebaseApp> _ensure() async => _app ??= await ensureApp();
+
+  /// つづりの Firebase（2つ目のアプリ）。つづりの画面（便利グッズ）もこれを使う
+  static Future<FirebaseApp> ensureApp() async {
     for (final a in Firebase.apps) {
-      if (a.name == appName) return _app = a;
+      if (a.name == appName) return a;
     }
-    return _app = await Firebase.initializeApp(
-      name: appName,
-      options: _options,
-    );
+    return Firebase.initializeApp(name: appName, options: _options);
   }
 
   Future<FirebaseAuth> _auth() async =>

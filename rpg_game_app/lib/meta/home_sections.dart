@@ -6,6 +6,7 @@ import '../app/theme.dart';
 import '../city/word_city_screens.dart';
 import '../classroom/classroom_screens.dart';
 import '../cloud/cloud_sync.dart';
+import '../planner/planner_screen.dart';
 import '../search/offline_search_screen.dart';
 import '../study/common_test_screens.dart';
 import '../study/comprehensive_exam_screen.dart';
@@ -43,7 +44,7 @@ enum HomeSection {
     Color(0xFFD9822B),
   ),
   records('記録・設定', 'ステータス・成長・設定', Icons.insights, Color(0xFF4A8C8C)),
-  tools('便利グッズ', 'オフライン検索など', Icons.handyman_outlined, Color(0xFF8C6D3F));
+  tools('便利グッズ', 'つづり・オフライン検索', Icons.handyman_outlined, Color(0xFF8C6D3F));
 
   const HomeSection(this.label, this.hint, this.icon, this.color);
   final String label;
@@ -317,6 +318,16 @@ class _HomeSectionsState extends State<HomeSections> {
           ),
       ],
       HomeSection.tools: [
+        // つづり（時間割・予定・テスト・目標など）を、まるごと開く
+        if (!juniorEdition)
+          HomeMenuButton(
+            id: 'tsuzuri_planner',
+            icon: Icons.event_note_outlined,
+            label: 'つづり（時間割・予定・テスト・目標）',
+            description:
+                '学校生活アプリ「つづり」の全機能。つづりと同じ Google アカウントで、これまでのデータがそのまま使えます',
+            builder: (_) => const TsuzuriPlannerScreen(),
+          ),
         // ネットがなくても使える辞書・百科事典・翻訳
         HomeMenuButton(
           id: 'offline_search',

@@ -57,6 +57,11 @@ void main() {
       find.byKey(const ValueKey('home-feature-offline_search')),
       findsOneWidget,
     );
+    // つづり（学校生活アプリ）も、便利グッズから開ける
+    expect(
+      find.byKey(const ValueKey('home-feature-tsuzuri_planner')),
+      findsOneWidget,
+    );
     // まだ出ていない機能しかないまとまりは、次に何が出るかを案内する
     await _open(t, 'home-section-common');
     await _frames(t, 4);

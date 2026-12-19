@@ -37,9 +37,19 @@ class NavigatorCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
-            '📚 今日のあなた（学習ナビ）',
-            style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800),
+          Row(
+            children: [
+              Icon(
+                Icons.explore_outlined,
+                size: 14,
+                color: TsuzuriColors.accent,
+              ),
+              const SizedBox(width: 4),
+              const Text(
+                '今日のあなた（学習ナビ）',
+                style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800),
+              ),
+            ],
           ),
           for (final s in signals)
             Padding(
