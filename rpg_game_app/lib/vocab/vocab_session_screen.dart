@@ -146,9 +146,26 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
     );
   }
 
+  /// この回でまちがえた単語を「前回まちがえた単語」として覚えておく
+  /// （1問も答えずに閉じたときは、前の回のものをそのままにする）
+  void _keepMissed() {
+    if (_answered == 0) return;
+    unawaited(
+      widget.store.saveMissed(widget.book.id, [
+        for (final id in _missed)
+          VocabTask(
+            id,
+            _missedMode[id] ?? VocabMode.choiceMeaning,
+            relearn: true,
+          ),
+      ]),
+    );
+  }
+
   @override
   void dispose() {
     if (_leftOver == 0) _keepRest();
+    _keepMissed();
     _report();
     _input.dispose();
     _guess.dispose();
@@ -206,6 +223,7 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
     }
     speaker.stop();
     _keepRest();
+    _keepMissed();
     setState(() {
       _leftOver = _queue.length - _index;
       _queue.removeRange(_index, _queue.length);
@@ -386,6 +404,7 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
     });
     if (_done) {
       _keepRest();
+      _keepMissed();
       _report();
     }
   }

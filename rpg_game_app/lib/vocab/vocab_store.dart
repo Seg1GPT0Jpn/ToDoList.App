@@ -333,14 +333,23 @@ class VocabStore {
     _progress.remove(id);
     await _prefs.remove('$_progressPrefix$id');
     await clearPaused(id);
+    await clearMissed(id);
     await saveBooks();
   }
 
   /// 途中で終わった練習の残り（単語帳ごと。前回の続きから再開できる）
   static const _pausedPrefix = 'vocab_paused_';
 
-  ({String title, List<VocabTask> tasks})? paused(String bookId) {
-    final raw = _prefs.getString('$_pausedPrefix$bookId');
+  ({String title, List<VocabTask> tasks})? paused(String bookId) =>
+      _readTasks(bookId, '$_pausedPrefix$bookId', '練習');
+
+  /// 保存した問題の並び（[key]）を読む。消えた単語・知らない形式は飛ばす
+  ({String title, List<VocabTask> tasks})? _readTasks(
+    String bookId,
+    String key,
+    String fallbackTitle,
+  ) {
+    final raw = _prefs.getString(key);
     if (raw == null) return null;
     try {
       final j = jsonDecode(raw) as Map<String, dynamic>;
@@ -359,28 +368,42 @@ class VocabStore {
                 ),
       ];
       if (tasks.isEmpty) return null;
-      return (title: '${j['title'] ?? '練習'}', tasks: tasks);
+      return (title: '${j['title'] ?? fallbackTitle}', tasks: tasks);
     } catch (_) {
       return null;
     }
   }
 
+  static String _encodeTasks(String title, List<VocabTask> tasks) =>
+      jsonEncode({
+        'title': title,
+        'tasks': [
+          for (final t in tasks)
+            [t.cardId, t.mode.name, t.isNew ? 1 : 0, t.relearn ? 1 : 0],
+        ],
+      });
+
   Future<void> savePaused(String bookId, String title, List<VocabTask> tasks) =>
       tasks.isEmpty
       ? clearPaused(bookId)
-      : _prefs.setString(
-          '$_pausedPrefix$bookId',
-          jsonEncode({
-            'title': title,
-            'tasks': [
-              for (final t in tasks)
-                [t.cardId, t.mode.name, t.isNew ? 1 : 0, t.relearn ? 1 : 0],
-            ],
-          }),
-        );
+      : _prefs.setString('$_pausedPrefix$bookId', _encodeTasks(title, tasks));
 
   Future<void> clearPaused(String bookId) =>
       _prefs.remove('$_pausedPrefix$bookId');
+
+  /// 前回の練習でまちがえた単語（単語帳ごと。あとから「前回まちがえた単語」で復習できる）
+  static const _missedPrefix = 'vocab_missed_';
+
+  List<VocabTask>? lastMissed(String bookId) =>
+      _readTasks(bookId, '$_missedPrefix$bookId', '')?.tasks;
+
+  /// 練習が終わるたびに、その回でまちがえた単語に入れかえる（なければ消す）
+  Future<void> saveMissed(String bookId, List<VocabTask> tasks) => tasks.isEmpty
+      ? clearMissed(bookId)
+      : _prefs.setString('$_missedPrefix$bookId', _encodeTasks('', tasks));
+
+  Future<void> clearMissed(String bookId) =>
+      _prefs.remove('$_missedPrefix$bookId');
 
   /// 単語帳ごとに、最後に選んだ練習の範囲（番号）
   (int, int)? rangeOf(String bookId) {

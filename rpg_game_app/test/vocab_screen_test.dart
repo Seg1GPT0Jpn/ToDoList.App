@@ -230,6 +230,52 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('前回の練習でまちがえた単語を、あとから復習できる', (tester) async {
+    await openScreen(tester, const SizedBox(), size: const Size(420, 1400));
+    final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);
+    final book = await store.createBook('自作');
+    book.merge(VocabParser.parse(_words));
+    final nav = tester.state<NavigatorState>(find.byType(Navigator));
+    nav.push(
+      MaterialPageRoute<void>(
+        builder: (_) => VocabBookScreen(store: store, book: book),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.byKey(ValueKey('vocab-missed-go-${book.id}')), findsNothing);
+    await tester.tap(find.byKey(const ValueKey('vocab-today')));
+    await tester.pumpAndSettle();
+    // 1問まちがえて、ここで終わる
+    await tester.tap(find.byKey(const ValueKey('flash-reveal')));
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('rate-again')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('vocab-finish-early')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('vocab-finish-ok')));
+    await tester.pumpAndSettle();
+    expect(store.lastMissed(book.id), hasLength(1));
+    final missedId = store.lastMissed(book.id)!.single.cardId;
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    // 単語帳の画面に「前回まちがえた単語」が出て、その単語だけを復習できる
+    expect(find.text('前回まちがえた単語'), findsOneWidget);
+    expect(find.textContaining(book.card(missedId)!.term), findsWidgets);
+    await tester.tap(find.byKey(ValueKey('vocab-missed-go-${book.id}')));
+    await tester.pumpAndSettle();
+    expect(find.text('前回まちがえた単語'), findsOneWidget);
+    expect(find.textContaining('1 / '), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    // 1問も答えずに戻ったときは、そのまま残る。「消す」で消せる
+    expect(store.lastMissed(book.id), hasLength(1));
+    await tester.tap(find.byKey(ValueKey('vocab-missed-drop-${book.id}')));
+    await tester.pumpAndSettle();
+    expect(store.lastMissed(book.id), isNull);
+    expect(find.byKey(ValueKey('vocab-missed-go-${book.id}')), findsNothing);
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('単語帳のはじめの画面からの練習も、途中から再開できる', (tester) async {
     await openScreen(tester, _home(), size: const Size(420, 1400));
     final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);

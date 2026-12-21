@@ -5,7 +5,8 @@ import '../app/theme.dart';
 import 'vocab_session_screen.dart';
 import 'vocab_store.dart';
 
-/// 途中で終わった練習の続き（単語帳ごと）。「続きから」で、保存したところから再開する
+/// 途中で終わった練習の続きと、前回の練習でまちがえた単語（単語帳ごと）。
+/// 「続きから」で保存したところから再開し、「復習する」でまちがえた単語だけをもう一度やる
 class ResumeCard extends StatelessWidget {
   const ResumeCard({
     super.key,
@@ -26,7 +27,11 @@ class ResumeCard extends StatelessWidget {
       for (final b in books)
         if (store.paused(b.id) case final p?) (b, p),
     ];
-    if (items.isEmpty) return const SizedBox.shrink();
+    final missed = [
+      for (final b in books)
+        if (store.lastMissed(b.id) case final m?) (b, m),
+    ];
+    if (items.isEmpty && missed.isEmpty) return const SizedBox.shrink();
     return Card(
       key: const ValueKey('vocab-resume'),
       color: TsuzuriColors.tint(0xFFE3F2FD),
@@ -36,7 +41,7 @@ class ResumeCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('前回の続き（途中で保存したところ）', style: serif(17)),
+            if (items.isNotEmpty) Text('前回の続き（途中で保存したところ）', style: serif(17)),
             for (final (b, p) in items) ...[
               const SizedBox(height: 6),
               Text(
@@ -76,6 +81,53 @@ class ResumeCard extends StatelessWidget {
                   ),
                 ],
               ),
+            ],
+            if (missed.isNotEmpty) ...[
+              if (items.isNotEmpty) const Divider(height: 20),
+              Text('前回まちがえた${missed.first.$1.noun}', style: serif(17)),
+              for (final (b, m) in missed) ...[
+                const SizedBox(height: 6),
+                Text(
+                  '${books.length > 1 ? '「${b.title}」で' : ''}前回の練習でまちがえた ${m.length}${b.unit}'
+                  '：${m.take(4).map((t) => b.card(t.cardId)?.term ?? '').join('・')}${m.length > 4 ? ' ほか' : ''}',
+                  style: TextStyle(color: TsuzuriColors.inkSoft),
+                ),
+                const SizedBox(height: 4),
+                Row(
+                  children: [
+                    FilledButton.icon(
+                      key: ValueKey('vocab-missed-go-${b.id}'),
+                      style: FilledButton.styleFrom(
+                        backgroundColor: TsuzuriColors.wrong,
+                      ),
+                      onPressed: () async {
+                        await Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) => VocabSessionScreen(
+                              store: store,
+                              book: b,
+                              title: '前回まちがえた${b.noun}',
+                              tasks: m,
+                            ),
+                          ),
+                        );
+                        onChanged();
+                      },
+                      icon: const Icon(Icons.replay),
+                      label: const Text('復習する'),
+                    ),
+                    const SizedBox(width: 8),
+                    TextButton(
+                      key: ValueKey('vocab-missed-drop-${b.id}'),
+                      onPressed: () async {
+                        await store.clearMissed(b.id);
+                        onChanged();
+                      },
+                      child: const Text('消す'),
+                    ),
+                  ],
+                ),
+              ],
             ],
           ],
         ),
