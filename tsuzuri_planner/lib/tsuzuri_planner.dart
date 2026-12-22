@@ -4,7 +4,6 @@ library;
 import 'dart:async';
 
 import 'package:audioplayers/audioplayers.dart';
-import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:go_router/go_router.dart';
@@ -43,8 +42,6 @@ class TsuzuriPlannerApp extends StatefulWidget {
 
 class _TsuzuriPlannerAppState extends State<TsuzuriPlannerApp> {
   late final GoRouter _router;
-  StreamSubscription<User?>? _auth;
-  bool _loggedIn = false;
 
   @override
   void initState() {
@@ -52,15 +49,10 @@ class _TsuzuriPlannerAppState extends State<TsuzuriPlannerApp> {
     PlannerFirebase.app = widget.app;
     _router = buildAppRouter();
     if (!kIsWeb) unawaited(_setUpAudioContext());
-    _loggedIn = PlannerFirebase.auth.currentUser != null;
-    _auth = PlannerFirebase.auth.authStateChanges().listen((u) {
-      if (mounted) setState(() => _loggedIn = u != null);
-    });
   }
 
   @override
   void dispose() {
-    _auth?.cancel();
     _router.dispose();
     super.dispose();
   }
@@ -80,28 +72,7 @@ class _TsuzuriPlannerAppState extends State<TsuzuriPlannerApp> {
         onPopInvokedWithResult: (didPop, _) {
           if (!didPop) _back();
         },
-        child: Stack(
-          children: [
-            App(router: _router),
-            // ログインする前の画面には、クエストへ戻るボタンがないので重ねて出す
-            if (!_loggedIn)
-              Positioned(
-                top: 0,
-                left: 0,
-                child: SafeArea(
-                  child: Material(
-                    type: MaterialType.transparency,
-                    child: IconButton(
-                      key: const ValueKey('planner-exit'),
-                      tooltip: 'つづりクエストに戻る',
-                      icon: const Icon(Icons.close),
-                      onPressed: widget.onExit,
-                    ),
-                  ),
-                ),
-              ),
-          ],
-        ),
+        child: App(router: _router),
       ),
     );
   }
@@ -134,15 +105,20 @@ Future<void> _setUpAudioContext() async {
 
 /// つづりクエストに戻るボタン（つづりのホームの右上）
 class PlannerExitButton extends StatelessWidget {
-  const PlannerExitButton({super.key});
+  const PlannerExitButton({
+    super.key,
+    this.icon = Icons.sports_esports_outlined,
+  });
+
+  final IconData icon;
 
   @override
   Widget build(BuildContext context) {
     final host = PlannerHost.maybeOf(context);
     if (host == null) return const SizedBox.shrink();
     return IconButton(
-      key: const ValueKey('planner-exit-home'),
-      icon: const Icon(Icons.sports_esports_outlined),
+      key: ValueKey('planner-exit-${icon.codePoint}'),
+      icon: Icon(icon),
       tooltip: 'つづりクエストに戻る',
       onPressed: host.onExit,
     );

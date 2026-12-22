@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/app_links.dart';
 import '../../planner_firebase.dart';
+import '../../tsuzuri_planner.dart' show PlannerExitButton, PlannerHost;
 
 /// ログイン画面
 class LoginPage extends StatefulWidget {
@@ -61,6 +62,14 @@ class _LoginPageState extends State<LoginPage> {
     final textTheme = Theme.of(context).textTheme;
 
     return Scaffold(
+      // つづりクエストの中で開いているときは、左上に戻るボタン
+      appBar: PlannerHost.maybeOf(context) == null
+          ? null
+          : AppBar(
+              automaticallyImplyLeading: false,
+              leading: const PlannerExitButton(icon: Icons.close),
+              backgroundColor: Colors.transparent,
+            ),
       body: Center(
         child: Padding(
           padding: const EdgeInsets.all(24),

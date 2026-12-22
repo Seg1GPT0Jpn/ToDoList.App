@@ -65,11 +65,12 @@ class StreakStore extends ChangeNotifier {
   }
 }
 
-/// 連続の日数（Light は絵文字を使わない：絵文字のフォントをネットから取りに行くため）
-const streakMark = lightEdition ? '' : '🔥 ';
+/// 連続の日数の前につける字（絵文字は使わない：絵文字のフォントをネットから取りに行って重くなるため。
+/// ホームの札では、字のかわりに炎のアイコンを出す）
+const streakMark = '';
 
 /// お休み券の印
-const ticketMark = lightEdition ? 'お休み券' : '🎫';
+const ticketMark = 'お休み券';
 
 /// 「🔥 n 日連続」とお休み券の札。表示のたびに券の出し入れを済ませ、
 /// 使った・もらったときはひとことだけ知らせる
@@ -116,12 +117,28 @@ class _StreakTagState extends State<StreakTag> {
                   .withValues(alpha: 0.12),
               borderRadius: BorderRadius.circular(10),
             ),
-            child: Text(
-              tickets > 0 ? '$tag　$ticketMark×$tickets' : tag,
-              style: TextStyle(
-                fontSize: 12,
-                color: n > 0 ? const Color(0xFFD9822B) : TsuzuriColors.inkSoft,
-              ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                if (n > 0 && !lightEdition)
+                  const Padding(
+                    padding: EdgeInsets.only(right: 2),
+                    child: Icon(
+                      Icons.local_fire_department,
+                      size: 14,
+                      color: Color(0xFFD9822B),
+                    ),
+                  ),
+                Text(
+                  tickets > 0 ? '$tag　$ticketMark×$tickets' : tag,
+                  style: TextStyle(
+                    fontSize: 12,
+                    color: n > 0
+                        ? const Color(0xFFD9822B)
+                        : TsuzuriColors.inkSoft,
+                  ),
+                ),
+              ],
             ),
           );
         }
@@ -129,7 +146,7 @@ class _StreakTagState extends State<StreakTag> {
           key: const ValueKey('streak-long'),
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('$tag　${lightEdition ? '' : '🎫 '}お休み券 ×$tickets'),
+            Text('$tag　お休み券 ×$tickets'),
             Text(
               StreakText.help,
               style: TextStyle(fontSize: 11, color: TsuzuriColors.inkSoft),

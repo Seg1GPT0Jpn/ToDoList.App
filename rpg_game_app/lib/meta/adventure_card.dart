@@ -373,9 +373,19 @@ class _DailyChallengeCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  '📜 今日の挑戦状',
-                  style: serif(13, color: const Color(0xFFB0601A)),
+                Row(
+                  children: [
+                    const Icon(
+                      Icons.local_fire_department_outlined,
+                      size: 15,
+                      color: Color(0xFFB0601A),
+                    ),
+                    const SizedBox(width: 3),
+                    Text(
+                      '今日の挑戦状',
+                      style: serif(13, color: const Color(0xFFB0601A)),
+                    ),
+                  ],
                 ),
                 Text(
                   '${stage.enemy.name}（${RpgCatalog.world(stage.worldId).subject}・${stage.enemy.effectiveAbility == EnemyAbility.none ? '能力なし' : stage.enemy.effectiveAbility.label}）',

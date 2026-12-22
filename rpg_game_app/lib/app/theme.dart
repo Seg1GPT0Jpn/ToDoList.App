@@ -71,18 +71,33 @@ String get _bundledFamily => bundledSans ?? 'Roboto';
 /// 本文のフォントを読みこみ終わるまで待つ。読みこむ前に字を描くと、足りない字を
 /// ネットの別のフォント（中国語用の Noto など）から何度も取りに行って通信が増える
 /// （sansOnly でなければ、見出しの明朝体もいっしょに読む）
+///
+/// 見出しの明朝体は待たない（はじめの画面を早く出すため）。読みこみ終わるまでは見出しも
+/// 本文のフォントで描き、読みこみ終わったら明朝体で描きなおす。明朝体にない字は、
+/// いつも本文のフォントで描く（[_serifFallback]。ネットの別のフォントを取りに行かない）
 Future<void> loadBodyFont() async {
-  // エンジンが起動時に読んでいる
-  if (_bundled) return;
-  GoogleFonts.notoSansJp();
-  if (!sansOnly) GoogleFonts.notoSerifJp(fontWeight: FontWeight.w700);
-  await GoogleFonts.pendingFonts();
+  // 本文はエンジンが起動時に読んでいる
+  if (!_bundled) {
+    GoogleFonts.notoSansJp();
+    await GoogleFonts.pendingFonts();
+  }
+  if (!sansOnly && !lightEdition) {
+    GoogleFonts.notoSerifJp(fontWeight: FontWeight.w700);
+  }
 }
+
+/// 明朝体（見出し）にない字・読みこむ前は、本文のフォントで描く
+final List<String> _serifFallback = [
+  _bundled ? _bundledFamily : GoogleFonts.notoSansJp().fontFamily!,
+];
 
 /// 見出しの文字（太字）。sansOnly のときは本文のフォントを太く描く（別の太さのファイルは読みこまない）
 TextStyle _heading(TextStyle? base) => sansOnly || lightEdition
     ? (base ?? const TextStyle()).copyWith(fontWeight: FontWeight.w700)
-    : GoogleFonts.notoSerifJp(textStyle: base, fontWeight: FontWeight.w700);
+    : GoogleFonts.notoSerifJp(
+        textStyle: base,
+        fontWeight: FontWeight.w700,
+      ).copyWith(fontFamilyFallback: _serifFallback);
 
 ThemeData buildTheme(Brightness brightness) {
   final dark = brightness == Brightness.dark;
@@ -163,23 +178,23 @@ TextStyle serif(
   double size, {
   FontWeight weight = FontWeight.w700,
   Color? color,
-}) => _bundled
-    ? TextStyle(
-        fontFamily: _bundledFamily,
-        fontSize: size,
-        color: color,
-        fontWeight: FontWeight.w700,
-      )
-    : sansOnly
-    ? GoogleFonts.notoSansJp(
-        fontSize: size,
-        color: color,
-      ).copyWith(fontWeight: FontWeight.w700)
+}) => sansOnly || lightEdition
+    ? _bundled
+          ? TextStyle(
+              fontFamily: _bundledFamily,
+              fontSize: size,
+              color: color,
+              fontWeight: FontWeight.w700,
+            )
+          : GoogleFonts.notoSansJp(
+              fontSize: size,
+              color: color,
+            ).copyWith(fontWeight: FontWeight.w700)
     : GoogleFonts.notoSerifJp(
         fontSize: size,
         fontWeight: FontWeight.w700,
         color: color,
-      );
+      ).copyWith(fontFamilyFallback: _serifFallback);
 
 /// Material の文字の太さのうち、Regular より細い・中くらいのものを Regular にする
 TextTheme _regularOnly(TextTheme t) {

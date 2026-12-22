@@ -8,6 +8,8 @@ library;
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../tsuzuri_planner.dart' show PlannerExitButton;
+
 class IntroPage extends StatefulWidget {
   const IntroPage({super.key});
 
@@ -76,6 +78,13 @@ class _IntroPageState extends State<IntroPage>
                   ),
                 ),
               ),
+            ),
+
+            // 左上：つづりクエストに戻る（つづりクエストの中で開いているときだけ）
+            const Positioned(
+              top: 8,
+              left: 8,
+              child: PlannerExitButton(icon: Icons.close),
             ),
 
             // 右上：スキップ

@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:rpg_game/rpg_game.dart';
+import 'package:rpg_game_app/app/remote_assets.dart';
 import 'package:rpg_game_app/account/account_service.dart';
 import 'package:rpg_game_app/account/profile_repository.dart';
 import 'package:rpg_game_app/app/asset_path.dart';
@@ -24,7 +25,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'light_app.dart';
 import 'light_cloud.dart' deferred as cloud_lib;
-import 'remote_assets.dart';
 
 /// つづりクエストLight：定期テストの海・単語帳・クラスルームだけの軽い版。
 ///
@@ -41,7 +41,7 @@ Future<void> main() async {
   VocabPlanner.listeningAvailable = false;
   PlayerProfile.unnamed = '名前なし';
   // Android 版は、資料・予想問題を APK に入れず、開いたときにネットから読む
-  missingAssetLoader = remoteAssetLoader();
+  missingAssetLoader = remoteAssetLoader(base: lightRemoteAssetBase);
   // 本文のフォントは pubspec で Roboto として登録してあり、描画エンジンが起動時に読む
   // （字を描く前に読み終わるので、ネットの別のフォントを取りに行かない）
   bundledSans = 'Roboto';

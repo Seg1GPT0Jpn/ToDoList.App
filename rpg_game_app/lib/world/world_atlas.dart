@@ -220,10 +220,24 @@ class _Label extends StatelessWidget {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                 ),
-                Text(
-                  playable
-                      ? '★ $cleared / ${world.stages.length}'
-                      : '🔒 ${world.subject}',
+                // 鍵は絵文字ではなくアイコン（絵文字のフォントをネットから取りに行かない）
+                Text.rich(
+                  TextSpan(
+                    children: [
+                      if (!playable) ...[
+                        WidgetSpan(
+                          alignment: PlaceholderAlignment.middle,
+                          child: Icon(Icons.lock, size: 11, color: color),
+                        ),
+                        const TextSpan(text: ' '),
+                      ],
+                      TextSpan(
+                        text: playable
+                            ? '★ $cleared / ${world.stages.length}'
+                            : world.subject,
+                      ),
+                    ],
+                  ),
                   style: TextStyle(
                     fontSize: 10.5,
                     fontWeight: FontWeight.w700,

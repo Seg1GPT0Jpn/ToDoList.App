@@ -36,8 +36,15 @@ jobs:
         working-directory: rpg_game_app
         run: |
           flutter pub get
+          # 本文のフォントを Roboto という名前で登録し、描画エンジンに起動時に読ませる
+          # （エンジンが別に Roboto を取りに行かず、google_fonts で読みなおすこともない）。
+          # Light はこのパッケージを使うので、ビルドが終わったら pubspec を元にもどす
+          cp pubspec.yaml "$RUNNER_TEMP/pubspec.yaml"
+          printf '  fonts:\n    - family: Roboto\n      fonts:\n        - asset: assets/fonts/NotoSansJP-Regular.ttf\n' >> pubspec.yaml
           # 描画エンジンも同じサイトに置く（Service Worker に入れて、ネットなしで起動できるように）
-          flutter build web --wasm --release --pwa-strategy=none --no-web-resources-cdn
+          flutter build web --wasm --release --pwa-strategy=none --no-web-resources-cdn --dart-define=TSUZURI_WEB_FONT=Roboto
+          cp "$RUNNER_TEMP/pubspec.yaml" pubspec.yaml
+          grep -q Roboto build/web/assets/FontManifest.json
           # Service Worker の版：アプリ本体（単語帳・問題などのファイルをのぞく）の中身から決める。
           # 描画エンジンの版は canvaskit/ の中身から（Flutter を上げたときだけ変わる）
           V=$(cd build/web && find . -type f ! -name sw.js ! -path './assets/assets/*' ! -path './assets/packages/*' ! -path './canvaskit/*' -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)
@@ -64,6 +71,16 @@ jobs:
           grep -q "$V" build/web/sw.js
           rm -rf ../rpg_game_app/build/web/light
           cp -r build/web ../rpg_game_app/build/web/light
+      # つづり（学校生活アプリ）は同じサイトの /planner/ に置く。
+      # つづりクエスト本体の Web 版のプログラムに入れると重くなるので、別のページにしている
+      - name: つづりをビルド
+        if: env.HAS_KEY == 'true'
+        working-directory: tsuzuri_planner
+        run: |
+          flutter pub get
+          flutter build web --wasm --release --pwa-strategy=none --no-web-resources-cdn --base-href /planner/
+          rm -rf ../rpg_game_app/build/web/planner
+          cp -r build/web ../rpg_game_app/build/web/planner
       # Firestore のルール（同期を許可する場所）も反映する。公開用の鍵に権限がなければ失敗するが、
       # Web の公開は続ける（そのときは PC で firebase deploy --only firestore:rules を行う）
       - name: Firestore のルールを反映
@@ -111,7 +128,10 @@ jobs:
           (cd rpg_game && dart pub get && dart test test/junior_data_test.dart)
           cd rpg_game_app
           flutter pub get
-          flutter build web --wasm --release --pwa-strategy=none --no-web-resources-cdn --dart-define=TSUZURI_JUNIOR=true
+          # 本文のフォントを Roboto として登録し、描画エンジンに起動時に読ませる（高校生版と同じ）
+          printf '  fonts:\n    - family: Roboto\n      fonts:\n        - asset: assets/fonts/NotoSansJP-Regular.ttf\n' >> pubspec.yaml
+          flutter build web --wasm --release --pwa-strategy=none --no-web-resources-cdn --dart-define=TSUZURI_JUNIOR=true --dart-define=TSUZURI_WEB_FONT=Roboto
+          grep -q Roboto build/web/assets/FontManifest.json
           # Service Worker の版（高校生版と同じ決め方）
           V=$(cd build/web && find . -type f ! -name sw.js ! -path './assets/assets/*' ! -path './assets/packages/*' ! -path './canvaskit/*' -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)
           E=$(cd build/web && find ./canvaskit -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)

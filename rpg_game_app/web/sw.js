@@ -8,7 +8,7 @@
 // - 単語帳・問題・教材などのファイル（assets/assets/・assets/packages/）は、版をまたいで残す入れ物に入れる。
 //   ネットにつながっていれば新しいかを確かめてから出し（変わっていなければ 304）、
 //   つながらない・返事が遅いときは手元のものを出す。
-// - つづりクエストLight（light/）は Light の Service Worker にまかせる。ほかのサイトにも手を出さない。
+// - つづりクエストLight（light/）は Light の Service Worker にまかせる。つづり（planner/）にも、ほかのサイトにも手を出さない。
 // - オフライン検索のデータ（tsuzuri-offline-search-*）はアプリが自分で入れるので、ここでは消さない。
 // - 足りない字のフォント（Google Fonts）は、一度読んだら残しておく（韓国語・中国語の翻訳をネットなしで見るため）。
 const VERSION = '__TSUZURI_VERSION__';
@@ -18,6 +18,8 @@ const STATIC = 'tq-engine-' + ENGINE;
 const DATA = 'tq-data-v1';
 const SCOPE = self.registration.scope;
 const LIGHT = SCOPE + 'light/';
+// つづり（planner/）は別のページ。ここでは扱わない
+const PLANNER = SCOPE + 'planner/';
 const DATA_PREFIXES = [SCOPE + 'assets/assets/', SCOPE + 'assets/packages/'];
 const ENGINE_PREFIX = SCOPE + 'canvaskit/';
 // 足りない字（韓国語・中国語など）のフォントは Google から読む。一度読んだら残しておき、ネットなしでも使う
@@ -62,7 +64,7 @@ self.addEventListener('message', (event) => {
 });
 
 function inScope(url) {
-  return url.startsWith(SCOPE) && !url.startsWith(LIGHT);
+  return url.startsWith(SCOPE) && !url.startsWith(LIGHT) && !url.startsWith(PLANNER);
 }
 
 function isData(url) {

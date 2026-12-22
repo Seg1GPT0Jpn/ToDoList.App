@@ -16,6 +16,10 @@ class PlayerBackend implements AudioBackend {
   /// 自動再生の制限で止められた
   bool blocked = false;
 
+  /// 画面に一度さわったか。ブラウザはさわる前の音を止めるので、それまでは曲のファイルも
+  /// 読みこまない（読みこんでも鳴らせず、さわったあとにもう一度読みこむことになる）
+  bool activated = !kIsWeb;
+
   AudioPlayer _channel(String name) => _channels.putIfAbsent(
     name,
     () => _quiet(AudioPlayer(playerId: 'ch_$name')),
@@ -28,6 +32,10 @@ class PlayerBackend implements AudioBackend {
 
   @override
   Future<void> loop(String channel, String asset, double volume) async {
+    if (!activated) {
+      blocked = true;
+      return;
+    }
     final p = _channel(channel);
     try {
       if (_assets[channel] == asset && p.state == PlayerState.playing) {
@@ -60,6 +68,7 @@ class PlayerBackend implements AudioBackend {
 
   @override
   Future<void> once(String asset, double volume) async {
+    if (!activated) return;
     if (_pool.length < 6) {
       _pool.add(_quiet(AudioPlayer())..setReleaseMode(ReleaseMode.stop));
     }

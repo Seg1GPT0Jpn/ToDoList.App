@@ -14,6 +14,9 @@ import 'classroom/classroom_screens.dart';
 import 'versus/duel_screens.dart';
 import 'app/services.dart';
 import 'app/settings.dart';
+import 'app/asset_path.dart';
+import 'app/edition.dart';
+import 'app/remote_assets.dart';
 import 'app/theme.dart';
 import 'app/toast.dart';
 import 'audio/music_director.dart';
@@ -46,6 +49,11 @@ Future<void> main() async {
   _registerFontLicenses();
   // 字を描く前にフォントを読む（先に描くと、足りない字をネットの別のフォントから何度も取りに行く）。
   // クラウドの準備と同時に進める
+  // Android 版は、大きな資料・予想問題（約59MB）をアプリに入れず、開いたときにネットから読んで端末に残す
+  // （android/app/build.gradle.kts で外している。Web 版はサイトにあるので使わない）
+  missingAssetLoader = remoteAssetLoader();
+  // Web 版の公開用のビルドでは、本文のフォントを描画エンジンが起動時に読んでいる
+  if (webBodyFont.isNotEmpty) bundledSans = webBodyFont;
   final fonts = loadBodyFont();
   final prefs = await SharedPreferences.getInstance();
   // 学校専用の対策：前から使っていた端末は開いたままにする（ほかの保存より前に確かめる）
@@ -134,6 +142,7 @@ Future<void> main() async {
         child: TsuzuriQuestApp(
           onUserGesture: () {
             // ブラウザは、画面にさわるまで音を出させてくれない
+            backend.activated = true;
             if (backend.blocked) {
               backend.blocked = false;
               music.retry();

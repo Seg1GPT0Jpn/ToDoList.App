@@ -2,6 +2,7 @@ import 'dart:io';
 import 'dart:math';
 
 import 'package:rpg_game/rpg_game.dart';
+import 'package:rpg_game/src/generated/generated_index.dart';
 import 'package:rpg_game/src/generated/generated_index_builder.dart';
 import 'package:rpg_game/src/generated/generated_sets.dart';
 import 'package:test/test.dart';
@@ -58,19 +59,17 @@ void main() {
   });
 
   test('索引（generated_index.dart）が問題ファイルと合っている', () {
-    final src =
-        File('lib/src/generated/generated_index.dart').readAsStringSync();
     final sets = _allSets();
-    for (final slot in GeneratedIndexBuilder.slots(sets)) {
-      expect(src.contains("'$slot'"), isTrue,
-          reason: '$slot がない。dart run tool/generated_index.dart を実行する');
-    }
-    expect(RegExp(r"^  '", multiLine: true).allMatches(src).length,
-        GeneratedIndexBuilder.slots(sets).length,
-        reason: 'dart run tool/generated_index.dart を実行する');
-    expect(RegExp(r'\d+').allMatches(src.split('recordedKeys').last).length,
-        GeneratedIndexBuilder.recordedKeys(sets).length,
-        reason: 'dart run tool/generated_index.dart を実行する');
+    const hint = 'dart run tool/generated_index.dart を実行する';
+    final groups = GeneratedIndexBuilder.groups(sets);
+    expect(
+        generatedSlots,
+        {
+          for (final s in GeneratedIndexBuilder.slots(sets)) s: groups[s],
+        },
+        reason: hint);
+    expect(recordedKeys, GeneratedIndexBuilder.recordedKeys(sets).toSet(),
+        reason: hint);
   });
 
   test('アプリ全体で、同じ問題（問題文と本文が同じで正解も同じ）が2つない', () {

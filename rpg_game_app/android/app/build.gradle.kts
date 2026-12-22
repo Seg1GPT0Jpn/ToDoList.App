@@ -73,3 +73,14 @@ flutter {
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }
+
+// 大きな資料（materials）・予想問題（mock_exams）は APK に入れない（約59MB）。
+// 開いたときにネットから読んで端末に残す（lib/app/remote_assets_io.dart。Web 版と同じファイルを読む）
+tasks.withType<Copy>().configureEach {
+    if (name.startsWith("copyFlutterAssets")) {
+        exclude(
+            "**/assets/materials/**",
+            "**/assets/mock_exams/**",
+        )
+    }
+}

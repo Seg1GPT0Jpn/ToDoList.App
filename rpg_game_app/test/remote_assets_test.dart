@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tsuzuri_light/remote_assets_io.dart';
+import 'package:rpg_game_app/app/remote_assets_io.dart';
 
 /// remoteAssetBase のかわりに手元のサーバーへ送る
 class _Client implements HttpClient {
@@ -39,7 +39,7 @@ void main() {
 
     // はじめて：ネットから読む
     expect(await make().load(path), [1, 2, 3]);
-    expect(hits.single, '/light/assets/packages/rpg_game_app/$path null');
+    expect(hits.single, '/assets/$path null');
 
     // 次に開いたとき：端末のものをすぐ出す。確かめてから7日たつまでは、ネットに聞かない
     expect(await make().load(path), [1, 2, 3]);

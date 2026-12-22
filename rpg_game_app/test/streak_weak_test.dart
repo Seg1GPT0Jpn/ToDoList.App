@@ -113,8 +113,8 @@ void main() {
       frames: 5,
       prefs: {'rpg_learning_v1': '{"stats":{},"days":[${days.join(',')}]}'},
     );
-    expect(find.textContaining('🔥 7 日連続'), findsOneWidget);
-    expect(find.textContaining('🎫×1'), findsOneWidget);
+    expect(find.textContaining('7 日連続'), findsOneWidget);
+    expect(find.textContaining('お休み券×1'), findsOneWidget);
     expect(find.textContaining('お休み券を1枚もらいました'), findsOneWidget);
     expect(t.takeException(), isNull);
   });
@@ -131,7 +131,7 @@ void main() {
         'gentle_streak_v1': '{"t":1,"r":[],"a":[]}',
       },
     );
-    expect(find.textContaining('🔥 3 日連続'), findsOneWidget);
+    expect(find.textContaining('3 日連続'), findsOneWidget);
     expect(find.textContaining('お休み券を1枚使って'), findsOneWidget);
     expect(t.takeException(), isNull);
   });

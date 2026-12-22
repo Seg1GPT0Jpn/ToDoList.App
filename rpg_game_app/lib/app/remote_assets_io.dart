@@ -3,20 +3,30 @@ import 'dart:io';
 
 import 'package:path_provider/path_provider.dart';
 
-/// 公開しているサイトの、つづりクエストの同梱ファイルの場所（Light の Web 版と同じもの）
-const remoteAssetBase =
+/// 公開しているサイトの、つづりクエストの同梱ファイルの場所（Web 版と同じもの）
+const remoteAssetBase = 'https://tsuzuri-quest-v2.web.app/assets/';
+
+/// つづりクエストLight の Web 版の、同じファイルの場所
+const lightRemoteAssetBase =
     'https://tsuzuri-quest-v2.web.app/light/assets/packages/rpg_game_app/';
 
 /// 資料・予想問題を APK に入れない（約36MB）かわりに、開いたときにネットから読む。
 /// 一度読んだものは端末に残し、次からはネットなしで開ける。
 /// 端末に残っているときは、それをすぐ使い、裏で新しくなっていないかを確かめる（変わっていなければほとんど通信しない）
-Future<List<int>> Function(String path)? remoteAssetLoader() =>
-    RemoteAssets().load;
+Future<List<int>> Function(String path)? remoteAssetLoader({
+  String base = remoteAssetBase,
+}) => RemoteAssets(base: base).load;
 
 class RemoteAssets {
-  RemoteAssets({Future<Directory> Function()? dir, HttpClient? client})
-    : _dir = dir ?? getApplicationSupportDirectory,
-      _client = client ?? HttpClient();
+  RemoteAssets({
+    Future<Directory> Function()? dir,
+    HttpClient? client,
+    this.base = remoteAssetBase,
+  }) : _dir = dir ?? getApplicationSupportDirectory,
+       _client = client ?? HttpClient();
+
+  /// ファイルを読む場所（この後ろに assets/… をつける）
+  final String base;
 
   final Future<Directory> Function() _dir;
   final HttpClient _client;
@@ -56,7 +66,7 @@ class RemoteAssets {
   Future<List<int>?> _fetch(String path, File f) async {
     final tag = File('${f.path}.etag');
     final req = await _client
-        .getUrl(Uri.parse('$remoteAssetBase$path'))
+        .getUrl(Uri.parse('$base$path'))
         .timeout(const Duration(seconds: 20));
     if (await f.exists() && await tag.exists()) {
       req.headers.set(HttpHeaders.ifNoneMatchHeader, await tag.readAsString());

@@ -75,27 +75,43 @@ abstract final class GeneratedIndexBuilder {
   }
 
   static String source(List<QuestionSet> sets) {
+    final g = groups(sets);
+    final keys = recordedKeys(sets);
     final b = StringBuffer()
       ..writeln('// tool/generated_index.dart で自動生成（手で直さない）。')
       ..writeln('// 自動で作る問題が、セットをまたいで重ならないようにするための索引。')
+      ..writeln('//')
+      ..writeln('// 大きな表を Dart の定数（const の Map・Set）で書くとアプリのプログラムが大きくなるので、')
+      ..writeln('// 文字列にまとめておき、はじめて使うときに表にする。')
+      ..writeln('// ignore_for_file: lines_longer_than_80_chars')
       ..writeln()
       ..writeln('/// 作り方がある「セット|単元」→（同じ問題ができる仲間の中の番号, 仲間の数）')
-      ..writeln('const generatedSlots = <String, (int, int)>{');
-    final g = groups(sets);
-    for (final s in slots(sets)) {
-      final (pos, size) = g[s]!;
-      b.writeln("  '$s': ($pos, $size),");
-    }
-    b
+      ..writeln('final Map<String, (int, int)> generatedSlots = {')
+      ..writeln("  for (final l in _slots.split('\\n'))")
+      ..writeln("    if (l.split('\\t') case [final k, final p, final n])")
+      ..writeln('      k: (int.parse(p), int.parse(n)),')
       ..writeln('};')
       ..writeln()
-      ..writeln('/// 収録問題の「問題文|本文」のハッシュ')
-      ..writeln('const recordedKeys = <int>{');
-    final keys = recordedKeys(sets);
-    for (var i = 0; i < keys.length; i += 8) {
-      b.writeln('  ${keys.skip(i).take(8).join(', ')},');
+      ..writeln('/// 収録問題の「問題文|本文」のハッシュ（36進数）')
+      ..writeln('final Set<int> recordedKeys = {')
+      ..writeln("  for (final k in _keys.split(RegExp(r'\\s+')))")
+      ..writeln('    if (k.isNotEmpty) int.parse(k, radix: 36),')
+      ..writeln('};')
+      ..writeln()
+      ..writeln("const _slots = r'''");
+    for (final s in slots(sets)) {
+      final (pos, size) = g[s]!;
+      b.writeln('$s\t$pos\t$size');
     }
-    b.writeln('};');
+    b
+      ..writeln("''';")
+      ..writeln()
+      ..writeln("const _keys = '''");
+    for (var i = 0; i < keys.length; i += 16) {
+      b.writeln(
+          keys.skip(i).take(16).map((k) => k.toRadixString(36)).join(' '));
+    }
+    b.writeln("''';");
     return b.toString();
   }
 }

@@ -200,20 +200,31 @@ def write_index(counts, unit_sets, ids, check):
             totals[k] = totals.get(k, 0) + c
     order = list(ids)
     lines = ['// このファイルは tool/curriculum/assign.py が生成しています。手で直さないでください。',
+             '//',
+             '// 大きな表を Dart の定数（const の Map）で書くとアプリのプログラムが大きくなるので、',
+             '// 文字列にまとめておき、はじめて使うときに表にする。',
              '',
              '/// 学習体系の節ごとの問題数（下の節の問題をふくむ。問題がない節は入れない）',
-             'const curriculumQuestionCounts = <String, int>{']
+             'final Map<String, int> curriculumQuestionCounts = {',
+             "  for (final l in _counts.split('\\n'))",
+             "    if (l.split(' ') case [final k, final n]) k: int.parse(n),",
+             '};',
+             '',
+             '/// 単元・小単元に直接属する問題が入っている問題セット',
+             'final Map<String, List<String>> curriculumUnitSets = {',
+             "  for (final l in _unitSets.split('\\n'))",
+             "    if (l.split(' ') case [final k, ...final sets]) k: sets,",
+             '};',
+             '',
+             "const _counts = r'''"]
     for k in order:
         if totals.get(k):
-            lines.append(f"  '{k}': {totals[k]},")
-    lines += ['};', '',
-              '/// 単元・小単元に直接属する問題が入っている問題セット',
-              'const curriculumUnitSets = <String, List<String>>{']
+            lines.append(f'{k} {totals[k]}')
+    lines += ["''';", '', "const _unitSets = r'''"]
     for k in order:
         if k in unit_sets:
-            sets = ', '.join(f"'{s}'" for s in sorted(unit_sets[k]))
-            lines.append(f"  '{k}': [{sets}],")
-    lines.append('};')
+            lines.append(' '.join([k] + sorted(unit_sets[k])))
+    lines.append("''';")
     out = '\n'.join(lines) + '\n'
     old = open(INDEX, encoding='utf-8').read() if os.path.exists(INDEX) else ''
     if old != out:
