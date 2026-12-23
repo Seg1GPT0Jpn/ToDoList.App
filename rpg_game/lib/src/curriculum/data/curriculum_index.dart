@@ -16,8 +16,8 @@ final Map<String, List<String>> curriculumUnitSets = {
 };
 
 const _counts = r'''
-english 3045
-english.eng 3045
+english 3231
+english.eng 3231
 english.eng.vocab 375
 english.eng.vocab.basic 169
 english.eng.vocab.basic.meaning 139
@@ -35,11 +35,11 @@ english.eng.vocab.idiom.collocation 1
 english.eng.vocab.synonym 11
 english.eng.vocab.synonym.synonym 10
 english.eng.vocab.synonym.usage 1
-english.eng.grammar 2024
-english.eng.grammar.sentence 116
-english.eng.grammar.sentence.pattern 12
+english.eng.grammar 2210
+english.eng.grammar.sentence 177
+english.eng.grammar.sentence.pattern 73
 english.eng.grammar.sentence.verb 93
-english.eng.grammar.tense 146
+english.eng.grammar.tense 205
 english.eng.grammar.tense.simple 22
 english.eng.grammar.tense.progressive 9
 english.eng.grammar.tense.perfect 53
@@ -63,9 +63,9 @@ english.eng.grammar.gerund.idiom 14
 english.eng.grammar.participle 129
 english.eng.grammar.participle.modifier 41
 english.eng.grammar.participle.complement 4
-english.eng.grammar.construction 52
+english.eng.grammar.construction 118
 english.eng.grammar.construction.basic 27
-english.eng.grammar.construction.advanced 5
+english.eng.grammar.construction.advanced 71
 english.eng.grammar.comparison 136
 english.eng.grammar.comparison.basic 48
 english.eng.grammar.comparison.idiom 14
@@ -1629,9 +1629,9 @@ english.eng.vocab.idiom.collocation english_stage_07
 english.eng.vocab.synonym.synonym english_v4_01
 english.eng.vocab.synonym.usage english_stage_06
 english.eng.grammar.sentence sea_g1_01
-english.eng.grammar.sentence.pattern english_grammar_exam_05 english_stage_01 sea_g1_01
+english.eng.grammar.sentence.pattern english_grammar_exam_05 english_gx_pattern english_stage_01 sea_g1_01
 english.eng.grammar.sentence.verb english_grammar_exam_04 english_grammar_exam_05 english_gx_verb english_stage_01
-english.eng.grammar.tense english_gx_tense english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
+english.eng.grammar.tense english_gx_agree english_gx_tense english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
 english.eng.grammar.tense.simple english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
 english.eng.grammar.tense.progressive english_grammar_exam_01 english_grammar_exam_05 english_stage_01 sea_g1_02 sea_g3_08
 english.eng.grammar.tense.perfect english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_01 english_shonan_104_ec1_02 english_shonan_104_ec1_grammar_01 english_stage_01 english_stage_exam_01 sea_g1_02 sea_g2_01 sea_g3_07 sea_g3_08
@@ -1657,7 +1657,7 @@ english.eng.grammar.participle.modifier english_grammar_exam_02 english_grammar_
 english.eng.grammar.participle.complement english_grammar_exam_02 english_stage_01
 english.eng.grammar.construction english_stage_07 sea_g2_05 sea_g3_06
 english.eng.grammar.construction.basic english_stage_07 sea_g2_05 sea_g3_06
-english.eng.grammar.construction.advanced english_stage_07 sea_g2_05 sea_g3_06
+english.eng.grammar.construction.advanced english_gx_mixed english_stage_07 sea_g2_05 sea_g3_06
 english.eng.grammar.comparison english_gx_comp sea_g1_08 sea_g2_08
 english.eng.grammar.comparison.basic english_grammar_exam_03 english_grammar_exam_05 english_stage_08 sea_g1_08 sea_g2_08
 english.eng.grammar.comparison.idiom english_grammar_exam_03 english_stage_08 sea_g1_08 sea_g2_08

@@ -1,0 +1,118 @@
+KEY = 'pattern'
+TITLE = '文型・無生物主語'
+UNIT = 'english.eng.grammar.sentence.pattern'
+Q = [
+# SVC
+('f','The leaves (   ) red in autumn.','turn','turn to','turn into be','are turning to','SVC：turn / become / get / grow / go + 形容詞「～になる」。'),
+('f','The milk has gone (   ).','bad','badly','worse to','to bad','go bad「（食べ物が）腐る」。go + 形容詞は悪い状態への変化。'),
+('f','Her dream came (   ).','true','truly','truth','to true','come true「実現する」。'),
+('f','He remained (   ) during the meeting.','silent','silently','silence','in silently','remain / keep / stay + 形容詞「～のままでいる」。'),
+('f','Your idea sounds (   ).','interesting','interestingly','interest','to interest','sound + 形容詞「～に聞こえる・思える」。'),
+('f','This cloth feels (   ).','soft','softly','softness','to soft','feel + 形容詞「～な手ざわりがする」。'),
+('f','She seems (   ) about something.','worried','worriedly','worry','to worrying','seem + 形容詞（または to be ～）。'),
+('f','He fell (   ) as soon as he lay down.','asleep','sleep','sleeping','slept','fall asleep「眠りに落ちる」。'),
+('f','The rumor proved (   ) false.','to be','being','be','to','prove (to be) ～「～だとわかる」。'),
+# SVO / SVOO
+('f','He gave (   ).','me a book','a book me','to me a book','me to a book','SVOO：give 人 物。'),
+('f','She bought a present (   ) her mother.','for','to','of','with','buy / make / cook / find + 物 + for 人。'),
+('f','He showed his passport (   ) the officer.','to','for','of','at','give / show / send / lend / tell + 物 + to 人。'),
+('f','May I ask a favor (   ) you?','of','to','for','from','ask + 物 + of 人。'),
+('f','The work saved (   ) a lot of time.','us','to us','for us','of us','save 人 物「人の物を省く」（SVOO）。'),
+('f','The accident cost him (   ) life.','his','him','he','to his','cost 人 物「人に物を失わせる」。'),
+('f','I envy you (   ) good health.','your','of','to','with','envy 人 物「人の物をうらやむ」。'),
+('f','Could you spare me (   ) minutes?','a few','for a few','to a few','with a few','spare 人 物「人に物（時間）を割く」。'),
+# SVOC
+('f','We named our dog (   ).','Pochi','to Pochi','as Pochi','for Pochi','name O C「O を C と名づける」。'),
+('f','They elected him (   ) of the team.','captain','to captain','the captains','a captains','elect O C。役職は無冠詞。'),
+('f','The news made her (   ).','sad','sadly','sadness','to sad','make O C（形容詞）「O を C にする」。'),
+('f','Please keep the windows (   ) while the air conditioner is on.','closed','closing','close to','to close','keep O 過去分詞「O を～された状態に保つ」。'),
+('f','I found the lecture on space (   ).','interesting','interestingly','interest','to interest','find O C「O が C だとわかる」。'),
+('f','Leave me (   ).','alone','lonely','only','alone to','leave O alone「O をそっとしておく」。'),
+('f','I heard my name (   ) from behind.','called','calling','to call','call','知覚動詞 + O + 過去分詞「O が～されるのを聞く」。'),
+('f','I saw an old man (   ) the road at the signal.','cross','to cross','crossed','to crossing','知覚動詞 + O + 原形「O が～するのを見る」。'),
+('f','I had my hair (   ) at the new salon.','cut','cutting','to cut','cuts','have O 過去分詞「O を～してもらう」。'),
+('f','He couldn\'t make himself (   ) in French at the hotel.','understood','understand','understanding','to understand','make oneself understood「自分の言うことを分かってもらう」。'),
+('s','The news made me happy.','I was happy to hear the news.','I made the news happy.','The news was happy for me to make.','I was made the news happy.','SVOC の無生物主語は「～で…になる」と訳せる。'),
+# 文型の見分け
+('f','She made her son (   ).','a doctor','to a doctor','into doctor','as doctor','make O C（名詞）「O を C にする」。SVOC。'),
+('f','She made her son (   ) cake.','a','to a','for','into a','make 人 物「人に物を作ってやる」。SVOO。'),
+('f','He kept (   ) for an hour.','talking','to talk','talked','talk','keep -ing「～し続ける」。'),
+('f','The baby kept her parents (   ) all night.','awake','wake','awaking','to wake','keep O C「O を C のままにしておく」。'),
+('s','He found the work easy.','He found that the work was easy.','He found the work easily.','He found the easy work.','He found to be easy the work.','find O C ＝ find that O is C。'),
+# 無生物主語
+('f','This road will (   ) you to the station.','take','bring up','carry on','send off','無生物主語 + take 人 to ～「～に行ける」。'),
+('f','What (   ) you to Japan?','brought','let','made','got','What brought you to ～?「なぜ～に来たのですか」。'),
+('f','The heavy snow (   ) us from leaving.','prevented','made','let','caused to','無生物主語 + prevent 人 from -ing「～で…できなかった」。'),
+('f','A ten-minute walk (   ) you to the museum.','will bring','will make','will let','will have','A ten-minute walk will bring you to ～「10分歩けば～に着く」。'),
+('f','This medicine will (   ) you feel better.','make','let to','cause','force','make 人 原形「～すれば…になる」。'),
+('f','His illness (   ) him to give up his job.','forced','made','let','had','force 人 to ～「～のため…せざるを得なかった」。'),
+('f','The photo (   ) me of my school days.','reminds','remembers','recalls','memorizes','remind 人 of ～「写真を見ると～を思い出す」。'),
+('f','The letter (   ) that he was safe.','said','told','spoke','talked','書かれた内容は say：The letter says that ～「手紙には～とある」。'),
+('f','The weather report (   ) rain for tomorrow.','says','tells','speaks','talks','The weather report says ～「天気予報では～」。'),
+('f','This bus will (   ) you to the airport in an hour.','take','reach','arrive','get to','take 人 to ～。reach / arrive は目的語の形が違う。'),
+('f','His help (   ) me to finish the work on time.','enabled','made','let','had','enable 人 to ～「～のおかげで…できる」。'),
+('f','A moment\'s thought will (   ) you that it is wrong.','show','say','speak','tell to','show 人 that ～「少し考えれば～だとわかる」。'),
+('f','Lack of sleep (   ) him to make a mistake.','caused','made','let','had','cause 人 to ～「～のために…してしまう」。'),
+('f','What (   ) you so angry?','made','let','caused','had','What made you ～?「なぜ～なのか」。'),
+('f','The scholarship (   ) her to study abroad.','allowed','let','made','had','allow 人 to ～「～のおかげで…できる」。'),
+('s','If you take this train, you will get to Kyoto.','This train will take you to Kyoto.','This train will reach you to Kyoto.','You will take this train to Kyoto by itself.','This train will arrive you at Kyoto.','無生物主語 take 人 to ～。'),
+('s','Because of the heavy rain, we couldn\'t go out.','The heavy rain kept us from going out.','The heavy rain kept us going out.','The heavy rain made us go out.','We kept the heavy rain from going out.','keep 人 from -ing ＝ prevent 人 from -ing。keep 人 -ing は「～させ続ける」で逆の意味。'),
+('s','Why did you change your mind?','What made you change your mind?','What made you to change your mind?','How did you make your mind change?','What changed you your mind?','What made you 原形 ～?「なぜ～したのか」。'),
+('s','If you look at this picture, you will remember your childhood.','This picture will remind you of your childhood.','This picture will remember you of your childhood.','This picture will remind your childhood to you.','You will remind this picture of your childhood.','remind 人 of 物。'),
+('s','Thanks to his advice, I was able to pass the exam.','His advice enabled me to pass the exam.','His advice enabled me passing the exam.','His advice made me to pass the exam.','I enabled his advice to pass the exam.','enable 人 to ～。'),
+# 正誤
+('e','The milk [has] [gone] [*badly], so [don\'t] drink it.','go + 形容詞：badly → bad。'),
+('e','She [bought] a [new] bag [*to] [her] daughter.','buy は for：to → for。'),
+('e','[Please] [keep] the [window] [*closing].','窓は「閉められた状態」：closing → closed。'),
+('e','I [heard] my [*name call] [in] [the] crowd.','名前は「呼ばれる」：name call → name called。'),
+('e','What [made] you [*to] [come] [here]?','make 人 原形：to を取る（What made you come here?）。'),
+('e','This [road] will [*reach] you [to] [the] park.','人を目的語にとるのは take：reach → take。'),
+('e','The [heavy] traffic [*made] us [from] [arriving] on time.','from -ing と組むのは prevent / keep：made → prevented。'),
+('e','The song [reminds] [me] [*about] [my] hometown.','remind 人 of ～：about → of。'),
+]
+
+NOTE = {
+'summary': '文型は英文の骨組み。動詞の後ろに「補語（C）」「目的語（O）」がいくつ、どんな形で来るかを見れば、訳し方が決まる。特に SVOC と、物が主語になる無生物主語の文は、日本語に直すと「～すれば…」「～のために…」と副詞的に訳すのがコツ。',
+'sections': [
+ ('5つの文型', [
+   'SV／SVC（S ＝ C）／SVO／SVOO（人に物を）／SVOC（O ＝ C）。',
+   '補語になるのは名詞・形容詞。副詞は補語にならない（look sad ○ / look sadly ×）。',
+   'make her a doctor（SVOC：O ＝ C）と make her a cake（SVOO：her ≠ a cake）を区別する。',
+ ], [('The news made her happy.', 'その知らせで彼女はうれしくなった')]),
+ ('SVC をとる動詞', [
+   '変化：become / get / grow / turn / go（悪い方へ：go bad / go mad）/ come（よい方へ：come true）/ fall（fall asleep / fall ill）。',
+   '状態の継続：remain / keep / stay。',
+   '感覚：look / sound / feel / taste / smell。判断：seem / appear / prove / turn out。',
+ ], [('Her dream finally came true.', '彼女の夢はついにかなった')]),
+ ('SVOO と前置詞', [
+   'to 型（相手が必要）：give / show / send / lend / tell / teach / pass。',
+   'for 型（相手のためにする）：buy / make / cook / find / choose / get。',
+   'of 型：ask a favor of 人 / ask a question of 人。',
+   'to に言いかえない SVOO：cost / save / spare / envy / take（It takes 人 時間）。',
+ ], [('Could you spare me a few minutes?', '少しお時間をいただけますか')]),
+ ('SVOC のいろいろな形', [
+   'C が名詞・形容詞：name / call / elect / make / keep / leave / find / think。',
+   'C が原形・-ing・過去分詞：知覚動詞（see / hear / feel）、使役動詞（make / let / have）。',
+   'O と C の関係が「する」なら原形・-ing、「される」なら過去分詞（have my hair cut / heard my name called）。',
+ ], [('I had my bike repaired.', '自転車を修理してもらった')]),
+ ('無生物主語', [
+   'take / bring + 人 + to ～：「～に行ける・来る」。What brought you here?「なぜここに？」',
+   'prevent / keep / stop + 人 + from -ing：「～のために…できない」。',
+   'make + 人 + 原形 / 形容詞、cause / force / enable / allow + 人 + to ～：理由・結果として訳す。',
+   'remind 人 of、show 人 that、say（新聞・手紙・天気予報には～とある）。',
+   '訳し方：主語を「～すれば／～で／～のために」と副詞的に、目的語の人を主語にして訳すと自然になる。',
+ ], [('A short walk will take you to the beach.', '少し歩けば海辺に着きます'), ('His illness forced him to retire.', '病気のため彼は引退せざるを得なかった')]),
+],
+'mistakes': [
+ '「The milk went badly」×→ went bad。',
+ '「bought a bag to her」×→ bought a bag for her。',
+ '「What made you to come here?」×→ What made you come here?',
+ '「This road will reach you to the park」×→ take you to the park。',
+ '「keep the door closing」×→ keep the door closed。',
+],
+'exam': [
+ '共通テスト・私大：SVOO の前置詞（to / for / of）、SVOC の C の形（原形・-ing・過去分詞）。',
+ '東大・京大・一橋の和訳：無生物主語の文を「～で／～のために」と自然な日本語に直せるかが採点ポイント。直訳は減点されやすい。',
+ '英作文：「～のおかげで…できた」を enable / allow で、「なぜ～？」を What made you ～? で書くと英語らしくなる。',
+],
+}

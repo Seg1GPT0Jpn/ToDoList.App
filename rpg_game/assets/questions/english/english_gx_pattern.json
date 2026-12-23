@@ -1,0 +1,984 @@
+{
+  "setId": "english_gx_pattern",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_pattern_001",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The leaves (   ) red in autumn.",
+      "choices": [
+        "turn to",
+        "turn into be",
+        "turn",
+        "are turning to"
+      ],
+      "answerIndex": 2,
+      "explanation": "SVC：turn / become / get / grow / go + 形容詞「～になる」。"
+    },
+    {
+      "id": "english_gx_pattern_002",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The milk has gone (   ).",
+      "choices": [
+        "badly",
+        "bad",
+        "worse to",
+        "to bad"
+      ],
+      "answerIndex": 1,
+      "explanation": "go bad「（食べ物が）腐る」。go + 形容詞は悪い状態への変化。"
+    },
+    {
+      "id": "english_gx_pattern_003",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Her dream came (   ).",
+      "choices": [
+        "true",
+        "truly",
+        "truth",
+        "to true"
+      ],
+      "answerIndex": 0,
+      "explanation": "come true「実現する」。"
+    },
+    {
+      "id": "english_gx_pattern_004",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He remained (   ) during the meeting.",
+      "choices": [
+        "silently",
+        "silence",
+        "in silently",
+        "silent"
+      ],
+      "answerIndex": 3,
+      "explanation": "remain / keep / stay + 形容詞「～のままでいる」。"
+    },
+    {
+      "id": "english_gx_pattern_005",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Your idea sounds (   ).",
+      "choices": [
+        "interestingly",
+        "interest",
+        "interesting",
+        "to interest"
+      ],
+      "answerIndex": 2,
+      "explanation": "sound + 形容詞「～に聞こえる・思える」。"
+    },
+    {
+      "id": "english_gx_pattern_006",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This cloth feels (   ).",
+      "choices": [
+        "softly",
+        "soft",
+        "softness",
+        "to soft"
+      ],
+      "answerIndex": 1,
+      "explanation": "feel + 形容詞「～な手ざわりがする」。"
+    },
+    {
+      "id": "english_gx_pattern_007",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She seems (   ) about something.",
+      "choices": [
+        "worried",
+        "worriedly",
+        "worry",
+        "to worrying"
+      ],
+      "answerIndex": 0,
+      "explanation": "seem + 形容詞（または to be ～）。"
+    },
+    {
+      "id": "english_gx_pattern_008",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He fell (   ) as soon as he lay down.",
+      "choices": [
+        "sleep",
+        "sleeping",
+        "slept",
+        "asleep"
+      ],
+      "answerIndex": 3,
+      "explanation": "fall asleep「眠りに落ちる」。"
+    },
+    {
+      "id": "english_gx_pattern_009",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The rumor proved (   ) false.",
+      "choices": [
+        "being",
+        "be",
+        "to be",
+        "to"
+      ],
+      "answerIndex": 2,
+      "explanation": "prove (to be) ～「～だとわかる」。"
+    },
+    {
+      "id": "english_gx_pattern_010",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He gave (   ).",
+      "choices": [
+        "a book me",
+        "me a book",
+        "to me a book",
+        "me to a book"
+      ],
+      "answerIndex": 1,
+      "explanation": "SVOO：give 人 物。"
+    },
+    {
+      "id": "english_gx_pattern_011",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She bought a present (   ) her mother.",
+      "choices": [
+        "for",
+        "to",
+        "of",
+        "with"
+      ],
+      "answerIndex": 0,
+      "explanation": "buy / make / cook / find + 物 + for 人。"
+    },
+    {
+      "id": "english_gx_pattern_012",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He showed his passport (   ) the officer.",
+      "choices": [
+        "for",
+        "of",
+        "at",
+        "to"
+      ],
+      "answerIndex": 3,
+      "explanation": "give / show / send / lend / tell + 物 + to 人。"
+    },
+    {
+      "id": "english_gx_pattern_013",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "May I ask a favor (   ) you?",
+      "choices": [
+        "to",
+        "for",
+        "of",
+        "from"
+      ],
+      "answerIndex": 2,
+      "explanation": "ask + 物 + of 人。"
+    },
+    {
+      "id": "english_gx_pattern_014",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The work saved (   ) a lot of time.",
+      "choices": [
+        "to us",
+        "us",
+        "for us",
+        "of us"
+      ],
+      "answerIndex": 1,
+      "explanation": "save 人 物「人の物を省く」（SVOO）。"
+    },
+    {
+      "id": "english_gx_pattern_015",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The accident cost him (   ) life.",
+      "choices": [
+        "his",
+        "him",
+        "he",
+        "to his"
+      ],
+      "answerIndex": 0,
+      "explanation": "cost 人 物「人に物を失わせる」。"
+    },
+    {
+      "id": "english_gx_pattern_016",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I envy you (   ) good health.",
+      "choices": [
+        "of",
+        "to",
+        "with",
+        "your"
+      ],
+      "answerIndex": 3,
+      "explanation": "envy 人 物「人の物をうらやむ」。"
+    },
+    {
+      "id": "english_gx_pattern_017",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Could you spare me (   ) minutes?",
+      "choices": [
+        "for a few",
+        "to a few",
+        "a few",
+        "with a few"
+      ],
+      "answerIndex": 2,
+      "explanation": "spare 人 物「人に物（時間）を割く」。"
+    },
+    {
+      "id": "english_gx_pattern_018",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We named our dog (   ).",
+      "choices": [
+        "to Pochi",
+        "Pochi",
+        "as Pochi",
+        "for Pochi"
+      ],
+      "answerIndex": 1,
+      "explanation": "name O C「O を C と名づける」。"
+    },
+    {
+      "id": "english_gx_pattern_019",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They elected him (   ) of the team.",
+      "choices": [
+        "captain",
+        "to captain",
+        "the captains",
+        "a captains"
+      ],
+      "answerIndex": 0,
+      "explanation": "elect O C。役職は無冠詞。"
+    },
+    {
+      "id": "english_gx_pattern_020",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The news made her (   ).",
+      "choices": [
+        "sadly",
+        "sadness",
+        "to sad",
+        "sad"
+      ],
+      "answerIndex": 3,
+      "explanation": "make O C（形容詞）「O を C にする」。"
+    },
+    {
+      "id": "english_gx_pattern_021",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Please keep the windows (   ) while the air conditioner is on.",
+      "choices": [
+        "closing",
+        "close to",
+        "closed",
+        "to close"
+      ],
+      "answerIndex": 2,
+      "explanation": "keep O 過去分詞「O を～された状態に保つ」。"
+    },
+    {
+      "id": "english_gx_pattern_022",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I found the lecture on space (   ).",
+      "choices": [
+        "interestingly",
+        "interesting",
+        "interest",
+        "to interest"
+      ],
+      "answerIndex": 1,
+      "explanation": "find O C「O が C だとわかる」。"
+    },
+    {
+      "id": "english_gx_pattern_023",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Leave me (   ).",
+      "choices": [
+        "alone",
+        "lonely",
+        "only",
+        "alone to"
+      ],
+      "answerIndex": 0,
+      "explanation": "leave O alone「O をそっとしておく」。"
+    },
+    {
+      "id": "english_gx_pattern_024",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I heard my name (   ) from behind.",
+      "choices": [
+        "calling",
+        "to call",
+        "call",
+        "called"
+      ],
+      "answerIndex": 3,
+      "explanation": "知覚動詞 + O + 過去分詞「O が～されるのを聞く」。"
+    },
+    {
+      "id": "english_gx_pattern_025",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I saw an old man (   ) the road at the signal.",
+      "choices": [
+        "to cross",
+        "crossed",
+        "cross",
+        "to crossing"
+      ],
+      "answerIndex": 2,
+      "explanation": "知覚動詞 + O + 原形「O が～するのを見る」。"
+    },
+    {
+      "id": "english_gx_pattern_026",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I had my hair (   ) at the new salon.",
+      "choices": [
+        "cutting",
+        "cut",
+        "to cut",
+        "cuts"
+      ],
+      "answerIndex": 1,
+      "explanation": "have O 過去分詞「O を～してもらう」。"
+    },
+    {
+      "id": "english_gx_pattern_027",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He couldn't make himself (   ) in French at the hotel.",
+      "choices": [
+        "understood",
+        "understand",
+        "understanding",
+        "to understand"
+      ],
+      "answerIndex": 0,
+      "explanation": "make oneself understood「自分の言うことを分かってもらう」。"
+    },
+    {
+      "id": "english_gx_pattern_028",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "The news made me happy.",
+      "choices": [
+        "I made the news happy.",
+        "The news was happy for me to make.",
+        "I was made the news happy.",
+        "I was happy to hear the news."
+      ],
+      "answerIndex": 3,
+      "explanation": "SVOC の無生物主語は「～で…になる」と訳せる。"
+    },
+    {
+      "id": "english_gx_pattern_029",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She made her son (   ).",
+      "choices": [
+        "to a doctor",
+        "into doctor",
+        "a doctor",
+        "as doctor"
+      ],
+      "answerIndex": 2,
+      "explanation": "make O C（名詞）「O を C にする」。SVOC。"
+    },
+    {
+      "id": "english_gx_pattern_030",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She made her son (   ) cake.",
+      "choices": [
+        "to a",
+        "a",
+        "for",
+        "into a"
+      ],
+      "answerIndex": 1,
+      "explanation": "make 人 物「人に物を作ってやる」。SVOO。"
+    },
+    {
+      "id": "english_gx_pattern_031",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He kept (   ) for an hour.",
+      "choices": [
+        "talking",
+        "to talk",
+        "talked",
+        "talk"
+      ],
+      "answerIndex": 0,
+      "explanation": "keep -ing「～し続ける」。"
+    },
+    {
+      "id": "english_gx_pattern_032",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The baby kept her parents (   ) all night.",
+      "choices": [
+        "wake",
+        "awaking",
+        "to wake",
+        "awake"
+      ],
+      "answerIndex": 3,
+      "explanation": "keep O C「O を C のままにしておく」。"
+    },
+    {
+      "id": "english_gx_pattern_033",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He found the work easy.",
+      "choices": [
+        "He found the work easily.",
+        "He found the easy work.",
+        "He found that the work was easy.",
+        "He found to be easy the work."
+      ],
+      "answerIndex": 2,
+      "explanation": "find O C ＝ find that O is C。"
+    },
+    {
+      "id": "english_gx_pattern_034",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This road will (   ) you to the station.",
+      "choices": [
+        "bring up",
+        "take",
+        "carry on",
+        "send off"
+      ],
+      "answerIndex": 1,
+      "explanation": "無生物主語 + take 人 to ～「～に行ける」。"
+    },
+    {
+      "id": "english_gx_pattern_035",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "What (   ) you to Japan?",
+      "choices": [
+        "brought",
+        "let",
+        "made",
+        "got"
+      ],
+      "answerIndex": 0,
+      "explanation": "What brought you to ～?「なぜ～に来たのですか」。"
+    },
+    {
+      "id": "english_gx_pattern_036",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The heavy snow (   ) us from leaving.",
+      "choices": [
+        "made",
+        "let",
+        "caused to",
+        "prevented"
+      ],
+      "answerIndex": 3,
+      "explanation": "無生物主語 + prevent 人 from -ing「～で…できなかった」。"
+    },
+    {
+      "id": "english_gx_pattern_037",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A ten-minute walk (   ) you to the museum.",
+      "choices": [
+        "will make",
+        "will let",
+        "will bring",
+        "will have"
+      ],
+      "answerIndex": 2,
+      "explanation": "A ten-minute walk will bring you to ～「10分歩けば～に着く」。"
+    },
+    {
+      "id": "english_gx_pattern_038",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This medicine will (   ) you feel better.",
+      "choices": [
+        "let to",
+        "make",
+        "cause",
+        "force"
+      ],
+      "answerIndex": 1,
+      "explanation": "make 人 原形「～すれば…になる」。"
+    },
+    {
+      "id": "english_gx_pattern_039",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "His illness (   ) him to give up his job.",
+      "choices": [
+        "forced",
+        "made",
+        "let",
+        "had"
+      ],
+      "answerIndex": 0,
+      "explanation": "force 人 to ～「～のため…せざるを得なかった」。"
+    },
+    {
+      "id": "english_gx_pattern_040",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The photo (   ) me of my school days.",
+      "choices": [
+        "remembers",
+        "recalls",
+        "memorizes",
+        "reminds"
+      ],
+      "answerIndex": 3,
+      "explanation": "remind 人 of ～「写真を見ると～を思い出す」。"
+    },
+    {
+      "id": "english_gx_pattern_041",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The letter (   ) that he was safe.",
+      "choices": [
+        "told",
+        "spoke",
+        "said",
+        "talked"
+      ],
+      "answerIndex": 2,
+      "explanation": "書かれた内容は say：The letter says that ～「手紙には～とある」。"
+    },
+    {
+      "id": "english_gx_pattern_042",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The weather report (   ) rain for tomorrow.",
+      "choices": [
+        "tells",
+        "says",
+        "speaks",
+        "talks"
+      ],
+      "answerIndex": 1,
+      "explanation": "The weather report says ～「天気予報では～」。"
+    },
+    {
+      "id": "english_gx_pattern_043",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This bus will (   ) you to the airport in an hour.",
+      "choices": [
+        "take",
+        "reach",
+        "arrive",
+        "get to"
+      ],
+      "answerIndex": 0,
+      "explanation": "take 人 to ～。reach / arrive は目的語の形が違う。"
+    },
+    {
+      "id": "english_gx_pattern_044",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "His help (   ) me to finish the work on time.",
+      "choices": [
+        "made",
+        "let",
+        "had",
+        "enabled"
+      ],
+      "answerIndex": 3,
+      "explanation": "enable 人 to ～「～のおかげで…できる」。"
+    },
+    {
+      "id": "english_gx_pattern_045",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A moment's thought will (   ) you that it is wrong.",
+      "choices": [
+        "say",
+        "speak",
+        "show",
+        "tell to"
+      ],
+      "answerIndex": 2,
+      "explanation": "show 人 that ～「少し考えれば～だとわかる」。"
+    },
+    {
+      "id": "english_gx_pattern_046",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Lack of sleep (   ) him to make a mistake.",
+      "choices": [
+        "made",
+        "caused",
+        "let",
+        "had"
+      ],
+      "answerIndex": 1,
+      "explanation": "cause 人 to ～「～のために…してしまう」。"
+    },
+    {
+      "id": "english_gx_pattern_047",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "What (   ) you so angry?",
+      "choices": [
+        "made",
+        "let",
+        "caused",
+        "had"
+      ],
+      "answerIndex": 0,
+      "explanation": "What made you ～?「なぜ～なのか」。"
+    },
+    {
+      "id": "english_gx_pattern_048",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The scholarship (   ) her to study abroad.",
+      "choices": [
+        "let",
+        "made",
+        "had",
+        "allowed"
+      ],
+      "answerIndex": 3,
+      "explanation": "allow 人 to ～「～のおかげで…できる」。"
+    },
+    {
+      "id": "english_gx_pattern_049",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "If you take this train, you will get to Kyoto.",
+      "choices": [
+        "This train will reach you to Kyoto.",
+        "You will take this train to Kyoto by itself.",
+        "This train will take you to Kyoto.",
+        "This train will arrive you at Kyoto."
+      ],
+      "answerIndex": 2,
+      "explanation": "無生物主語 take 人 to ～。"
+    },
+    {
+      "id": "english_gx_pattern_050",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Because of the heavy rain, we couldn't go out.",
+      "choices": [
+        "The heavy rain kept us going out.",
+        "The heavy rain kept us from going out.",
+        "The heavy rain made us go out.",
+        "We kept the heavy rain from going out."
+      ],
+      "answerIndex": 1,
+      "explanation": "keep 人 from -ing ＝ prevent 人 from -ing。keep 人 -ing は「～させ続ける」で逆の意味。"
+    },
+    {
+      "id": "english_gx_pattern_051",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Why did you change your mind?",
+      "choices": [
+        "What made you change your mind?",
+        "What made you to change your mind?",
+        "How did you make your mind change?",
+        "What changed you your mind?"
+      ],
+      "answerIndex": 0,
+      "explanation": "What made you 原形 ～?「なぜ～したのか」。"
+    },
+    {
+      "id": "english_gx_pattern_052",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "If you look at this picture, you will remember your childhood.",
+      "choices": [
+        "This picture will remember you of your childhood.",
+        "This picture will remind your childhood to you.",
+        "You will remind this picture of your childhood.",
+        "This picture will remind you of your childhood."
+      ],
+      "answerIndex": 3,
+      "explanation": "remind 人 of 物。"
+    },
+    {
+      "id": "english_gx_pattern_053",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Thanks to his advice, I was able to pass the exam.",
+      "choices": [
+        "His advice enabled me passing the exam.",
+        "His advice made me to pass the exam.",
+        "His advice enabled me to pass the exam.",
+        "I enabled his advice to pass the exam."
+      ],
+      "answerIndex": 2,
+      "explanation": "enable 人 to ～。"
+    },
+    {
+      "id": "english_gx_pattern_054",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The milk ①［has］ ②［gone］ ③［badly］, so ④［don't］ drink it.",
+      "choices": [
+        "① has",
+        "② gone",
+        "③ badly",
+        "④ don't"
+      ],
+      "answerIndex": 2,
+      "explanation": "go + 形容詞：badly → bad。"
+    },
+    {
+      "id": "english_gx_pattern_055",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She ①［bought］ a ②［new］ bag ③［to］ ④［her］ daughter.",
+      "choices": [
+        "① bought",
+        "② new",
+        "③ to",
+        "④ her"
+      ],
+      "answerIndex": 2,
+      "explanation": "buy は for：to → for。"
+    },
+    {
+      "id": "english_gx_pattern_056",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Please］ ②［keep］ the ③［window］ ④［closing］.",
+      "choices": [
+        "① Please",
+        "② keep",
+        "③ window",
+        "④ closing"
+      ],
+      "answerIndex": 3,
+      "explanation": "窓は「閉められた状態」：closing → closed。"
+    },
+    {
+      "id": "english_gx_pattern_057",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［heard］ my ②［name call］ ③［in］ ④［the］ crowd.",
+      "choices": [
+        "① heard",
+        "② name call",
+        "③ in",
+        "④ the"
+      ],
+      "answerIndex": 1,
+      "explanation": "名前は「呼ばれる」：name call → name called。"
+    },
+    {
+      "id": "english_gx_pattern_058",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "What ①［made］ you ②［to］ ③［come］ ④［here］?",
+      "choices": [
+        "① made",
+        "② to",
+        "③ come",
+        "④ here"
+      ],
+      "answerIndex": 1,
+      "explanation": "make 人 原形：to を取る（What made you come here?）。"
+    },
+    {
+      "id": "english_gx_pattern_059",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "This ①［road］ will ②［reach］ you ③［to］ ④［the］ park.",
+      "choices": [
+        "① road",
+        "② reach",
+        "③ to",
+        "④ the"
+      ],
+      "answerIndex": 1,
+      "explanation": "人を目的語にとるのは take：reach → take。"
+    },
+    {
+      "id": "english_gx_pattern_060",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The ①［heavy］ traffic ②［made］ us ③［from］ ④［arriving］ on time.",
+      "choices": [
+        "① heavy",
+        "② made",
+        "③ from",
+        "④ arriving"
+      ],
+      "answerIndex": 1,
+      "explanation": "from -ing と組むのは prevent / keep：made → prevented。"
+    },
+    {
+      "id": "english_gx_pattern_061",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The song ①［reminds］ ②［me］ ③［about］ ④［my］ hometown.",
+      "choices": [
+        "① reminds",
+        "② me",
+        "③ about",
+        "④ my"
+      ],
+      "answerIndex": 2,
+      "explanation": "remind 人 of ～：about → of。"
+    }
+  ]
+}

@@ -1334,4 +1334,196 @@ const grammarCourseUnits = <GrammarUnit>[
       '読解：句動詞（turn out / put off / take after）を1語の動詞（prove / postpone / resemble）に置きかえて読む。'
     ],
   ),
+  GrammarUnit(
+    key: 'pattern',
+    title: '文型・無生物主語',
+    setId: 'english_gx_pattern',
+    questionCount: 61,
+    summary:
+        '文型は英文の骨組み。動詞の後ろに「補語（C）」「目的語（O）」がいくつ、どんな形で来るかを見れば、訳し方が決まる。特に SVOC と、物が主語になる無生物主語の文は、日本語に直すと「～すれば…」「～のために…」と副詞的に訳すのがコツ。',
+    sections: [
+      GrammarNoteSection(
+        heading: '5つの文型',
+        points: [
+          'SV／SVC（S ＝ C）／SVO／SVOO（人に物を）／SVOC（O ＝ C）。',
+          '補語になるのは名詞・形容詞。副詞は補語にならない（look sad ○ / look sadly ×）。',
+          'make her a doctor（SVOC：O ＝ C）と make her a cake（SVOO：her ≠ a cake）を区別する。'
+        ],
+        examples: [('The news made her happy.', 'その知らせで彼女はうれしくなった')],
+      ),
+      GrammarNoteSection(
+        heading: 'SVC をとる動詞',
+        points: [
+          '変化：become / get / grow / turn / go（悪い方へ：go bad / go mad）/ come（よい方へ：come true）/ fall（fall asleep / fall ill）。',
+          '状態の継続：remain / keep / stay。',
+          '感覚：look / sound / feel / taste / smell。判断：seem / appear / prove / turn out。'
+        ],
+        examples: [('Her dream finally came true.', '彼女の夢はついにかなった')],
+      ),
+      GrammarNoteSection(
+        heading: 'SVOO と前置詞',
+        points: [
+          'to 型（相手が必要）：give / show / send / lend / tell / teach / pass。',
+          'for 型（相手のためにする）：buy / make / cook / find / choose / get。',
+          'of 型：ask a favor of 人 / ask a question of 人。',
+          'to に言いかえない SVOO：cost / save / spare / envy / take（It takes 人 時間）。'
+        ],
+        examples: [('Could you spare me a few minutes?', '少しお時間をいただけますか')],
+      ),
+      GrammarNoteSection(
+        heading: 'SVOC のいろいろな形',
+        points: [
+          'C が名詞・形容詞：name / call / elect / make / keep / leave / find / think。',
+          'C が原形・-ing・過去分詞：知覚動詞（see / hear / feel）、使役動詞（make / let / have）。',
+          'O と C の関係が「する」なら原形・-ing、「される」なら過去分詞（have my hair cut / heard my name called）。'
+        ],
+        examples: [('I had my bike repaired.', '自転車を修理してもらった')],
+      ),
+      GrammarNoteSection(
+        heading: '無生物主語',
+        points: [
+          'take / bring + 人 + to ～：「～に行ける・来る」。What brought you here?「なぜここに？」',
+          'prevent / keep / stop + 人 + from -ing：「～のために…できない」。',
+          'make + 人 + 原形 / 形容詞、cause / force / enable / allow + 人 + to ～：理由・結果として訳す。',
+          'remind 人 of、show 人 that、say（新聞・手紙・天気予報には～とある）。',
+          '訳し方：主語を「～すれば／～で／～のために」と副詞的に、目的語の人を主語にして訳すと自然になる。'
+        ],
+        examples: [
+          ('A short walk will take you to the beach.', '少し歩けば海辺に着きます'),
+          ('His illness forced him to retire.', '病気のため彼は引退せざるを得なかった')
+        ],
+      ),
+    ],
+    mistakes: [
+      '「The milk went badly」×→ went bad。',
+      '「bought a bag to her」×→ bought a bag for her。',
+      '「What made you to come here?」×→ What made you come here?',
+      '「This road will reach you to the park」×→ take you to the park。',
+      '「keep the door closing」×→ keep the door closed。'
+    ],
+    examTips: [
+      '共通テスト・私大：SVOO の前置詞（to / for / of）、SVOC の C の形（原形・-ing・過去分詞）。',
+      '東大・京大・一橋の和訳：無生物主語の文を「～で／～のために」と自然な日本語に直せるかが採点ポイント。直訳は減点されやすい。',
+      '英作文：「～のおかげで…できた」を enable / allow で、「なぜ～？」を What made you ～? で書くと英語らしくなる。'
+    ],
+  ),
+  GrammarUnit(
+    key: 'agree',
+    title: '時制の一致・話法・主語と動詞の一致',
+    setId: 'english_gx_agree',
+    questionCount: 59,
+    summary:
+        '「一致」は英語が形をそろえるしくみ。主節が過去なら従属節も過去へずらす（時制の一致）、人の発言を伝えるときは人称・時制・時の副詞を変える（話法）、主語の単数・複数に動詞をそろえる（主語と動詞の一致）。どれも英作文の減点ポイントになりやすい。',
+    sections: [
+      GrammarNoteSection(
+        heading: '時制の一致',
+        points: [
+          '主節が過去：現在 → 過去、過去・現在完了 → 過去完了、will → would、can → could。',
+          '例外：不変の真理（The earth goes around the sun）、現在も続く習慣・事実、歴史上の事実（過去形のまま）、仮定法。'
+        ],
+        examples: [('He said that he would come back soon.', '彼はすぐ戻ると言った')],
+      ),
+      GrammarNoteSection(
+        heading: '話法の転換（平叙文）',
+        points: [
+          'say → say、say to 人 → tell 人。引用符を外し that でつなぐ。',
+          '人称を話し手の立場に合わせ、時制を一致させる。',
+          'now → then、today → that day、tomorrow → the next day、yesterday → the day before、here → there、this → that、ago → before。'
+        ],
+        examples: [
+          ('She said that she had met him the day before.', '彼女は前日に彼に会ったと言った')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '話法の転換（疑問文・命令文など）',
+        points: [
+          'Yes / No 疑問文：ask (人) if / whether + S + V。疑問詞疑問文：ask (人) + 疑問詞 + S + V。',
+          '命令文：tell 人 to ～、否定は tell 人 not to ～。依頼（Please）は ask 人 to ～。',
+          'Let\'s ～：suggest that we (should) ～。Shall I ～?：offer to ～。感嘆文：exclaim。'
+        ],
+        examples: [('He asked me where I was going.', '彼は私にどこへ行くのか尋ねた')],
+      ),
+      GrammarNoteSection(
+        heading: '主語と動詞の一致',
+        points: [
+          '単数扱い：each / every / one of、the number of、時間・距離・金額のまとまり、学問名、国名、名詞節・不定詞・動名詞の主語、many a + 単数名詞。',
+          '複数扱い：a number of、police / cattle、the + 形容詞（人々）。',
+          'part / most / half / all / the rest of + 名詞：名詞が不可算なら単数、複数名詞なら複数。',
+          '相関：either A or B / neither A nor B / not only A but also B は B に、A as well as B は A に一致。',
+          '主語が長いとき：関係詞節や前置詞句を外して中心の名詞を見つける。'
+        ],
+        examples: [
+          ('The number of visitors is increasing.', '訪問者の数が増えている'),
+          ('A number of visitors are waiting.', '多くの訪問者が待っている')
+        ],
+      ),
+    ],
+    mistakes: [
+      '「He said he will come」×→ he would come。',
+      '「She asked me where did I live」×→ where I lived。',
+      '「He said me to wait」×→ He told me to wait。',
+      '「The number of students are」×→ is。',
+      '「Each of the players have」×→ has。'
+    ],
+    examTips: [
+      '共通テスト・私大：the number of / a number of、each / every、相関接続詞の一致、間接疑問の語順。',
+      '国公立の英作文：主語と動詞の一致、時制の一致は「書いたら必ず確かめる」項目。三単現の s の付け忘れも頻出の減点。',
+      '読解：間接話法の文から「誰がいつ何を言ったか」を正確に読み取る。the day before などの時の表現に注意。'
+    ],
+  ),
+  GrammarUnit(
+    key: 'mixed',
+    title: '総合演習（正誤・空所・同意文）',
+    setId: 'english_gx_mixed',
+    questionCount: 66,
+    summary:
+        '総合演習は、ここまでの単元をまたいで「どこが間違っているか」「なぜその形になるか」を判断する練習。入試の正誤問題は、1つの文の中に時制・語法・一致など複数のチェックポイントがある。下の順番で確かめると、見落としが減る。',
+    sections: [
+      GrammarNoteSection(
+        heading: '正誤問題のチェック順',
+        points: [
+          '① 主語と動詞の一致（主語の中心の名詞は単数か複数か）。',
+          '② 時制（過去を表す語句と現在完了、時・条件の副詞節、時制の一致、仮定法）。',
+          '③ 動詞の語法（自動詞・他動詞、後ろに来る形：to / -ing / 原形 / that 節）。',
+          '④ 準動詞（不定詞・動名詞・分詞の選択、分詞構文の意味上の主語）。',
+          '⑤ 関係詞・接続詞（後ろが完全な文か不完全な文か、前置詞との区別）。',
+          '⑥ 名詞・冠詞・代名詞・形容詞（可算・不可算、the other / another、few / little）。'
+        ],
+        examples: [('The number of students has increased.', '生徒の数が増えた')],
+      ),
+      GrammarNoteSection(
+        heading: '空所補充の考え方',
+        points: [
+          'まず空所の前後を見て、入る品詞と働き（主語・目的語・修飾語）を決める。',
+          '次に時制・態・意味の手がかり（then / now / by the time / before）を探す。',
+          '選択肢どうしの違い（to か -ing か、who か which か）に注目し、違う部分だけを比べる。'
+        ],
+        examples: [
+          (
+            'If he had studied harder then, he would be a doctor now.',
+            'あのときもっと勉強していたら、今ごろ医者だろうに'
+          )
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '同意文の考え方',
+        points: [
+          '構文の言いかえを覚える：so ～ that can\'t ＝ too ～ to、It seems that ＝ seem to、without ＝ if it were not for、as soon as ＝ on -ing。',
+          '時制のずれに注意：完了不定詞・完了動名詞で「前のこと」を表す。',
+          '意味が逆になる選択肢（enough と too、keep 人 from -ing と keep 人 -ing）に引っかからない。'
+        ],
+        examples: [('He seems to have been ill last week.', '彼は先週病気だったようだ')],
+      ),
+    ],
+    mistakes: [
+      '1つ誤りを見つけて安心し、ほかの箇所を確かめない。',
+      '文の意味を考えずに形だけで判断する（must have p.p. と can\'t have p.p. のように、意味で決まる誤りもある）。',
+      '主語と動詞の間に長い修飾語があると、一致を見落とす。'
+    ],
+    examTips: [
+      '早稲田・慶應・上智などの私大：1文に4か所の下線から誤りを選ぶ正誤問題が頻出。チェック順を体にしみこませる。',
+      '東大・京大・一橋：正誤そのものより、英作文で自分の文の誤りを見つける力として問われる。書いたら上のチェック順で見直す。',
+      '共通テスト：文法単独の出題は少ないが、読解の中で構文を正しく取れるかが得点を左右する。'
+    ],
+  ),
 ];

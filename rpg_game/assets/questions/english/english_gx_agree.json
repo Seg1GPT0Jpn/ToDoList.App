@@ -1,0 +1,952 @@
+{
+  "setId": "english_gx_agree",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_agree_001",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said that he (   ) hungry after the long walk.",
+      "choices": [
+        "was",
+        "be",
+        "will be",
+        "has been"
+      ],
+      "answerIndex": 0,
+      "explanation": "主節が過去 → that 節も過去（時制の一致）。"
+    },
+    {
+      "id": "english_gx_agree_002",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She told me that she (   ) the book the day before.",
+      "choices": [
+        "has read",
+        "reads",
+        "will read",
+        "had read"
+      ],
+      "answerIndex": 3,
+      "explanation": "主節より前のことは過去完了。"
+    },
+    {
+      "id": "english_gx_agree_003",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I thought he (   ) come to the party.",
+      "choices": [
+        "will",
+        "shall",
+        "would",
+        "can be"
+      ],
+      "answerIndex": 2,
+      "explanation": "will → would（時制の一致）。"
+    },
+    {
+      "id": "english_gx_agree_004",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Our teacher said that the earth (   ) around the sun.",
+      "choices": [
+        "going",
+        "goes",
+        "had gone",
+        "would go"
+      ],
+      "answerIndex": 1,
+      "explanation": "不変の真理は時制の一致を受けない。"
+    },
+    {
+      "id": "english_gx_agree_005",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We learned that the Meiji era (   ) in 1868.",
+      "choices": [
+        "began",
+        "had begun",
+        "begins",
+        "has begun"
+      ],
+      "answerIndex": 0,
+      "explanation": "歴史上の事実は過去形のまま（過去完了にしない）。"
+    },
+    {
+      "id": "english_gx_agree_006",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He told me that he (   ) up at six every morning.",
+      "choices": [
+        "had got",
+        "has gotten",
+        "is get",
+        "gets"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在も続く習慣は現在形のままでもよい。"
+    },
+    {
+      "id": "english_gx_agree_007",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I didn't know that she (   ) a nurse.",
+      "choices": [
+        "is being",
+        "will be",
+        "was",
+        "has been"
+      ],
+      "answerIndex": 2,
+      "explanation": "主節が過去 → was。"
+    },
+    {
+      "id": "english_gx_agree_008",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She asked me where I (   ).",
+      "choices": [
+        "do live",
+        "lived",
+        "did I live",
+        "live I"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問は平叙文の語順、時制の一致で過去。"
+    },
+    {
+      "id": "english_gx_agree_009",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He said, \"I am busy now.\"",
+      "choices": [
+        "He said that he was busy then.",
+        "He said that I am busy now.",
+        "He said that he is busy then.",
+        "He said that he had been busy now."
+      ],
+      "answerIndex": 0,
+      "explanation": "直接話法 → 間接話法：人称・時制・副詞（now → then）を変える。"
+    },
+    {
+      "id": "english_gx_agree_010",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said, \"I will leave tomorrow.\" → He said that he would leave (   ).",
+      "choices": [
+        "tomorrow",
+        "yesterday",
+        "the day before",
+        "the next day"
+      ],
+      "answerIndex": 3,
+      "explanation": "tomorrow → the next day / the following day。"
+    },
+    {
+      "id": "english_gx_agree_011",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She said, \"I met him yesterday.\" → She said that she had met him (   ).",
+      "choices": [
+        "yesterday",
+        "the next day",
+        "the day before",
+        "tomorrow"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday → the day before / the previous day。"
+    },
+    {
+      "id": "english_gx_agree_012",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said, \"I live here.\" → He said that he lived (   ).",
+      "choices": [
+        "here",
+        "there",
+        "this",
+        "that place here"
+      ],
+      "answerIndex": 1,
+      "explanation": "here → there。"
+    },
+    {
+      "id": "english_gx_agree_013",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She said, \"This is my bag.\" → She said that (   ) was her bag.",
+      "choices": [
+        "that",
+        "this",
+        "it is",
+        "these"
+      ],
+      "answerIndex": 0,
+      "explanation": "this → that。"
+    },
+    {
+      "id": "english_gx_agree_014",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said to me, \"Are you hungry?\" → He asked me (   ) hungry.",
+      "choices": [
+        "was I",
+        "if was I",
+        "that I was",
+        "if I was"
+      ],
+      "answerIndex": 3,
+      "explanation": "Yes / No 疑問文は if / whether + S + V。"
+    },
+    {
+      "id": "english_gx_agree_015",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She said to me, \"Where do you live?\" → She asked me where (   ).",
+      "choices": [
+        "did I live",
+        "I live did",
+        "I lived",
+        "do I live"
+      ],
+      "answerIndex": 2,
+      "explanation": "疑問詞のある疑問文は 疑問詞 + S + V。"
+    },
+    {
+      "id": "english_gx_agree_016",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said to me, \"Open the window.\" → He told me (   ) the window.",
+      "choices": [
+        "open",
+        "to open",
+        "opening",
+        "that I open"
+      ],
+      "answerIndex": 1,
+      "explanation": "命令文は tell 人 to ～。"
+    },
+    {
+      "id": "english_gx_agree_017",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She said to me, \"Don't be late.\" → She told me (   ) late.",
+      "choices": [
+        "not to be",
+        "to not being",
+        "don't be",
+        "not being"
+      ],
+      "answerIndex": 0,
+      "explanation": "否定の命令文は tell 人 not to ～。"
+    },
+    {
+      "id": "english_gx_agree_018",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said to me, \"Please help me.\" → He (   ) me to help him.",
+      "choices": [
+        "said",
+        "told that",
+        "spoke",
+        "asked"
+      ],
+      "answerIndex": 3,
+      "explanation": "Please の命令文は ask 人 to ～。"
+    },
+    {
+      "id": "english_gx_agree_019",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She said, \"Let's go shopping.\" → She (   ) that we go shopping.",
+      "choices": [
+        "told",
+        "asked",
+        "suggested",
+        "said to"
+      ],
+      "answerIndex": 2,
+      "explanation": "Let's ～ は suggest that we (should) ～。"
+    },
+    {
+      "id": "english_gx_agree_020",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said to me, \"What a nice day it is!\" → He (   ) what a nice day it was.",
+      "choices": [
+        "asked",
+        "exclaimed",
+        "told",
+        "ordered"
+      ],
+      "answerIndex": 1,
+      "explanation": "感嘆文は exclaim など。"
+    },
+    {
+      "id": "english_gx_agree_021",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He said to me, \"Where are you going?\"",
+      "choices": [
+        "He asked me where I was going.",
+        "He asked me where was I going.",
+        "He told me where I am going.",
+        "He asked me where I am going to."
+      ],
+      "answerIndex": 0,
+      "explanation": "疑問文の間接話法は ask + 疑問詞 + S + V（時制の一致）。"
+    },
+    {
+      "id": "english_gx_agree_022",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "She said to him, \"Don't touch it.\"",
+      "choices": [
+        "She told him to not touch.",
+        "She said him not to touch it.",
+        "She asked him don't touch it.",
+        "She told him not to touch it."
+      ],
+      "answerIndex": 3,
+      "explanation": "否定の命令文 → tell 人 not to ～。"
+    },
+    {
+      "id": "english_gx_agree_023",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "\"Shall I carry your bag?\" he said to me.",
+      "choices": [
+        "He asked me to carry his bag.",
+        "He told me to carry my bag.",
+        "He offered to carry my bag.",
+        "He suggested me carrying his bag."
+      ],
+      "answerIndex": 2,
+      "explanation": "Shall I ～? は申し出 → offer to ～。"
+    },
+    {
+      "id": "english_gx_agree_024",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Each of the boys (   ) a bike.",
+      "choices": [
+        "have",
+        "has",
+        "are having",
+        "were having"
+      ],
+      "answerIndex": 1,
+      "explanation": "each of + 複数名詞は単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_025",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Every boy and girl (   ) invited.",
+      "choices": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "answerIndex": 0,
+      "explanation": "every A and B は単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_026",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The number of tourists (   ) increasing.",
+      "choices": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "the number of ～「～の数」は単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_027",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A number of tourists (   ) visiting the temple.",
+      "choices": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "answerIndex": 2,
+      "explanation": "a number of ～「たくさんの～」は複数扱い。"
+    },
+    {
+      "id": "english_gx_agree_028",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ten years (   ) a long time.",
+      "choices": [
+        "are",
+        "is",
+        "were",
+        "have"
+      ],
+      "answerIndex": 1,
+      "explanation": "時間・距離・金額のまとまりは単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_029",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Twenty dollars (   ) too much for this shirt.",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "answerIndex": 0,
+      "explanation": "金額のまとまりは単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_030",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Bread and butter (   ) my usual breakfast.",
+      "choices": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "bread and butter（バター付きパン）は1つのものとして単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_031",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Most of the students (   ) present.",
+      "choices": [
+        "was",
+        "has been",
+        "were",
+        "is"
+      ],
+      "answerIndex": 2,
+      "explanation": "most of / some of / all of + 複数名詞は複数扱い。"
+    },
+    {
+      "id": "english_gx_agree_032",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Most of the water (   ) polluted.",
+      "choices": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answerIndex": 1,
+      "explanation": "most of + 不可算名詞は単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_033",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Half of the apples (   ) rotten.",
+      "choices": [
+        "were",
+        "was",
+        "has been",
+        "is"
+      ],
+      "answerIndex": 0,
+      "explanation": "half of + 複数名詞は複数扱い。"
+    },
+    {
+      "id": "english_gx_agree_034",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The rest of the money (   ) in the bank.",
+      "choices": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "the rest of + 不可算名詞は単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_035",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "One of my friends (   ) in Canada.",
+      "choices": [
+        "live",
+        "are living",
+        "lives",
+        "have lived"
+      ],
+      "answerIndex": 2,
+      "explanation": "one of + 複数名詞は単数扱い（主語は one）。"
+    },
+    {
+      "id": "english_gx_agree_036",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The man who sells flowers (   ) my uncle.",
+      "choices": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語は the man（単数）。関係詞節に惑わされない。"
+    },
+    {
+      "id": "english_gx_agree_037",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The students in my class (   ) very kind.",
+      "choices": [
+        "are",
+        "is",
+        "was",
+        "has been"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語は the students（複数）。"
+    },
+    {
+      "id": "english_gx_agree_038",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a pen and two notebooks on the desk.",
+      "choices": [
+        "are",
+        "were",
+        "have",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are は直後の名詞に一致（a pen）。"
+    },
+    {
+      "id": "english_gx_agree_039",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The rich (   ) not always happy.",
+      "choices": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "answerIndex": 2,
+      "explanation": "the + 形容詞（人々）は複数扱い。"
+    },
+    {
+      "id": "english_gx_agree_040",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Neither he nor I (   ) wrong.",
+      "choices": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answerIndex": 1,
+      "explanation": "neither A nor B は B に一致（I → am）。"
+    },
+    {
+      "id": "english_gx_agree_041",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Not only you but also he (   ) responsible.",
+      "choices": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answerIndex": 0,
+      "explanation": "not only A but also B は B に一致。"
+    },
+    {
+      "id": "english_gx_agree_042",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Either you or I (   ) to go.",
+      "choices": [
+        "are",
+        "is",
+        "be",
+        "am"
+      ],
+      "answerIndex": 3,
+      "explanation": "either A or B は B に一致。"
+    },
+    {
+      "id": "english_gx_agree_043",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You as well as he (   ) wrong.",
+      "choices": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanation": "A as well as B は A に一致。"
+    },
+    {
+      "id": "english_gx_agree_044",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "What he says (   ) true.",
+      "choices": [
+        "are",
+        "is",
+        "were",
+        "have"
+      ],
+      "answerIndex": 1,
+      "explanation": "名詞節（What he says）が主語なら単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_045",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "To read books (   ) important.",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "answerIndex": 0,
+      "explanation": "不定詞・動名詞の主語は単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_046",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The police (   ) arrived at the scene.",
+      "choices": [
+        "has",
+        "is",
+        "was",
+        "have"
+      ],
+      "answerIndex": 3,
+      "explanation": "police は複数扱い。"
+    },
+    {
+      "id": "english_gx_agree_047",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Physics (   ) a difficult subject for me.",
+      "choices": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "answerIndex": 2,
+      "explanation": "学問名 -ics は単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_048",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The United States (   ) a large country.",
+      "choices": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answerIndex": 1,
+      "explanation": "国名は形が複数でも単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_049",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The number of cars (   ) doubled in ten years.",
+      "choices": [
+        "has",
+        "have",
+        "are",
+        "were"
+      ],
+      "answerIndex": 0,
+      "explanation": "the number of ～ は単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_050",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Many a student (   ) made the same mistake.",
+      "choices": [
+        "have",
+        "are",
+        "were",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "many a + 単数名詞は単数扱い。"
+    },
+    {
+      "id": "english_gx_agree_051",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "A lot of students were absent.",
+      "choices": [
+        "The number of students were absent.",
+        "A number of student was absent.",
+        "A number of students were absent.",
+        "The number of student were absent."
+      ],
+      "answerIndex": 2,
+      "explanation": "a number of ＝ many（複数扱い）。"
+    },
+    {
+      "id": "english_gx_agree_052",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［said］ that ②［he］ ③［will］ ④［come］ back soon.",
+      "choices": [
+        "① said",
+        "② he",
+        "③ will",
+        "④ come"
+      ],
+      "answerIndex": 2,
+      "explanation": "時制の一致：will → would。"
+    },
+    {
+      "id": "english_gx_agree_053",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The teacher ①［told］ us ②［that］ water ③［boiled］ ④［at］ 100℃.",
+      "choices": [
+        "① told",
+        "② that",
+        "③ boiled",
+        "④ at"
+      ],
+      "answerIndex": 2,
+      "explanation": "不変の真理は現在形：boiled → boils。"
+    },
+    {
+      "id": "english_gx_agree_054",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She ①［asked］ me ②［where］ ③［did I live］ ④［before］.",
+      "choices": [
+        "① asked",
+        "② where",
+        "③ did I live",
+        "④ before"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問は S + V の語順：did I live → I lived。"
+    },
+    {
+      "id": "english_gx_agree_055",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The ①［number］ of ②［students］ ③［are］ ④［decreasing］.",
+      "choices": [
+        "① number",
+        "② students",
+        "③ are",
+        "④ decreasing"
+      ],
+      "answerIndex": 2,
+      "explanation": "the number of は単数扱い：are → is。"
+    },
+    {
+      "id": "english_gx_agree_056",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Each of ①［the］ ②［players］ ③［have］ ④［a］ uniform.",
+      "choices": [
+        "① the",
+        "② players",
+        "③ have",
+        "④ a"
+      ],
+      "answerIndex": 2,
+      "explanation": "each of は単数扱い：have → has。"
+    },
+    {
+      "id": "english_gx_agree_057",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The ①［man］ who ②［lives］ next door ③［are］ ④［a］ doctor.",
+      "choices": [
+        "① man",
+        "② lives",
+        "③ are",
+        "④ a"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語は the man：are → is。"
+    },
+    {
+      "id": "english_gx_agree_058",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［said］ ②［me］ ③［to］ ④［wait］ outside.",
+      "choices": [
+        "① said",
+        "② me",
+        "③ to",
+        "④ wait"
+      ],
+      "answerIndex": 0,
+      "explanation": "命令の間接話法は tell 人 to：said → told。"
+    },
+    {
+      "id": "english_gx_agree_059",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Ten kilometers ①［are］ ②［a long］ ③［way］ to ④［walk］.",
+      "choices": [
+        "① are",
+        "② a long",
+        "③ way",
+        "④ walk"
+      ],
+      "answerIndex": 0,
+      "explanation": "距離のまとまりは単数扱い：are → is。"
+    }
+  ]
+}
