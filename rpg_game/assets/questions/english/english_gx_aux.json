@@ -1,0 +1,808 @@
+{
+  "setId": "english_gx_aux",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_aux_001",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) be tired after such a long walk.",
+      "choices": [
+        "can",
+        "need",
+        "must",
+        "shall"
+      ],
+      "answerIndex": 2,
+      "explanation": "根拠にもとづく強い推量「～にちがいない」。"
+    },
+    {
+      "id": "english_gx_aux_002",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "That (   ) be true. He was with me all day.",
+      "choices": [
+        "mustn't",
+        "can't",
+        "needn't",
+        "shouldn't"
+      ],
+      "answerIndex": 1,
+      "explanation": "強い否定の推量「～のはずがない」は can't（mustn't は禁止）。"
+    },
+    {
+      "id": "english_gx_aux_003",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It (   ) snow tonight, so take a warm coat.",
+      "choices": [
+        "may",
+        "must",
+        "shall",
+        "need"
+      ],
+      "answerIndex": 0,
+      "explanation": "可能性「～かもしれない」は may / might / could。"
+    },
+    {
+      "id": "english_gx_aux_004",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) smoke here. It's against the rules.",
+      "choices": [
+        "don't have to",
+        "needn't",
+        "may not have",
+        "mustn't"
+      ],
+      "answerIndex": 3,
+      "explanation": "禁止「～してはいけない」は must not。"
+    },
+    {
+      "id": "english_gx_aux_005",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) come if you don't want to.",
+      "choices": [
+        "mustn't",
+        "can't",
+        "don't have to",
+        "shouldn't have"
+      ],
+      "answerIndex": 2,
+      "explanation": "不必要「～しなくてよい」は don't have to / need not。"
+    },
+    {
+      "id": "english_gx_aux_006",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) get up early tomorrow because I have an early flight.",
+      "choices": [
+        "must have",
+        "will have to",
+        "had to",
+        "have had to"
+      ],
+      "answerIndex": 1,
+      "explanation": "未来の義務は will have to（must に未来形はない）。"
+    },
+    {
+      "id": "english_gx_aux_007",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) finish the report yesterday, so she stayed late.",
+      "choices": [
+        "had to",
+        "must",
+        "must have",
+        "should have"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去の義務は had to。must have + 過去分詞は推量。"
+    },
+    {
+      "id": "english_gx_aux_008",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I carry your bag for you?",
+      "choices": [
+        "Will",
+        "Must",
+        "Need",
+        "Shall"
+      ],
+      "answerIndex": 3,
+      "explanation": "申し出「～しましょうか」は Shall I ～?"
+    },
+    {
+      "id": "english_gx_aux_009",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) we go to the beach this weekend?",
+      "choices": [
+        "Must",
+        "Need",
+        "Shall",
+        "Would"
+      ],
+      "answerIndex": 2,
+      "explanation": "提案「～しましょうか」は Shall we ～?"
+    },
+    {
+      "id": "english_gx_aux_010",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "When I was young, I (   ) swim across the river.",
+      "choices": [
+        "can",
+        "could",
+        "might",
+        "should"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去の能力「～できた（能力があった）」は could。"
+    },
+    {
+      "id": "english_gx_aux_011",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The fire spread quickly, but everyone (   ) escape.",
+      "choices": [
+        "was able to",
+        "could",
+        "can",
+        "might"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去に1回だけ実際にできたことは was able to（managed to）。could は能力一般。"
+    },
+    {
+      "id": "english_gx_aux_012",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) be a big tree here, but it was cut down.",
+      "choices": [
+        "would",
+        "should",
+        "might",
+        "used to"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去の状態「以前は～があった」は used to（would は動作の習慣のみ）。"
+    },
+    {
+      "id": "english_gx_aux_013",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "When we were children, we (   ) often play in this river.",
+      "choices": [
+        "used",
+        "should",
+        "would",
+        "will"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去の習慣的な動作「よく～したものだ」は would（often を伴うことが多い）。"
+    },
+    {
+      "id": "english_gx_aux_014",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) have seen her yesterday. She was in Osaka.",
+      "choices": [
+        "must",
+        "can't",
+        "should",
+        "would"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去への強い否定推量「～したはずがない」。"
+    },
+    {
+      "id": "english_gx_aux_015",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The road is wet. It (   ) have rained last night.",
+      "choices": [
+        "must",
+        "can't",
+        "should",
+        "need"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去への強い推量「～したにちがいない」。"
+    },
+    {
+      "id": "english_gx_aux_016",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) have missed the train. He's not here yet.",
+      "choices": [
+        "must not",
+        "cannot",
+        "shall",
+        "may"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去への推量「～したかもしれない」は may / might have + 過去分詞。"
+    },
+    {
+      "id": "english_gx_aux_017",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) have told me earlier. I would have helped you.",
+      "choices": [
+        "must",
+        "can",
+        "should",
+        "will"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去にしなかったことへの非難・後悔は should have + 過去分詞。"
+    },
+    {
+      "id": "english_gx_aux_018",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) have hurried. We have plenty of time.",
+      "choices": [
+        "mustn't",
+        "needn't",
+        "can't",
+        "shouldn't be"
+      ],
+      "answerIndex": 1,
+      "explanation": "「～する必要はなかったのに（したのに）」は needn't have + 過去分詞。"
+    },
+    {
+      "id": "english_gx_aux_019",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I didn't (   ) wait long. The bus came soon.",
+      "choices": [
+        "have to",
+        "must",
+        "had to",
+        "should"
+      ],
+      "answerIndex": 0,
+      "explanation": "didn't have to「～する必要がなかった（実際しなかった）」。"
+    },
+    {
+      "id": "english_gx_aux_020",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You had better (   ) a doctor.",
+      "choices": [
+        "to see",
+        "seeing",
+        "saw",
+        "see"
+      ],
+      "answerIndex": 3,
+      "explanation": "had better + 原形。"
+    },
+    {
+      "id": "english_gx_aux_021",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You had better (   ) go out tonight.",
+      "choices": [
+        "not to",
+        "don't",
+        "not",
+        "no"
+      ],
+      "answerIndex": 2,
+      "explanation": "had better の否定は had better not + 原形。"
+    },
+    {
+      "id": "english_gx_aux_022",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I would rather (   ) at home today.",
+      "choices": [
+        "to stay",
+        "stay",
+        "staying",
+        "stayed"
+      ],
+      "answerIndex": 1,
+      "explanation": "would rather + 原形。"
+    },
+    {
+      "id": "english_gx_aux_023",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'd rather you (   ) anything about it.",
+      "choices": [
+        "didn't say",
+        "don't say",
+        "not say",
+        "won't say"
+      ],
+      "answerIndex": 0,
+      "explanation": "would rather + S + 過去形（仮定法）「S に～してほしい」。"
+    },
+    {
+      "id": "english_gx_aux_024",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I would rather die (   ) surrender.",
+      "choices": [
+        "to",
+        "rather",
+        "for",
+        "than"
+      ],
+      "answerIndex": 3,
+      "explanation": "would rather A than B。"
+    },
+    {
+      "id": "english_gx_aux_025",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You may (   ) be surprised, but he is my brother.",
+      "choices": [
+        "good",
+        "better",
+        "well",
+        "very"
+      ],
+      "answerIndex": 2,
+      "explanation": "may well ～「たぶん～だろう／～するのももっともだ」。"
+    },
+    {
+      "id": "english_gx_aux_026",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You might as (   ) throw your money away as lend it to him.",
+      "choices": [
+        "good",
+        "well",
+        "better",
+        "soon"
+      ],
+      "answerIndex": 1,
+      "explanation": "might as well A as B「B するくらいなら A するほうがましだ」。"
+    },
+    {
+      "id": "english_gx_aux_027",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We may as well (   ) home. The rain won't stop.",
+      "choices": [
+        "go",
+        "to go",
+        "going",
+        "gone"
+      ],
+      "answerIndex": 0,
+      "explanation": "may as well ～「～したほうがよい（～するのも悪くない）」。"
+    },
+    {
+      "id": "english_gx_aux_028",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is rich, but you (   ) not respect him for that.",
+      "choices": [
+        "must",
+        "dare to",
+        "have",
+        "need"
+      ],
+      "answerIndex": 3,
+      "explanation": "need は否定文・疑問文で助動詞として使える（need not ～）。"
+    },
+    {
+      "id": "english_gx_aux_029",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "How (   ) you say such a rude thing to her?",
+      "choices": [
+        "need",
+        "must",
+        "dare",
+        "shall"
+      ],
+      "answerIndex": 2,
+      "explanation": "How dare you ～!「よくも～できるね」。"
+    },
+    {
+      "id": "english_gx_aux_030",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is natural that she (   ) angry.",
+      "choices": [
+        "is being",
+        "should be",
+        "will be",
+        "must be"
+      ],
+      "answerIndex": 1,
+      "explanation": "感情・判断の形容詞（natural, strange など）の that 節で should を使う。"
+    },
+    {
+      "id": "english_gx_aux_031",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is strange that he (   ) said so.",
+      "choices": [
+        "should have",
+        "would have",
+        "must have",
+        "can have"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去のことへの感情判断は should have + 過去分詞。"
+    },
+    {
+      "id": "english_gx_aux_032",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The teacher suggested that we (   ) more books.",
+      "choices": [
+        "reads",
+        "reading",
+        "will read",
+        "read"
+      ],
+      "answerIndex": 3,
+      "explanation": "提案・要求の that 節では原形（should 省略）。"
+    },
+    {
+      "id": "english_gx_aux_033",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I cannot (   ) laughing at his joke.",
+      "choices": [
+        "avoid to",
+        "stop to",
+        "help",
+        "keep"
+      ],
+      "answerIndex": 2,
+      "explanation": "cannot help ～ing「～せずにはいられない」。"
+    },
+    {
+      "id": "english_gx_aux_034",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I cannot but (   ) her courage.",
+      "choices": [
+        "admiring",
+        "admire",
+        "to admire",
+        "admired"
+      ],
+      "answerIndex": 1,
+      "explanation": "cannot but + 原形「～せずにはいられない」。"
+    },
+    {
+      "id": "english_gx_aux_035",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You cannot be (   ) careful when you climb a mountain.",
+      "choices": [
+        "too",
+        "very",
+        "so",
+        "much"
+      ],
+      "answerIndex": 0,
+      "explanation": "cannot ～ too ...「いくら…しても～しすぎることはない」。"
+    },
+    {
+      "id": "english_gx_aux_036",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"Must I finish it today?\" \"No, you (   ).\"",
+      "choices": [
+        "mustn't",
+        "can't",
+        "shouldn't",
+        "don't have to"
+      ],
+      "answerIndex": 3,
+      "explanation": "Must I ～? に No で答えるときは don't have to / needn't。mustn't は禁止になる。"
+    },
+    {
+      "id": "english_gx_aux_037",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"Will you help me?\" \"Yes, I (   ).\"",
+      "choices": [
+        "shall",
+        "do",
+        "will",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "Will you ～? への肯定の返事は Yes, I will."
+    },
+    {
+      "id": "english_gx_aux_038",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It (   ) be cold in Hokkaido even in May.",
+      "choices": [
+        "must",
+        "can",
+        "will have",
+        "need"
+      ],
+      "answerIndex": 1,
+      "explanation": "可能性の can「（ときに）～することがある」。"
+    },
+    {
+      "id": "english_gx_aux_039",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you please show me the way?",
+      "choices": [
+        "Would",
+        "Should",
+        "Must",
+        "Shall"
+      ],
+      "answerIndex": 0,
+      "explanation": "ていねいな依頼 Would you ～? / Could you ～?"
+    },
+    {
+      "id": "english_gx_aux_040",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said he (   ) come, but he didn't.",
+      "choices": [
+        "will",
+        "shall",
+        "must",
+        "would"
+      ],
+      "answerIndex": 3,
+      "explanation": "時制の一致で will → would。"
+    },
+    {
+      "id": "english_gx_aux_041",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) not answer the phone. Maybe she's busy.",
+      "choices": [
+        "must",
+        "shall",
+        "will",
+        "ought"
+      ],
+      "answerIndex": 2,
+      "explanation": "will not は「どうしても～しようとしない」（拒絶）。"
+    },
+    {
+      "id": "english_gx_aux_042",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The door (   ) not open. It must be locked.",
+      "choices": [
+        "should",
+        "would",
+        "might",
+        "could have"
+      ],
+      "answerIndex": 1,
+      "explanation": "物の拒絶「どうしても～しなかった」は would not。"
+    },
+    {
+      "id": "english_gx_aux_043",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) to apologize to her.",
+      "choices": [
+        "ought",
+        "should",
+        "must",
+        "had"
+      ],
+      "answerIndex": 0,
+      "explanation": "ought to ～「～すべきだ」。should と同じ意味だが to が必要。"
+    },
+    {
+      "id": "english_gx_aux_044",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You ought not (   ) such a thing.",
+      "choices": [
+        "say",
+        "saying",
+        "to saying",
+        "to say"
+      ],
+      "answerIndex": 3,
+      "explanation": "ought to の否定は ought not to。"
+    },
+    {
+      "id": "english_gx_aux_045",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) have arrived by now.",
+      "choices": [
+        "must not",
+        "can't",
+        "should",
+        "needn't"
+      ],
+      "answerIndex": 2,
+      "explanation": "当然の推量「（今ごろは）～しているはずだ」は should have + 過去分詞。"
+    },
+    {
+      "id": "english_gx_aux_046",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "You ①［must not］ come tomorrow if you ②［are］ busy. It's ③［not］ ④［important］.",
+      "choices": [
+        "① must not",
+        "② are",
+        "③ not",
+        "④ important"
+      ],
+      "answerIndex": 0,
+      "explanation": "不必要は don't have to / need not：must not（禁止）は誤り。"
+    },
+    {
+      "id": "english_gx_aux_047",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She ①［must］ finish her homework ②［last night］ before ③［she］ went ④［to bed］.",
+      "choices": [
+        "① must",
+        "② last night",
+        "③ she",
+        "④ to bed"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去の義務は had to。"
+    },
+    {
+      "id": "english_gx_aux_048",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［am used］ to ②［get］ up early, ③［so］ it's not ④［hard］ for me.",
+      "choices": [
+        "① am used",
+        "② get",
+        "③ so",
+        "④ hard"
+      ],
+      "answerIndex": 1,
+      "explanation": "be used to の to は前置詞：get → getting。"
+    },
+    {
+      "id": "english_gx_aux_049",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "You ①［had better］ ②［to take］ an umbrella ③［with］ ④［you］.",
+      "choices": [
+        "① had better",
+        "② to take",
+        "③ with",
+        "④ you"
+      ],
+      "answerIndex": 1,
+      "explanation": "had better + 原形：to take → take。"
+    },
+    {
+      "id": "english_gx_aux_050",
+      "unit": "english.eng.grammar.auxiliary",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［can］ ②［swim］ across the river ③［when］ he ④［was］ young.",
+      "choices": [
+        "① can",
+        "② swim",
+        "③ when",
+        "④ was"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去のことなので can → could。"
+    }
+  ]
+}

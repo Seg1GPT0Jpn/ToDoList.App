@@ -16,8 +16,8 @@ final Map<String, List<String>> curriculumUnitSets = {
 };
 
 const _counts = r'''
-english 1925
-english.eng 1925
+english 2093
+english.eng 2093
 english.eng.vocab 375
 english.eng.vocab.basic 169
 english.eng.vocab.basic.meaning 139
@@ -35,16 +35,16 @@ english.eng.vocab.idiom.collocation 1
 english.eng.vocab.synonym 11
 english.eng.vocab.synonym.synonym 10
 english.eng.vocab.synonym.usage 1
-english.eng.grammar 969
+english.eng.grammar 1137
 english.eng.grammar.sentence 37
 english.eng.grammar.sentence.pattern 12
 english.eng.grammar.sentence.verb 14
-english.eng.grammar.tense 96
+english.eng.grammar.tense 146
 english.eng.grammar.tense.simple 22
 english.eng.grammar.tense.progressive 9
 english.eng.grammar.tense.perfect 53
 english.eng.grammar.tense.agreement 5
-english.eng.grammar.auxiliary 71
+english.eng.grammar.auxiliary 121
 english.eng.grammar.auxiliary.basic 23
 english.eng.grammar.auxiliary.perfect 8
 english.eng.grammar.auxiliary.idiom 12
@@ -76,7 +76,7 @@ english.eng.grammar.relative.adverb 18
 english.eng.grammar.relative.nonrestrictive 6
 english.eng.grammar.relative.what 10
 english.eng.grammar.relative.compound 11
-english.eng.grammar.subjunctive 108
+english.eng.grammar.subjunctive 176
 english.eng.grammar.subjunctive.past 46
 english.eng.grammar.subjunctive.pastperfect 8
 english.eng.grammar.subjunctive.wish 7
@@ -1631,12 +1631,12 @@ english.eng.vocab.synonym.usage english_stage_06
 english.eng.grammar.sentence sea_g1_01
 english.eng.grammar.sentence.pattern english_grammar_exam_05 english_stage_01 sea_g1_01
 english.eng.grammar.sentence.verb english_grammar_exam_04 english_grammar_exam_05 english_stage_01
-english.eng.grammar.tense english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
+english.eng.grammar.tense english_gx_tense english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
 english.eng.grammar.tense.simple english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
 english.eng.grammar.tense.progressive english_grammar_exam_01 english_grammar_exam_05 english_stage_01 sea_g1_02 sea_g3_08
 english.eng.grammar.tense.perfect english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_01 english_shonan_104_ec1_02 english_shonan_104_ec1_grammar_01 english_stage_01 english_stage_exam_01 sea_g1_02 sea_g2_01 sea_g3_07 sea_g3_08
 english.eng.grammar.tense.agreement english_grammar_exam_01 english_v4_02
-english.eng.grammar.auxiliary english_stage_02 sea_g1_03 sea_g2_02
+english.eng.grammar.auxiliary english_gx_aux english_stage_02 sea_g1_03 sea_g2_02
 english.eng.grammar.auxiliary.basic english_stage_02 sea_g1_03 sea_g2_02 sea_g3_07 sea_g3_08
 english.eng.grammar.auxiliary.perfect english_grammar_exam_01 english_grammar_exam_05 english_v4_02
 english.eng.grammar.auxiliary.idiom english_grammar_exam_01 english_stage_02 sea_g1_03 sea_g2_02
@@ -1668,7 +1668,7 @@ english.eng.grammar.relative.adverb english_grammar_exam_03 english_grammar_exam
 english.eng.grammar.relative.nonrestrictive english_grammar_exam_03 english_grammar_exam_05 english_stage_09 sea_g2_06
 english.eng.grammar.relative.what english_grammar_exam_03 english_grammar_exam_05 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
 english.eng.grammar.relative.compound english_grammar_exam_03 english_stage_10 sea_g2_06 sea_g3_01
-english.eng.grammar.subjunctive english_stage_11 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
+english.eng.grammar.subjunctive english_gx_subj english_stage_11 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
 english.eng.grammar.subjunctive.past english_formats_01 english_grammar_exam_01 english_grammar_exam_05 english_stage_11 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
 english.eng.grammar.subjunctive.pastperfect english_grammar_exam_01 english_stage_12 sea_g2_07 sea_g3_02
 english.eng.grammar.subjunctive.wish english_grammar_exam_01 english_grammar_exam_05 english_stage_11 sea_g2_07 sea_g3_02

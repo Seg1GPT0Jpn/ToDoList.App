@@ -1,0 +1,808 @@
+{
+  "setId": "english_gx_tense",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_tense_001",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Water (   ) at 100 degrees Celsius.",
+      "choices": [
+        "boils",
+        "is boiling",
+        "boiled",
+        "has boiled"
+      ],
+      "answerIndex": 0,
+      "explanation": "不変の真理・一般的事実は現在形。"
+    },
+    {
+      "id": "english_gx_tense_002",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My father usually (   ) to work, but today he is taking the bus.",
+      "choices": [
+        "is walking",
+        "walked",
+        "has walked",
+        "walks"
+      ],
+      "answerIndex": 3,
+      "explanation": "習慣は現在形。今日だけの一時的な行動は進行形（is taking）。"
+    },
+    {
+      "id": "english_gx_tense_003",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The train (   ) at 7:30 tomorrow morning.",
+      "choices": [
+        "left",
+        "has left",
+        "leaves",
+        "had left"
+      ],
+      "answerIndex": 2,
+      "explanation": "時刻表・予定として確定した未来は現在形で表せる。"
+    },
+    {
+      "id": "english_gx_tense_004",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Look at those dark clouds. It (   ) rain.",
+      "choices": [
+        "will",
+        "is going to",
+        "would",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "目の前の兆候にもとづく予測は be going to。"
+    },
+    {
+      "id": "english_gx_tense_005",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"The phone is ringing.\" \"OK, I (   ) it.\"",
+      "choices": [
+        "'ll get",
+        "'m going to get",
+        "get",
+        "got"
+      ],
+      "answerIndex": 0,
+      "explanation": "その場で決めた意志は will。be going to は前から決めていた予定。"
+    },
+    {
+      "id": "english_gx_tense_006",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) dinner when you called me last night.",
+      "choices": [
+        "had",
+        "have had",
+        "am having",
+        "was having"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去のある時点で進行中の動作は過去進行形。"
+    },
+    {
+      "id": "english_gx_tense_007",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) the piano since she was five.",
+      "choices": [
+        "plays",
+        "played",
+        "has played",
+        "is playing"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去から現在までの継続は現在完了（has played / has been playing）。"
+    },
+    {
+      "id": "english_gx_tense_008",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "How many times (   ) Hokkaido?",
+      "choices": [
+        "did you visit",
+        "have you visited",
+        "do you visit",
+        "had you visited"
+      ],
+      "answerIndex": 1,
+      "explanation": "回数をたずねる「今までに何回」は経験の現在完了。"
+    },
+    {
+      "id": "english_gx_tense_009",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "When (   ) your homework?",
+      "choices": [
+        "did you finish",
+        "have you finished",
+        "had you finished",
+        "do you finished"
+      ],
+      "answerIndex": 0,
+      "explanation": "When は過去の一点をたずねるので現在完了と使えない。"
+    },
+    {
+      "id": "english_gx_tense_010",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) my key, so I can't get in now.",
+      "choices": [
+        "lost",
+        "had lost",
+        "was losing",
+        "have lost"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去の出来事が現在に影響（今も鍵がない）＝現在完了の結果用法。"
+    },
+    {
+      "id": "english_gx_tense_011",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) to London. He is not here now.",
+      "choices": [
+        "has been",
+        "went to",
+        "has gone",
+        "had been"
+      ],
+      "answerIndex": 2,
+      "explanation": "have gone to ～「～へ行ってしまった（今はいない）」。have been to は経験・完了。"
+    },
+    {
+      "id": "english_gx_tense_012",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) to the library. I have just come back.",
+      "choices": [
+        "have gone",
+        "have been",
+        "was gone",
+        "had gone"
+      ],
+      "answerIndex": 1,
+      "explanation": "have been to ～「～へ行ってきたところだ」。"
+    },
+    {
+      "id": "english_gx_tense_013",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "By the end of this month, I (   ) here for ten years.",
+      "choices": [
+        "will have worked",
+        "will work",
+        "have worked",
+        "worked"
+      ],
+      "answerIndex": 0,
+      "explanation": "未来のある時点までの継続は未来完了。"
+    },
+    {
+      "id": "english_gx_tense_014",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I recognized him at once, because I (   ) him before.",
+      "choices": [
+        "have met",
+        "met",
+        "was meeting",
+        "had met"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去の時点（recognized）より前のこと＝大過去。"
+    },
+    {
+      "id": "english_gx_tense_015",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She said she (   ) the movie twice.",
+      "choices": [
+        "has seen",
+        "saw",
+        "had seen",
+        "sees"
+      ],
+      "answerIndex": 2,
+      "explanation": "時制の一致：主節が過去で、それより前のことなので過去完了。"
+    },
+    {
+      "id": "english_gx_tense_016",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) here for over an hour, and the bus still hasn't come.",
+      "choices": [
+        "am waiting",
+        "have been waiting",
+        "waited",
+        "had waited"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在まで続いている動作の継続は現在完了進行形。"
+    },
+    {
+      "id": "english_gx_tense_017",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) English for three years before he went to the U.S.",
+      "choices": [
+        "had been studying",
+        "has been studying",
+        "studied",
+        "was studying"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去のある時点までの動作の継続は過去完了進行形。"
+    },
+    {
+      "id": "english_gx_tense_018",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) him since we graduated.",
+      "choices": [
+        "didn't see",
+        "don't see",
+        "hadn't seen",
+        "haven't seen"
+      ],
+      "answerIndex": 3,
+      "explanation": "since 節は過去形、主節は現在完了。"
+    },
+    {
+      "id": "english_gx_tense_019",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the most exciting game I (   ).",
+      "choices": [
+        "ever watched",
+        "had ever watched",
+        "have ever watched",
+        "was ever watching"
+      ],
+      "answerIndex": 2,
+      "explanation": "最上級 + I have ever ～「今までに～した中でいちばん」。"
+    },
+    {
+      "id": "english_gx_tense_020",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the first time I (   ) sushi.",
+      "choices": [
+        "ate",
+        "have eaten",
+        "eat",
+        "had eaten"
+      ],
+      "answerIndex": 1,
+      "explanation": "This is the first time S have + 過去分詞「～するのは初めてだ」。"
+    },
+    {
+      "id": "english_gx_tense_021",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Wait here until I (   ).",
+      "choices": [
+        "come back",
+        "will come back",
+        "came back",
+        "will have come"
+      ],
+      "answerIndex": 0,
+      "explanation": "時の副詞節（until）では未来も現在形。"
+    },
+    {
+      "id": "english_gx_tense_022",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If it (   ) fine tomorrow, we will go on a picnic.",
+      "choices": [
+        "will be",
+        "would be",
+        "was",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "条件の副詞節では未来も現在形。"
+    },
+    {
+      "id": "english_gx_tense_023",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tell me when he (   ).",
+      "choices": [
+        "comes",
+        "came",
+        "will come",
+        "has come"
+      ],
+      "answerIndex": 2,
+      "explanation": "この when 節は tell の目的語（いつ来るのか）＝名詞節。未来は will。"
+    },
+    {
+      "id": "english_gx_tense_024",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wonder if she (   ) us tomorrow.",
+      "choices": [
+        "helps",
+        "will help",
+        "helped",
+        "has helped"
+      ],
+      "answerIndex": 1,
+      "explanation": "if 節が wonder の目的語の名詞節なので will を使う。"
+    },
+    {
+      "id": "english_gx_tense_025",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'll lend you the book when I (   ) it.",
+      "choices": [
+        "have finished",
+        "will finish",
+        "will have finished",
+        "finished"
+      ],
+      "answerIndex": 0,
+      "explanation": "時の副詞節では未来完了の代わりに現在完了を使う。"
+    },
+    {
+      "id": "english_gx_tense_026",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "By the time we (   ) at the theater, the movie will have started.",
+      "choices": [
+        "will arrive",
+        "arrived",
+        "have arrived",
+        "arrive"
+      ],
+      "answerIndex": 3,
+      "explanation": "By the time 節（副詞節）は現在形。主節は未来完了。"
+    },
+    {
+      "id": "english_gx_tense_027",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) this computer for five years. It's getting old.",
+      "choices": [
+        "am having",
+        "had",
+        "have had",
+        "have been having"
+      ],
+      "answerIndex": 2,
+      "explanation": "have（持っている）は状態動詞で進行形にしない。継続は現在完了。"
+    },
+    {
+      "id": "english_gx_tense_028",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The soup (   ) delicious.",
+      "choices": [
+        "is tasting",
+        "tastes",
+        "has tasted it",
+        "tasted to"
+      ],
+      "answerIndex": 1,
+      "explanation": "taste（～な味がする）は状態動詞。"
+    },
+    {
+      "id": "english_gx_tense_029",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) about your offer. Can you give me more time?",
+      "choices": [
+        "am thinking",
+        "think",
+        "have thought it",
+        "was thought"
+      ],
+      "answerIndex": 0,
+      "explanation": "think が「考えをめぐらせている」という動作の意味なら進行形にできる。"
+    },
+    {
+      "id": "english_gx_tense_030",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) always complaining about his job.",
+      "choices": [
+        "was been",
+        "has",
+        "does",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "always + 進行形で話し手のいらだち「いつも～してばかりいる」。"
+    },
+    {
+      "id": "english_gx_tense_031",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ten years (   ) since my grandfather died.",
+      "choices": [
+        "passed",
+        "are passing",
+        "have passed",
+        "had passed"
+      ],
+      "answerIndex": 2,
+      "explanation": "～years have passed since ...「…して以来～年たつ」。"
+    },
+    {
+      "id": "english_gx_tense_032",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My grandfather (   ) ten years ago.",
+      "choices": [
+        "has died",
+        "died",
+        "has been dead",
+        "had died"
+      ],
+      "answerIndex": 1,
+      "explanation": "ago は過去形と使う。"
+    },
+    {
+      "id": "english_gx_tense_033",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My grandfather (   ) for ten years.",
+      "choices": [
+        "has been dead",
+        "has died",
+        "died",
+        "is dead"
+      ],
+      "answerIndex": 0,
+      "explanation": "「10年間死んでいる」は状態の dead で継続を表す。die（瞬間）は継続にできない。"
+    },
+    {
+      "id": "english_gx_tense_034",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I was about to leave home when it (   ) to rain.",
+      "choices": [
+        "had begun",
+        "has begun",
+        "begins",
+        "began"
+      ],
+      "answerIndex": 3,
+      "explanation": "be about to ～ when ...「～しようとしていたそのとき…した」。"
+    },
+    {
+      "id": "english_gx_tense_035",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) to call you, but I forgot.",
+      "choices": [
+        "am going",
+        "will go",
+        "was going",
+        "have gone"
+      ],
+      "answerIndex": 2,
+      "explanation": "was going to ～「～するつもりだった（が実現しなかった）」。"
+    },
+    {
+      "id": "english_gx_tense_036",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The meeting (   ) when I arrived, so I had to wait outside.",
+      "choices": [
+        "held",
+        "was being held",
+        "was holding",
+        "has been held"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形の受動態 was being + 過去分詞「行われている最中だった」。"
+    },
+    {
+      "id": "english_gx_tense_037",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Next year my parents (   ) married for 25 years.",
+      "choices": [
+        "will have been",
+        "will be",
+        "have been",
+        "had been"
+      ],
+      "answerIndex": 0,
+      "explanation": "未来のある時点までの状態の継続は未来完了。"
+    },
+    {
+      "id": "english_gx_tense_038",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I didn't know that she (   ) married.",
+      "choices": [
+        "is being",
+        "has been",
+        "will",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "時制の一致。主節が過去なら、同時のことは過去形。"
+    },
+    {
+      "id": "english_gx_tense_039",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He told me that the earth (   ) round.",
+      "choices": [
+        "was being",
+        "had been",
+        "is",
+        "would be"
+      ],
+      "answerIndex": 2,
+      "explanation": "不変の真理は時制の一致を受けない。"
+    },
+    {
+      "id": "english_gx_tense_040",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We learned that the Meiji Restoration (   ) in 1868.",
+      "choices": [
+        "had taken place",
+        "took place",
+        "has taken place",
+        "takes place"
+      ],
+      "answerIndex": 1,
+      "explanation": "歴史上の事実は時制の一致を受けず過去形のまま。"
+    },
+    {
+      "id": "english_gx_tense_041",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It won't be long (   ) he gets well.",
+      "choices": [
+        "before",
+        "after",
+        "since",
+        "when"
+      ],
+      "answerIndex": 0,
+      "explanation": "It won't be long before ～「まもなく～だろう」。before 節は現在形。"
+    },
+    {
+      "id": "english_gx_tense_042",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Scarcely had I left home (   ) it began to snow.",
+      "choices": [
+        "than",
+        "then",
+        "that",
+        "when"
+      ],
+      "answerIndex": 3,
+      "explanation": "Scarcely had S 過去分詞 when ～「～するとすぐに」。"
+    },
+    {
+      "id": "english_gx_tense_043",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I had hardly (   ) asleep when the alarm rang.",
+      "choices": [
+        "fell",
+        "fall",
+        "fallen",
+        "falling"
+      ],
+      "answerIndex": 2,
+      "explanation": "had hardly + 過去分詞 + when ...。"
+    },
+    {
+      "id": "english_gx_tense_044",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The moment he (   ) the news, he turned pale.",
+      "choices": [
+        "had been hearing",
+        "heard",
+        "hears",
+        "has heard"
+      ],
+      "answerIndex": 1,
+      "explanation": "the moment S + V「～するとすぐに」。過去の話なので過去形。"
+    },
+    {
+      "id": "english_gx_tense_045",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have lived in this town (   ) I was born.",
+      "choices": [
+        "ever since",
+        "for",
+        "during",
+        "from"
+      ],
+      "answerIndex": 0,
+      "explanation": "ever since ～「～以来ずっと」。"
+    },
+    {
+      "id": "english_gx_tense_046",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) on the phone for two hours now.",
+      "choices": [
+        "is talking",
+        "talked",
+        "had talked",
+        "has been talking"
+      ],
+      "answerIndex": 3,
+      "explanation": "for two hours now「もう2時間」今も続いている＝現在完了進行形。"
+    },
+    {
+      "id": "english_gx_tense_047",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［have finished］ the report ②［yesterday］, so I ③［can］ ④［relax］ today.",
+      "choices": [
+        "① have finished",
+        "② yesterday",
+        "③ can",
+        "④ relax"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday は過去の一点：have finished → finished。"
+    },
+    {
+      "id": "english_gx_tense_048",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［will］ call you ②［as soon as］ I ③［will get］ ④［home］.",
+      "choices": [
+        "① will",
+        "② as soon as",
+        "③ will get",
+        "④ home"
+      ],
+      "answerIndex": 2,
+      "explanation": "時の副詞節では未来も現在形：will get → get。"
+    },
+    {
+      "id": "english_gx_tense_049",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She ①［is having］ a car, but she ②［rarely］ ③［drives］ it ④［herself］.",
+      "choices": [
+        "① is having",
+        "② rarely",
+        "③ drives",
+        "④ herself"
+      ],
+      "answerIndex": 0,
+      "explanation": "have（所有）は状態動詞：is having → has。"
+    },
+    {
+      "id": "english_gx_tense_050",
+      "unit": "english.eng.grammar.tense",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "By the time he ①［will arrive］, we ②［will have］ ③［eaten］ ④［dinner］.",
+      "choices": [
+        "① will arrive",
+        "② will have",
+        "③ eaten",
+        "④ dinner"
+      ],
+      "answerIndex": 0,
+      "explanation": "By the time 節は現在形：will arrive → arrives。"
+    }
+  ]
+}

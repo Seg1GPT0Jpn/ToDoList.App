@@ -86,6 +86,7 @@ export 'src/study/yosou_drill.dart';
 export 'src/study/school_drive.dart';
 export 'src/study/school_material.dart';
 export 'src/study/school_word_book.dart';
+export 'src/study/grammar_course.dart';
 export 'src/study/school_lesson.dart';
 export 'src/study/inn_lessons.dart';
 export 'src/study/practice_session.dart';

@@ -1,0 +1,1096 @@
+{
+  "setId": "english_gx_subj",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_subj_001",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) a bird, I could fly to you.",
+      "choices": [
+        "am",
+        "will be",
+        "had been",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在の事実に反する仮定：If S 過去形（be は were）, S would/could + 原形。"
+    },
+    {
+      "id": "english_gx_subj_002",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I knew her address, I (   ) her a letter.",
+      "choices": [
+        "will send",
+        "sent",
+        "would send",
+        "would have sent"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の主節は would + 原形。"
+    },
+    {
+      "id": "english_gx_subj_003",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had had enough money, I (   ) that car.",
+      "choices": [
+        "would buy",
+        "would have bought",
+        "had bought",
+        "will buy"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去の事実に反する仮定：If S had 過去分詞, S would have 過去分詞。"
+    },
+    {
+      "id": "english_gx_subj_004",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If you (   ) harder, you would have passed.",
+      "choices": [
+        "had studied",
+        "studied",
+        "have studied",
+        "would study"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去完了の if 節は had + 過去分詞。"
+    },
+    {
+      "id": "english_gx_subj_005",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If she had taken the medicine, she (   ) better now.",
+      "choices": [
+        "would have felt",
+        "felt",
+        "will feel",
+        "would feel"
+      ],
+      "answerIndex": 3,
+      "explanation": "if 節は過去、主節は now＝現在のことの混合仮定法。"
+    },
+    {
+      "id": "english_gx_subj_006",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I were rich, I (   ) the job last year.",
+      "choices": [
+        "would quit",
+        "quit",
+        "would have quit",
+        "had quit"
+      ],
+      "answerIndex": 2,
+      "explanation": "if 節は現在の状態（rich）、主節は過去（last year）の混合型。"
+    },
+    {
+      "id": "english_gx_subj_007",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish my room (   ) a little bigger.",
+      "choices": [
+        "is",
+        "were",
+        "will be",
+        "has been"
+      ],
+      "answerIndex": 1,
+      "explanation": "I wish + 仮定法過去「（今）～ならいいのに」。"
+    },
+    {
+      "id": "english_gx_subj_008",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) to the party yesterday.",
+      "choices": [
+        "had gone",
+        "went",
+        "would go",
+        "have gone"
+      ],
+      "answerIndex": 0,
+      "explanation": "I wish + 仮定法過去完了「（あのとき）～すればよかった」。"
+    },
+    {
+      "id": "english_gx_subj_009",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish it (   ) raining. I want to go out.",
+      "choices": [
+        "stops",
+        "stopped",
+        "had stopped",
+        "would stop"
+      ],
+      "answerIndex": 3,
+      "explanation": "I wish + would「～してくれればいいのに」（未来への願望・いらだち）。"
+    },
+    {
+      "id": "english_gx_subj_010",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If only I (   ) the answer!",
+      "choices": [
+        "know",
+        "will know",
+        "knew",
+        "have known"
+      ],
+      "answerIndex": 2,
+      "explanation": "If only + 仮定法「～でありさえすれば」。"
+    },
+    {
+      "id": "english_gx_subj_011",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He talks as if he (   ) a teacher.",
+      "choices": [
+        "is being",
+        "were",
+        "will be",
+        "has been"
+      ],
+      "answerIndex": 1,
+      "explanation": "as if + 仮定法過去（主節と同時）。"
+    },
+    {
+      "id": "english_gx_subj_012",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He looked as if he (   ) a ghost.",
+      "choices": [
+        "had seen",
+        "saw",
+        "sees",
+        "has seen"
+      ],
+      "answerIndex": 0,
+      "explanation": "主節より前のことは as if + 過去完了。"
+    },
+    {
+      "id": "english_gx_subj_013",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It's about time you (   ) up your mind.",
+      "choices": [
+        "make",
+        "will make",
+        "had made",
+        "made"
+      ],
+      "answerIndex": 3,
+      "explanation": "It's (about / high) time + 仮定法過去。"
+    },
+    {
+      "id": "english_gx_subj_014",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If it (   ) for the sun, no living thing could survive.",
+      "choices": [
+        "had not been",
+        "is not",
+        "were not",
+        "was not to"
+      ],
+      "answerIndex": 2,
+      "explanation": "If it were not for ～「（今）～がなければ」。"
+    },
+    {
+      "id": "english_gx_subj_015",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If it (   ) for his help, I would have failed.",
+      "choices": [
+        "were not",
+        "had not been",
+        "was not",
+        "has not been"
+      ],
+      "answerIndex": 1,
+      "explanation": "If it had not been for ～「（あのとき）～がなかったら」。"
+    },
+    {
+      "id": "english_gx_subj_016",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) the sun, no living thing could survive.",
+      "choices": [
+        "Without",
+        "Unless",
+        "Except",
+        "If not"
+      ],
+      "answerIndex": 0,
+      "explanation": "Without ～（= But for ～）で if 節の代わり。"
+    },
+    {
+      "id": "english_gx_subj_017",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) your advice, I would have made a big mistake.",
+      "choices": [
+        "Except for",
+        "Unless",
+        "Even if",
+        "But for"
+      ],
+      "answerIndex": 3,
+      "explanation": "But for ～「～がなかったら」。"
+    },
+    {
+      "id": "english_gx_subj_018",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) it not for water, we could not live.",
+      "choices": [
+        "Had",
+        "Should",
+        "Were",
+        "If"
+      ],
+      "answerIndex": 2,
+      "explanation": "If it were not for の倒置 Were it not for ～。"
+    },
+    {
+      "id": "english_gx_subj_019",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) it not been for the storm, we would have arrived on time.",
+      "choices": [
+        "Were",
+        "Had",
+        "Should",
+        "Did"
+      ],
+      "answerIndex": 1,
+      "explanation": "If it had not been for の倒置 Had it not been for ～。"
+    },
+    {
+      "id": "english_gx_subj_020",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I been there, I could have helped you.",
+      "choices": [
+        "Had",
+        "If",
+        "Should",
+        "Were"
+      ],
+      "answerIndex": 0,
+      "explanation": "If の省略による倒置 Had S 過去分詞。"
+    },
+    {
+      "id": "english_gx_subj_021",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) anything happen, call me at once.",
+      "choices": [
+        "Would",
+        "Had",
+        "Were",
+        "Should"
+      ],
+      "answerIndex": 3,
+      "explanation": "If S should ～（万一～なら）の倒置 Should S ～。"
+    },
+    {
+      "id": "english_gx_subj_022",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If you (   ) see Tom, please give him my regards.",
+      "choices": [
+        "would",
+        "had",
+        "should",
+        "were to have"
+      ],
+      "answerIndex": 2,
+      "explanation": "If S should ～「万一～なら」。主節は命令文も可能。"
+    },
+    {
+      "id": "english_gx_subj_023",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If the sun (   ) to rise in the west, I would not change my mind.",
+      "choices": [
+        "was",
+        "were",
+        "is",
+        "had"
+      ],
+      "answerIndex": 1,
+      "explanation": "If S were to ～「仮に～するとしたら」（実現性の低い未来）。"
+    },
+    {
+      "id": "english_gx_subj_024",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A wise man (   ) not have done such a thing.",
+      "choices": [
+        "would",
+        "will",
+        "did",
+        "had"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語に仮定の意味（賢い人なら～しなかっただろう）。"
+    },
+    {
+      "id": "english_gx_subj_025",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) a little more care, you could have avoided the accident.",
+      "choices": [
+        "Without",
+        "But for",
+        "Unless",
+        "With"
+      ],
+      "answerIndex": 3,
+      "explanation": "With ～「～があれば」が if 節の代わり。"
+    },
+    {
+      "id": "english_gx_subj_026",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I ran to the station; (   ), I would have missed the train.",
+      "choices": [
+        "unless",
+        "however",
+        "otherwise",
+        "therefore"
+      ],
+      "answerIndex": 2,
+      "explanation": "otherwise「そうでなければ」が仮定の条件を表す。"
+    },
+    {
+      "id": "english_gx_subj_027",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "To hear him speak English, you (   ) take him for an American.",
+      "choices": [
+        "will",
+        "would",
+        "must",
+        "should have"
+      ],
+      "answerIndex": 1,
+      "explanation": "不定詞が仮定の条件「彼が英語を話すのを聞けば」。"
+    },
+    {
+      "id": "english_gx_subj_028",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The doctor recommended that she (   ) a few days off.",
+      "choices": [
+        "take",
+        "takes",
+        "took",
+        "will take"
+      ],
+      "answerIndex": 0,
+      "explanation": "recommend that 節は原形（仮定法現在）。"
+    },
+    {
+      "id": "english_gx_subj_029",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is essential that each member (   ) the fee by Friday.",
+      "choices": [
+        "pays",
+        "paid",
+        "will pay",
+        "pay"
+      ],
+      "answerIndex": 3,
+      "explanation": "essential / necessary / important that 節は原形（should）。"
+    },
+    {
+      "id": "english_gx_subj_030",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He requested that the meeting (   ) postponed.",
+      "choices": [
+        "is",
+        "was",
+        "be",
+        "will be"
+      ],
+      "answerIndex": 2,
+      "explanation": "request that 節は原形。受動態なら be + 過去分詞。"
+    },
+    {
+      "id": "english_gx_subj_031",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She insisted that he (   ) innocent.",
+      "choices": [
+        "be",
+        "was",
+        "is being",
+        "would be"
+      ],
+      "answerIndex": 1,
+      "explanation": "insist が「事実を主張する」意味のときは直説法（that 節は時制の一致）。「～するよう要求する」なら原形。"
+    },
+    {
+      "id": "english_gx_subj_032",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Suppose you (   ) a million dollars, what would you do?",
+      "choices": [
+        "won",
+        "win",
+        "will win",
+        "had been winning"
+      ],
+      "answerIndex": 0,
+      "explanation": "Suppose / Supposing + 仮定法「もし～だとしたら」。"
+    },
+    {
+      "id": "english_gx_subj_033",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I would have called you if I (   ) your number.",
+      "choices": [
+        "knew",
+        "have known",
+        "would know",
+        "had known"
+      ],
+      "answerIndex": 3,
+      "explanation": "主節が would have なので if 節は過去完了。"
+    },
+    {
+      "id": "english_gx_subj_034",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "What would happen if we (   ) no electricity?",
+      "choices": [
+        "have",
+        "will have",
+        "had",
+        "had had"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在の仮定なので仮定法過去。"
+    },
+    {
+      "id": "english_gx_subj_035",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If he (   ) more careful, he wouldn't make so many mistakes.",
+      "choices": [
+        "is",
+        "were",
+        "had been",
+        "will be"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在の性質についての仮定は仮定法過去。"
+    },
+    {
+      "id": "english_gx_subj_036",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He would have come if he (   ) invited.",
+      "choices": [
+        "had been",
+        "were",
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "explanation": "受動の仮定法過去完了 had been + 過去分詞。"
+    },
+    {
+      "id": "english_gx_subj_037",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I would appreciate it if you (   ) reply soon.",
+      "choices": [
+        "can",
+        "will be",
+        "had",
+        "could"
+      ],
+      "answerIndex": 3,
+      "explanation": "I would appreciate it if you could ～「～していただけるとありがたい」（ていねいな依頼）。"
+    },
+    {
+      "id": "english_gx_subj_038",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It would be nice if you (   ) me with this.",
+      "choices": [
+        "help",
+        "will help",
+        "helped",
+        "had helped"
+      ],
+      "answerIndex": 2,
+      "explanation": "It would be ～ if + 仮定法過去（ていねいな依頼）。"
+    },
+    {
+      "id": "english_gx_subj_039",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish you (   ) me the truth then.",
+      "choices": [
+        "told",
+        "had told",
+        "would tell",
+        "have told"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去のことへの残念な気持ちは I wish + 過去完了。"
+    },
+    {
+      "id": "english_gx_subj_040",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She treats me as though I (   ) a child.",
+      "choices": [
+        "were",
+        "am",
+        "will be",
+        "have been"
+      ],
+      "answerIndex": 0,
+      "explanation": "as though + 仮定法過去。"
+    },
+    {
+      "id": "english_gx_subj_041",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) you, I would accept the offer.",
+      "choices": [
+        "am",
+        "was being",
+        "had been",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "If I were you「私があなたなら」。"
+    },
+    {
+      "id": "english_gx_subj_042",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Even if I (   ) wings, I wouldn't fly to the moon.",
+      "choices": [
+        "have",
+        "will have",
+        "had",
+        "had had"
+      ],
+      "answerIndex": 2,
+      "explanation": "even if + 仮定法過去「たとえ～でも」。"
+    },
+    {
+      "id": "english_gx_subj_043",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is high time the government (   ) action.",
+      "choices": [
+        "take",
+        "took",
+        "takes",
+        "had taken"
+      ],
+      "answerIndex": 1,
+      "explanation": "It is high time + 過去形。"
+    },
+    {
+      "id": "english_gx_subj_044",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had left earlier, I (   ) be sitting here now.",
+      "choices": [
+        "wouldn't",
+        "won't",
+        "hadn't",
+        "didn't"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去の仮定 + 現在の結果（would + 原形）。"
+    },
+    {
+      "id": "english_gx_subj_045",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Had it not rained, the game (   ) held.",
+      "choices": [
+        "would be",
+        "had been",
+        "will be",
+        "would have been"
+      ],
+      "answerIndex": 3,
+      "explanation": "Had it not rained（= If it had not rained）＋仮定法過去完了の主節。"
+    },
+    {
+      "id": "english_gx_subj_046",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"I failed the test.\" \"You (   ) have studied more.\"",
+      "choices": [
+        "would",
+        "could not",
+        "should",
+        "will"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去への後悔・非難 should have + 過去分詞。"
+    },
+    {
+      "id": "english_gx_subj_047",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) rather you didn't tell anyone.",
+      "choices": [
+        "had",
+        "would",
+        "should",
+        "will"
+      ],
+      "answerIndex": 1,
+      "explanation": "I'd rather + S + 過去形「S に～してほしい」。"
+    },
+    {
+      "id": "english_gx_subj_048",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I could have won the race, but I (   ).",
+      "choices": [
+        "didn't",
+        "couldn't",
+        "wouldn't",
+        "hadn't"
+      ],
+      "answerIndex": 0,
+      "explanation": "could have + 過去分詞「～できただろうに（実際はしなかった）」。"
+    },
+    {
+      "id": "english_gx_subj_049",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She looks as if she (   ) sick for a long time.",
+      "choices": [
+        "were",
+        "is",
+        "has",
+        "had been"
+      ],
+      "answerIndex": 3,
+      "explanation": "主節より前から続いていることは as if + 過去完了。"
+    },
+    {
+      "id": "english_gx_subj_050",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If it rains tomorrow, the game (   ) put off.",
+      "choices": [
+        "would be",
+        "would have been",
+        "will be",
+        "were"
+      ],
+      "answerIndex": 2,
+      "explanation": "実現の可能性がある未来の条件は直説法（will）。仮定法との区別。"
+    },
+    {
+      "id": "english_gx_subj_051",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "If it had not been for your help, I couldn't have finished the work.",
+      "choices": [
+        "Thanks to your help, I couldn't finish the work.",
+        "But for your help, I couldn't have finished the work.",
+        "Without your help, I could finish the work.",
+        "Because of your help, I didn't finish the work."
+      ],
+      "answerIndex": 1,
+      "explanation": "If it had not been for = But for = Without。"
+    },
+    {
+      "id": "english_gx_subj_052",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "I'm sorry I didn't study harder.",
+      "choices": [
+        "I wish I had studied harder.",
+        "I wish I studied harder.",
+        "I wish I would study harder.",
+        "I wish I have studied harder."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去への後悔は I wish + 過去完了。"
+    },
+    {
+      "id": "english_gx_subj_053",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "As I don't have a car, I can't drive you home.",
+      "choices": [
+        "If I have a car, I can drive you home.",
+        "If I had had a car, I could drive you home.",
+        "Unless I had a car, I could drive you home.",
+        "If I had a car, I could drive you home."
+      ],
+      "answerIndex": 3,
+      "explanation": "現在の事実の裏返しは仮定法過去。"
+    },
+    {
+      "id": "english_gx_subj_054",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He worked hard, so he succeeded.",
+      "choices": [
+        "If he didn't work hard, he wouldn't succeed.",
+        "If he had worked hard, he would have succeeded.",
+        "If he hadn't worked hard, he wouldn't have succeeded.",
+        "Unless he worked hard, he succeeded."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去の事実の裏返しは仮定法過去完了。"
+    },
+    {
+      "id": "english_gx_subj_055",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Without water, nothing could live.",
+      "choices": [
+        "Had it not been for water, nothing could live.",
+        "Were it not for water, nothing could live.",
+        "If water were, nothing could live.",
+        "Unless water, nothing could live."
+      ],
+      "answerIndex": 1,
+      "explanation": "Were it not for = If it were not for。"
+    },
+    {
+      "id": "english_gx_subj_056",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "I'm sorry you can't come with us.",
+      "choices": [
+        "I wish you could come with us.",
+        "I wish you can come with us.",
+        "I wish you could have come with us.",
+        "I wish you will come with us."
+      ],
+      "answerIndex": 0,
+      "explanation": "現在のことへの残念な気持ちは I wish + 仮定法過去。"
+    },
+    {
+      "id": "english_gx_subj_057",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "A true friend would not betray you.",
+      "choices": [
+        "Because he is a true friend, he will not betray you.",
+        "Though he was a true friend, he betrayed you.",
+        "A true friend will betray you.",
+        "If he were a true friend, he would not betray you."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語に仮定の意味がふくまれる。"
+    },
+    {
+      "id": "english_gx_subj_058",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He speaks as if he knew everything.",
+      "choices": [
+        "In fact, he knows everything.",
+        "In fact, he knew everything.",
+        "In fact, he doesn't know everything.",
+        "In fact, he didn't speak."
+      ],
+      "answerIndex": 2,
+      "explanation": "as if + 仮定法過去は「実際はそうでない」ことを表す。"
+    },
+    {
+      "id": "english_gx_subj_059",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "If I ①［would have］ enough time, I ②［would］ ③［join］ the club ④［too］.",
+      "choices": [
+        "① would have",
+        "② would",
+        "③ join",
+        "④ too"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の if 節は過去形：would have → had。"
+    },
+    {
+      "id": "english_gx_subj_060",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I wish I ①［have］ a brother ②［who］ ③［could］ ④［help］ me.",
+      "choices": [
+        "① have",
+        "② who",
+        "③ could",
+        "④ help"
+      ],
+      "answerIndex": 0,
+      "explanation": "I wish + 仮定法過去：have → had。"
+    },
+    {
+      "id": "english_gx_subj_061",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "If he ①［had］ ②［came］ earlier, he ③［would have］ ④［met］ her.",
+      "choices": [
+        "① had",
+        "② came",
+        "③ would have",
+        "④ met"
+      ],
+      "answerIndex": 1,
+      "explanation": "had + 過去分詞：came → come。"
+    },
+    {
+      "id": "english_gx_subj_062",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The teacher ①［demanded］ that the student ②［submitted］ the essay ③［by］ ④［Friday］.",
+      "choices": [
+        "① demanded",
+        "② submitted",
+        "③ by",
+        "④ Friday"
+      ],
+      "answerIndex": 1,
+      "explanation": "demand that 節は原形：submitted → submit。"
+    },
+    {
+      "id": "english_gx_subj_063",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Had］ it not for your support, I ②［would］ ③［give］ ④［up］.",
+      "choices": [
+        "① Had",
+        "② would",
+        "③ give",
+        "④ up"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在の仮定なので Were it not for：Had → Were。"
+    },
+    {
+      "id": "english_gx_subj_064",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "If I ①［had］ taken the train, I ②［would arrive］ ③［on］ time ④［yesterday］.",
+      "choices": [
+        "① had",
+        "② would arrive",
+        "③ on",
+        "④ yesterday"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday の仮定なので would have arrived。"
+    },
+    {
+      "id": "english_gx_subj_065",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "It's high time ①［we］ ②［go］ home; it's ③［already］ ④［midnight］.",
+      "choices": [
+        "① we",
+        "② go",
+        "③ already",
+        "④ midnight"
+      ],
+      "answerIndex": 1,
+      "explanation": "It's high time + 過去形：go → went。"
+    },
+    {
+      "id": "english_gx_subj_066",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She ①［talks］ as if she ②［has been］ to ③［Paris］ many ④［times］.",
+      "choices": [
+        "① talks",
+        "② has been",
+        "③ Paris",
+        "④ times"
+      ],
+      "answerIndex": 1,
+      "explanation": "as if + 仮定法過去完了（実際は行ったことがない）：has been → had been。"
+    },
+    {
+      "id": "english_gx_subj_067",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "If it ①［will snow］ tomorrow, the school ②［will be］ ③［closed］ ④［all］ day.",
+      "choices": [
+        "① will snow",
+        "② will be",
+        "③ closed",
+        "④ all"
+      ],
+      "answerIndex": 0,
+      "explanation": "条件の副詞節は現在形：will snow → snows。"
+    },
+    {
+      "id": "english_gx_subj_068",
+      "unit": "english.eng.grammar.subjunctive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Should］ you ②［will need］ any help, please ③［feel］ free to ④［ask］.",
+      "choices": [
+        "① Should",
+        "② will need",
+        "③ feel",
+        "④ ask"
+      ],
+      "answerIndex": 1,
+      "explanation": "Should S + 原形：will need → need。"
+    }
+  ]
+}

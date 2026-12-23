@@ -12,6 +12,7 @@ import '../art/paper.dart';
 import 'exam_world_screens.dart';
 import 'realm_style.dart';
 import 'personal_books.dart';
+import 'grammar_course_screen.dart';
 import 'sea_battle_launcher.dart';
 import 'term_cards.dart';
 import '../vocab/vocab_home.dart';
@@ -167,6 +168,7 @@ class _SeaHomeScreenState extends State<SeaHomeScreen> {
             Tab(text: '高1'),
             Tab(text: '高2'),
             Tab(text: '高3'),
+            Tab(text: '入試文法'),
             Tab(text: '単語・熟語'),
             Tab(text: '追加問題'),
             Tab(icon: Icon(Icons.style, size: 16), text: '単語帳練習'),
@@ -242,6 +244,7 @@ class _SeaHomeScreenState extends State<SeaHomeScreen> {
                   _GradeTab(grade: 1, progress: progress),
                   _GradeTab(grade: 2, progress: progress),
                   _GradeTab(grade: 3, progress: progress),
+                  const GrammarCourseTab(),
                   WordBooksTab(progress: progress),
                   _ExtraTab(world: null, sets: extras, progress: progress),
                   VocabHome(books: widget.personalBooks),
