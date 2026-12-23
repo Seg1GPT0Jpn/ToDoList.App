@@ -201,12 +201,15 @@ class _BattleScreenState extends State<BattleScreen>
     deck: [for (final id in widget.progress.battleDeck) CardDef.byId(id)],
     bossRule: widget.ghost ? BossRule.none : BossRules.of(widget.stage),
     // 装備と職業の補正（その教科のバトルで効く装備もある）
-    bonus: _relative
-        ? BattlePower.bonusForStage(
-            Gear.bonusFor(widget.progress, widget.stage.worldId),
-            widget.progress,
-          )
-        : Gear.bonusFor(widget.progress, widget.stage.worldId),
+    // 連れているつくも（仲間の魔物）の効き目も足す（確認用のバトルではつけない）
+    bonus: _withTsukumo(
+      _relative
+          ? BattlePower.bonusForStage(
+              Gear.bonusFor(widget.progress, widget.stage.worldId),
+              widget.progress,
+            )
+          : Gear.bonusFor(widget.progress, widget.stage.worldId),
+    ),
     weakUnits: _weakUnits,
     // 復習の塔の番人は「10問中8問」の試練
     trialWindow: widget.stage.id.startsWith('review_tower') ? 10 : 5,
@@ -218,6 +221,11 @@ class _BattleScreenState extends State<BattleScreen>
         ? Progression.springHpRate
         : 0,
   );
+
+  BattleBonus _withTsukumo(BattleBonus base) =>
+      widget.trial && _mode != BattleMode.wild
+      ? base
+      : TsukumoBox.bonus(widget.progress, base);
 
   /// 敵のセリフ（登場時・撃破時に少しだけ出す）
   String? _speech;

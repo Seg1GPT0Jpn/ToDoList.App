@@ -13,6 +13,7 @@ import '../audio/music_scope.dart';
 import '../battle/battle_screen.dart';
 import '../world/world_map_screen.dart' show openWorldField;
 import 'overworld_game.dart';
+import 'tsukumo_ui.dart';
 
 /// ツヅリ大陸を歩く画面（スティック・十字キー・タップで自由に歩く）
 class OverworldScreen extends StatefulWidget {
@@ -108,6 +109,7 @@ class _OverworldScreenState extends State<OverworldScreen> {
       onExit: _onExit,
       onEncounter: _onEncounter,
       onThing: _onThing,
+      party: _partyLooks(_progressCache),
     );
     _banner = true;
     _bannerTimer?.cancel();
@@ -159,6 +161,59 @@ class _OverworldScreenState extends State<OverworldScreen> {
   }
 
   RpgProgress _progressCache = RpgProgress.initial;
+
+  static List<FollowerLook> _partyLooks(RpgProgress p) => [
+    for (final t in TsukumoBox.party(p))
+      (look: t.look, color: t.color, form: t.form),
+  ];
+
+  /// つくもの画面を開き、もどったら連れている仲間を入れかえる
+  Future<void> _openTsukumo() async {
+    _game?.frozen = true;
+    await Navigator.of(context)
+        .push(MaterialPageRoute<void>(builder: (_) => const TsukumoScreen()));
+    if (!mounted) return;
+    _progressCache = await _services.repository.load();
+    _game?.setParty(_partyLooks(_progressCache));
+    _game?.resume();
+    _focus.requestFocus();
+  }
+
+  /// 勝ったあと：連れている仲間が育ち、倒した魔物が仲間になりたがることがある
+  Future<void> _afterWin(WildMonster m, BattleSummary s) async {
+    var p = await _services.repository.load();
+    final (grown, growth) = TsukumoBox.gainExp(
+      p,
+      TsukumoBox.expFor(_area.level, s),
+    );
+    p = grown;
+    if (growth.isNotEmpty) await _services.repository.save(p);
+    if (!mounted) return;
+    await showGrowthDialog(context, growth);
+    if (!mounted) return;
+    if (Random().nextDouble() < TsukumoBox.befriendChance(s)) {
+      final full = TsukumoBox.isFull(p);
+      final yes = await showBefriendDialog(context, m.kind.enemy, full: full);
+      if (yes && !full) {
+        p = TsukumoBox.add(p, m.kind.enemy, level: max(1, _area.level - 2));
+        await _services.repository.save(p);
+        if (mounted) {
+          ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+            SnackBar(
+              content: Text(
+                TsukumoBox.party(p).any((t) => t.id == p.tsukumo.keys.last)
+                    ? '${m.kind.enemy.name}が仲間になった！ いっしょに歩いてくれる。'
+                    : '${m.kind.enemy.name}が仲間になった！（つくもの画面で連れていける）',
+              ),
+            ),
+          );
+        }
+      }
+    }
+    _progressCache = p;
+    _game?.setParty(_partyLooks(p));
+  }
+
   RpgProgress get _progressNow => _progressCache;
 
   @override
@@ -233,8 +288,10 @@ class _OverworldScreenState extends State<OverworldScreen> {
     );
     if (!mounted) return;
     _progressCache = await _services.repository.load();
-    if (summary?.won ?? false) {
+    if (summary case final s? when s.won) {
       g.defeat(m);
+      await _afterWin(m, s);
+      if (!mounted) return;
     } else {
       g.retreat(m);
     }
@@ -430,6 +487,12 @@ class _OverworldScreenState extends State<OverworldScreen> {
                           overflow: TextOverflow.ellipsis,
                         ),
                       ),
+                    ),
+                    const SizedBox(width: 8),
+                    _RoundButton(
+                      key: const ValueKey('ow-tsukumo'),
+                      icon: Icons.pets,
+                      onTap: _openTsukumo,
                     ),
                     const SizedBox(width: 8),
                     _RoundButton(

@@ -15,6 +15,7 @@ import '../art/hero_painter.dart';
 import '../field/field_game.dart' show MapLayer, NpcToken, tileSize;
 import '../field/field_map.dart';
 import 'ow_art.dart';
+import 'tsukumo_ui.dart' show paintTsukumo;
 
 /// ツヅリ大陸の地図を、フィールドの絵の部品（MapLayer）で描けるようにする
 FieldMap overworldFieldMap(OverworldMapData d) {
@@ -61,9 +62,17 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     required this.onEncounter,
     required this.onThing,
     this.calm = false,
+    this.party = const [],
   });
 
   final OverworldMapData data;
+
+  /// ついてくる仲間（つくも）の姿
+  List<FollowerLook> party;
+  final List<Follower> _followers = [];
+
+  /// 主人公の歩いたあと（新しい順）。仲間はこれをたどってついてくる
+  final List<Vector2> _trail = [];
 
   /// この場所に出る魔物（町では空）
   final List<WildKind> kinds;
@@ -186,6 +195,7 @@ class OverworldGame extends FlameGame with KeyboardEvents {
       Vector2((start.$1 + 0.5) * tileSize, (start.$2 + 0.5) * tileSize),
     );
     world.add(player);
+    _addFollowers();
     _spawnMonsters();
     _fitZoom();
     _followCamera();
@@ -377,9 +387,41 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     }
     if (dir.length > 1) dir.normalize();
     _move(dir, dt);
+    _leaveTrail();
     _followCamera();
     _checkExit();
     _checkMonsters();
+  }
+
+  void _leaveTrail() {
+    final p = player.position;
+    if (_trail.isEmpty || _trail.first.distanceTo(p) > 4) {
+      _trail.insert(0, p.clone());
+      if (_trail.length > 60) _trail.removeLast();
+    }
+    for (var i = 0; i < _followers.length; i++) {
+      final idx = min(_trail.length - 1, (i + 1) * 8);
+      _followers[i].target = _trail[idx];
+    }
+  }
+
+  /// 仲間を入れかえる（つくもの画面から戻ったとき）
+  void setParty(List<FollowerLook> looks) {
+    party = looks;
+    for (final f in _followers) {
+      f.removeFromParent();
+    }
+    _followers.clear();
+    if (!isLoaded) return;
+    _addFollowers();
+  }
+
+  void _addFollowers() {
+    for (var i = 0; i < party.length; i++) {
+      final f = Follower(party[i], player.position.clone());
+      _followers.add(f);
+      world.add(f);
+    }
   }
 
   Vector2 _keyVector() {
@@ -775,5 +817,58 @@ class ExitMarker extends PositionComponent {
       ui.Paint()..color = const ui.Color(0xD9FFF8E7),
     );
     _label.paint(canvas, box.topLeft + const ui.Offset(5, 2));
+  }
+}
+
+/// ついてくる仲間の姿
+typedef FollowerLook = ({String look, int? color, int form});
+
+/// 主人公のあとをついて歩く仲間（つくも）
+class Follower extends PositionComponent {
+  Follower(this.look, Vector2 at)
+    : super(
+        position: at,
+        size: Vector2.all(tileSize * 0.9),
+        anchor: const Anchor(0.5, 0.85),
+      ) {
+    target = at.clone();
+  }
+
+  final FollowerLook look;
+  late Vector2 target;
+  double _t = Random().nextDouble() * 10;
+  double _hop = 0;
+
+  @override
+  void update(double dt) {
+    _t += dt;
+    final to = target - position;
+    final d = to.length;
+    if (d > 0.5) {
+      // 離れるほど速く追いかける
+      final step = min(d, (60 + d * 3) * dt);
+      position += to.normalized() * step;
+      _hop += dt * 9;
+    } else {
+      _hop = 0;
+    }
+    priority = (position.y / tileSize * 10).round() + 4;
+  }
+
+  @override
+  void render(ui.Canvas canvas) {
+    final s = size.x;
+    canvas.drawOval(
+      ui.Rect.fromCenter(
+        center: ui.Offset(s / 2, s * 0.88),
+        width: s * 0.55,
+        height: s * 0.14,
+      ),
+      ui.Paint()..color = const ui.Color(0x38000000),
+    );
+    canvas.save();
+    canvas.translate(0, -sin(_hop).abs() * s * 0.08);
+    paintTsukumo(canvas, s, look.look, look.color, look.form, _t);
+    canvas.restore();
   }
 }

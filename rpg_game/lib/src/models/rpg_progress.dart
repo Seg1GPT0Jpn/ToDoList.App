@@ -52,7 +52,15 @@ class RpgProgress {
     this.claimedRewards = const {},
     this.masteryExp = const {},
     this.masteryVersion = 0,
+    this.tsukumo = const {},
+    this.tsukumoParty = const [],
   });
+
+  /// 仲間になった魔物「つくも」（ID → 姿|名前|色|レベル|経験値）
+  final Map<String, String> tsukumo;
+
+  /// 連れているつくも（最大3体の ID）
+  final List<String> tsukumoParty;
 
   /// 科目ごとの習熟の経験値（学習体系の科目 ID → 累計）。
   /// その科目のバトルで得た経験値がたまる。冒険Lv（全体）とは別に、
@@ -162,6 +170,8 @@ class RpgProgress {
     Set<String>? claimedRewards,
     Map<String, int>? masteryExp,
     int? masteryVersion,
+    Map<String, String>? tsukumo,
+    List<String>? tsukumoParty,
   }) =>
       RpgProgress(
         level: level ?? this.level,
@@ -185,6 +195,8 @@ class RpgProgress {
         claimedRewards: claimedRewards ?? this.claimedRewards,
         masteryExp: masteryExp ?? this.masteryExp,
         masteryVersion: masteryVersion ?? this.masteryVersion,
+        tsukumo: tsukumo ?? this.tsukumo,
+        tsukumoParty: tsukumoParty ?? this.tsukumoParty,
       );
 
   factory RpgProgress.fromMap(Map<String, dynamic>? map) {
@@ -234,6 +246,12 @@ class RpgProgress {
           e.key as String: (e.value as num).toInt(),
       },
       masteryVersion: (map['masteryVersion'] as num?)?.toInt() ?? 0,
+      tsukumo: {
+        for (final e in ((map['tsukumo'] as Map?) ?? const {}).entries)
+          e.key as String: e.value as String,
+      },
+      tsukumoParty:
+          List<String>.from((map['tsukumoParty'] as List?) ?? const []),
     );
   }
 
@@ -261,5 +279,7 @@ class RpgProgress {
         'claimedRewards': claimedRewards.toList()..sort(),
         'masteryExp': masteryExp,
         'masteryVersion': masteryVersion,
+        if (tsukumo.isNotEmpty) 'tsukumo': tsukumo,
+        if (tsukumoParty.isNotEmpty) 'tsukumoParty': tsukumoParty,
       };
 }

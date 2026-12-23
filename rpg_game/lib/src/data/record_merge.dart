@@ -5,6 +5,7 @@ import '../learning/learning_record.dart';
 import '../learning/question_stat.dart';
 import '../meta/journal.dart';
 import '../models/rpg_progress.dart';
+import '../overworld/tsukumo.dart';
 import '../study/school_lesson.dart';
 
 /// 2つの端末・2つのアプリ（つづりクエストとつづりクエストLight）の記録を1つにまとめる。
@@ -128,6 +129,9 @@ class RecordMerge {
       claimedRewards: {...base.claimedRewards, ...other.claimedRewards},
       masteryExp: _maxMap(base.masteryExp, other.masteryExp),
       masteryVersion: max(base.masteryVersion, other.masteryVersion),
+      tsukumo: TsukumoBox.merge(base.tsukumo, other.tsukumo),
+      tsukumoParty:
+          base.tsukumoParty.isNotEmpty ? base.tsukumoParty : other.tsukumoParty,
     );
   }
 
