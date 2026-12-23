@@ -1,5 +1,8 @@
 import 'dart:math';
 import 'dart:ui' as ui;
+
+import '../art/hero_painter.dart';
+
 import 'dart:ui' show Offset, Rect;
 
 import 'package:rpg_game/rpg_game.dart';
@@ -930,30 +933,11 @@ class TerrainArt {
     bool bubble = true,
   }) {
     final cx = r.center.dx, top = r.top + 2 - bob;
-    _shadow(c, r, 16);
-    // 服（すそが広がったローブ）
-    final robe = ui.Path()
-      ..moveTo(cx - 5, top + 13)
-      ..lineTo(cx + 5, top + 13)
-      ..lineTo(cx + 9, r.bottom - 4)
-      ..lineTo(cx - 9, r.bottom - 4)
-      ..close();
-    c.drawPath(robe, _fill(color));
-    c.drawPath(robe, _ink..strokeWidth = 1.1);
-    // 頭
-    c.drawCircle(Offset(cx, top + 8), 6.5, _fill(0xFFFCE3CF));
-    c.drawCircle(Offset(cx, top + 8), 6.5, _ink..strokeWidth = 1.1);
-    // 髪
-    c.drawArc(
-      Rect.fromCircle(center: Offset(cx, top + 8), radius: 6.5),
-      pi,
-      pi,
-      true,
-      _fill(0xFF5D4037),
-    );
-    // 目
-    c.drawCircle(Offset(cx - 2.3, top + 9), 0.9, _fill(0xFF2E2A33));
-    c.drawCircle(Offset(cx + 2.3, top + 9), 0.9, _fill(0xFF2E2A33));
+    // 人の絵は主人公と同じ描き方（光と影のある塗り）で、服の色だけ変える
+    c.save();
+    c.translate(r.left, r.top - bob - r.height * 0.1);
+    paintHero(c, r.width * 1.05, look: HeroLook.villager(color));
+    c.restore();
     // ふきだし（頼みごとがあるときは「！」、ないときは「…」）
     if (!bubble) return;
     final mark = Rect.fromCenter(

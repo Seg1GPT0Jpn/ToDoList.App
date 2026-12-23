@@ -524,15 +524,6 @@ class Roamer extends PositionComponent {
 
   @override
   void render(ui.Canvas canvas) {
-    // 足もとの影
-    canvas.drawOval(
-      ui.Rect.fromCenter(
-        center: ui.Offset(size.x / 2, size.y * 0.92),
-        width: size.x * 0.6,
-        height: size.y * 0.18,
-      ),
-      ui.Paint()..color = const ui.Color(0x33000000),
-    );
     paintHero(canvas, size.x, facing: facing, walk: _walk, moving: moving);
   }
 }

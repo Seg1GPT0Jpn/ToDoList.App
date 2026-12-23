@@ -1,6 +1,8 @@
 import 'dart:math';
 import 'dart:ui';
 
+import 'shaded_canvas.dart';
+
 part 'stationery_painter.dart';
 part 'voyage_monster_painter.dart';
 part 'monster_painter_v4.dart';
@@ -21,12 +23,17 @@ Paint _stroke(double w, [Color c = _ink]) => Paint()
 /// [look]（slime / goblin / bat / golem / knight / dragon）で形を、
 /// [color] で体の色を決める。
 void paintEnemy(
-  Canvas canvas,
+  Canvas rawCanvas,
   double size,
   String look,
   double t, {
   int? color,
+  double shading = 1,
 }) {
+  // 平らな色に光と影をつけて、立体的に見せる
+  final canvas = shading > 0
+      ? ShadedCanvas(rawCanvas, strength: shading)
+      : rawCanvas;
   final c = color == null ? null : Color(color);
   switch (look) {
     case 'goblin':
