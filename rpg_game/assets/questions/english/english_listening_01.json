@@ -483,6 +483,486 @@
       "answerIndex": 0,
       "explanation": "半分運ぶと申し出ている。",
       "listen": true
+    },
+    {
+      "id": "english_listening_01_031",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。How much is the T-shirt today?",
+      "sentence": "A: Excuse me, how much is this T-shirt?\nB: It's twenty dollars, but it's thirty percent off today.",
+      "choices": [
+        "$14.",
+        "$20.",
+        "$30.",
+        "$17."
+      ],
+      "answerIndex": 0,
+      "explanation": "20ドルの30%引きなので14ドル。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_032",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。When will B finish the report?",
+      "sentence": "A: Did you finish your report?\nB: Not yet. I'll finish it after dinner.",
+      "choices": [
+        "Before dinner.",
+        "Now.",
+        "Tomorrow morning.",
+        "After dinner."
+      ],
+      "answerIndex": 3,
+      "explanation": "after dinner と言っている。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_033",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What will B drink?",
+      "sentence": "A: What would you like to drink?\nB: Coffee, please. Oh, wait. I'll have orange juice instead.",
+      "choices": [
+        "Coffee.",
+        "Tea.",
+        "Orange juice.",
+        "Water."
+      ],
+      "answerIndex": 2,
+      "explanation": "最後に instead（代わりに）とオレンジジュースを選んだ。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_034",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What time is it now?",
+      "sentence": "A: The train leaves at 10:15.\nB: Then we have twenty minutes. Let's buy some snacks.",
+      "choices": [
+        "10:15.",
+        "9:55.",
+        "10:35.",
+        "10:00."
+      ],
+      "answerIndex": 1,
+      "explanation": "10:15の20分前なので9:55。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_035",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。Why isn't Tom coming?",
+      "sentence": "A: Is Tom coming to the party?\nB: He wanted to, but he has a cold.",
+      "choices": [
+        "He is sick.",
+        "He is busy.",
+        "He forgot.",
+        "He doesn't like parties."
+      ],
+      "answerIndex": 0,
+      "explanation": "has a cold（かぜをひいている）。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_036",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。Where are the keys?",
+      "sentence": "A: Where did you put my keys?\nB: I saw them on the kitchen table.",
+      "choices": [
+        "In the car.",
+        "In her bag.",
+        "On the sofa.",
+        "On the kitchen table."
+      ],
+      "answerIndex": 3,
+      "explanation": "on the kitchen table と言っている。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_037",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。How does B go to school on rainy days?",
+      "sentence": "A: How do you go to school?\nB: Usually by bike, but when it rains, I take the bus.",
+      "choices": [
+        "By bike.",
+        "On foot.",
+        "By bus.",
+        "By car."
+      ],
+      "answerIndex": 2,
+      "explanation": "雨の日はバス。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_038",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。When will they play tennis?",
+      "sentence": "A: Let's play tennis on Saturday.\nB: Sorry, I have a piano lesson. How about Sunday?\nA: OK.",
+      "choices": [
+        "On Saturday.",
+        "On Sunday.",
+        "On Friday.",
+        "Today."
+      ],
+      "answerIndex": 1,
+      "explanation": "土曜はピアノなので日曜に変更。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_039",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。When should A return the dictionary?",
+      "sentence": "A: Can I borrow your dictionary?\nB: Sure, but I need it back by Friday.",
+      "choices": [
+        "By Friday.",
+        "Next month.",
+        "Tomorrow.",
+        "On Monday."
+      ],
+      "answerIndex": 0,
+      "explanation": "by Friday（金曜までに）。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_040",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What is A looking for?",
+      "sentence": "A: I'm looking for a birthday present for my sister.\nB: How about this scarf? It's popular with young people.",
+      "choices": [
+        "A scarf for himself.",
+        "A new bag.",
+        "A birthday card.",
+        "A present for his sister."
+      ],
+      "answerIndex": 3,
+      "explanation": "姉妹へのプレゼントを探している。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_041",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What day is it today?",
+      "sentence": "A: The museum is closed on Mondays.\nB: Then let's go tomorrow. It's Tuesday.",
+      "choices": [
+        "Tuesday.",
+        "Sunday.",
+        "Monday.",
+        "Wednesday."
+      ],
+      "answerIndex": 2,
+      "explanation": "明日が火曜日なので今日は月曜日。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_042",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。Where is the cat?",
+      "sentence": "A: Have you seen my cat?\nB: I think she's sleeping under the bed.",
+      "choices": [
+        "On the bed.",
+        "Under the bed.",
+        "In the garden.",
+        "Behind the door."
+      ],
+      "answerIndex": 1,
+      "explanation": "under the bed と言っている。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_043",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。How many girls are in the class?",
+      "sentence": "A: How many students are in your class?\nB: Thirty-two. Sixteen boys and sixteen girls.",
+      "choices": [
+        "16.",
+        "32.",
+        "30.",
+        "60."
+      ],
+      "answerIndex": 0,
+      "explanation": "sixteen girls。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_044",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。Why is B happy?",
+      "sentence": "A: Why are you so happy?\nB: My team won the soccer game yesterday.",
+      "choices": [
+        "B got a present.",
+        "B passed a test.",
+        "It is B's birthday.",
+        "B's team won a game."
+      ],
+      "answerIndex": 3,
+      "explanation": "サッカーの試合に勝った。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_045",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。Why can't B go hiking?",
+      "sentence": "A: Would you like to go hiking?\nB: I'd love to, but I hurt my leg last week.",
+      "choices": [
+        "B is too busy.",
+        "B doesn't like hiking.",
+        "B hurt a leg.",
+        "The weather is bad."
+      ],
+      "answerIndex": 2,
+      "explanation": "足をけがした。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_046",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。When do the doors open?",
+      "sentence": "A: What time does the concert start?\nB: At seven. But the doors open thirty minutes before.",
+      "choices": [
+        "At 7:00.",
+        "At 6:30.",
+        "At 7:30.",
+        "At 6:00."
+      ],
+      "answerIndex": 1,
+      "explanation": "7時の30分前。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_047",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。How will the weather be tomorrow afternoon?",
+      "sentence": "A: Is it going to rain tomorrow?\nB: The news says it'll be cloudy in the morning and sunny in the afternoon.",
+      "choices": [
+        "Sunny.",
+        "Rainy.",
+        "Cloudy.",
+        "Snowy."
+      ],
+      "answerIndex": 0,
+      "explanation": "午後は晴れ。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_048",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What does A ask B to do?",
+      "sentence": "A: Could you take a picture of us?\nB: Sure. Everyone, say cheese!",
+      "choices": [
+        "Buy a camera.",
+        "Say hello.",
+        "Make some cheese.",
+        "Take a photo."
+      ],
+      "answerIndex": 3,
+      "explanation": "写真をとってほしいと頼んでいる。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_049",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What is the problem?",
+      "sentence": "A: I'd like two tickets for the movie at five.\nB: Sorry, it's sold out. There are seats for the seven o'clock show.",
+      "choices": [
+        "The movie is too long.",
+        "A has no money.",
+        "The five o'clock show is full.",
+        "The theater is closed."
+      ],
+      "answerIndex": 2,
+      "explanation": "sold out（売り切れ）。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_050",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。How long has B lived in Japan?",
+      "sentence": "A: Where are you from?\nB: I'm from Canada, but I've lived in Japan for five years.",
+      "choices": [
+        "Five months.",
+        "Five years.",
+        "Two years.",
+        "Since childhood."
+      ],
+      "answerIndex": 1,
+      "explanation": "for five years。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_051",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。Where should A carry the box?",
+      "sentence": "A: Do you need any help?\nB: Yes, could you carry this box to the second floor?",
+      "choices": [
+        "To the second floor.",
+        "To the first floor.",
+        "Outside.",
+        "To the car."
+      ],
+      "answerIndex": 0,
+      "explanation": "to the second floor。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_052",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What did B do last weekend?",
+      "sentence": "A: What did you do last weekend?\nB: I visited my grandparents in Osaka.",
+      "choices": [
+        "Went shopping.",
+        "Studied at home.",
+        "Played baseball.",
+        "Visited grandparents."
+      ],
+      "answerIndex": 3,
+      "explanation": "祖父母を訪ねた。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_053",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。How will they probably go?",
+      "sentence": "A: The bus is late again.\nB: Let's take a taxi. We can't be late for the meeting.",
+      "choices": [
+        "By bus.",
+        "On foot.",
+        "By taxi.",
+        "By train."
+      ],
+      "answerIndex": 2,
+      "explanation": "タクシーで行こうと言っている。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_054",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What color is B's umbrella?",
+      "sentence": "A: Is this your umbrella?\nB: No, mine is blue. That one is black.",
+      "choices": [
+        "Black.",
+        "Blue.",
+        "Red.",
+        "White."
+      ],
+      "answerIndex": 1,
+      "explanation": "mine is blue。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_055",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。Why do they eat out?",
+      "sentence": "A: Shall I cook dinner tonight?\nB: Thanks, but let's eat out. It's your birthday!",
+      "choices": [
+        "It's A's birthday.",
+        "There is no food.",
+        "B is tired.",
+        "The kitchen is broken."
+      ],
+      "answerIndex": 0,
+      "explanation": "A の誕生日だから。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_056",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。How was the test for B?",
+      "sentence": "A: How was the math test?\nB: Easier than I expected. I got 90 points.",
+      "choices": [
+        "Very difficult.",
+        "It was canceled.",
+        "B failed it.",
+        "Easier than expected."
+      ],
+      "answerIndex": 3,
+      "explanation": "easier than I expected。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_057",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。Where will they meet?",
+      "sentence": "A: Where should we meet?\nB: Let's meet in front of the bookstore near the station.",
+      "choices": [
+        "At the station gate.",
+        "In the library.",
+        "In front of the bookstore.",
+        "At a cafe."
+      ],
+      "answerIndex": 2,
+      "explanation": "in front of the bookstore。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_058",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。How much of the book is left?",
+      "sentence": "A: Have you finished reading the book I lent you?\nB: Almost. I have only one chapter left.",
+      "choices": [
+        "Half of it.",
+        "One chapter.",
+        "All of it.",
+        "Two pages."
+      ],
+      "answerIndex": 1,
+      "explanation": "only one chapter left。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_059",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What will B do first?",
+      "sentence": "A: Do you want to watch TV?\nB: Not now. I have to clean my room first.",
+      "choices": [
+        "Clean the room.",
+        "Watch TV.",
+        "Do homework.",
+        "Go out."
+      ],
+      "answerIndex": 0,
+      "explanation": "まず部屋をそうじする。",
+      "listen": true
+    },
+    {
+      "id": "english_listening_01_060",
+      "unit": "english.eng.listening.listening.short",
+      "category": "reading",
+      "prompt": "会話を聞いて答えよう。What will they do?",
+      "sentence": "A: The restaurant is full. We have to wait for forty minutes.\nB: That's too long. Let's try the one across the street.",
+      "choices": [
+        "Wait forty minutes.",
+        "Go home.",
+        "Cook at home.",
+        "Go to another restaurant."
+      ],
+      "answerIndex": 3,
+      "explanation": "向かいの店に行こうと言っている。",
+      "listen": true
     }
   ]
 }

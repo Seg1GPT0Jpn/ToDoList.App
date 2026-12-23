@@ -423,6 +423,426 @@
       ],
       "answerIndex": 2,
       "explanation": "倍数 + as many 名詞 as。"
+    },
+    {
+      "id": "english_order_01_031",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「私は昨日から何も食べていない」に合う英文は？",
+      "choices": [
+        "I haven't anything eaten since yesterday.",
+        "I haven't eaten since anything yesterday.",
+        "I haven't eaten anything since yesterday.",
+        "I eaten haven't anything since yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "have + 過去分詞 + 目的語 + since ～。"
+    },
+    {
+      "id": "english_order_01_032",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「この映画は二度見る価値がある」に合う英文は？",
+      "choices": [
+        "This movie is watching worth twice.",
+        "This movie is worth watching twice.",
+        "This movie worth is watching twice.",
+        "This is movie worth watching twice."
+      ],
+      "answerIndex": 1,
+      "explanation": "be worth ～ing「～する価値がある」。"
+    },
+    {
+      "id": "english_order_01_033",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「彼に会うのは楽しみだ」に合う英文は？",
+      "choices": [
+        "I'm looking forward to seeing him.",
+        "I'm looking to forward seeing him.",
+        "I'm looking forward seeing to him.",
+        "I'm forward looking to seeing him."
+      ],
+      "answerIndex": 0,
+      "explanation": "look forward to ～ing。"
+    },
+    {
+      "id": "english_order_01_034",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「その知らせを聞いて私たちは驚いた」に合う英文は？",
+      "choices": [
+        "We were to surprised hear the news.",
+        "We surprised were to hear the news.",
+        "We were surprised hear to the news.",
+        "We were surprised to hear the news."
+      ],
+      "answerIndex": 3,
+      "explanation": "感情の原因を表す to 不定詞。"
+    },
+    {
+      "id": "english_order_01_035",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「窓を開けたままにしないで」に合う英文は？",
+      "choices": [
+        "Don't leave open the window.",
+        "Don't the window leave open.",
+        "Don't leave the window open.",
+        "Don't open leave the window."
+      ],
+      "answerIndex": 2,
+      "explanation": "leave + O + C「O を C のままにする」。"
+    },
+    {
+      "id": "english_order_01_036",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「私は兄ほど背が高くない」に合う英文は？",
+      "choices": [
+        "I'm as not tall as my brother.",
+        "I'm not as tall as my brother.",
+        "I'm not tall as as my brother.",
+        "I'm not as my brother as tall."
+      ],
+      "answerIndex": 1,
+      "explanation": "not as ～ as ...「…ほど～でない」。"
+    },
+    {
+      "id": "english_order_01_037",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「これは私が今まで見た中でいちばん美しい花だ」に合う英文は？",
+      "choices": [
+        "This is the most beautiful flower I have ever seen.",
+        "This is the most beautiful flower I ever have seen.",
+        "This is the flower most beautiful I have ever seen.",
+        "This is most the beautiful flower I have ever seen."
+      ],
+      "answerIndex": 0,
+      "explanation": "最上級 + I have ever seen。"
+    },
+    {
+      "id": "english_order_01_038",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「彼女は私に宿題を手伝ってくれるよう頼んだ」に合う英文は？",
+      "choices": [
+        "She asked to me help her with her homework.",
+        "She asked me help to her with her homework.",
+        "She me asked to help her with her homework.",
+        "She asked me to help her with her homework."
+      ],
+      "answerIndex": 3,
+      "explanation": "ask + 人 + to ～ / help + 人 + with ～。"
+    },
+    {
+      "id": "english_order_01_039",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「何か温かい飲み物がほしい」に合う英文は？",
+      "choices": [
+        "I want hot something to drink.",
+        "I want something to drink hot.",
+        "I want something hot to drink.",
+        "I want to drink something hot to."
+      ],
+      "answerIndex": 2,
+      "explanation": "something + 形容詞 + to 不定詞。"
+    },
+    {
+      "id": "english_order_01_040",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「この箱は重すぎて私には運べない」に合う英文は？",
+      "choices": [
+        "This box is too heavy to me for carry.",
+        "This box is too heavy for me to carry.",
+        "This box is heavy too for me to carry.",
+        "This box too is heavy for me to carry."
+      ],
+      "answerIndex": 1,
+      "explanation": "too ～ for 人 to ...「重すぎて…できない」。"
+    },
+    {
+      "id": "english_order_01_041",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「その仕事を終えるのに3日かかった」に合う英文は？",
+      "choices": [
+        "It took three days to finish the work.",
+        "It took to finish three days the work.",
+        "It three days took to finish the work.",
+        "It took three days finish to the work."
+      ],
+      "answerIndex": 0,
+      "explanation": "It takes + 時間 + to ～。"
+    },
+    {
+      "id": "english_order_01_042",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「もし時間があれば手伝うのに」に合う英文は？",
+      "choices": [
+        "If I have time, I would help you.",
+        "If I had time, I will help you.",
+        "If had I time, I would help you.",
+        "If I had time, I would help you."
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去。"
+    },
+    {
+      "id": "english_order_01_043",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「彼がどこに住んでいるか知っていますか」に合う英文は？",
+      "choices": [
+        "Do you know where does he live?",
+        "Do you know he lives where?",
+        "Do you know where he lives?",
+        "Do you know where lives he?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問は「疑問詞 + 主語 + 動詞」。"
+    },
+    {
+      "id": "english_order_01_044",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「私は彼女にもう一度会いたいと思っている」に合う英文は？",
+      "choices": [
+        "I hope see to her again.",
+        "I hope to see her again.",
+        "I hope to her see again.",
+        "I to hope see her again."
+      ],
+      "answerIndex": 1,
+      "explanation": "hope to ～。"
+    },
+    {
+      "id": "english_order_01_045",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「英語を話すことは難しくない」に合う英文は？",
+      "choices": [
+        "Speaking English is not difficult.",
+        "English speaking is not difficult.",
+        "Speaking is English not difficult.",
+        "Speaking English not is difficult."
+      ],
+      "answerIndex": 0,
+      "explanation": "動名詞が主語。"
+    },
+    {
+      "id": "english_order_01_046",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「父は私に新しい自転車を買ってくれた」に合う英文は？",
+      "choices": [
+        "My father bought a new bike me.",
+        "My father me bought a new bike.",
+        "My father bought new me a bike.",
+        "My father bought me a new bike."
+      ],
+      "answerIndex": 3,
+      "explanation": "buy + 人 + 物。"
+    },
+    {
+      "id": "english_order_01_047",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「その歌は世界中で歌われている」に合う英文は？",
+      "choices": [
+        "The song sung is all over the world.",
+        "The song is all over sung the world.",
+        "The song is sung all over the world.",
+        "The song is singing all over the world."
+      ],
+      "answerIndex": 2,
+      "explanation": "受動態 be + 過去分詞。"
+    },
+    {
+      "id": "english_order_01_048",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「彼は図書館で勉強していた生徒だ」に合う英文は？",
+      "choices": [
+        "He is the student was studying who in the library.",
+        "He is the student who was studying in the library.",
+        "He is who the student was studying in the library.",
+        "He is the student who studying was in the library."
+      ],
+      "answerIndex": 1,
+      "explanation": "関係代名詞 who。"
+    },
+    {
+      "id": "english_order_01_049",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「明日雨が降ったら、家にいるつもりだ」に合う英文は？",
+      "choices": [
+        "If it rains tomorrow, I will stay home.",
+        "If it will rain tomorrow, I will stay home.",
+        "If it rains tomorrow, I stay will home.",
+        "If rains it tomorrow, I will stay home."
+      ],
+      "answerIndex": 0,
+      "explanation": "条件の if 節では未来も現在形。"
+    },
+    {
+      "id": "english_order_01_050",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「彼女はピアノをひくのが得意だ」に合う英文は？",
+      "choices": [
+        "She is good playing at the piano.",
+        "She is at good playing the piano.",
+        "She good is at playing the piano.",
+        "She is good at playing the piano."
+      ],
+      "answerIndex": 3,
+      "explanation": "be good at ～ing。"
+    },
+    {
+      "id": "english_order_01_051",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「どちらのかばんがあなたのものですか」に合う英文は？",
+      "choices": [
+        "Which is bag yours?",
+        "Bag which is yours?",
+        "Which bag is yours?",
+        "Which yours is bag?"
+      ],
+      "answerIndex": 2,
+      "explanation": "Which + 名詞 + is ～?"
+    },
+    {
+      "id": "english_order_01_052",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「私はちょうど宿題を終えたところだ」に合う英文は？",
+      "choices": [
+        "I have finished just my homework.",
+        "I have just finished my homework.",
+        "I just have finished homework my.",
+        "I finished have just my homework."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在完了の完了用法、just は have と過去分詞の間。"
+    },
+    {
+      "id": "english_order_01_053",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「私たちは彼をリーダーに選んだ」に合う英文は？",
+      "choices": [
+        "We chose him as our leader.",
+        "We chose as him our leader.",
+        "We him chose as our leader.",
+        "We chose our leader him as."
+      ],
+      "answerIndex": 0,
+      "explanation": "choose + 人 + as ～。"
+    },
+    {
+      "id": "english_order_01_054",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「彼女は朝ごはんを食べずに家を出た」に合う英文は？",
+      "choices": [
+        "She left home without breakfast eating.",
+        "She left without home eating breakfast.",
+        "She without eating left home breakfast.",
+        "She left home without eating breakfast."
+      ],
+      "answerIndex": 3,
+      "explanation": "without ～ing「～せずに」。"
+    },
+    {
+      "id": "english_order_01_055",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「この町には見るべき場所がたくさんある」に合う英文は？",
+      "choices": [
+        "There are many to see places in this town.",
+        "There are places many to see in this town.",
+        "There are many places to see in this town.",
+        "There many are places to see in this town."
+      ],
+      "answerIndex": 2,
+      "explanation": "形容詞的用法の to 不定詞。"
+    },
+    {
+      "id": "english_order_01_056",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「私の兄は医者になった」に合う英文は？",
+      "choices": [
+        "My brother a doctor became.",
+        "My brother became a doctor.",
+        "My brother became doctor a.",
+        "Became my brother a doctor."
+      ],
+      "answerIndex": 1,
+      "explanation": "SVC：become + 名詞。"
+    },
+    {
+      "id": "english_order_01_057",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「あなたはどのくらいここに住んでいますか」に合う英文は？",
+      "choices": [
+        "How long have you lived here?",
+        "How long you have lived here?",
+        "How have you long lived here?",
+        "How long have lived you here?"
+      ],
+      "answerIndex": 0,
+      "explanation": "How long + have + 主語 + 過去分詞。"
+    },
+    {
+      "id": "english_order_01_058",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「その映画は私を悲しくさせた」に合う英文は？",
+      "choices": [
+        "The movie made sad me.",
+        "The movie me made sad.",
+        "The movie made me sadly.",
+        "The movie made me sad."
+      ],
+      "answerIndex": 3,
+      "explanation": "make + O + C。"
+    },
+    {
+      "id": "english_order_01_059",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「彼女は泣き出しそうに見えた」に合う英文は？",
+      "choices": [
+        "She looked as if going she were to cry.",
+        "She looked if as she were going to cry.",
+        "She looked as if she were going to cry.",
+        "She as if looked she were going to cry."
+      ],
+      "answerIndex": 2,
+      "explanation": "as if + 仮定法「まるで～かのように」。"
+    },
+    {
+      "id": "english_order_01_060",
+      "unit": "english.eng.structure.order",
+      "category": "usage",
+      "prompt": "「私は彼が来るまで待った」に合う英文は？",
+      "choices": [
+        "I waited he until came.",
+        "I waited until he came.",
+        "I until waited he came.",
+        "I waited until came he."
+      ],
+      "answerIndex": 1,
+      "explanation": "until「～するまで」。"
     }
   ]
 }
