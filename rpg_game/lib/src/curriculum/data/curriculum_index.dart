@@ -16,8 +16,8 @@ final Map<String, List<String>> curriculumUnitSets = {
 };
 
 const _counts = r'''
-english 2424
-english.eng 2424
+english 2623
+english.eng 2623
 english.eng.vocab 375
 english.eng.vocab.basic 169
 english.eng.vocab.basic.meaning 139
@@ -35,7 +35,7 @@ english.eng.vocab.idiom.collocation 1
 english.eng.vocab.synonym 11
 english.eng.vocab.synonym.synonym 10
 english.eng.vocab.synonym.usage 1
-english.eng.grammar 1468
+english.eng.grammar 1667
 english.eng.grammar.sentence 37
 english.eng.grammar.sentence.pattern 12
 english.eng.grammar.sentence.verb 14
@@ -48,7 +48,7 @@ english.eng.grammar.auxiliary 121
 english.eng.grammar.auxiliary.basic 23
 english.eng.grammar.auxiliary.perfect 8
 english.eng.grammar.auxiliary.idiom 12
-english.eng.grammar.passive 33
+english.eng.grammar.passive 97
 english.eng.grammar.passive.basic 19
 english.eng.grammar.passive.advanced 6
 english.eng.grammar.infinitive 166
@@ -81,7 +81,7 @@ english.eng.grammar.subjunctive.past 46
 english.eng.grammar.subjunctive.pastperfect 8
 english.eng.grammar.subjunctive.wish 7
 english.eng.grammar.subjunctive.advanced 24
-english.eng.grammar.conj 63
+english.eng.grammar.conj 136
 english.eng.grammar.conj.coordinate 12
 english.eng.grammar.conj.subordinate 19
 english.eng.grammar.conj.noun 7
@@ -93,7 +93,7 @@ english.eng.grammar.adjadv 21
 english.eng.grammar.adjadv.adjective 7
 english.eng.grammar.adjadv.adverb 5
 english.eng.grammar.adjadv.preposition 9
-english.eng.grammar.negation 23
+english.eng.grammar.negation 85
 english.eng.grammar.negation.partial 5
 english.eng.grammar.negation.idiom 7
 english.eng.structure 222
@@ -1640,7 +1640,7 @@ english.eng.grammar.auxiliary english_gx_aux english_stage_02 sea_g1_03 sea_g2_0
 english.eng.grammar.auxiliary.basic english_stage_02 sea_g1_03 sea_g2_02 sea_g3_07 sea_g3_08
 english.eng.grammar.auxiliary.perfect english_grammar_exam_01 english_grammar_exam_05 english_v4_02
 english.eng.grammar.auxiliary.idiom english_grammar_exam_01 english_stage_02 sea_g1_03 sea_g2_02
-english.eng.grammar.passive sea_g1_07
+english.eng.grammar.passive english_gx_voice sea_g1_07
 english.eng.grammar.passive.basic english_grammar_exam_01 english_grammar_exam_05 sea_g1_07 sea_g3_07 sea_g3_08
 english.eng.grammar.passive.advanced english_grammar_exam_01 english_v4_02
 english.eng.grammar.infinitive english_gx_inf english_stage_03 english_stage_04 sea_g1_04 sea_g2_03 sea_g3_07
@@ -1673,7 +1673,7 @@ english.eng.grammar.subjunctive.past english_formats_01 english_grammar_exam_01 
 english.eng.grammar.subjunctive.pastperfect english_grammar_exam_01 english_stage_12 sea_g2_07 sea_g3_02
 english.eng.grammar.subjunctive.wish english_grammar_exam_01 english_grammar_exam_05 english_stage_11 sea_g2_07 sea_g3_02
 english.eng.grammar.subjunctive.advanced english_grammar_exam_01 english_grammar_exam_05 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
-english.eng.grammar.conj sea_g1_11 sea_g2_11
+english.eng.grammar.conj english_gx_conj sea_g1_11 sea_g2_11
 english.eng.grammar.conj.coordinate english_grammar_exam_03 english_shonan_104_ec1_01 english_shonan_104_ec1_grammar_01 sea_g1_11 sea_g1_12
 english.eng.grammar.conj.subordinate english_grammar_exam_03 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 sea_g1_11
 english.eng.grammar.conj.noun english_grammar_exam_03 english_grammar_exam_05 sea_g1_11 sea_g2_11
@@ -1684,7 +1684,7 @@ english.eng.grammar.pronoun.article english_grammar_exam_04 english_shonan_104_e
 english.eng.grammar.adjadv.adjective english_grammar_exam_04 english_v4_01 sea_g1_12
 english.eng.grammar.adjadv.adverb english_grammar_exam_04 english_v4_01
 english.eng.grammar.adjadv.preposition english_grammar_exam_04 english_stage_exam_01 english_v4_01 sea_g1_12
-english.eng.grammar.negation sea_g2_09
+english.eng.grammar.negation english_gx_neg sea_g2_09
 english.eng.grammar.negation.partial english_grammar_exam_04 sea_g2_09
 english.eng.grammar.negation.idiom english_grammar_exam_04 sea_g2_09
 english.eng.structure.special english_stage_13 sea_g2_10 sea_g3_03 sea_g3_04 sea_g3_05

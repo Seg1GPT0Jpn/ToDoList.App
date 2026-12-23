@@ -67,3 +67,55 @@ Q = [
 ('e','The singer [is known] [*by] [young people] [all over] Japan.','「～に知られている」は be known to：by → to。'),
 ('e','She [was] [*laughed] by [her] classmates [for] her mistake.','laugh at の受動は前置詞を残す：laughed → laughed at。'),
 ]
+
+NOTE = {
+'summary': '受動態は「何が主語になっているか」を見抜く文法。能動態の目的語が主語になり、動詞は be + 過去分詞。時制・助動詞・進行形・完了形と組み合わせたときの形、群動詞の前置詞の残し方、by 以外の前置詞が入試の中心。',
+'sections': [
+ ('受動態の基本形と時制', [
+   '基本は be + 過去分詞。時制は be 動詞が表す（is / was / will be）。',
+   '進行形の受動は be being + 過去分詞、完了形の受動は have been + 過去分詞。',
+   '助動詞の受動は 助動詞 + be + 過去分詞（must be done / should have been done）。',
+   '自動詞（happen / occur / appear / belong / consist）は受動態にならない。',
+ ], [('The bridge is being repaired now.', '橋は今修理中だ'), ('The work must be finished by noon.', 'その仕事は正午までに終えなければならない')]),
+ ('第4文型・第5文型の受動態', [
+   'SVOO は2通り：I was given a book. ／ A book was given (to) me.',
+   'buy / make / cook などは物を主語にするのが普通（A cake was made for me）。',
+   'SVOC は O を主語にし、C をそのまま残す：He was elected captain.',
+   '知覚・使役の原形不定詞は受動で to 不定詞になる：He was seen to enter. ／ I was made to wait.',
+   'let の受動は be allowed to で言い換える。',
+ ], [('He was made to wait for an hour.', '彼は1時間待たされた')]),
+ ('群動詞の受動態', [
+   '動詞 + 前置詞・副詞はひとかたまりで受動にし、前置詞・副詞を残す。',
+   'laugh at → be laughed at、look after → be looked after、put off → be put off。',
+   'speak to → be spoken to、take care of → be taken care of、run over → be run over。',
+ ], [('The child was taken care of by his aunt.', 'その子はおばに世話をされた')]),
+ ('by 以外の前置詞をとる受動態', [
+   'be known to（～に知られている）／ be known for（～で有名）／ be known as（～として知られる）／ be known by（～で判断される）。',
+   'be covered with、be filled with、be satisfied with、be pleased with、be surprised at、be interested in。',
+   'be made of（材料・形が残る）／ be made from（原料・形が変わる）／ be made into（～に作り変えられる）。',
+   'be caught in（にわか雨などにあう）、be involved in、be killed in（事故・戦争で死ぬ）。',
+ ], [('Wine is made from grapes.', 'ワインはぶどうから作られる')]),
+ ('It is said that / be said to', [
+   'They say that S V → It is said that S V → S is said to V。',
+   '主節より前のことは完了不定詞：He is said to have been rich.（金持ちだったと言われている）',
+   '同型：be believed / thought / reported / supposed / expected to。',
+ ], [('She is said to have lived in Paris.', '彼女はパリに住んでいたと言われている')]),
+ ('受動の意味を持つ能動態・感情の受動', [
+   'This book sells well.／ This pen writes smoothly.／ The door won\'t open. は能動形で受動の意味（能動受動態）。',
+   '感情動詞は「人が～させられる」ので人主語では受動：I was surprised / excited / disappointed。',
+   'need / want + -ing は受動の意味：The car needs washing.（＝ needs to be washed）',
+ ], [('Your shirt needs ironing.', 'シャツにアイロンをかける必要がある')]),
+],
+'mistakes': [
+ '「The accident was happened」×→ The accident happened（自動詞）。',
+ '「He was laughed by everyone」×→ was laughed at by everyone。',
+ '「I was made clean the room」×→ was made to clean the room。',
+ '「The singer is known by young people」×→ is known to young people。',
+ '「He is said to be rich ten years ago」×→ is said to have been rich ten years ago。',
+],
+'exam': [
+ '共通テスト・私大：群動詞の前置詞の残し忘れ、by 以外の前置詞、知覚・使役の受動で to が出てくるか。',
+ '国公立の英作文：「～と言われている」を It is said that と be said to の両方で書けるか。時制のずれは完了不定詞。',
+ '長文読解：主語が「される側」か「する側」かを見抜き、過去分詞の後置修飾と受動態の動詞を見分ける。',
+],
+}

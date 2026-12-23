@@ -1,0 +1,1176 @@
+{
+  "setId": "english_gx_conj",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_conj_001",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Hurry up, (   ) you will miss the last train.",
+      "choices": [
+        "and",
+        "but",
+        "so",
+        "or"
+      ],
+      "answerIndex": 3,
+      "explanation": "命令文, or ～「さもないと～」。命令文, and ～ は「そうすれば～」。"
+    },
+    {
+      "id": "english_gx_conj_002",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Study a little every day, (   ) you will be surprised at your progress.",
+      "choices": [
+        "or",
+        "but",
+        "and",
+        "for"
+      ],
+      "answerIndex": 2,
+      "explanation": "命令文, and ～「そうすれば～」。"
+    },
+    {
+      "id": "english_gx_conj_003",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He must be tired, (   ) he has been working since dawn.",
+      "choices": [
+        "so",
+        "for",
+        "or",
+        "nor"
+      ],
+      "answerIndex": 1,
+      "explanation": "for は「というのは～だから」と理由を後から付け足す等位接続詞。文頭には置かない。"
+    },
+    {
+      "id": "english_gx_conj_004",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Both my brother and my sister (   ) in Osaka.",
+      "choices": [
+        "live",
+        "lives",
+        "is living",
+        "has lived"
+      ],
+      "answerIndex": 0,
+      "explanation": "both A and B は複数扱い。"
+    },
+    {
+      "id": "english_gx_conj_005",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Either you or your brother (   ) to clean the room today.",
+      "choices": [
+        "have",
+        "are",
+        "were",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "either A or B は B（近い方）に動詞を一致させる。"
+    },
+    {
+      "id": "english_gx_conj_006",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Neither the students nor the teacher (   ) the answer.",
+      "choices": [
+        "know",
+        "are knowing",
+        "knows",
+        "have known"
+      ],
+      "answerIndex": 2,
+      "explanation": "neither A nor B も B に一致。teacher は単数。"
+    },
+    {
+      "id": "english_gx_conj_007",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Not only the players but also the coach (   ) disappointed.",
+      "choices": [
+        "were",
+        "was",
+        "have been",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "not only A but also B は B に一致。"
+    },
+    {
+      "id": "english_gx_conj_008",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The coach, as well as the players, (   ) disappointed.",
+      "choices": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "answerIndex": 0,
+      "explanation": "A as well as B は A に一致。"
+    },
+    {
+      "id": "english_gx_conj_009",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is not the price (   ) the quality that matters most.",
+      "choices": [
+        "and",
+        "or",
+        "nor",
+        "but"
+      ],
+      "answerIndex": 3,
+      "explanation": "not A but B「A ではなく B」。強調構文と組み合わさった形。"
+    },
+    {
+      "id": "english_gx_conj_010",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She speaks (   ) English nor French.",
+      "choices": [
+        "either",
+        "both",
+        "neither",
+        "not"
+      ],
+      "answerIndex": 2,
+      "explanation": "neither A nor B「A も B も～ない」。"
+    },
+    {
+      "id": "english_gx_conj_011",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He didn't come to the party, and she didn't, either.",
+      "choices": [
+        "Either he or she came to the party.",
+        "Neither he nor she came to the party.",
+        "Both he and she came to the party.",
+        "Not he but she came to the party."
+      ],
+      "answerIndex": 1,
+      "explanation": "「どちらも来なかった」は neither A nor B。"
+    },
+    {
+      "id": "english_gx_conj_012",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "If you don't leave now, you will be late.",
+      "choices": [
+        "Leave now, or you will be late.",
+        "Leave now, and you will be late.",
+        "Leave now, but you will be late.",
+        "Leave now, so you will be late."
+      ],
+      "answerIndex": 0,
+      "explanation": "If you don't ～ ＝ 命令文, or ～。"
+    },
+    {
+      "id": "english_gx_conj_013",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) he will agree is still uncertain.",
+      "choices": [
+        "If",
+        "That",
+        "What",
+        "Whether"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語になる名詞節「～かどうか」は whether。if は主語の位置には使えない。"
+    },
+    {
+      "id": "english_gx_conj_014",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The question is (   ) we can finish it in time.",
+      "choices": [
+        "if or not",
+        "which",
+        "whether",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "補語の名詞節「～かどうか」も whether。"
+    },
+    {
+      "id": "english_gx_conj_015",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wonder (   ) it will be fine tomorrow.",
+      "choices": [
+        "that",
+        "if",
+        "what",
+        "which"
+      ],
+      "answerIndex": 1,
+      "explanation": "wonder の目的語「～かどうか」は if / whether。"
+    },
+    {
+      "id": "english_gx_conj_016",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The fact (   ) he lied surprised everyone.",
+      "choices": [
+        "that",
+        "which",
+        "what",
+        "whether"
+      ],
+      "answerIndex": 0,
+      "explanation": "同格の that「～という事実」。後ろは完全な文。"
+    },
+    {
+      "id": "english_gx_conj_017",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There is no doubt (   ) she is the best candidate.",
+      "choices": [
+        "whether",
+        "which",
+        "what",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "no doubt that ～「～は疑いない」。"
+    },
+    {
+      "id": "english_gx_conj_018",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I doubt (   ) he will come on time.",
+      "choices": [
+        "that not",
+        "what",
+        "whether",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "doubt whether / if ～「～かどうか疑わしい（来ないと思う）」。"
+    },
+    {
+      "id": "english_gx_conj_019",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It doesn't matter (   ) you win or lose.",
+      "choices": [
+        "that",
+        "whether",
+        "what",
+        "which"
+      ],
+      "answerIndex": 1,
+      "explanation": "It doesn't matter whether A or B「A か B かは問題でない」。"
+    },
+    {
+      "id": "english_gx_conj_020",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We were all excited at the news (   ) the team had won.",
+      "choices": [
+        "that",
+        "which",
+        "what",
+        "whether"
+      ],
+      "answerIndex": 0,
+      "explanation": "the news that ～「～という知らせ」（同格）。"
+    },
+    {
+      "id": "english_gx_conj_021",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Please wait here (   ) I come back.",
+      "choices": [
+        "by",
+        "by the time",
+        "since",
+        "until"
+      ],
+      "answerIndex": 3,
+      "explanation": "「～するまでずっと」は until（継続）。"
+    },
+    {
+      "id": "english_gx_conj_022",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You have to finish the report (   ) the time the boss comes back.",
+      "choices": [
+        "until",
+        "till",
+        "by",
+        "for"
+      ],
+      "answerIndex": 2,
+      "explanation": "by the time ～「～するまでには」（期限）。"
+    },
+    {
+      "id": "english_gx_conj_023",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I will call you as soon as I (   ) home.",
+      "choices": [
+        "will get",
+        "get",
+        "got",
+        "am getting"
+      ],
+      "answerIndex": 1,
+      "explanation": "時の副詞節では未来のことも現在形。"
+    },
+    {
+      "id": "english_gx_conj_024",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I saw her, she was reading in the library.",
+      "choices": [
+        "When",
+        "Until",
+        "Unless",
+        "Though"
+      ],
+      "answerIndex": 0,
+      "explanation": "when「～するとき」。"
+    },
+    {
+      "id": "english_gx_conj_025",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) he entered the room, everyone stopped talking.",
+      "choices": [
+        "By the moment",
+        "At moment",
+        "For the moment",
+        "The moment"
+      ],
+      "answerIndex": 3,
+      "explanation": "the moment / the instant / the minute ～「～するとすぐに」。"
+    },
+    {
+      "id": "english_gx_conj_026",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I had no sooner arrived at the station (   ) the train left.",
+      "choices": [
+        "when",
+        "before",
+        "than",
+        "that"
+      ],
+      "answerIndex": 2,
+      "explanation": "no sooner A than B「A するとすぐに B」。"
+    },
+    {
+      "id": "english_gx_conj_027",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I had hardly sat down (   ) the phone rang.",
+      "choices": [
+        "than",
+        "when",
+        "that",
+        "after"
+      ],
+      "answerIndex": 1,
+      "explanation": "hardly / scarcely A when / before B「A するやいなや B」。"
+    },
+    {
+      "id": "english_gx_conj_028",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was not long (   ) he realized his mistake.",
+      "choices": [
+        "before",
+        "after",
+        "since",
+        "until"
+      ],
+      "answerIndex": 0,
+      "explanation": "It was not long before ～「まもなく～した」。"
+    },
+    {
+      "id": "english_gx_conj_029",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It will be a long time (   ) we meet again.",
+      "choices": [
+        "after",
+        "when",
+        "until when",
+        "before"
+      ],
+      "answerIndex": 3,
+      "explanation": "It will be a long time before ～「～するまでには長い時間がかかる」。"
+    },
+    {
+      "id": "english_gx_conj_030",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Three years have passed (   ) he left Japan.",
+      "choices": [
+        "when",
+        "before",
+        "since",
+        "after"
+      ],
+      "answerIndex": 2,
+      "explanation": "It has been / ～ have passed since ...「…して以来～たつ」。"
+    },
+    {
+      "id": "english_gx_conj_031",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I visit my grandmother, she makes me a cake.",
+      "choices": [
+        "Each times",
+        "Every time",
+        "At every time",
+        "Every when"
+      ],
+      "answerIndex": 1,
+      "explanation": "every time / each time ～「～するたびに」。"
+    },
+    {
+      "id": "english_gx_conj_032",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you have finished the task, you are free to go.",
+      "choices": [
+        "Once",
+        "Unless",
+        "Though",
+        "Lest"
+      ],
+      "answerIndex": 0,
+      "explanation": "once ～「いったん～すると、～したらすぐ」。"
+    },
+    {
+      "id": "english_gx_conj_033",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you are a high school student, you should be more independent.",
+      "choices": [
+        "So that",
+        "Even if",
+        "As if",
+        "Now that"
+      ],
+      "answerIndex": 3,
+      "explanation": "now that ～「今や～だから」。"
+    },
+    {
+      "id": "english_gx_conj_034",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "As soon as she saw me, she ran away.",
+      "choices": [
+        "No sooner she had seen me than she ran away.",
+        "Hardly had she seen me than she ran away.",
+        "No sooner had she seen me than she ran away.",
+        "She had seen me no sooner when she ran away."
+      ],
+      "answerIndex": 2,
+      "explanation": "否定語が文頭に出ると倒置（had she seen）。hardly は when / before と組む。"
+    },
+    {
+      "id": "english_gx_conj_035",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I won't go (   ) you go with me.",
+      "choices": [
+        "if",
+        "unless",
+        "because",
+        "though"
+      ],
+      "answerIndex": 1,
+      "explanation": "unless ～「～しない限り」。"
+    },
+    {
+      "id": "english_gx_conj_036",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You can stay here (   ) you keep quiet.",
+      "choices": [
+        "as long as",
+        "as far as",
+        "as soon as",
+        "as well as"
+      ],
+      "answerIndex": 0,
+      "explanation": "as long as ～「～しさえすれば、～する限り」（条件）。"
+    },
+    {
+      "id": "english_gx_conj_037",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I know, he has never been abroad.",
+      "choices": [
+        "As long as",
+        "As well as",
+        "As soon as",
+        "As far as"
+      ],
+      "answerIndex": 3,
+      "explanation": "as far as I know「私の知る限り」（範囲）。"
+    },
+    {
+      "id": "english_gx_conj_038",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Take a sweater with you (   ) it gets cold in the evening.",
+      "choices": [
+        "unless",
+        "if not",
+        "in case",
+        "so that"
+      ],
+      "answerIndex": 2,
+      "explanation": "in case ～「～するといけないから、～する場合に備えて」。"
+    },
+    {
+      "id": "english_gx_conj_039",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) that he is well qualified, he should get the job.",
+      "choices": [
+        "Giving",
+        "Given",
+        "To give",
+        "Having given"
+      ],
+      "answerIndex": 1,
+      "explanation": "given that ～「～を考慮すると」。"
+    },
+    {
+      "id": "english_gx_conj_040",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You may borrow the car (   ) you bring it back by six.",
+      "choices": [
+        "provided",
+        "provide",
+        "providing that if",
+        "to provide"
+      ],
+      "answerIndex": 0,
+      "explanation": "provided (that) ～ ＝ if「～という条件で」。"
+    },
+    {
+      "id": "english_gx_conj_041",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you won the lottery, what would you do?",
+      "choices": [
+        "Supposed",
+        "To suppose",
+        "Supposition",
+        "Suppose"
+      ],
+      "answerIndex": 3,
+      "explanation": "suppose / supposing ～「もし～なら」。"
+    },
+    {
+      "id": "english_gx_conj_042",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "If you don't hurry, you will miss the bus.",
+      "choices": [
+        "Unless you don't hurry, you will miss the bus.",
+        "Though you hurry, you will miss the bus.",
+        "Unless you hurry, you will miss the bus.",
+        "In case you hurry, you will miss the bus."
+      ],
+      "answerIndex": 2,
+      "explanation": "unless はそれ自体に否定を含む。unless ... not は二重否定になる。"
+    },
+    {
+      "id": "english_gx_conj_043",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) it was raining, the game went on.",
+      "choices": [
+        "Despite",
+        "Although",
+        "In spite of",
+        "Because of"
+      ],
+      "answerIndex": 1,
+      "explanation": "後ろが S V なら接続詞 although。despite / in spite of は名詞が続く前置詞。"
+    },
+    {
+      "id": "english_gx_conj_044",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) the heavy rain, the game went on.",
+      "choices": [
+        "Despite",
+        "Although",
+        "Even though",
+        "While"
+      ],
+      "answerIndex": 0,
+      "explanation": "名詞句が続くので前置詞 despite。"
+    },
+    {
+      "id": "english_gx_conj_045",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) she was very busy, she helped me with my homework.",
+      "choices": [
+        "However",
+        "Despite",
+        "Because",
+        "Though"
+      ],
+      "answerIndex": 3,
+      "explanation": "though ～「～だけれども」。"
+    },
+    {
+      "id": "english_gx_conj_046",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you don't like it, you have to do it.",
+      "choices": [
+        "Even",
+        "If even",
+        "Even if",
+        "As if"
+      ],
+      "answerIndex": 2,
+      "explanation": "even if ～「たとえ～でも」（仮定的な譲歩）。"
+    },
+    {
+      "id": "english_gx_conj_047",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Some people like summer, (   ) others prefer winter.",
+      "choices": [
+        "during",
+        "while",
+        "since",
+        "unless"
+      ],
+      "answerIndex": 1,
+      "explanation": "while ～「一方で～」（対比）。"
+    },
+    {
+      "id": "english_gx_conj_048",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) tired he was, he kept walking.",
+      "choices": [
+        "However",
+        "Whatever",
+        "Although",
+        "No matter"
+      ],
+      "answerIndex": 0,
+      "explanation": "however + 形容詞 + S V「どんなに～でも」。"
+    },
+    {
+      "id": "english_gx_conj_049",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) happens, I will be on your side.",
+      "choices": [
+        "However",
+        "Whenever",
+        "Whichever way",
+        "Whatever"
+      ],
+      "answerIndex": 3,
+      "explanation": "whatever ～「何が～しても」（ここでは主語の働き）。"
+    },
+    {
+      "id": "english_gx_conj_050",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Young (   ) he is, he is very wise.",
+      "choices": [
+        "though as",
+        "so",
+        "as",
+        "that"
+      ],
+      "answerIndex": 2,
+      "explanation": "形容詞 + as + S V「～だけれども」（譲歩）。"
+    },
+    {
+      "id": "english_gx_conj_051",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) rich or poor, everyone is equal before the law.",
+      "choices": [
+        "If",
+        "Whether",
+        "Either",
+        "Though"
+      ],
+      "answerIndex": 1,
+      "explanation": "whether A or B「A であろうと B であろうと」（譲歩）。"
+    },
+    {
+      "id": "english_gx_conj_052",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "No matter how hard he tried, he couldn't open the door.",
+      "choices": [
+        "However hard he tried, he couldn't open the door.",
+        "However he tried hard, he couldn't open the door.",
+        "Whatever hard he tried, he couldn't open the door.",
+        "How hard however he tried, he couldn't open the door."
+      ],
+      "answerIndex": 0,
+      "explanation": "no matter how ＝ however。形容詞・副詞は however の直後に置く。"
+    },
+    {
+      "id": "english_gx_conj_053",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was absent (   ) he had a bad cold.",
+      "choices": [
+        "because of",
+        "due to",
+        "owing to",
+        "because"
+      ],
+      "answerIndex": 3,
+      "explanation": "後ろが S V なので接続詞 because。"
+    },
+    {
+      "id": "english_gx_conj_054",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The game was put off (   ) the snow.",
+      "choices": [
+        "because",
+        "since",
+        "because of",
+        "as"
+      ],
+      "answerIndex": 2,
+      "explanation": "名詞が続くので because of。"
+    },
+    {
+      "id": "english_gx_conj_055",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She spoke slowly (   ) everyone could understand her.",
+      "choices": [
+        "such that",
+        "so that",
+        "so as",
+        "in order"
+      ],
+      "answerIndex": 1,
+      "explanation": "so that S can ～「S が～できるように」（目的）。"
+    },
+    {
+      "id": "english_gx_conj_056",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He studied hard (   ) he might fail the exam.",
+      "choices": [
+        "lest",
+        "unless",
+        "so that",
+        "in case not"
+      ],
+      "answerIndex": 0,
+      "explanation": "lest S (should) ～「～しないように」。lest 自体に否定を含む。"
+    },
+    {
+      "id": "english_gx_conj_057",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The box was (   ) heavy that I couldn't lift it.",
+      "choices": [
+        "such",
+        "very",
+        "too",
+        "so"
+      ],
+      "answerIndex": 3,
+      "explanation": "so + 形容詞 + that ～「とても～なので…」。"
+    },
+    {
+      "id": "english_gx_conj_058",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was (   ) a hot day that we went swimming.",
+      "choices": [
+        "so",
+        "very",
+        "such",
+        "too"
+      ],
+      "answerIndex": 2,
+      "explanation": "such + a + 形容詞 + 名詞 + that ～。"
+    },
+    {
+      "id": "english_gx_conj_059",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is different from his brother (   ) he likes reading.",
+      "choices": [
+        "so that",
+        "in that",
+        "so as",
+        "except"
+      ],
+      "answerIndex": 1,
+      "explanation": "in that ～「～という点で」。"
+    },
+    {
+      "id": "english_gx_conj_060",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The plan is good (   ) it costs too much.",
+      "choices": [
+        "except that",
+        "except for",
+        "but for",
+        "without"
+      ],
+      "answerIndex": 0,
+      "explanation": "except that ～「～という点を除けば」。後ろは S V。"
+    },
+    {
+      "id": "english_gx_conj_061",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "She worked hard so that she could pass the test.",
+      "choices": [
+        "She worked hard so as not to pass the test.",
+        "She worked so hard that she couldn't pass the test.",
+        "She worked hard though she passed the test.",
+        "She worked hard in order to pass the test."
+      ],
+      "answerIndex": 3,
+      "explanation": "so that S can ～ ＝ in order to ～（目的）。"
+    },
+    {
+      "id": "english_gx_conj_062",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "The book was so difficult that I couldn't read it.",
+      "choices": [
+        "The book was too difficult for me to read it.",
+        "The book was difficult enough for me to read.",
+        "The book was too difficult for me to read.",
+        "The book was so difficult for me to read."
+      ],
+      "answerIndex": 2,
+      "explanation": "so ～ that S can't ... ＝ too ～ for S to ...。to read の目的語 it は書かない。"
+    },
+    {
+      "id": "english_gx_conj_063",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "It was such an interesting movie that I saw it twice.",
+      "choices": [
+        "The movie was such interesting that I saw it twice.",
+        "The movie was so interesting that I saw it twice.",
+        "The movie was too interesting to see twice.",
+        "The movie was so an interesting that I saw it twice."
+      ],
+      "answerIndex": 1,
+      "explanation": "such a 形容詞 + 名詞 that ＝ so 形容詞 that。"
+    },
+    {
+      "id": "english_gx_conj_064",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do (   ) I told you.",
+      "choices": [
+        "as",
+        "like as",
+        "so",
+        "that"
+      ],
+      "answerIndex": 0,
+      "explanation": "as「～のように」（様態）。"
+    },
+    {
+      "id": "english_gx_conj_065",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He talks (   ) he knew everything.",
+      "choices": [
+        "even if",
+        "if only",
+        "what if",
+        "as if"
+      ],
+      "answerIndex": 3,
+      "explanation": "as if + 仮定法過去「まるで～かのように」。"
+    },
+    {
+      "id": "english_gx_conj_066",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Despite］ ②［he was ill］, he ③［went］ ④［to work］.",
+      "choices": [
+        "① Despite",
+        "② he was ill",
+        "③ went",
+        "④ to work"
+      ],
+      "answerIndex": 1,
+      "explanation": "despite は前置詞：he was ill → his illness（または Although he was ill）。"
+    },
+    {
+      "id": "english_gx_conj_067",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I will tell him ①［the news］ ②［when］ ③［he］ ④［will come］ back.",
+      "choices": [
+        "① the news",
+        "② when",
+        "③ he",
+        "④ will come"
+      ],
+      "answerIndex": 3,
+      "explanation": "時の副詞節は現在形：will come → comes。"
+    },
+    {
+      "id": "english_gx_conj_068",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［If］ he will come ②［or not］ ③［is］ not ④［important］.",
+      "choices": [
+        "① If",
+        "② or not",
+        "③ is",
+        "④ important"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の名詞節「～かどうか」は whether：If → Whether。"
+    },
+    {
+      "id": "english_gx_conj_069",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Not only he ①［but also］ ②［his parents］ ③［was］ ④［invited］.",
+      "choices": [
+        "① but also",
+        "② his parents",
+        "③ was",
+        "④ invited"
+      ],
+      "answerIndex": 2,
+      "explanation": "not only A but also B は B に一致：was → were。"
+    },
+    {
+      "id": "english_gx_conj_070",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［had］ ②［no sooner］ left ③［when］ it ④［began］ to rain.",
+      "choices": [
+        "① had",
+        "② no sooner",
+        "③ when",
+        "④ began"
+      ],
+      "answerIndex": 2,
+      "explanation": "no sooner は than と組む：when → than。"
+    },
+    {
+      "id": "english_gx_conj_071",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Unless］ you ②［don't］ ③［study］ harder, you ④［will］ fail.",
+      "choices": [
+        "① Unless",
+        "② don't",
+        "③ study",
+        "④ will"
+      ],
+      "answerIndex": 1,
+      "explanation": "unless に否定が含まれる：don't を取る。"
+    },
+    {
+      "id": "english_gx_conj_072",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［was］ ②［such］ tired ③［that］ he ④［fell］ asleep at once.",
+      "choices": [
+        "① was",
+        "② such",
+        "③ that",
+        "④ fell"
+      ],
+      "answerIndex": 1,
+      "explanation": "形容詞だけなら so：such → so。"
+    },
+    {
+      "id": "english_gx_conj_073",
+      "unit": "english.eng.grammar.conj",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［During］ I was staying in Kyoto, I ②［visited］ ③［many］ ④［temples］.",
+      "choices": [
+        "① During",
+        "② visited",
+        "③ many",
+        "④ temples"
+      ],
+      "answerIndex": 0,
+      "explanation": "during は前置詞：During → While。"
+    }
+  ]
+}

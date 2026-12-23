@@ -1,0 +1,1032 @@
+{
+  "setId": "english_gx_voice",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_voice_001",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This temple (   ) about 800 years ago.",
+      "choices": [
+        "was built",
+        "built",
+        "has been built",
+        "is built"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去の一点（～ago）の受動は was + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_002",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "English (   ) in many countries.",
+      "choices": [
+        "speaks",
+        "is speaking",
+        "has spoken",
+        "is spoken"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般的な事実の受動は is + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_003",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The new library (   ) next year.",
+      "choices": [
+        "will open it",
+        "is opened",
+        "will be opened",
+        "opens"
+      ],
+      "answerIndex": 2,
+      "explanation": "未来の受動は will be + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_004",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The road (   ) now, so we have to take a detour.",
+      "choices": [
+        "is repairing",
+        "is being repaired",
+        "has repaired",
+        "repairs"
+      ],
+      "answerIndex": 1,
+      "explanation": "進行形の受動 be being + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_005",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "All the tickets (   ) already.",
+      "choices": [
+        "have been sold",
+        "have sold",
+        "are selling",
+        "were being sold"
+      ],
+      "answerIndex": 0,
+      "explanation": "完了形の受動 have been + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_006",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The work must (   ) by noon.",
+      "choices": [
+        "finish",
+        "finished",
+        "be finishing",
+        "be finished"
+      ],
+      "answerIndex": 3,
+      "explanation": "助動詞 + be + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_007",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) a present by my uncle.",
+      "choices": [
+        "gave",
+        "was giving",
+        "was given",
+        "have given"
+      ],
+      "answerIndex": 2,
+      "explanation": "SVOO の受動：人を主語にする。"
+    },
+    {
+      "id": "english_gx_voice_008",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A present (   ) me by my uncle.",
+      "choices": [
+        "was given",
+        "was given to",
+        "gave to",
+        "was giving"
+      ],
+      "answerIndex": 1,
+      "explanation": "SVOO の受動で物を主語にすると、人の前に to。"
+    },
+    {
+      "id": "english_gx_voice_009",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A cake was made (   ) me by my mother.",
+      "choices": [
+        "for",
+        "to",
+        "by",
+        "with"
+      ],
+      "answerIndex": 0,
+      "explanation": "make / buy 型の動詞は物を主語にした受動で for。"
+    },
+    {
+      "id": "english_gx_voice_010",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was elected (   ) of the student council.",
+      "choices": [
+        "a president",
+        "the president of",
+        "as presidents",
+        "president"
+      ],
+      "answerIndex": 3,
+      "explanation": "SVOC の受動：補語が残る。唯一の役職は無冠詞。"
+    },
+    {
+      "id": "english_gx_voice_011",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The baby was named (   ) by her grandparents.",
+      "choices": [
+        "to Hana",
+        "as Hana",
+        "Hana",
+        "for Hana"
+      ],
+      "answerIndex": 2,
+      "explanation": "name + O + C の受動 be named C。"
+    },
+    {
+      "id": "english_gx_voice_012",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy was made (   ) the room again.",
+      "choices": [
+        "clean",
+        "to clean",
+        "cleaning",
+        "cleaned"
+      ],
+      "answerIndex": 1,
+      "explanation": "使役 make の受動では to 不定詞。"
+    },
+    {
+      "id": "english_gx_voice_013",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was seen (   ) the station at ten.",
+      "choices": [
+        "to leave",
+        "leave",
+        "left",
+        "be leaving"
+      ],
+      "answerIndex": 0,
+      "explanation": "知覚動詞の受動では to 不定詞（または現在分詞）。"
+    },
+    {
+      "id": "english_gx_voice_014",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I was laughed (   ) by everyone.",
+      "choices": [
+        "to",
+        "with",
+        "by",
+        "at"
+      ],
+      "answerIndex": 3,
+      "explanation": "群動詞 laugh at の受動：前置詞 at を残す。"
+    },
+    {
+      "id": "english_gx_voice_015",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The baby was taken care (   ) by her aunt.",
+      "choices": [
+        "for",
+        "to",
+        "of",
+        "with"
+      ],
+      "answerIndex": 2,
+      "explanation": "take care of の受動 be taken care of。"
+    },
+    {
+      "id": "english_gx_voice_016",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The plan was carried (   ) as scheduled.",
+      "choices": [
+        "up",
+        "out",
+        "off",
+        "in"
+      ],
+      "answerIndex": 1,
+      "explanation": "carry out の受動 be carried out。"
+    },
+    {
+      "id": "english_gx_voice_017",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The meeting was put (   ) until next week.",
+      "choices": [
+        "off",
+        "out",
+        "down",
+        "up"
+      ],
+      "answerIndex": 0,
+      "explanation": "put off「延期する」の受動。"
+    },
+    {
+      "id": "english_gx_voice_018",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was brought (   ) by her grandmother.",
+      "choices": [
+        "out",
+        "about",
+        "in",
+        "up"
+      ],
+      "answerIndex": 3,
+      "explanation": "bring up「育てる」の受動。"
+    },
+    {
+      "id": "english_gx_voice_019",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was run (   ) by a car.",
+      "choices": [
+        "by",
+        "into",
+        "over",
+        "away"
+      ],
+      "answerIndex": 2,
+      "explanation": "run over「（車が）ひく」の受動。by が2つ続く形に注意。"
+    },
+    {
+      "id": "english_gx_voice_020",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I am interested (   ) Japanese history.",
+      "choices": [
+        "at",
+        "in",
+        "with",
+        "by"
+      ],
+      "answerIndex": 1,
+      "explanation": "be interested in ～（by 以外の前置詞をとる受動）。"
+    },
+    {
+      "id": "english_gx_voice_021",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The top of the mountain is covered (   ) snow.",
+      "choices": [
+        "with",
+        "by",
+        "of",
+        "from"
+      ],
+      "answerIndex": 0,
+      "explanation": "be covered with ～。"
+    },
+    {
+      "id": "english_gx_voice_022",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Butter is made (   ) milk.",
+      "choices": [
+        "of",
+        "by",
+        "into",
+        "from"
+      ],
+      "answerIndex": 3,
+      "explanation": "材料が変化して見えないときは made from。"
+    },
+    {
+      "id": "english_gx_voice_023",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This desk is made (   ) wood.",
+      "choices": [
+        "from",
+        "by",
+        "of",
+        "into"
+      ],
+      "answerIndex": 2,
+      "explanation": "材料がそのまま見えるときは made of。"
+    },
+    {
+      "id": "english_gx_voice_024",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Grapes are made (   ) wine.",
+      "choices": [
+        "from",
+        "into",
+        "of",
+        "by"
+      ],
+      "answerIndex": 1,
+      "explanation": "A is made into B「A が B に加工される」。"
+    },
+    {
+      "id": "english_gx_voice_025",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is known (   ) everyone in this town.",
+      "choices": [
+        "to",
+        "by",
+        "for",
+        "as"
+      ],
+      "answerIndex": 0,
+      "explanation": "be known to ～「～に知られている」（相手）。"
+    },
+    {
+      "id": "english_gx_voice_026",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The town is known (   ) its hot springs.",
+      "choices": [
+        "to",
+        "as",
+        "by",
+        "for"
+      ],
+      "answerIndex": 3,
+      "explanation": "be known for ～「～で有名だ」（理由）。"
+    },
+    {
+      "id": "english_gx_voice_027",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is known (   ) a great pianist.",
+      "choices": [
+        "for",
+        "to",
+        "as",
+        "by"
+      ],
+      "answerIndex": 2,
+      "explanation": "be known as ～「～として知られている」（資格）。"
+    },
+    {
+      "id": "english_gx_voice_028",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A man is known (   ) the company he keeps.",
+      "choices": [
+        "to",
+        "by",
+        "for",
+        "as"
+      ],
+      "answerIndex": 1,
+      "explanation": "be known by ～「～によって判断される」（判断の基準）。"
+    },
+    {
+      "id": "english_gx_voice_029",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I was caught (   ) a shower on my way home.",
+      "choices": [
+        "in",
+        "by",
+        "with",
+        "at"
+      ],
+      "answerIndex": 0,
+      "explanation": "be caught in a shower「にわか雨にあう」。"
+    },
+    {
+      "id": "english_gx_voice_030",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We were surprised (   ) the news.",
+      "choices": [
+        "to",
+        "for",
+        "of",
+        "at"
+      ],
+      "answerIndex": 3,
+      "explanation": "be surprised at / by ～。"
+    },
+    {
+      "id": "english_gx_voice_031",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was satisfied (   ) the result.",
+      "choices": [
+        "at",
+        "of",
+        "with",
+        "to"
+      ],
+      "answerIndex": 2,
+      "explanation": "be satisfied with ～。"
+    },
+    {
+      "id": "english_gx_voice_032",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The room was filled (   ) smoke.",
+      "choices": [
+        "by",
+        "with",
+        "of",
+        "from"
+      ],
+      "answerIndex": 1,
+      "explanation": "be filled with ～。"
+    },
+    {
+      "id": "english_gx_voice_033",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The singer is loved (   ) young people.",
+      "choices": [
+        "by",
+        "to",
+        "with",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "行為者は by。"
+    },
+    {
+      "id": "english_gx_voice_034",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is said (   ) he will resign.",
+      "choices": [
+        "what",
+        "which",
+        "if",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "It is said that ～「～と言われている」。"
+    },
+    {
+      "id": "english_gx_voice_035",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is said (   ) the richest man in the town.",
+      "choices": [
+        "being",
+        "be",
+        "to be",
+        "that he is"
+      ],
+      "answerIndex": 2,
+      "explanation": "S is said to ～（同時）。"
+    },
+    {
+      "id": "english_gx_voice_036",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They say that she was a famous actress. = She is said (   ) a famous actress.",
+      "choices": [
+        "to be",
+        "to have been",
+        "being",
+        "that was"
+      ],
+      "answerIndex": 1,
+      "explanation": "that 節が主節より前なので完了不定詞。"
+    },
+    {
+      "id": "english_gx_voice_037",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is believed that the painting (   ) in the 15th century.",
+      "choices": [
+        "was painted",
+        "painted",
+        "is painting",
+        "has painted"
+      ],
+      "answerIndex": 0,
+      "explanation": "that 節の中も受動（絵は描かれる側）。"
+    },
+    {
+      "id": "english_gx_voice_038",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Smoking is not (   ) in this building.",
+      "choices": [
+        "allowing",
+        "allow",
+        "to allow",
+        "allowed"
+      ],
+      "answerIndex": 3,
+      "explanation": "be allowed「許されている」。"
+    },
+    {
+      "id": "english_gx_voice_039",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The patient (   ) to the hospital yesterday.",
+      "choices": [
+        "took",
+        "has taken",
+        "was taken",
+        "was taking"
+      ],
+      "answerIndex": 2,
+      "explanation": "受動 was taken。"
+    },
+    {
+      "id": "english_gx_voice_040",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was (   ) in the accident.",
+      "choices": [
+        "injuring",
+        "injured",
+        "injure",
+        "to injure"
+      ],
+      "answerIndex": 1,
+      "explanation": "be injured「けがをする」（受動で表す）。"
+    },
+    {
+      "id": "english_gx_voice_041",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Many people were (   ) in the war.",
+      "choices": [
+        "killed",
+        "killing",
+        "dead",
+        "die"
+      ],
+      "answerIndex": 0,
+      "explanation": "be killed「（事故・戦争で）死ぬ」。"
+    },
+    {
+      "id": "english_gx_voice_042",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I was (   ) in Osaka in 2008.",
+      "choices": [
+        "borne",
+        "bearing",
+        "bear",
+        "born"
+      ],
+      "answerIndex": 3,
+      "explanation": "be born「生まれる」。"
+    },
+    {
+      "id": "english_gx_voice_043",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The museum is (   ) on Mondays.",
+      "choices": [
+        "closing",
+        "close",
+        "closed",
+        "to close"
+      ],
+      "answerIndex": 2,
+      "explanation": "状態の受動「閉まっている」。"
+    },
+    {
+      "id": "english_gx_voice_044",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My watch needs (   ).",
+      "choices": [
+        "to repair",
+        "repairing",
+        "repaired",
+        "repair"
+      ],
+      "answerIndex": 1,
+      "explanation": "need ～ing ＝ need to be repaired。"
+    },
+    {
+      "id": "english_gx_voice_045",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This book sells (   ).",
+      "choices": [
+        "well",
+        "good",
+        "to well",
+        "being well"
+      ],
+      "answerIndex": 0,
+      "explanation": "能動受動態：sell well「よく売れる」（受け身の意味の能動態）。"
+    },
+    {
+      "id": "english_gx_voice_046",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This knife (   ) well.",
+      "choices": [
+        "is cut",
+        "is cutting",
+        "cut",
+        "cuts"
+      ],
+      "answerIndex": 3,
+      "explanation": "能動受動態：cut well「よく切れる」。"
+    },
+    {
+      "id": "english_gx_voice_047",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The letter reads (   ).",
+      "choices": [
+        "as this read",
+        "being read",
+        "like this",
+        "to read"
+      ],
+      "answerIndex": 2,
+      "explanation": "read like ～「～と書いてある」。能動の形で受け身の意味。"
+    },
+    {
+      "id": "english_gx_voice_048",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The house is (   ).",
+      "choices": [
+        "building",
+        "being built",
+        "to build",
+        "built be"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形の受動「建てられている最中」。"
+    },
+    {
+      "id": "english_gx_voice_049",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "By whom (   ) this picture painted?",
+      "choices": [
+        "was",
+        "did",
+        "has",
+        "is it"
+      ],
+      "answerIndex": 0,
+      "explanation": "疑問詞（by whom）＋受動の疑問文。"
+    },
+    {
+      "id": "english_gx_voice_050",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "What is this flower (   ) in English?",
+      "choices": [
+        "calling",
+        "call",
+        "to call",
+        "called"
+      ],
+      "answerIndex": 3,
+      "explanation": "be called ～「～と呼ばれる」の疑問文。"
+    },
+    {
+      "id": "english_gx_voice_051",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The project is expected (   ) next spring.",
+      "choices": [
+        "to complete",
+        "completing",
+        "to be completed",
+        "completed"
+      ],
+      "answerIndex": 2,
+      "explanation": "be expected to + 受動の不定詞。"
+    },
+    {
+      "id": "english_gx_voice_052",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I don't like (   ) like a child.",
+      "choices": [
+        "treating",
+        "being treated",
+        "to treat",
+        "treated"
+      ],
+      "answerIndex": 1,
+      "explanation": "動名詞の受動 being + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_053",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He narrowly escaped (   ) by the bus.",
+      "choices": [
+        "being hit",
+        "hitting",
+        "to be hit",
+        "hit"
+      ],
+      "answerIndex": 0,
+      "explanation": "escape は動名詞。受動 being + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_054",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was the first woman (   ) to the post.",
+      "choices": [
+        "appointing",
+        "to appoint",
+        "appoint",
+        "to be appointed"
+      ],
+      "answerIndex": 3,
+      "explanation": "受動の不定詞 to be + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_055",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You will be (   ) to the party.",
+      "choices": [
+        "inviting",
+        "invite",
+        "invited",
+        "to invite"
+      ],
+      "answerIndex": 2,
+      "explanation": "will be + 過去分詞。"
+    },
+    {
+      "id": "english_gx_voice_056",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Everybody knows this song.",
+      "choices": [
+        "This song is known by everybody to.",
+        "This song is known to everybody.",
+        "This song knows everybody.",
+        "This song is known for everybody."
+      ],
+      "answerIndex": 1,
+      "explanation": "know の受動では to を使う。"
+    },
+    {
+      "id": "english_gx_voice_057",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "They say that he is a genius.",
+      "choices": [
+        "He is said to be a genius.",
+        "He is said being a genius.",
+        "He says to be a genius.",
+        "It is said him to be a genius."
+      ],
+      "answerIndex": 0,
+      "explanation": "They say that S V ＝ S is said to V。"
+    },
+    {
+      "id": "english_gx_voice_058",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "A truck ran over the cat.",
+      "choices": [
+        "The cat was run by over a truck.",
+        "The cat ran over by a truck.",
+        "The cat was run over a truck.",
+        "The cat was run over by a truck."
+      ],
+      "answerIndex": 3,
+      "explanation": "群動詞の受動は前置詞・副詞をまとめて残す。"
+    },
+    {
+      "id": "english_gx_voice_059",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "People speak English in Australia.",
+      "choices": [
+        "English speaks in Australia.",
+        "English is speaking in Australia.",
+        "English is spoken in Australia.",
+        "English has spoken in Australia."
+      ],
+      "answerIndex": 2,
+      "explanation": "一般の人（people / they）が主語の文は受動で by ～を省く。"
+    },
+    {
+      "id": "english_gx_voice_060",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The bridge ①［was building］ when I ②［visited］ the ③［town］ last ④［year］.",
+      "choices": [
+        "① was building",
+        "② visited",
+        "③ town",
+        "④ year"
+      ],
+      "answerIndex": 0,
+      "explanation": "進行形の受動：was building → was being built。"
+    },
+    {
+      "id": "english_gx_voice_061",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The meeting ①［was］ ②［put］ until ③［next］ ④［Friday］ because of the storm.",
+      "choices": [
+        "① was",
+        "② put",
+        "③ next",
+        "④ Friday"
+      ],
+      "answerIndex": 1,
+      "explanation": "put off の受動は副詞 off を残す：put → put off。"
+    },
+    {
+      "id": "english_gx_voice_062",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He was ①［made］ ②［clean］ the ③［classroom］ ④［after］ school.",
+      "choices": [
+        "① made",
+        "② clean",
+        "③ classroom",
+        "④ after"
+      ],
+      "answerIndex": 1,
+      "explanation": "使役 make の受動は to 不定詞：clean → to clean。"
+    },
+    {
+      "id": "english_gx_voice_063",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The singer ①［is known］ ②［by］ ③［young people］ ④［all over］ Japan.",
+      "choices": [
+        "① is known",
+        "② by",
+        "③ young people",
+        "④ all over"
+      ],
+      "answerIndex": 1,
+      "explanation": "「～に知られている」は be known to：by → to。"
+    },
+    {
+      "id": "english_gx_voice_064",
+      "unit": "english.eng.grammar.passive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She ①［was］ ②［laughed］ by ③［her］ classmates ④［for］ her mistake.",
+      "choices": [
+        "① was",
+        "② laughed",
+        "③ her",
+        "④ for"
+      ],
+      "answerIndex": 1,
+      "explanation": "laugh at の受動は前置詞を残す：laughed → laughed at。"
+    }
+  ]
+}

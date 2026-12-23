@@ -1,0 +1,1000 @@
+{
+  "setId": "english_gx_neg",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_neg_001",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) the students passed the test, but most of them did.",
+      "choices": [
+        "None of",
+        "No",
+        "Not all",
+        "Neither of"
+      ],
+      "answerIndex": 2,
+      "explanation": "not all「全員が～というわけではない」（部分否定）。"
+    },
+    {
+      "id": "english_gx_neg_002",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I don't know (   ) of them, so I can't introduce you.",
+      "choices": [
+        "neither",
+        "either",
+        "every",
+        "none"
+      ],
+      "answerIndex": 1,
+      "explanation": "not ～ either「どちらも～ない」（2人の全体否定）。"
+    },
+    {
+      "id": "english_gx_neg_003",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I don't know (   ) of them; I only know Ken.",
+      "choices": [
+        "both",
+        "either",
+        "neither",
+        "any"
+      ],
+      "answerIndex": 0,
+      "explanation": "not ～ both「両方とも～というわけではない」（部分否定）。片方だけ知っている。"
+    },
+    {
+      "id": "english_gx_neg_004",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Expensive watches are not (   ) accurate.",
+      "choices": [
+        "never",
+        "ever",
+        "hardly",
+        "always"
+      ],
+      "answerIndex": 3,
+      "explanation": "not always「いつも～とは限らない」（部分否定）。"
+    },
+    {
+      "id": "english_gx_neg_005",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) of the three answers was correct, so he got zero.",
+      "choices": [
+        "Not all",
+        "Neither",
+        "None",
+        "No one of"
+      ],
+      "answerIndex": 2,
+      "explanation": "3つ以上の全体否定は none of。neither は2つのとき。"
+    },
+    {
+      "id": "english_gx_neg_006",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) of my parents can drive.",
+      "choices": [
+        "None",
+        "Neither",
+        "No",
+        "Nothing"
+      ],
+      "answerIndex": 1,
+      "explanation": "2人の全体否定「どちらも～ない」は neither of。"
+    },
+    {
+      "id": "english_gx_neg_007",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "What he says is not (   ) true.",
+      "choices": [
+        "necessarily",
+        "never",
+        "hardly",
+        "by no means"
+      ],
+      "answerIndex": 0,
+      "explanation": "not necessarily「必ずしも～ない」（部分否定）。"
+    },
+    {
+      "id": "english_gx_neg_008",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I don't (   ) agree with you; I have some doubts.",
+      "choices": [
+        "never",
+        "at all",
+        "in the least",
+        "entirely"
+      ],
+      "answerIndex": 3,
+      "explanation": "not entirely / completely「完全に～というわけではない」。"
+    },
+    {
+      "id": "english_gx_neg_009",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Not every bird can fly.",
+      "choices": [
+        "No bird can fly.",
+        "All birds cannot fly at all.",
+        "Some birds cannot fly.",
+        "Every bird can fly."
+      ],
+      "answerIndex": 2,
+      "explanation": "not every ～ は部分否定「すべてが～とは限らない」。"
+    },
+    {
+      "id": "english_gx_neg_010",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "None of the students knew the answer.",
+      "choices": [
+        "Not all the students knew the answer.",
+        "No student knew the answer.",
+        "Some of the students knew the answer.",
+        "Every student knew the answer."
+      ],
+      "answerIndex": 1,
+      "explanation": "none of ＝ no + 名詞（全体否定）。"
+    },
+    {
+      "id": "english_gx_neg_011",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I can (   ) believe it; it sounds impossible.",
+      "choices": [
+        "hardly",
+        "hard",
+        "almost",
+        "nearly"
+      ],
+      "answerIndex": 0,
+      "explanation": "hardly「ほとんど～ない」（程度）。hard は「熱心に」。"
+    },
+    {
+      "id": "english_gx_neg_012",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) goes out on weekends; he prefers staying home.",
+      "choices": [
+        "often",
+        "usually",
+        "sometimes",
+        "seldom"
+      ],
+      "answerIndex": 3,
+      "explanation": "seldom / rarely「めったに～ない」（頻度）。"
+    },
+    {
+      "id": "english_gx_neg_013",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There is (   ) milk left in the bottle. Let's buy some.",
+      "choices": [
+        "few",
+        "a few",
+        "little",
+        "many"
+      ],
+      "answerIndex": 2,
+      "explanation": "little + 不可算名詞「ほとんどない」。"
+    },
+    {
+      "id": "english_gx_neg_014",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) people came to the meeting, so it was canceled.",
+      "choices": [
+        "Little",
+        "Few",
+        "A little",
+        "Much"
+      ],
+      "answerIndex": 1,
+      "explanation": "few + 可算名詞「ほとんどない」。"
+    },
+    {
+      "id": "english_gx_neg_015",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There is (   ) any water in the pond.",
+      "choices": [
+        "hardly",
+        "hard",
+        "almost not",
+        "nearly no"
+      ],
+      "answerIndex": 0,
+      "explanation": "hardly any ＝ almost no「ほとんど～ない」。"
+    },
+    {
+      "id": "english_gx_neg_016",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) anyone noticed the change.",
+      "choices": [
+        "Almost",
+        "Nearly",
+        "Mostly",
+        "Scarcely"
+      ],
+      "answerIndex": 3,
+      "explanation": "scarcely anyone「ほとんど誰も～ない」。"
+    },
+    {
+      "id": "english_gx_neg_017",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Almost no one came to the party.",
+      "choices": [
+        "Hardly no one came to the party.",
+        "Almost anyone came to the party.",
+        "Hardly anyone came to the party.",
+        "Nearly everyone came to the party."
+      ],
+      "answerIndex": 2,
+      "explanation": "almost no one ＝ hardly anyone。hardly と no を重ねない。"
+    },
+    {
+      "id": "english_gx_neg_018",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I am not tired (   ).",
+      "choices": [
+        "in all",
+        "at all",
+        "after all",
+        "for all"
+      ],
+      "answerIndex": 1,
+      "explanation": "not ～ at all「まったく～ない」。"
+    },
+    {
+      "id": "english_gx_neg_019",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "His explanation was (   ) satisfactory.",
+      "choices": [
+        "by no means",
+        "by all means",
+        "by any means not",
+        "in no time"
+      ],
+      "answerIndex": 0,
+      "explanation": "by no means ＝ not ～ at all「決して～ない」。"
+    },
+    {
+      "id": "english_gx_neg_020",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is (   ) a good cook; her food is terrible.",
+      "choices": [
+        "free from",
+        "apart from",
+        "away from",
+        "far from"
+      ],
+      "answerIndex": 3,
+      "explanation": "far from ～「～どころではない、決して～ない」。"
+    },
+    {
+      "id": "english_gx_neg_021",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The problem is (   ) to solve; it may take years.",
+      "choices": [
+        "nothing but easy",
+        "all but easy",
+        "anything but easy",
+        "none but easy"
+      ],
+      "answerIndex": 2,
+      "explanation": "anything but ～「決して～ではない」。"
+    },
+    {
+      "id": "english_gx_neg_022",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) a child; he can't take care of himself.",
+      "choices": [
+        "anything but",
+        "nothing but",
+        "none but",
+        "all but"
+      ],
+      "answerIndex": 1,
+      "explanation": "nothing but ～「～にすぎない、～だけ」（＝ only）。"
+    },
+    {
+      "id": "english_gx_neg_023",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The project is (   ) finished; only a few details remain.",
+      "choices": [
+        "all but",
+        "anything but",
+        "nothing but",
+        "but all"
+      ],
+      "answerIndex": 0,
+      "explanation": "all but ～「ほとんど～」（＝ almost）。"
+    },
+    {
+      "id": "english_gx_neg_024",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This painting is (   ) from perfect; it has many flaws.",
+      "choices": [
+        "free",
+        "away",
+        "apart",
+        "far"
+      ],
+      "answerIndex": 3,
+      "explanation": "far from perfect「完璧からほど遠い」。"
+    },
+    {
+      "id": "english_gx_neg_025",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I will (   ) forget your kindness.",
+      "choices": [
+        "not ever no",
+        "no",
+        "never",
+        "none"
+      ],
+      "answerIndex": 2,
+      "explanation": "never「決して～ない」。"
+    },
+    {
+      "id": "english_gx_neg_026",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was (   ) to blame for the accident.",
+      "choices": [
+        "not at least",
+        "not in the least",
+        "at the least",
+        "in least"
+      ],
+      "answerIndex": 1,
+      "explanation": "not in the least「少しも～ない」。"
+    },
+    {
+      "id": "english_gx_neg_027",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'm (   ) angry with you. Don't worry.",
+      "choices": [
+        "not a bit",
+        "not a little",
+        "not few",
+        "not little"
+      ],
+      "answerIndex": 0,
+      "explanation": "not a bit「少しも～ない」。not a little は「少なからず（大いに）」で逆の意味。"
+    },
+    {
+      "id": "english_gx_neg_028",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was (   ) surprised at the news; she was shocked.",
+      "choices": [
+        "not a bit",
+        "not at all",
+        "not in the least",
+        "not a little"
+      ],
+      "answerIndex": 3,
+      "explanation": "not a little ＝ very much「少なからず」。"
+    },
+    {
+      "id": "english_gx_neg_029",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This method is (   ) better than the old one; it is just as bad.",
+      "choices": [
+        "any",
+        "none",
+        "no",
+        "never"
+      ],
+      "answerIndex": 2,
+      "explanation": "no + 比較級「少しも～でない」。"
+    },
+    {
+      "id": "english_gx_neg_030",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He is anything but a gentleman.",
+      "choices": [
+        "He is nothing but a gentleman.",
+        "He is not a gentleman at all.",
+        "He is a perfect gentleman.",
+        "He is almost a gentleman."
+      ],
+      "answerIndex": 1,
+      "explanation": "anything but ～ ＝ not ～ at all。"
+    },
+    {
+      "id": "english_gx_neg_031",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "The task is free from difficulty.",
+      "choices": [
+        "The task has no difficulty.",
+        "The task is far from easy.",
+        "The task is full of difficulty.",
+        "The task is almost difficult."
+      ],
+      "answerIndex": 0,
+      "explanation": "free from ～「～がない」。far from ～ と混同しない。"
+    },
+    {
+      "id": "english_gx_neg_032",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You cannot be (   ) careful when you cross this busy street.",
+      "choices": [
+        "very",
+        "so",
+        "much",
+        "too"
+      ],
+      "answerIndex": 3,
+      "explanation": "cannot ～ too ...「いくら～しても…しすぎることはない」。"
+    },
+    {
+      "id": "english_gx_neg_033",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She could not (   ) smiling when she read the letter.",
+      "choices": [
+        "stop to",
+        "avoid to",
+        "help",
+        "but"
+      ],
+      "answerIndex": 2,
+      "explanation": "cannot help -ing「～せずにはいられない」。"
+    },
+    {
+      "id": "english_gx_neg_034",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I could not (   ) admire her courage.",
+      "choices": [
+        "help",
+        "but",
+        "stop",
+        "without"
+      ],
+      "answerIndex": 1,
+      "explanation": "cannot but + 原形「～せずにはいられない」。"
+    },
+    {
+      "id": "english_gx_neg_035",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They never meet (   ) quarreling.",
+      "choices": [
+        "without",
+        "with",
+        "but",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "never A without B-ing「A すると必ず B する」。"
+    },
+    {
+      "id": "english_gx_neg_036",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is (   ) use crying over spilt milk.",
+      "choices": [
+        "not",
+        "none",
+        "never",
+        "no"
+      ],
+      "answerIndex": 3,
+      "explanation": "It is no use -ing「～しても無駄だ」。"
+    },
+    {
+      "id": "english_gx_neg_037",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There is (   ) telling what will happen next.",
+      "choices": [
+        "not",
+        "none",
+        "no",
+        "nothing"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is no -ing「～することはできない」。"
+    },
+    {
+      "id": "english_gx_neg_038",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is the last man (   ) tell a lie.",
+      "choices": [
+        "that",
+        "to",
+        "who to",
+        "for"
+      ],
+      "answerIndex": 1,
+      "explanation": "the last ～ to ...「最も…しそうにない～」。"
+    },
+    {
+      "id": "english_gx_neg_039",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was not (   ) yesterday that I heard the news.",
+      "choices": [
+        "until",
+        "by",
+        "since",
+        "till when"
+      ],
+      "answerIndex": 0,
+      "explanation": "It is not until A that B「A になって初めて B」。"
+    },
+    {
+      "id": "english_gx_neg_040",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The movie was (   ) the best I have ever seen.",
+      "choices": [
+        "far from",
+        "not by far",
+        "by no far",
+        "by far"
+      ],
+      "answerIndex": 3,
+      "explanation": "by far + 最上級「断然」。far from（ほど遠い）と区別する。"
+    },
+    {
+      "id": "english_gx_neg_041",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have (   ) to do with the scandal.",
+      "choices": [
+        "something",
+        "anything",
+        "nothing",
+        "not"
+      ],
+      "answerIndex": 2,
+      "explanation": "have nothing to do with ～「～と何の関係もない」。"
+    },
+    {
+      "id": "english_gx_neg_042",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Never (   ) such a crowded station in my life.",
+      "choices": [
+        "I have seen",
+        "have I seen",
+        "I saw",
+        "seen I have"
+      ],
+      "answerIndex": 1,
+      "explanation": "否定語が文頭に出ると疑問文の語順（倒置）。"
+    },
+    {
+      "id": "english_gx_neg_043",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Not (   ) word did he say.",
+      "choices": [
+        "a single",
+        "single",
+        "a one",
+        "one of"
+      ],
+      "answerIndex": 0,
+      "explanation": "Not a single + 名詞（強い否定）が文頭に出て倒置。"
+    },
+    {
+      "id": "english_gx_neg_044",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"I don't like snakes.\" \"(   ).\"",
+      "choices": [
+        "So do I",
+        "Neither don't I",
+        "So don't I",
+        "Neither do I"
+      ],
+      "answerIndex": 3,
+      "explanation": "否定文への同意は Neither / Nor + 助動詞 + S。"
+    },
+    {
+      "id": "english_gx_neg_045",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"I can't swim.\" \"I can't, (   ).\"",
+      "choices": [
+        "too",
+        "neither",
+        "either",
+        "also"
+      ],
+      "answerIndex": 2,
+      "explanation": "否定文への同意「～も」は either。"
+    },
+    {
+      "id": "english_gx_neg_046",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "It was not until I got home that I noticed my mistake.",
+      "choices": [
+        "I noticed my mistake until I got home.",
+        "I didn't notice my mistake until I got home.",
+        "I noticed my mistake before I got home.",
+        "I didn't get home until I noticed my mistake."
+      ],
+      "answerIndex": 1,
+      "explanation": "It is not until A that B ＝ not B until A。"
+    },
+    {
+      "id": "english_gx_neg_047",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Whenever they meet, they quarrel.",
+      "choices": [
+        "They never meet without quarreling.",
+        "They never meet with quarreling.",
+        "They never quarrel without meeting.",
+        "They meet without quarreling."
+      ],
+      "answerIndex": 0,
+      "explanation": "never A without B-ing ＝ whenever A, B。"
+    },
+    {
+      "id": "english_gx_neg_048",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He would never tell a lie.",
+      "choices": [
+        "He is the first person to tell a lie.",
+        "He is the last person not to tell a lie.",
+        "He is the only person to tell a lie.",
+        "He is the last person to tell a lie."
+      ],
+      "answerIndex": 3,
+      "explanation": "the last person to ～「最も～しそうにない人」。"
+    },
+    {
+      "id": "english_gx_neg_049",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "I couldn't help crying.",
+      "choices": [
+        "I couldn't but crying.",
+        "I could help crying.",
+        "I couldn't but cry.",
+        "I couldn't stop to cry."
+      ],
+      "answerIndex": 2,
+      "explanation": "cannot help -ing ＝ cannot but + 原形。"
+    },
+    {
+      "id": "english_gx_neg_050",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I don't think (   ) will rain tomorrow.",
+      "choices": [
+        "it not",
+        "it",
+        "it won't",
+        "not it"
+      ],
+      "answerIndex": 1,
+      "explanation": "I think it won't ～ より I don't think it will ～ と主節を否定するのが自然。"
+    },
+    {
+      "id": "english_gx_neg_051",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"Will he come?\" \"I'm afraid (   ).\"",
+      "choices": [
+        "not",
+        "no",
+        "don't",
+        "not so"
+      ],
+      "answerIndex": 0,
+      "explanation": "I'm afraid not ＝ I'm afraid he won't come。"
+    },
+    {
+      "id": "english_gx_neg_052",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"Is it going to rain?\" \"I hope (   ).\"",
+      "choices": [
+        "no",
+        "don't",
+        "none",
+        "not"
+      ],
+      "answerIndex": 3,
+      "explanation": "I hope not「そうでないといいね」。"
+    },
+    {
+      "id": "english_gx_neg_053",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) a few people believed his story; most laughed at it.",
+      "choices": [
+        "Not",
+        "No",
+        "Only",
+        "Quite"
+      ],
+      "answerIndex": 2,
+      "explanation": "only a few「ほんのわずか」（否定的）。quite a few は「かなり多く」。"
+    },
+    {
+      "id": "english_gx_neg_054",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There were (   ) a few people at the concert; the hall was almost full.",
+      "choices": [
+        "only",
+        "quite",
+        "very",
+        "few"
+      ],
+      "answerIndex": 1,
+      "explanation": "quite a few「かなり多く」。"
+    },
+    {
+      "id": "english_gx_neg_055",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［don't］ ②［hardly］ know ③［anything］ ④［about］ him.",
+      "choices": [
+        "① don't",
+        "② hardly",
+        "③ anything",
+        "④ about"
+      ],
+      "answerIndex": 0,
+      "explanation": "hardly 自体が否定：don't を取る（I hardly know）。"
+    },
+    {
+      "id": "english_gx_neg_056",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Neither］ of ②［the three］ boys ③［was］ ④［able］ to answer.",
+      "choices": [
+        "① Neither",
+        "② the three",
+        "③ was",
+        "④ able"
+      ],
+      "answerIndex": 0,
+      "explanation": "3人以上は none：Neither of the three → None of the three。"
+    },
+    {
+      "id": "english_gx_neg_057",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［cannot］ help ②［to laugh］ ③［at］ his ④［jokes］.",
+      "choices": [
+        "① cannot",
+        "② to laugh",
+        "③ at",
+        "④ jokes"
+      ],
+      "answerIndex": 1,
+      "explanation": "cannot help -ing：to laugh → laughing。"
+    },
+    {
+      "id": "english_gx_neg_058",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Never ①［I have］ ②［seen］ such a ③［strange］ ④［sight］.",
+      "choices": [
+        "① I have",
+        "② seen",
+        "③ strange",
+        "④ sight"
+      ],
+      "answerIndex": 0,
+      "explanation": "否定語が文頭なら倒置：I have → have I。"
+    },
+    {
+      "id": "english_gx_neg_059",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "\"I ①［don't］ eat meat.\" \"I ②［don't］ ③［eat］ it, ④［too］.\"",
+      "choices": [
+        "① don't",
+        "② don't",
+        "③ eat",
+        "④ too"
+      ],
+      "answerIndex": 3,
+      "explanation": "否定文への同意は either：too → either。"
+    },
+    {
+      "id": "english_gx_neg_060",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "It was ①［not］ ②［when］ yesterday ③［that］ I ④［learned］ the truth.",
+      "choices": [
+        "① not",
+        "② when",
+        "③ that",
+        "④ learned"
+      ],
+      "answerIndex": 1,
+      "explanation": "It is not until A that B：when → until。"
+    },
+    {
+      "id": "english_gx_neg_061",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He is ①［anything but］ a ②［liar］; everything he ③［says］ is ④［false］.",
+      "choices": [
+        "① anything but",
+        "② liar",
+        "③ says",
+        "④ false"
+      ],
+      "answerIndex": 0,
+      "explanation": "文意は「うそつきにすぎない」：anything but → nothing but。"
+    },
+    {
+      "id": "english_gx_neg_062",
+      "unit": "english.eng.grammar.negation",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［hardly］ ②［never］ goes ③［out］ ④［at］ night.",
+      "choices": [
+        "① hardly",
+        "② never",
+        "③ out",
+        "④ at"
+      ],
+      "answerIndex": 1,
+      "explanation": "hardly と never を重ねない：never → ever（hardly ever「めったに～ない」）。"
+    }
+  ]
+}

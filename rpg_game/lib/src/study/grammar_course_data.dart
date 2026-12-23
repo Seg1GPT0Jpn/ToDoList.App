@@ -223,6 +223,93 @@ const grammarCourseUnits = <GrammarUnit>[
     ],
   ),
   GrammarUnit(
+    key: 'voice',
+    title: '受動態',
+    setId: 'english_gx_voice',
+    questionCount: 64,
+    summary:
+        '受動態は「何が主語になっているか」を見抜く文法。能動態の目的語が主語になり、動詞は be + 過去分詞。時制・助動詞・進行形・完了形と組み合わせたときの形、群動詞の前置詞の残し方、by 以外の前置詞が入試の中心。',
+    sections: [
+      GrammarNoteSection(
+        heading: '受動態の基本形と時制',
+        points: [
+          '基本は be + 過去分詞。時制は be 動詞が表す（is / was / will be）。',
+          '進行形の受動は be being + 過去分詞、完了形の受動は have been + 過去分詞。',
+          '助動詞の受動は 助動詞 + be + 過去分詞（must be done / should have been done）。',
+          '自動詞（happen / occur / appear / belong / consist）は受動態にならない。'
+        ],
+        examples: [
+          ('The bridge is being repaired now.', '橋は今修理中だ'),
+          ('The work must be finished by noon.', 'その仕事は正午までに終えなければならない')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '第4文型・第5文型の受動態',
+        points: [
+          'SVOO は2通り：I was given a book. ／ A book was given (to) me.',
+          'buy / make / cook などは物を主語にするのが普通（A cake was made for me）。',
+          'SVOC は O を主語にし、C をそのまま残す：He was elected captain.',
+          '知覚・使役の原形不定詞は受動で to 不定詞になる：He was seen to enter. ／ I was made to wait.',
+          'let の受動は be allowed to で言い換える。'
+        ],
+        examples: [('He was made to wait for an hour.', '彼は1時間待たされた')],
+      ),
+      GrammarNoteSection(
+        heading: '群動詞の受動態',
+        points: [
+          '動詞 + 前置詞・副詞はひとかたまりで受動にし、前置詞・副詞を残す。',
+          'laugh at → be laughed at、look after → be looked after、put off → be put off。',
+          'speak to → be spoken to、take care of → be taken care of、run over → be run over。'
+        ],
+        examples: [
+          ('The child was taken care of by his aunt.', 'その子はおばに世話をされた')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: 'by 以外の前置詞をとる受動態',
+        points: [
+          'be known to（～に知られている）／ be known for（～で有名）／ be known as（～として知られる）／ be known by（～で判断される）。',
+          'be covered with、be filled with、be satisfied with、be pleased with、be surprised at、be interested in。',
+          'be made of（材料・形が残る）／ be made from（原料・形が変わる）／ be made into（～に作り変えられる）。',
+          'be caught in（にわか雨などにあう）、be involved in、be killed in（事故・戦争で死ぬ）。'
+        ],
+        examples: [('Wine is made from grapes.', 'ワインはぶどうから作られる')],
+      ),
+      GrammarNoteSection(
+        heading: 'It is said that / be said to',
+        points: [
+          'They say that S V → It is said that S V → S is said to V。',
+          '主節より前のことは完了不定詞：He is said to have been rich.（金持ちだったと言われている）',
+          '同型：be believed / thought / reported / supposed / expected to。'
+        ],
+        examples: [
+          ('She is said to have lived in Paris.', '彼女はパリに住んでいたと言われている')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '受動の意味を持つ能動態・感情の受動',
+        points: [
+          'This book sells well.／ This pen writes smoothly.／ The door won\'t open. は能動形で受動の意味（能動受動態）。',
+          '感情動詞は「人が～させられる」ので人主語では受動：I was surprised / excited / disappointed。',
+          'need / want + -ing は受動の意味：The car needs washing.（＝ needs to be washed）'
+        ],
+        examples: [('Your shirt needs ironing.', 'シャツにアイロンをかける必要がある')],
+      ),
+    ],
+    mistakes: [
+      '「The accident was happened」×→ The accident happened（自動詞）。',
+      '「He was laughed by everyone」×→ was laughed at by everyone。',
+      '「I was made clean the room」×→ was made to clean the room。',
+      '「The singer is known by young people」×→ is known to young people。',
+      '「He is said to be rich ten years ago」×→ is said to have been rich ten years ago。'
+    ],
+    examTips: [
+      '共通テスト・私大：群動詞の前置詞の残し忘れ、by 以外の前置詞、知覚・使役の受動で to が出てくるか。',
+      '国公立の英作文：「～と言われている」を It is said that と be said to の両方で書けるか。時制のずれは完了不定詞。',
+      '長文読解：主語が「される側」か「する側」かを見抜き、過去分詞の後置修飾と受動態の動詞を見分ける。'
+    ],
+  ),
+  GrammarUnit(
     key: 'inf',
     title: '不定詞',
     setId: 'english_gx_inf',
@@ -509,6 +596,98 @@ const grammarCourseUnits = <GrammarUnit>[
     ],
   ),
   GrammarUnit(
+    key: 'conj',
+    title: '接続詞',
+    setId: 'english_gx_conj',
+    questionCount: 73,
+    summary:
+        '接続詞は「後ろに S V が来るか、名詞が来るか」でまず前置詞と見分ける。そのうえで、時・条件・譲歩・理由・目的・結果のどの論理をつなぐのかを決める。長文読解でも英作文でも、論理の向きを示すいちばん大事な目印になる。',
+    sections: [
+      GrammarNoteSection(
+        heading: '等位接続詞と相関接続詞',
+        points: [
+          'and / but / or / so / for は対等なものをつなぐ。for（というのは）は理由を後から添え、文頭には置かない。',
+          '命令文, and ～「そうすれば」／ 命令文, or ～「さもないと」。',
+          '動詞の一致：both A and B は複数。either A or B / neither A nor B / not only A but also B / not A but B は B に一致。A as well as B は A に一致。'
+        ],
+        examples: [('Neither you nor he is to blame.', 'あなたも彼も悪くない')],
+      ),
+      GrammarNoteSection(
+        heading: '名詞節を作る that / whether / if',
+        points: [
+          'that「～ということ」は主語・目的語・補語・同格（the fact / news / idea that）になる。',
+          'whether「～かどうか」はどの位置でも使える。if は動詞の目的語のときだけ。',
+          '主語の位置・前置詞の後・or not の直前では whether を使う。'
+        ],
+        examples: [
+          ('Whether he comes or not makes no difference.', '彼が来るかどうかはどうでもいい')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '時を表す接続詞',
+        points: [
+          'until「～までずっと」（継続）と by the time「～までには」（期限）を区別する。',
+          'as soon as / the moment / the instant / once / every time / now that。',
+          'no sooner A than B ／ hardly (scarcely) A when (before) B「A するとすぐ B」。否定語が文頭に出ると倒置。',
+          'It was not long before ～「まもなく～」／ It will be a long time before ～。',
+          '時・条件の副詞節では未来のことも現在形（when he comes）。'
+        ],
+        examples: [
+          ('Hardly had I sat down when the phone rang.', '座るやいなや電話が鳴った')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '条件を表す接続詞',
+        points: [
+          'unless ＝ if ... not（それ自体に否定を含む）。',
+          'as long as（条件「～しさえすれば」）と as far as（範囲「～の限りでは」）を区別する。',
+          'in case「～するといけないから」、provided / providing (that) ＝ if、suppose / supposing、given that「～を考えると」。'
+        ],
+        examples: [('As far as I know, he is honest.', '私の知る限り彼は正直だ')],
+      ),
+      GrammarNoteSection(
+        heading: '譲歩・対比',
+        points: [
+          'although / though / even though（事実）、even if（仮定）。',
+          'despite / in spite of は前置詞なので名詞が続く。',
+          'while / whereas「一方で」。however + 形容詞 + S V、no matter what / how、whatever、whether A or B。',
+          '形容詞 / 無冠詞名詞 + as + S V「～だけれども」（Young as he is）。'
+        ],
+        examples: [
+          ('Tired as she was, she kept on working.', '疲れていたが彼女は働き続けた')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '理由・目的・結果',
+        points: [
+          'because / since / as（理由）。because of / due to / owing to は前置詞。',
+          'so that S can（目的）、lest S (should)、for fear that（～しないように）。',
+          'so + 形容詞 + that、such (a) + 形容詞 + 名詞 + that（結果）。',
+          'in that「～という点で」、except that「～ということを除けば」。'
+        ],
+        examples: [
+          (
+            'He left early so that he could catch the first train.',
+            '始発に乗れるよう早く出た'
+          )
+        ],
+      ),
+    ],
+    mistakes: [
+      '「Despite it was raining」×→ Although it was raining / Despite the rain。',
+      '「During I was in Kyoto」×→ While I was in Kyoto。',
+      '「Unless you don\'t hurry」×→ Unless you hurry。',
+      '「If he comes or not is …」×→ Whether he comes or not is …。',
+      '「such tired that」×→ so tired that。',
+      '「when he will come back」×→ when he comes back（副詞節）。'
+    ],
+    examTips: [
+      '共通テスト・私大：接続詞と前置詞の区別（although / despite、while / during、because / because of）。',
+      '東大・京大・一橋：長文の和訳で while（対比）・as（理由・様態・譲歩）など多義の接続詞を文脈から訳し分ける。',
+      '英作文：「～しない限り」「～するといけないので」「～するとすぐ」を unless / in case / as soon as で正しく書けるか。'
+    ],
+  ),
+  GrammarUnit(
     key: 'comp',
     title: '比較',
     setId: 'english_gx_comp',
@@ -573,6 +752,84 @@ const grammarCourseUnits = <GrammarUnit>[
       '共通テスト・私大：no more than / no less than の意味、比較対象の that / those、倍数表現の語順。',
       '東大・京大の和訳：くじらの構文や not so much A as B を論理を保って訳す。',
       '英作文：「～すればするほど」の the 比較級構文、「～の2倍」の倍数表現が書けるか。'
+    ],
+  ),
+  GrammarUnit(
+    key: 'neg',
+    title: '否定',
+    setId: 'english_gx_neg',
+    questionCount: 62,
+    summary:
+        '否定は「どこまでを否定しているか」が命。not と all / every / always が組むと部分否定、no / none / neither / never は全体否定。hardly や few のような準否定語、anything but のような否定を含む慣用表現は、和訳と正誤問題で頻出する。',
+    sections: [
+      GrammarNoteSection(
+        heading: '全体否定と部分否定',
+        points: [
+          '全体否定：no / none / neither / never / not ～ any / not ～ either。',
+          '部分否定：not + all / every / both / always / necessarily / entirely / completely。',
+          '2つのもの：neither（どちらも～ない）、not ～ both（両方とは限らない）。3つ以上：none（どれも～ない）。'
+        ],
+        examples: [
+          ('Not all the students agreed.', '全員が賛成したわけではない'),
+          ('None of the students agreed.', '誰も賛成しなかった')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '準否定語',
+        points: [
+          'hardly / scarcely「ほとんど～ない」（程度）、seldom / rarely「めったに～ない」（頻度）。',
+          'few + 可算名詞、little + 不可算名詞「ほとんどない」。a few / a little は「少しある」。',
+          'hardly any ＝ almost no、hardly ever ＝ almost never。準否定語に not / never を重ねない。'
+        ],
+        examples: [('He hardly ever eats breakfast.', '彼はめったに朝食をとらない')],
+      ),
+      GrammarNoteSection(
+        heading: '否定を強める表現・否定を含む慣用表現',
+        points: [
+          'not ～ at all / in the least / a bit、by no means、not a single ～。',
+          'far from ～（決して～でない）、anything but ～（決して～でない）、free from ～（～がない）。',
+          'nothing but ～ ＝ only（～にすぎない）、all but ～ ＝ almost（ほとんど）。',
+          'not a little ＝ very much（少なからず）は not a bit（少しも～ない）と正反対。'
+        ],
+        examples: [('The plan is anything but perfect.', 'その計画は決して完璧ではない')],
+      ),
+      GrammarNoteSection(
+        heading: '否定の構文',
+        points: [
+          'cannot help -ing ＝ cannot but 原形「～せずにはいられない」。cannot ～ too ...「いくら～してもしすぎない」。',
+          'never A without B-ing「A すると必ず B」、It is not until A that B「A して初めて B」。',
+          'the last ～ to ...「最も…しそうにない」、have nothing to do with「何の関係もない」。',
+          'It is no use -ing ／ There is no -ing ／ no + 比較級（no better / no longer）。'
+        ],
+        examples: [
+          (
+            'It was not until I lost my health that I knew its value.',
+            '健康を失って初めてその価値がわかった'
+          )
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '否定語の位置と応答',
+        points: [
+          'I don\'t think ～ のように主節で否定するのが自然（否定の繰り上げ）。',
+          'I\'m afraid not ／ I hope not ／ I guess not ＝ that 節の否定を not 1語で表す。',
+          '否定への同意は Neither / Nor + 助動詞 + S、または S + 否定, either。',
+          '否定語（never / not until / hardly / little）が文頭に出ると疑問文の語順になる。'
+        ],
+        examples: [('Little did I dream that I would win.', '勝つとは夢にも思わなかった')],
+      ),
+    ],
+    mistakes: [
+      '「I don\'t hardly know him」×→ I hardly know him。',
+      '「Neither of the three」×→ None of the three。',
+      '「I don\'t like it, too」×→ I don\'t like it, either。',
+      '「not a little」を「少しも～ない」と訳す ×→「少なからず、大いに」。',
+      '「anything but」と「nothing but」を逆に覚える。anything but は否定、nothing but は only。'
+    ],
+    examTips: [
+      '共通テスト・私大：部分否定と全体否定の見分け、準否定語の重ね使い、慣用表現（anything but / far from / all but）。',
+      '東大・京大の和訳：not all ／ not necessarily を「全部～ない」と誤訳しないこと。部分否定の訳出が採点ポイントになる。',
+      '英作文：「～して初めて」を It was not until ～ that で、「～せずにはいられない」を cannot help -ing で書けるか。'
     ],
   ),
 ];

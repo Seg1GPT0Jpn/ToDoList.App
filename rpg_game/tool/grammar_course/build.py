@@ -81,6 +81,7 @@ def main():
             k = (q['prompt'], q.get('sentence', ''), q['choices'][q['answerIndex']])
             if k in others:
                 dup.append(f"{q['id']} = {others[k]}: {q.get('sentence', '')}")
+            others[k] = q['id']  # 入試文法の単元どうしの重なりも見る
         seen = set()
         for q in qs:
             k = (q['prompt'], q.get('sentence', ''))
