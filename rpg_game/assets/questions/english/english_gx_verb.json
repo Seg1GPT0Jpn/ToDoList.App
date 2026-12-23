@@ -1,0 +1,1272 @@
+{
+  "setId": "english_gx_verb",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_verb_001",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) the problem for hours.",
+      "choices": [
+        "discussed about",
+        "talked",
+        "discussed on",
+        "discussed"
+      ],
+      "answerIndex": 3,
+      "explanation": "discuss は他動詞：discuss the problem（about 不要）。"
+    },
+    {
+      "id": "english_gx_verb_002",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) her teacher after school.",
+      "choices": [
+        "approached to",
+        "approached at",
+        "approached",
+        "approached for"
+      ],
+      "answerIndex": 2,
+      "explanation": "approach は他動詞（approach to は不可）。"
+    },
+    {
+      "id": "english_gx_verb_003",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) Mary last year.",
+      "choices": [
+        "married with",
+        "married",
+        "married to",
+        "got married"
+      ],
+      "answerIndex": 1,
+      "explanation": "marry は他動詞：marry 人。get married to 人 も可。"
+    },
+    {
+      "id": "english_gx_verb_004",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Please (   ) the room quietly.",
+      "choices": [
+        "enter",
+        "enter into",
+        "enter in",
+        "enter to"
+      ],
+      "answerIndex": 0,
+      "explanation": "enter は他動詞（部屋に入る）。enter into は「（議論・契約など）を始める」。"
+    },
+    {
+      "id": "english_gx_verb_005",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The movie (   ) me of my childhood.",
+      "choices": [
+        "remembered",
+        "recalled",
+        "reminds to",
+        "reminded"
+      ],
+      "answerIndex": 3,
+      "explanation": "remind A of B「A に B を思い出させる」。"
+    },
+    {
+      "id": "english_gx_verb_006",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Let's (   ) the problem with the manager.",
+      "choices": [
+        "talk",
+        "speak",
+        "discuss",
+        "say"
+      ],
+      "answerIndex": 2,
+      "explanation": "他動詞 discuss + 目的語。talk / speak は about が必要。"
+    },
+    {
+      "id": "english_gx_verb_007",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) to the station to meet him.",
+      "choices": [
+        "reached",
+        "went",
+        "arrived",
+        "got at"
+      ],
+      "answerIndex": 1,
+      "explanation": "go to ～。reach は他動詞（reach the station）、arrive は at / in が必要。"
+    },
+    {
+      "id": "english_gx_verb_008",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) the top of the mountain at noon.",
+      "choices": [
+        "reached",
+        "arrived",
+        "got",
+        "came"
+      ],
+      "answerIndex": 0,
+      "explanation": "reach は他動詞で前置詞なし。"
+    },
+    {
+      "id": "english_gx_verb_009",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The sun (   ) in the east.",
+      "choices": [
+        "raises",
+        "arises",
+        "is risen",
+        "rises"
+      ],
+      "answerIndex": 3,
+      "explanation": "rise（自動詞：昇る）／ raise（他動詞：上げる）。"
+    },
+    {
+      "id": "english_gx_verb_010",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Please (   ) your hand if you have a question.",
+      "choices": [
+        "rise",
+        "arise",
+        "raise",
+        "rising"
+      ],
+      "answerIndex": 2,
+      "explanation": "raise（他動詞：～を上げる）。"
+    },
+    {
+      "id": "english_gx_verb_011",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) on the sofa and fell asleep.",
+      "choices": [
+        "laid",
+        "lay",
+        "lied",
+        "lain"
+      ],
+      "answerIndex": 1,
+      "explanation": "lie（横になる）- lay - lain。"
+    },
+    {
+      "id": "english_gx_verb_012",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) the baby on the bed.",
+      "choices": [
+        "laid",
+        "lay",
+        "lied",
+        "lain"
+      ],
+      "answerIndex": 0,
+      "explanation": "lay（～を横たえる）- laid - laid。"
+    },
+    {
+      "id": "english_gx_verb_013",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) to me about his age.",
+      "choices": [
+        "lay",
+        "laid",
+        "lain",
+        "lied"
+      ],
+      "answerIndex": 3,
+      "explanation": "lie（うそをつく）- lied - lied。"
+    },
+    {
+      "id": "english_gx_verb_014",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The river has (   ) a lot after the heavy rain.",
+      "choices": [
+        "raised",
+        "rose",
+        "risen",
+        "arisen"
+      ],
+      "answerIndex": 2,
+      "explanation": "rise - rose - risen（自動詞）。"
+    },
+    {
+      "id": "english_gx_verb_015",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "She resembles her mother.",
+      "choices": [
+        "She resembles with her mother.",
+        "She takes after her mother.",
+        "She is resembling her mother.",
+        "She looks after her mother."
+      ],
+      "answerIndex": 1,
+      "explanation": "resemble は他動詞・状態動詞。take after ～「～に似ている」。"
+    },
+    {
+      "id": "english_gx_verb_016",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Could you (   ) me the way to the station?",
+      "choices": [
+        "tell",
+        "say",
+        "speak",
+        "talk"
+      ],
+      "answerIndex": 0,
+      "explanation": "tell 人 物「人に物を教える」。"
+    },
+    {
+      "id": "english_gx_verb_017",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) that he was tired.",
+      "choices": [
+        "told",
+        "spoke",
+        "talked",
+        "said"
+      ],
+      "answerIndex": 3,
+      "explanation": "say (that) ～。tell なら tell 人 that ～。"
+    },
+    {
+      "id": "english_gx_verb_018",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) three languages.",
+      "choices": [
+        "says",
+        "tells",
+        "speaks",
+        "talks"
+      ],
+      "answerIndex": 2,
+      "explanation": "言語を話すのは speak。"
+    },
+    {
+      "id": "english_gx_verb_019",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) me into buying the car.",
+      "choices": [
+        "spoke",
+        "talked",
+        "said",
+        "told"
+      ],
+      "answerIndex": 1,
+      "explanation": "talk 人 into -ing「人を説得して～させる」。"
+    },
+    {
+      "id": "english_gx_verb_020",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Can I (   ) your pen for a moment?",
+      "choices": [
+        "borrow",
+        "lend",
+        "rent",
+        "owe"
+      ],
+      "answerIndex": 0,
+      "explanation": "borrow「（無料で）借りる」。"
+    },
+    {
+      "id": "english_gx_verb_021",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Could you (   ) me some money?",
+      "choices": [
+        "borrow",
+        "rent",
+        "owe",
+        "lend"
+      ],
+      "answerIndex": 3,
+      "explanation": "lend 人 物「人に物を貸す」。"
+    },
+    {
+      "id": "english_gx_verb_022",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "May I (   ) the bathroom?",
+      "choices": [
+        "borrow",
+        "lend",
+        "use",
+        "rent"
+      ],
+      "answerIndex": 2,
+      "explanation": "その場で使わせてもらうのは use（持ち運べないもの）。"
+    },
+    {
+      "id": "english_gx_verb_023",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We paid 30,000 yen to (   ) a car for a week.",
+      "choices": [
+        "borrow",
+        "rent",
+        "lend",
+        "owe"
+      ],
+      "answerIndex": 1,
+      "explanation": "お金を払って借りる → rent。"
+    },
+    {
+      "id": "english_gx_verb_024",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "These shoes don't (   ) me. They are a size too big.",
+      "choices": [
+        "fit",
+        "suit",
+        "match",
+        "go"
+      ],
+      "answerIndex": 0,
+      "explanation": "fit「（サイズが）合う」。"
+    },
+    {
+      "id": "english_gx_verb_025",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "That red color (   ) you very well.",
+      "choices": [
+        "fits",
+        "matches with",
+        "goes",
+        "suits"
+      ],
+      "answerIndex": 3,
+      "explanation": "suit「（服・色が人に）似合う」。"
+    },
+    {
+      "id": "english_gx_verb_026",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Your tie (   ) your shirt.",
+      "choices": [
+        "suits",
+        "fits",
+        "matches",
+        "agrees"
+      ],
+      "answerIndex": 2,
+      "explanation": "match / go with「（物と物が）調和する」。"
+    },
+    {
+      "id": "english_gx_verb_027",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) him to be quiet.",
+      "choices": [
+        "said",
+        "told",
+        "spoke",
+        "talked"
+      ],
+      "answerIndex": 1,
+      "explanation": "tell 人 to ～。"
+    },
+    {
+      "id": "english_gx_verb_028",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) the answer.",
+      "choices": [
+        "knew",
+        "was knowing",
+        "has been knowing",
+        "is knowing"
+      ],
+      "answerIndex": 0,
+      "explanation": "know は状態動詞で進行形にしない。"
+    },
+    {
+      "id": "english_gx_verb_029",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) me 5,000 yen.",
+      "choices": [
+        "borrows",
+        "lends to",
+        "rents",
+        "owes"
+      ],
+      "answerIndex": 3,
+      "explanation": "owe 人 金「人に借りがある」。"
+    },
+    {
+      "id": "english_gx_verb_030",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This medicine will (   ) you good.",
+      "choices": [
+        "make",
+        "give",
+        "do",
+        "take"
+      ],
+      "answerIndex": 2,
+      "explanation": "do 人 good「人のためになる」。"
+    },
+    {
+      "id": "english_gx_verb_031",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Could you (   ) me a favor?",
+      "choices": [
+        "make",
+        "do",
+        "give",
+        "have"
+      ],
+      "answerIndex": 1,
+      "explanation": "do 人 a favor「人の頼みをきく」。"
+    },
+    {
+      "id": "english_gx_verb_032",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The trip (   ) me 50,000 yen.",
+      "choices": [
+        "cost",
+        "took",
+        "spent",
+        "paid"
+      ],
+      "answerIndex": 0,
+      "explanation": "cost 人 金「人に金がかかる」。"
+    },
+    {
+      "id": "english_gx_verb_033",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It (   ) me two hours to finish the report.",
+      "choices": [
+        "cost",
+        "spent",
+        "made",
+        "took"
+      ],
+      "answerIndex": 3,
+      "explanation": "It takes 人 時間 to ～。"
+    },
+    {
+      "id": "english_gx_verb_034",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) 3,000 yen on this book.",
+      "choices": [
+        "cost",
+        "took",
+        "spent",
+        "paid on"
+      ],
+      "answerIndex": 2,
+      "explanation": "spend 金 on 物。"
+    },
+    {
+      "id": "english_gx_verb_035",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) him for his kindness.",
+      "choices": [
+        "appreciated",
+        "thanked",
+        "grateful",
+        "thanks"
+      ],
+      "answerIndex": 1,
+      "explanation": "thank 人 for ～。appreciate は物事が目的語。"
+    },
+    {
+      "id": "english_gx_verb_036",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I really (   ) your help.",
+      "choices": [
+        "appreciate",
+        "thank",
+        "grateful",
+        "thank for"
+      ],
+      "answerIndex": 0,
+      "explanation": "appreciate + 物事「～に感謝する」。"
+    },
+    {
+      "id": "english_gx_verb_037",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The rain (   ) us from going out.",
+      "choices": [
+        "allowed",
+        "made",
+        "let",
+        "prevented"
+      ],
+      "answerIndex": 3,
+      "explanation": "prevent A from -ing「A が～するのを妨げる」。"
+    },
+    {
+      "id": "english_gx_verb_038",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A man (   ) him of his money on the street.",
+      "choices": [
+        "stole",
+        "took",
+        "robbed",
+        "deprived from"
+      ],
+      "answerIndex": 2,
+      "explanation": "rob 人 of 物。steal は 物 from 人。"
+    },
+    {
+      "id": "english_gx_verb_039",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Someone (   ) my bike yesterday.",
+      "choices": [
+        "robbed",
+        "stole",
+        "deprived",
+        "cleared"
+      ],
+      "answerIndex": 1,
+      "explanation": "steal 物（from 人）。"
+    },
+    {
+      "id": "english_gx_verb_040",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) my wallet stolen on the train.",
+      "choices": [
+        "had",
+        "made",
+        "let",
+        "was"
+      ],
+      "answerIndex": 0,
+      "explanation": "have + 物 + 過去分詞「～を（被害として）…される」。"
+    },
+    {
+      "id": "english_gx_verb_041",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) me with a cup of tea.",
+      "choices": [
+        "gave",
+        "offered to",
+        "supplied to",
+        "provided"
+      ],
+      "answerIndex": 3,
+      "explanation": "provide 人 with 物。"
+    },
+    {
+      "id": "english_gx_verb_042",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The teacher (   ) the students of the danger.",
+      "choices": [
+        "told to",
+        "said",
+        "warned",
+        "spoke"
+      ],
+      "answerIndex": 2,
+      "explanation": "warn 人 of 物「人に～を警告する」。"
+    },
+    {
+      "id": "english_gx_verb_043",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) her that he would come.",
+      "choices": [
+        "said",
+        "assured",
+        "spoke",
+        "explained"
+      ],
+      "answerIndex": 1,
+      "explanation": "assure 人 that ～「人に～と保証する」。"
+    },
+    {
+      "id": "english_gx_verb_044",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) the rules to us.",
+      "choices": [
+        "explained",
+        "explained us",
+        "told",
+        "said us"
+      ],
+      "answerIndex": 0,
+      "explanation": "explain 物 to 人（explain 人 物 は不可）。"
+    },
+    {
+      "id": "english_gx_verb_045",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) her to the party.",
+      "choices": [
+        "suggested",
+        "proposed",
+        "recommended her",
+        "invited"
+      ],
+      "answerIndex": 3,
+      "explanation": "invite 人 to ～。"
+    },
+    {
+      "id": "english_gx_verb_046",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The doctor (   ) that my father walk every day.",
+      "choices": [
+        "suggested us",
+        "asked us that",
+        "suggested",
+        "wanted that"
+      ],
+      "answerIndex": 2,
+      "explanation": "suggest that S (should) 原形。suggest 人 to ～ は不可。"
+    },
+    {
+      "id": "english_gx_verb_047",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) going to the museum.",
+      "choices": [
+        "want",
+        "suggest",
+        "hope",
+        "decide"
+      ],
+      "answerIndex": 1,
+      "explanation": "suggest -ing。want / hope / decide は to 不定詞。"
+    },
+    {
+      "id": "english_gx_verb_048",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) me to see a doctor.",
+      "choices": [
+        "advised",
+        "suggested",
+        "proposed",
+        "said"
+      ],
+      "answerIndex": 0,
+      "explanation": "advise 人 to ～。"
+    },
+    {
+      "id": "english_gx_verb_049",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My parents (   ) me to study abroad.",
+      "choices": [
+        "let",
+        "made",
+        "had",
+        "allowed"
+      ],
+      "answerIndex": 3,
+      "explanation": "allow 人 to ～。let / make / have は原形不定詞。"
+    },
+    {
+      "id": "english_gx_verb_050",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'll (   ) you know the result.",
+      "choices": [
+        "allow",
+        "permit",
+        "let",
+        "get"
+      ],
+      "answerIndex": 2,
+      "explanation": "let 人 know「人に知らせる」。"
+    },
+    {
+      "id": "english_gx_verb_051",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) her son to clean his room.",
+      "choices": [
+        "had",
+        "got",
+        "made",
+        "let"
+      ],
+      "answerIndex": 1,
+      "explanation": "get 人 to ～（have / make / let なら原形）。"
+    },
+    {
+      "id": "english_gx_verb_052",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Please (   ) the light when you leave.",
+      "choices": [
+        "turn off",
+        "turn up",
+        "turn over",
+        "turn in"
+      ],
+      "answerIndex": 0,
+      "explanation": "turn off「消す」。"
+    },
+    {
+      "id": "english_gx_verb_053",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The meeting was (   ) until next week.",
+      "choices": [
+        "put on",
+        "put out",
+        "put up",
+        "put off"
+      ],
+      "answerIndex": 3,
+      "explanation": "put off ＝ postpone「延期する」。"
+    },
+    {
+      "id": "english_gx_verb_054",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I can't (   ) with his rudeness any longer.",
+      "choices": [
+        "put off",
+        "put out",
+        "put up",
+        "put on"
+      ],
+      "answerIndex": 2,
+      "explanation": "put up with ＝ tolerate「我慢する」。"
+    },
+    {
+      "id": "english_gx_verb_055",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We have (   ) of sugar. Let's buy some.",
+      "choices": [
+        "run over",
+        "run out",
+        "run into",
+        "run after"
+      ],
+      "answerIndex": 1,
+      "explanation": "run out of「～を使い果たす」。"
+    },
+    {
+      "id": "english_gx_verb_056",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) an old friend at the station.",
+      "choices": [
+        "ran into",
+        "ran out",
+        "ran over",
+        "ran off"
+      ],
+      "answerIndex": 0,
+      "explanation": "run into ＝ come across「偶然会う」。"
+    },
+    {
+      "id": "english_gx_verb_057",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) her grandmother.",
+      "choices": [
+        "takes off",
+        "takes in",
+        "takes over",
+        "takes after"
+      ],
+      "answerIndex": 3,
+      "explanation": "take after ＝ resemble「似ている」。"
+    },
+    {
+      "id": "english_gx_verb_058",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) the job offer.",
+      "choices": [
+        "turned up",
+        "turned on",
+        "turned down",
+        "turned out"
+      ],
+      "answerIndex": 2,
+      "explanation": "turn down ＝ reject「断る」。"
+    },
+    {
+      "id": "english_gx_verb_059",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The rumor (   ) to be true.",
+      "choices": [
+        "turned down",
+        "turned out",
+        "turned off",
+        "turned in"
+      ],
+      "answerIndex": 1,
+      "explanation": "turn out (to be) ～「～だとわかる」。"
+    },
+    {
+      "id": "english_gx_verb_060",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Please (   ) this word in the dictionary.",
+      "choices": [
+        "look up",
+        "look for",
+        "look after",
+        "look into"
+      ],
+      "answerIndex": 0,
+      "explanation": "look up「（辞書で）調べる」。"
+    },
+    {
+      "id": "english_gx_verb_061",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The police are (   ) the case.",
+      "choices": [
+        "looking up",
+        "looking after",
+        "looking for to",
+        "looking into"
+      ],
+      "answerIndex": 3,
+      "explanation": "look into ＝ investigate「調べる」。"
+    },
+    {
+      "id": "english_gx_verb_062",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'm (   ) forward to seeing you.",
+      "choices": [
+        "seeing",
+        "waiting",
+        "looking",
+        "hoping"
+      ],
+      "answerIndex": 2,
+      "explanation": "look forward to -ing。"
+    },
+    {
+      "id": "english_gx_verb_063",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Who will (   ) the children while we are away?",
+      "choices": [
+        "look up",
+        "look after",
+        "look into",
+        "look over"
+      ],
+      "answerIndex": 1,
+      "explanation": "look after ＝ take care of。"
+    },
+    {
+      "id": "english_gx_verb_064",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The fire was (   ) quickly.",
+      "choices": [
+        "put out",
+        "put off",
+        "put up",
+        "put on"
+      ],
+      "answerIndex": 0,
+      "explanation": "put out ＝ extinguish「消す」。"
+    },
+    {
+      "id": "english_gx_verb_065",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) smoking last year.",
+      "choices": [
+        "gave in",
+        "gave off",
+        "gave out",
+        "gave up"
+      ],
+      "answerIndex": 3,
+      "explanation": "give up -ing「～をやめる」。"
+    },
+    {
+      "id": "english_gx_verb_066",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She finally (   ) to their demands.",
+      "choices": [
+        "gave up",
+        "gave off",
+        "gave in",
+        "gave out"
+      ],
+      "answerIndex": 2,
+      "explanation": "give in to ～「～に屈する」。"
+    },
+    {
+      "id": "english_gx_verb_067",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I can't (   ) what he is saying.",
+      "choices": [
+        "make up",
+        "make out",
+        "make for",
+        "make off"
+      ],
+      "answerIndex": 1,
+      "explanation": "make out ＝ understand「理解する」。"
+    },
+    {
+      "id": "english_gx_verb_068",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Water (   ) of hydrogen and oxygen.",
+      "choices": [
+        "consists",
+        "is consisted",
+        "consisting",
+        "makes"
+      ],
+      "answerIndex": 0,
+      "explanation": "consist of ～（自動詞、受動態にしない）。"
+    },
+    {
+      "id": "english_gx_verb_069",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "The game was postponed because of the rain.",
+      "choices": [
+        "The game was put out because of the rain.",
+        "The game was put up because of the rain.",
+        "The game was called on because of the rain.",
+        "The game was put off because of the rain."
+      ],
+      "answerIndex": 3,
+      "explanation": "postpone ＝ put off。"
+    },
+    {
+      "id": "english_gx_verb_070",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "I can't stand this noise.",
+      "choices": [
+        "I can't put off this noise.",
+        "I can't stand up for this noise.",
+        "I can't put up with this noise.",
+        "I can't make up this noise."
+      ],
+      "answerIndex": 2,
+      "explanation": "stand ＝ put up with ＝ bear ＝ tolerate。"
+    },
+    {
+      "id": "english_gx_verb_071",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "I came across an old friend downtown.",
+      "choices": [
+        "I ran out of an old friend downtown.",
+        "I ran into an old friend downtown.",
+        "I looked into an old friend downtown.",
+        "I took after an old friend downtown."
+      ],
+      "answerIndex": 1,
+      "explanation": "come across ＝ run into「偶然出会う」。"
+    },
+    {
+      "id": "english_gx_verb_072",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "We ①［discussed about］ the ②［plan］ ③［for］ ④［two hours］.",
+      "choices": [
+        "① discussed about",
+        "② plan",
+        "③ for",
+        "④ two hours"
+      ],
+      "answerIndex": 0,
+      "explanation": "discuss は他動詞：discussed about → discussed。"
+    },
+    {
+      "id": "english_gx_verb_073",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［explained］ ②［me］ ③［the］ ④［rules］ of the game.",
+      "choices": [
+        "① explained",
+        "② me",
+        "③ the",
+        "④ rules"
+      ],
+      "answerIndex": 1,
+      "explanation": "explain 物 to 人：explained me the rules → explained the rules to me。"
+    },
+    {
+      "id": "english_gx_verb_074",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She ①［raised］ ②［early］ ③［this］ ④［morning］.",
+      "choices": [
+        "① raised",
+        "② early",
+        "③ this",
+        "④ morning"
+      ],
+      "answerIndex": 0,
+      "explanation": "「起きる」は rise（自動詞）：raised → rose。"
+    },
+    {
+      "id": "english_gx_verb_075",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［robbed］ ②［my］ ③［bag］ ④［on］ the train.",
+      "choices": [
+        "① robbed",
+        "② my",
+        "③ bag",
+        "④ on"
+      ],
+      "answerIndex": 0,
+      "explanation": "物が目的語なら steal：robbed → stole。"
+    },
+    {
+      "id": "english_gx_verb_076",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The ①［heavy］ snow ②［prevented］ us ③［to go］ ④［out］.",
+      "choices": [
+        "① heavy",
+        "② prevented",
+        "③ to go",
+        "④ out"
+      ],
+      "answerIndex": 2,
+      "explanation": "prevent A from -ing：to go → from going。"
+    },
+    {
+      "id": "english_gx_verb_077",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［suggested］ ②［him］ ③［to］ ④［take］ a rest.",
+      "choices": [
+        "① suggested",
+        "② him",
+        "③ to",
+        "④ take"
+      ],
+      "answerIndex": 0,
+      "explanation": "suggest 人 to ～ は不可：suggested him to take → suggested that he (should) take。"
+    },
+    {
+      "id": "english_gx_verb_078",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Water ①［is consisted］ ②［of］ ③［hydrogen］ ④［and］ oxygen.",
+      "choices": [
+        "① is consisted",
+        "② of",
+        "③ hydrogen",
+        "④ and"
+      ],
+      "answerIndex": 0,
+      "explanation": "consist of は自動詞：is consisted → consists。"
+    },
+    {
+      "id": "english_gx_verb_079",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "My father ①［let］ ②［me］ ③［to］ ④［drive］ his car.",
+      "choices": [
+        "① let",
+        "② me",
+        "③ to",
+        "④ drive"
+      ],
+      "answerIndex": 0,
+      "explanation": "let 人 原形：let me to drive → let me drive（または allowed me to drive）。"
+    }
+  ]
+}

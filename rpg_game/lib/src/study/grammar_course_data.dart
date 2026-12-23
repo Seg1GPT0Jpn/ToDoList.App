@@ -1100,4 +1100,238 @@ const grammarCourseUnits = <GrammarUnit>[
       '英作文：比較の that of / those of を落とさない。make it a rule to などの形式目的語を使えると表現が締まる。'
     ],
   ),
+  GrammarUnit(
+    key: 'adj',
+    title: '形容詞・副詞',
+    setId: 'english_gx_adj',
+    questionCount: 71,
+    summary:
+        '形容詞は名詞を、副詞は動詞・形容詞・文全体を説明する。入試では「数えられる名詞か」で選ぶ数量形容詞、補語にしか使えない形容詞、つづりの似た形容詞の意味の違い、-ly がつくと意味が変わる副詞が狙われる。',
+    sections: [
+      GrammarNoteSection(
+        heading: '数量を表す形容詞',
+        points: [
+          '可算：many / few / a few / a (large) number of / fewer。不可算：much / little / a little / a great deal of / a large amount of / less。',
+          'few / little「ほとんどない」（否定的）、a few / a little「少しある」（肯定的）、quite a few「かなり多くの」。',
+          'the number of ～ は単数扱い、a number of ～ は複数扱い。',
+          'population / audience は large / small、price / salary は high / low、traffic は heavy / light。'
+        ],
+        examples: [
+          ('Quite a few students passed the test.', 'かなり多くの生徒が試験に受かった')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '限定用法と叙述用法',
+        points: [
+          '補語でしか使わない：asleep / awake / alive / alone / afraid / aware / alike。',
+          '名詞の前では live（ライヴ）/ living / sleeping。',
+          'look / sound / taste / smell / feel / seem + 形容詞（副詞ではない）。',
+          '-thing の語は後ろから：something strange。'
+        ],
+        examples: [('The fish was still alive.', '魚はまだ生きていた')],
+      ),
+      GrammarNoteSection(
+        heading: '人を主語にしない形容詞',
+        points: [
+          'possible / impossible / convenient / necessary は人を主語にしない。',
+          'It is possible for him to ～。人主語なら He is able to ～。',
+          'Is Monday convenient for you? ／ Are you free on Monday?'
+        ],
+        examples: [
+          (
+            'Please come whenever it is convenient for you.',
+            'ご都合のよいときにいつでも来てください'
+          )
+        ],
+      ),
+      GrammarNoteSection(
+        heading: 'つづりの似た形容詞',
+        points: [
+          'considerate（思いやりのある）／ considerable（かなりの）。',
+          'sensible（分別のある）／ sensitive（敏感な）。',
+          'industrial（産業の）／ industrious（勤勉な）。economic（経済の）／ economical（節約になる）。',
+          'respectful（礼儀正しい）／ respectable（立派な）／ respective（それぞれの）。',
+          'imaginary（架空の）／ imaginative（想像力豊かな）／ imaginable（想像できる）。',
+          '感情：-ing（与える側）／ -ed（感じる人）。'
+        ],
+        examples: [('He is considerate of others.', '彼は他人に思いやりがある')],
+      ),
+      GrammarNoteSection(
+        heading: '副詞の注意',
+        points: [
+          'hard（熱心に）／ hardly（ほとんど～ない）、late（遅れて）／ lately（最近）、high（高く）／ highly（大いに）、near（近く）／ nearly（ほとんど）。',
+          'already（肯定文）、yet（疑問・否定文）、still（まだ続いている）。',
+          'ago（今から～前、過去形）／ before（過去のある時点から～前、過去完了）。',
+          'enough は形容詞・副詞の後ろ（old enough）。頻度の副詞は一般動詞の前、be 動詞・助動詞の後。',
+          'home / abroad / downtown / upstairs は副詞なので to をつけない。'
+        ],
+        examples: [('I haven\'t seen him lately.', '最近彼に会っていない')],
+      ),
+    ],
+    mistakes: [
+      '「a little people」×→ a few people。「less cars」×→ fewer cars。',
+      '「The price is expensive」×→ The price is high。',
+      '「I am convenient on Monday」×→ Monday is convenient for me。',
+      '「She looked sadly」×→ She looked sad。',
+      '「go to abroad」×→ go abroad。',
+      '「enough old」×→ old enough。'
+    ],
+    examTips: [
+      '共通テスト・私大：few / little / a few、number / amount、considerable / considerate などの語彙・語法問題。',
+      '国公立の英作文：possible・convenient の主語、many / much と可算・不可算の取り違えは典型的な減点ポイント。',
+      '読解：hardly / scarcely を「難しく」と読み違えると文意が逆になる。準否定の副詞に注意。'
+    ],
+  ),
+  GrammarUnit(
+    key: 'prep',
+    title: '前置詞',
+    setId: 'english_gx_prep',
+    questionCount: 70,
+    summary:
+        '前置詞は「イメージ」で覚えると迷わない。at は点、on は接触、in は範囲の中、by は期限・手段・差、for は期間・目的・交換。そのうえで、群前置詞（because of / in spite of）と形容詞 + 前置詞の決まった組み合わせを押さえる。',
+    sections: [
+      GrammarNoteSection(
+        heading: '時の前置詞',
+        points: [
+          'at（時刻・時点）、on（日付・曜日・特定の日の朝）、in（年・月・季節・午前午後）。',
+          'by（期限：～までに）／ until（継続：～までずっと）。',
+          'for（期間の長さ）／ since（起点）／ during（特定の期間の間に、後ろは名詞）。',
+          'in + 時間「（今から）～後に」、within「～以内に」。'
+        ],
+        examples: [('Hand in the report by Friday.', '金曜日までにレポートを出しなさい')],
+      ),
+      GrammarNoteSection(
+        heading: '場所の前置詞',
+        points: [
+          'at（地点）、in（広がりの中）、on（接触：壁・天井でも on）。',
+          'above（離れて上）⇔ below、over（覆うように上・越えて）⇔ under。',
+          'across（横切って）、along（沿って）、through（通り抜けて）、into（中へ）。',
+          'between（2つの間）、among（3つ以上・集団の中）。'
+        ],
+        examples: [('The plane flew above the clouds.', '飛行機は雲の上を飛んだ')],
+      ),
+      GrammarNoteSection(
+        heading: '手段・材料・その他',
+        points: [
+          'with（道具）、in（材料・言語：in ink / in English）、by（交通手段・無冠詞：by bus）、on foot。',
+          'be made of（材質が見える）／ from（原料が変化）／ into（作り変える）。',
+          'by（差：by 10 percent／単位：by the hour）、for（代金・交換・賛成）、at（値段・速度の程度）。'
+        ],
+        examples: [('Wine is made from grapes.', 'ワインはぶどうから作られる')],
+      ),
+      GrammarNoteSection(
+        heading: '群前置詞',
+        points: [
+          'because of / owing to / due to（理由）、in spite of / despite（譲歩：despite of は不可）。',
+          'according to（～によれば）、on behalf of（～を代表して）、instead of（～の代わりに）。',
+          'without（～なしで／～がなければ）、except（～を除いて）、besides（～に加えて）、beside（～のそばに）。'
+        ],
+        examples: [
+          ('According to the news, the road is closed.', 'ニュースによると道路は通行止めだ')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '前置詞を使った慣用表現',
+        points: [
+          'be good at、be interested in、be famous for（理由）/ as（資格）、be fond of、be different from。',
+          'beyond description（言葉にできないほど）、beyond one\'s reach（手の届かない）。',
+          'at a loss（途方に暮れて）、under construction（建設中）、out of order（故障して）。'
+        ],
+        examples: [
+          ('The view was beautiful beyond description.', '景色は言葉にできないほど美しかった')
+        ],
+      ),
+    ],
+    mistakes: [
+      '「since five years」×→ for five years。',
+      '「finish it until tomorrow」×→ by tomorrow。',
+      '「despite of the rain」×→ despite the rain / in spite of the rain。',
+      '「between five children」×→ among five children。',
+      '「by his car」×→ in his car / by car。',
+      '「in the morning of May 1」×→ on the morning of May 1。'
+    ],
+    examTips: [
+      '共通テスト・私大：by / until、for / since / during、between / among、made of / from の区別は定番。',
+      '国公立の英作文：日付・時刻の前置詞、交通手段の by と冠詞を正確に。',
+      '読解：besides（加えて）と beside（そばに）、but for（～がなければ）など、見た目の似た前置詞の意味の取り違えに注意。'
+    ],
+  ),
+  GrammarUnit(
+    key: 'verb',
+    title: '動詞の語法',
+    setId: 'english_gx_verb',
+    questionCount: 79,
+    summary:
+        '動詞の語法は「その動詞がどんな形を後ろにとるか」の暗記ではなく整理の問題。自動詞か他動詞か、目的語を2つとるか、to 不定詞か -ing か that 節か、人が目的語か物が目的語かを動詞ごとに区別する。英作文でいちばん差がつく単元。',
+    sections: [
+      GrammarNoteSection(
+        heading: '前置詞を間違えやすい自動詞・他動詞',
+        points: [
+          '他動詞（前置詞不要）：discuss / approach / marry / enter / reach / resemble / attend / mention / answer。',
+          '自動詞（前置詞が必要）：arrive at・in / reply to / apologize to 人 for / complain about / object to。',
+          'rise（昇る）- rose - risen ／ raise（上げる）- raised - raised。',
+          'lie（横になる）- lay - lain ／ lay（横たえる）- laid - laid ／ lie（うそをつく）- lied - lied。'
+        ],
+        examples: [
+          ('We discussed the plan for an hour.', '私たちはその計画について1時間話し合った')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '意味の近い動詞の使い分け',
+        points: [
+          '言う：say（発言内容）、tell 人 物 / 人 to ～、speak（言語・話す行為）、talk（話し合う、talk 人 into -ing）。',
+          '貸し借り：borrow（無料で借りる）、lend（貸す）、rent（有料で借りる・貸す）、use（その場で使う）、owe（借りがある）。',
+          '合う：fit（サイズ）、suit（似合う）、match / go with（物と物が調和）。',
+          'steal 物 (from 人) ／ rob 人 of 物。'
+        ],
+        examples: [('Can I borrow your umbrella?', '傘を借りてもいい？')],
+      ),
+      GrammarNoteSection(
+        heading: '目的語の型をとる動詞',
+        points: [
+          'cost 人 金、take 人 時間 to ～、spend 金・時間 on / -ing、do 人 good / harm / a favor。',
+          'thank 人 for ～ ／ appreciate 物事。',
+          'A from -ing 型：prevent / keep / stop / prohibit A from -ing。',
+          'A of B 型：rob / deprive / cure / clear A of B、remind / inform / warn A of B。',
+          'A with B 型：provide / supply / present A with B。',
+          'explain / suggest / say / propose は「人 + 物」の第4文型をとらない（explain 物 to 人）。'
+        ],
+        examples: [('The heavy rain kept us from going out.', '大雨のため外出できなかった')],
+      ),
+      GrammarNoteSection(
+        heading: '人 + to 不定詞と原形不定詞',
+        points: [
+          'tell / ask / advise / allow / want / encourage / force / get 人 to ～。',
+          'make / let / have 人 原形（使役）。let の受動は be allowed to。',
+          'suggest は 人 to ～ をとらない：suggest that S (should) 原形 ／ suggest -ing。'
+        ],
+        examples: [
+          ('My parents allowed me to go abroad.', '両親は私が留学するのを許してくれた')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '重要な句動詞',
+        points: [
+          'put off（延期）、put up with（我慢）、put out（消す）、give up（やめる）、give in（屈する）。',
+          'look up（調べる）、look into（調査）、look after（世話）、look forward to -ing。',
+          'turn down（断る）、turn out（～とわかる）、run out of（使い果たす）、run into（偶然会う）、take after（似る）、make out（理解する）。',
+          'consist of / belong to / happen / occur は受動態・進行形にしない。'
+        ],
+        examples: [('The plan turned out to be a failure.', 'その計画は失敗だとわかった')],
+      ),
+    ],
+    mistakes: [
+      '「discuss about the plan」×→ discuss the plan。',
+      '「explain me the rules」×→ explain the rules to me。',
+      '「He robbed my bag」×→ He stole my bag / He robbed me of my bag。',
+      '「suggest him to go」×→ suggest that he (should) go。',
+      '「let me to go」×→ let me go。',
+      '「Water is consisted of」×→ Water consists of。'
+    ],
+    examTips: [
+      '共通テスト・私大：rise / raise、lie / lay、borrow / lend / rent、fit / suit / match、rob / steal の区別。',
+      '東大・京大・一橋の英作文：discuss / explain / suggest の語法ミスは減点の常連。動詞を書いたら後ろの形を確かめる。',
+      '読解：句動詞（turn out / put off / take after）を1語の動詞（prove / postpone / resemble）に置きかえて読む。'
+    ],
+  ),
 ];

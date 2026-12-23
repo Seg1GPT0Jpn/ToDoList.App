@@ -1,0 +1,1144 @@
+{
+  "setId": "english_gx_adj",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_adj_001",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There are (   ) eggs left. Let's buy some more.",
+      "choices": [
+        "little",
+        "a little",
+        "few",
+        "much"
+      ],
+      "answerIndex": 2,
+      "explanation": "few + 可算名詞「ほとんどない」。"
+    },
+    {
+      "id": "english_gx_adj_002",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have (   ) friends in this town, so I'm not lonely.",
+      "choices": [
+        "few",
+        "a few",
+        "a little",
+        "little"
+      ],
+      "answerIndex": 1,
+      "explanation": "a few「少しある」（肯定的）。"
+    },
+    {
+      "id": "english_gx_adj_003",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We have (   ) time left. We must hurry.",
+      "choices": [
+        "little",
+        "few",
+        "a few",
+        "many"
+      ],
+      "answerIndex": 0,
+      "explanation": "little + 不可算名詞「ほとんどない」。"
+    },
+    {
+      "id": "english_gx_adj_004",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There were (   ) a few people at the festival; it was very crowded.",
+      "choices": [
+        "only",
+        "very",
+        "so",
+        "quite"
+      ],
+      "answerIndex": 3,
+      "explanation": "quite a few「かなり多くの」。"
+    },
+    {
+      "id": "english_gx_adj_005",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) a number of students were absent today.",
+      "choices": [
+        "A much",
+        "Large",
+        "A large",
+        "A many"
+      ],
+      "answerIndex": 2,
+      "explanation": "a large number of + 複数名詞。"
+    },
+    {
+      "id": "english_gx_adj_006",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The (   ) of students in this school is about 800.",
+      "choices": [
+        "amount",
+        "number",
+        "deal",
+        "much"
+      ],
+      "answerIndex": 1,
+      "explanation": "the number of ～「～の数」は単数扱い。"
+    },
+    {
+      "id": "english_gx_adj_007",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A great (   ) of money was spent on the project.",
+      "choices": [
+        "deal",
+        "number",
+        "many",
+        "few"
+      ],
+      "answerIndex": 0,
+      "explanation": "a great deal of + 不可算名詞。"
+    },
+    {
+      "id": "english_gx_adj_008",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A large (   ) of water is needed to grow rice.",
+      "choices": [
+        "number",
+        "many",
+        "few",
+        "amount"
+      ],
+      "answerIndex": 3,
+      "explanation": "a large amount of + 不可算名詞。"
+    },
+    {
+      "id": "english_gx_adj_009",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He has (   ) books than I do.",
+      "choices": [
+        "much",
+        "many",
+        "more",
+        "most"
+      ],
+      "answerIndex": 2,
+      "explanation": "many の比較級は more。"
+    },
+    {
+      "id": "english_gx_adj_010",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There were (   ) cars on the road than usual.",
+      "choices": [
+        "less",
+        "fewer",
+        "littler",
+        "few"
+      ],
+      "answerIndex": 1,
+      "explanation": "可算名詞の「より少ない」は fewer。"
+    },
+    {
+      "id": "english_gx_adj_011",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I spend (   ) money on clothes than my sister.",
+      "choices": [
+        "less",
+        "fewer",
+        "lesser",
+        "few"
+      ],
+      "answerIndex": 0,
+      "explanation": "不可算名詞は less。"
+    },
+    {
+      "id": "english_gx_adj_012",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The population of this city is very (   ).",
+      "choices": [
+        "many",
+        "much",
+        "lots",
+        "large"
+      ],
+      "answerIndex": 3,
+      "explanation": "population は large / small で表す。"
+    },
+    {
+      "id": "english_gx_adj_013",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The price of this bag is too (   ).",
+      "choices": [
+        "expensive",
+        "dear much",
+        "high",
+        "many"
+      ],
+      "answerIndex": 2,
+      "explanation": "price は high / low。expensive は「物」が主語。"
+    },
+    {
+      "id": "english_gx_adj_014",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Traffic is very (   ) in the morning.",
+      "choices": [
+        "many",
+        "heavy",
+        "much",
+        "crowded of"
+      ],
+      "answerIndex": 1,
+      "explanation": "traffic は heavy / light。"
+    },
+    {
+      "id": "english_gx_adj_015",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Not many people came to the meeting.",
+      "choices": [
+        "Few people came to the meeting.",
+        "A few people came to the meeting.",
+        "Little people came to the meeting.",
+        "Quite a few people came to the meeting."
+      ],
+      "answerIndex": 0,
+      "explanation": "not many ≒ few（ほとんどない）。"
+    },
+    {
+      "id": "english_gx_adj_016",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The baby is still (   ).",
+      "choices": [
+        "sleeping baby",
+        "sleepy a",
+        "sleep",
+        "asleep"
+      ],
+      "answerIndex": 3,
+      "explanation": "asleep / afraid / alive / alone / awake は叙述用法（補語）だけ。"
+    },
+    {
+      "id": "english_gx_adj_017",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There was a (   ) fish in the bucket.",
+      "choices": [
+        "alive",
+        "living alive",
+        "live",
+        "life"
+      ],
+      "answerIndex": 2,
+      "explanation": "名詞の前には live / living。alive は名詞の前に置かない。"
+    },
+    {
+      "id": "english_gx_adj_018",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was the only person (   ) after the accident.",
+      "choices": [
+        "live",
+        "alive",
+        "life",
+        "lively"
+      ],
+      "answerIndex": 1,
+      "explanation": "名詞の後ろや補語には alive。"
+    },
+    {
+      "id": "english_gx_adj_019",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She looked (   ) when she heard the news.",
+      "choices": [
+        "happy",
+        "happily",
+        "happiness",
+        "to happy"
+      ],
+      "answerIndex": 0,
+      "explanation": "look + 形容詞（補語）。副詞は来ない。"
+    },
+    {
+      "id": "english_gx_adj_020",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This soup tastes (   ).",
+      "choices": [
+        "well",
+        "nicely",
+        "goodly",
+        "good"
+      ],
+      "answerIndex": 3,
+      "explanation": "taste + 形容詞「～な味がする」。"
+    },
+    {
+      "id": "english_gx_adj_021",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Something (   ) happened last night.",
+      "choices": [
+        "strangely",
+        "stranger",
+        "strange",
+        "strangeness"
+      ],
+      "answerIndex": 2,
+      "explanation": "-thing の語は形容詞を後ろに置く。"
+    },
+    {
+      "id": "english_gx_adj_022",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) to swim across the river.",
+      "choices": [
+        "possible",
+        "able",
+        "capable",
+        "can"
+      ],
+      "answerIndex": 1,
+      "explanation": "人主語 + be able to。possible は人主語にしない。"
+    },
+    {
+      "id": "english_gx_adj_023",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is (   ) for him to finish the work by tomorrow.",
+      "choices": [
+        "impossible",
+        "unable",
+        "incapable",
+        "can't"
+      ],
+      "answerIndex": 0,
+      "explanation": "It is (im)possible for 人 to ～。"
+    },
+    {
+      "id": "english_gx_adj_024",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Are you (   ) tomorrow afternoon?",
+      "choices": [
+        "convenient",
+        "possible",
+        "comfortable",
+        "free"
+      ],
+      "answerIndex": 3,
+      "explanation": "人の都合は free / available。convenient は人主語にしない。"
+    },
+    {
+      "id": "english_gx_adj_025",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Please come when it is (   ) for you.",
+      "choices": [
+        "free",
+        "comfortable",
+        "convenient",
+        "possible to"
+      ],
+      "answerIndex": 2,
+      "explanation": "convenient は「物事」が主語：when it is convenient for you。"
+    },
+    {
+      "id": "english_gx_adj_026",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The movie was so (   ) that I fell asleep.",
+      "choices": [
+        "bored",
+        "boring",
+        "bore",
+        "boredom"
+      ],
+      "answerIndex": 1,
+      "explanation": "感情を「与える」側は -ing。"
+    },
+    {
+      "id": "english_gx_adj_027",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I was (   ) at the result of the exam.",
+      "choices": [
+        "disappointed",
+        "disappointing",
+        "disappoint",
+        "disappointment"
+      ],
+      "answerIndex": 0,
+      "explanation": "感情を「感じる」人は -ed。"
+    },
+    {
+      "id": "english_gx_adj_028",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is a very (   ) girl; she always thinks of others.",
+      "choices": [
+        "considerable",
+        "considering",
+        "considered",
+        "considerate"
+      ],
+      "answerIndex": 3,
+      "explanation": "considerate「思いやりのある」、considerable「かなりの」。"
+    },
+    {
+      "id": "english_gx_adj_029",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He spent a (   ) amount of money on the house.",
+      "choices": [
+        "considerate",
+        "consideration",
+        "considerable",
+        "considering"
+      ],
+      "answerIndex": 2,
+      "explanation": "considerable「かなりの」。"
+    },
+    {
+      "id": "english_gx_adj_030",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Spring is the (   ) season for traveling.",
+      "choices": [
+        "better",
+        "best",
+        "well",
+        "good most"
+      ],
+      "answerIndex": 1,
+      "explanation": "最上級 the best。"
+    },
+    {
+      "id": "english_gx_adj_031",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This tool is very (   ) for cutting paper.",
+      "choices": [
+        "useful",
+        "use",
+        "usefully",
+        "used"
+      ],
+      "answerIndex": 0,
+      "explanation": "useful「役に立つ」。"
+    },
+    {
+      "id": "english_gx_adj_032",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) of his son's success.",
+      "choices": [
+        "pride",
+        "proudly",
+        "prides",
+        "proud"
+      ],
+      "answerIndex": 3,
+      "explanation": "be proud of ～。"
+    },
+    {
+      "id": "english_gx_adj_033",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The singer is (   ) to everyone in Japan.",
+      "choices": [
+        "familiarly",
+        "family",
+        "familiar",
+        "familiarity"
+      ],
+      "answerIndex": 2,
+      "explanation": "A is familiar to 人「A は人によく知られている」。"
+    },
+    {
+      "id": "english_gx_adj_034",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'm (   ) with this area; I grew up here.",
+      "choices": [
+        "familiarly",
+        "familiar",
+        "known",
+        "famous"
+      ],
+      "answerIndex": 1,
+      "explanation": "人 is familiar with A「人は A をよく知っている」。"
+    },
+    {
+      "id": "english_gx_adj_035",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the (   ) thing to do.",
+      "choices": [
+        "sensible",
+        "sensitive",
+        "senseless",
+        "sensing"
+      ],
+      "answerIndex": 0,
+      "explanation": "sensible「分別のある」、sensitive「敏感な」。"
+    },
+    {
+      "id": "english_gx_adj_036",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My skin is very (   ) to the sun.",
+      "choices": [
+        "sensible",
+        "sensual",
+        "sensory",
+        "sensitive"
+      ],
+      "answerIndex": 3,
+      "explanation": "sensitive to ～「～に敏感な」。"
+    },
+    {
+      "id": "english_gx_adj_037",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Japan is an (   ) country.",
+      "choices": [
+        "industrious",
+        "industry",
+        "industrial",
+        "industried"
+      ],
+      "answerIndex": 2,
+      "explanation": "industrial「産業の」、industrious「勤勉な」。"
+    },
+    {
+      "id": "english_gx_adj_038",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is an (   ) worker; she never wastes time.",
+      "choices": [
+        "industrial",
+        "industrious",
+        "industry",
+        "industrially"
+      ],
+      "answerIndex": 1,
+      "explanation": "industrious「勤勉な」。"
+    },
+    {
+      "id": "english_gx_adj_039",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He gave me a (   ) answer to my question.",
+      "choices": [
+        "respectful",
+        "respectable",
+        "respective",
+        "respecting"
+      ],
+      "answerIndex": 0,
+      "explanation": "respectful「礼儀正しい」、respectable「立派な」、respective「それぞれの」。"
+    },
+    {
+      "id": "english_gx_adj_040",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They went back to their (   ) homes.",
+      "choices": [
+        "respectful",
+        "respectable",
+        "respected",
+        "respective"
+      ],
+      "answerIndex": 3,
+      "explanation": "respective「それぞれの」。"
+    },
+    {
+      "id": "english_gx_adj_041",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We need an (   ) solution to the problem.",
+      "choices": [
+        "economic",
+        "economy",
+        "economical",
+        "economics"
+      ],
+      "answerIndex": 2,
+      "explanation": "economical「節約になる、経済的な」、economic「経済の」。"
+    },
+    {
+      "id": "english_gx_adj_042",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The country faces serious (   ) problems.",
+      "choices": [
+        "economical",
+        "economic",
+        "economy",
+        "economist"
+      ],
+      "answerIndex": 1,
+      "explanation": "economic「経済（上）の」。"
+    },
+    {
+      "id": "english_gx_adj_043",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He worked (   ) to pass the exam.",
+      "choices": [
+        "hard",
+        "hardly",
+        "harder of",
+        "hardness"
+      ],
+      "answerIndex": 0,
+      "explanation": "hard「熱心に」、hardly「ほとんど～ない」。"
+    },
+    {
+      "id": "english_gx_adj_044",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have (   ) seen him recently.",
+      "choices": [
+        "hard",
+        "harder",
+        "hardest",
+        "hardly"
+      ],
+      "answerIndex": 3,
+      "explanation": "hardly「ほとんど～ない」。"
+    },
+    {
+      "id": "english_gx_adj_045",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He arrived (   ) for the meeting.",
+      "choices": [
+        "lately",
+        "latest",
+        "late",
+        "lateness"
+      ],
+      "answerIndex": 2,
+      "explanation": "late「遅れて」、lately「最近」。"
+    },
+    {
+      "id": "english_gx_adj_046",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I haven't seen her (   ).",
+      "choices": [
+        "late",
+        "lately",
+        "later",
+        "latest"
+      ],
+      "answerIndex": 1,
+      "explanation": "lately ＝ recently「最近」（完了形とよく使う）。"
+    },
+    {
+      "id": "english_gx_adj_047",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The plane flew (   ) over the mountains.",
+      "choices": [
+        "high",
+        "highly",
+        "height",
+        "higher of"
+      ],
+      "answerIndex": 0,
+      "explanation": "high「高く」（物理的）、highly「非常に・高く（評価）」。"
+    },
+    {
+      "id": "english_gx_adj_048",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) respected by his students.",
+      "choices": [
+        "high",
+        "height",
+        "higher",
+        "highly"
+      ],
+      "answerIndex": 3,
+      "explanation": "highly respected「大いに尊敬されて」。"
+    },
+    {
+      "id": "english_gx_adj_049",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The book is (   ) worth reading.",
+      "choices": [
+        "good",
+        "very",
+        "well",
+        "so much"
+      ],
+      "answerIndex": 2,
+      "explanation": "be well worth -ing「十分～する価値がある」。"
+    },
+    {
+      "id": "english_gx_adj_050",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have (   ) finished my homework.",
+      "choices": [
+        "yet",
+        "already",
+        "still",
+        "ever"
+      ],
+      "answerIndex": 1,
+      "explanation": "肯定文で「もう」は already。"
+    },
+    {
+      "id": "english_gx_adj_051",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Have you finished your homework (   )?",
+      "choices": [
+        "yet",
+        "already",
+        "still",
+        "ago"
+      ],
+      "answerIndex": 0,
+      "explanation": "疑問文の「もう」は yet。"
+    },
+    {
+      "id": "english_gx_adj_052",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) sleeping. Don't wake him up.",
+      "choices": [
+        "yet",
+        "already",
+        "ever",
+        "still"
+      ],
+      "answerIndex": 3,
+      "explanation": "still「まだ（続いている）」。"
+    },
+    {
+      "id": "english_gx_adj_053",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I saw him three days (   ).",
+      "choices": [
+        "before",
+        "since",
+        "ago",
+        "later"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去形 + ～ ago「今から～前」。"
+    },
+    {
+      "id": "english_gx_adj_054",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She said she had seen him three days (   ).",
+      "choices": [
+        "ago",
+        "before",
+        "since",
+        "after"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去のある時点から見た「～前」は before。"
+    },
+    {
+      "id": "english_gx_adj_055",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is old (   ) to travel alone.",
+      "choices": [
+        "enough",
+        "too",
+        "so",
+        "very"
+      ],
+      "answerIndex": 0,
+      "explanation": "形容詞 + enough to ～。enough は形容詞の後ろ。"
+    },
+    {
+      "id": "english_gx_adj_056",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) goes to bed before ten.",
+      "choices": [
+        "usual",
+        "usually is",
+        "is usual",
+        "usually"
+      ],
+      "answerIndex": 3,
+      "explanation": "頻度の副詞は一般動詞の前。"
+    },
+    {
+      "id": "english_gx_adj_057",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) late for school; he always comes early.",
+      "choices": [
+        "ever",
+        "yet",
+        "never",
+        "already"
+      ],
+      "answerIndex": 2,
+      "explanation": "頻度の副詞は be 動詞の後。"
+    },
+    {
+      "id": "english_gx_adj_058",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I went (   ) yesterday.",
+      "choices": [
+        "to abroad",
+        "abroad",
+        "in abroad",
+        "at abroad"
+      ],
+      "answerIndex": 1,
+      "explanation": "abroad / home / downtown / upstairs は副詞なので前置詞をつけない。"
+    },
+    {
+      "id": "english_gx_adj_059",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Let's go (   ) now.",
+      "choices": [
+        "home",
+        "to home",
+        "at home",
+        "in home"
+      ],
+      "answerIndex": 0,
+      "explanation": "go home（home は副詞）。"
+    },
+    {
+      "id": "english_gx_adj_060",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I like coffee, and she likes it, (   ).",
+      "choices": [
+        "either",
+        "also not",
+        "neither",
+        "too"
+      ],
+      "answerIndex": 3,
+      "explanation": "肯定文の「～も」は too。"
+    },
+    {
+      "id": "english_gx_adj_061",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"I like coffee.\" \"(   ) do I.\"",
+      "choices": [
+        "Neither",
+        "Too",
+        "So",
+        "Also"
+      ],
+      "answerIndex": 2,
+      "explanation": "肯定への同意 So do I。"
+    },
+    {
+      "id": "english_gx_adj_062",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He hardly ever goes out.",
+      "choices": [
+        "He often goes out.",
+        "He almost never goes out.",
+        "He goes out hard.",
+        "He goes out almost always."
+      ],
+      "answerIndex": 1,
+      "explanation": "hardly ever ＝ almost never。"
+    },
+    {
+      "id": "english_gx_adj_063",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "This book is worth reading.",
+      "choices": [
+        "It is worth while reading this book.",
+        "This book is worth to read.",
+        "This book is worth reading it.",
+        "It is worth this book reading."
+      ],
+      "answerIndex": 0,
+      "explanation": "worth -ing ＝ It is worth while -ing / to ～。"
+    },
+    {
+      "id": "english_gx_adj_064",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "There ①［are］ ②［a little］ ③［people］ in the ④［park］.",
+      "choices": [
+        "① are",
+        "② a little",
+        "③ people",
+        "④ park"
+      ],
+      "answerIndex": 1,
+      "explanation": "people は可算名詞：a little → a few。"
+    },
+    {
+      "id": "english_gx_adj_065",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The ①［price］ of ②［this car］ is ③［expensive］ ④［for me］.",
+      "choices": [
+        "① price",
+        "② this car",
+        "③ expensive",
+        "④ for me"
+      ],
+      "answerIndex": 2,
+      "explanation": "price は high / low：expensive → high。"
+    },
+    {
+      "id": "english_gx_adj_066",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［am］ ②［convenient］ ③［on］ Monday ④［afternoon］.",
+      "choices": [
+        "① am",
+        "② convenient",
+        "③ on",
+        "④ afternoon"
+      ],
+      "answerIndex": 0,
+      "explanation": "convenient は人主語にしない：I am convenient → Monday afternoon is convenient for me / I am free。"
+    },
+    {
+      "id": "english_gx_adj_067",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She ①［looked］ ②［sadly］ when ③［she］ ④［heard］ the news.",
+      "choices": [
+        "① looked",
+        "② sadly",
+        "③ she",
+        "④ heard"
+      ],
+      "answerIndex": 1,
+      "explanation": "look + 形容詞：sadly → sad。"
+    },
+    {
+      "id": "english_gx_adj_068",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "We ①［went］ ②［to abroad］ ③［during］ ④［the summer］.",
+      "choices": [
+        "① went",
+        "② to abroad",
+        "③ during",
+        "④ the summer"
+      ],
+      "answerIndex": 1,
+      "explanation": "abroad は副詞：to abroad → abroad。"
+    },
+    {
+      "id": "english_gx_adj_069",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The ①［speech］ was ②［bored］, and many ③［people］ ④［fell］ asleep.",
+      "choices": [
+        "① speech",
+        "② bored",
+        "③ people",
+        "④ fell"
+      ],
+      "answerIndex": 1,
+      "explanation": "感情を与える側は -ing：bored → boring。"
+    },
+    {
+      "id": "english_gx_adj_070",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［have］ ②［hard］ ③［seen］ him ④［since］ last year.",
+      "choices": [
+        "① have",
+        "② hard",
+        "③ seen",
+        "④ since"
+      ],
+      "answerIndex": 1,
+      "explanation": "「ほとんど～ない」は hardly：hard → hardly。"
+    },
+    {
+      "id": "english_gx_adj_071",
+      "unit": "english.eng.grammar.adjadv.adjective",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［is］ ②［enough old］ to ③［drive］ ④［a car］.",
+      "choices": [
+        "① is",
+        "② enough old",
+        "③ drive",
+        "④ a car"
+      ],
+      "answerIndex": 1,
+      "explanation": "enough は形容詞の後ろ：enough old → old enough。"
+    }
+  ]
+}
