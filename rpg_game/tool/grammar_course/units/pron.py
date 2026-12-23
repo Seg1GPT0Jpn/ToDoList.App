@@ -1,0 +1,128 @@
+KEY = 'pron'
+TITLE = '代名詞'
+UNIT = 'english.eng.grammar.pronoun.pronoun'
+Q = [
+# it の用法
+('f','(   ) is important to get enough sleep.','It','That','This','There','形式主語 it：It is ～ to ...。'),
+('f','I found (   ) difficult to answer the question.','it','that','this','its','形式目的語 it：find it 形容詞 to ～。'),
+('f','I make (   ) a rule to get up at six.','it','that','this','one','make it a rule to ～「～することにしている」。'),
+('f','(   ) is getting dark outside.','It','This','There','That','明暗・天候・時間・距離の it。'),
+('f','How far is (   ) from here to the station?','it','this','there','that','距離の it。'),
+('f','(   ) seems that he has caught a cold.','It','This','There','He','It seems that ～「～のようだ」。'),
+('f','I take (   ) for granted that he will help us.','it','this','that','them','take it for granted that ～「～を当然と思う」。'),
+('f','I would appreciate (   ) if you could reply soon.','it','that','you','this','I would appreciate it if ～「～してもらえるとありがたい」。'),
+('f','I owe (   ) to my teacher that I passed the exam.','it','that','this','her','owe it to A that ～「～は A のおかげだ」。'),
+('f','I\'ll leave (   ) to you to decide.','it','this','that','them','leave it to A to ～「～するのを A に任せる」。'),
+# one / it / that / those
+('f','I lost my umbrella, so I have to buy a new (   ).','one','it','that','them','同じ種類の不特定のもの（a + 名詞）は one。'),
+('f','I lost my umbrella, but I found (   ) later.','it','one','that one','them','同じそのもの（the + 名詞）は it。'),
+('f','The climate of Japan is milder than (   ) of Canada.','that','it','one','this','前に出た名詞（the + 単数）のくり返しは that of ～。'),
+('f','The ears of a rabbit are longer than (   ) of a cat.','those','that','them','ones','複数名詞のくり返しは those of ～。'),
+('f','I don\'t like these shoes. Show me some cheaper (   ).','ones','one','it','them','複数の不特定は ones。'),
+('f','Heaven helps (   ) who help themselves.','those','them','they','these','those who ～「～する人々」。'),
+('f','There were few (   ) present at the meeting.','people','those','them','ones','ここは名詞 people が必要。those だけなら those present。'),
+('s','The population of Tokyo is larger than the population of Osaka.','The population of Tokyo is larger than that of Osaka.','The population of Tokyo is larger than it of Osaka.','The population of Tokyo is larger than one of Osaka.','The population of Tokyo is larger than those of Osaka.','the population of ～ のくり返しは that of ～。'),
+# another / other / the other / others
+('f','I have two brothers. One lives in Tokyo, and (   ) lives in Osaka.','the other','another','other','others','2つのうち残りの1つは the other。'),
+('f','I have three pens. One is red, another is blue, and (   ) is black.','the other','another','other','others','3つのうち最後の残り1つも the other。'),
+('f','There are ten students. Five are boys and (   ) are girls.','the others','others','another','the other','残り全部（複数）は the others。'),
+('f','Some people like cats, and (   ) like dogs.','others','the other','another','other','不特定の「別の人たち」は others（some ～ others ...）。'),
+('f','This cup is too small. Can I have (   )?','another','the other','other','others','不特定の別の1つは another。'),
+('f','Would you like (   ) cup of tea?','another','other','the others','others','another + 単数名詞「もう1杯」。'),
+('f','To know is one thing, and to teach is (   ).','another','the other','other','others','A is one thing, and B is another「A と B は別物だ」。'),
+('f','They helped (   ) in time of need.','one another','another one','the other one','other each','one another / each other「お互い」。'),
+('f','I will be back in (   ) three days.','another','other','the others','others','another + 数詞 + 複数名詞「さらに～」。'),
+('f','The two girls looked at (   ) and smiled.','each other','themselves each','one other','another','each other「互いに」。代名詞なので look at each other のように前置詞の後にも置ける。'),
+('s','I have two cats; one is white and the other is black.','Of my two cats, one is white and the other is black.','Of my two cats, one is white and another is black.','Of my two cats, one is white and other is black.','Of my two cats, one is white and others are black.','2つのうちの残り1つは the other。'),
+# each / every / either / neither / both / all / none
+('f','(   ) of the students has a computer.','Each','Every','All','Both','each of + 複数名詞 は単数扱い。every は単独では代名詞にならない。'),
+('f','(   ) student in the class passed.','Every','All','Both','Each of','every + 単数名詞。'),
+('f','The buses run every (   ) minutes.','ten','tenth','ten of','ten each','every + 数詞 + 複数名詞「～ごとに」。'),
+('f','There are trees on (   ) side of the street.','either','both','all','each of','either side ＝ both sides「両側」。'),
+('f','(   ) of the two plans was accepted; both were rejected.','Neither','Either','Both','None','2つのどちらも～ない → neither。'),
+('f','You can take (   ) of the two seats.','either','both','neither','all','2つのうちどちらでも → either。'),
+('f','(   ) of the money was stolen.','All','Every','Each','Both','all of + 不可算名詞（単数扱い）。'),
+('f','(   ) of the information was useful.','None','No','Nobody','Neither','none of + 不可算名詞「どれも～ない」。'),
+('f','(   ) my parents are teachers.','Both','Either','Each','Every','both (of) + 複数名詞。'),
+('f','We (   ) agreed with the plan.','all','every','each of','any','We all ～ と主語の後に置く。'),
+# 再帰代名詞
+('f','Please help (   ) to the cake.','yourself','you','your','yours','help oneself to ～「～を自由に取って食べる」。'),
+('f','Make (   ) at home.','yourself','you','your','yours','make oneself at home「くつろぐ」。'),
+('f','She lives by (   ) in a big house.','herself','her','hers','she','by oneself「ひとりで」。'),
+('f','He was beside (   ) with joy.','himself','him','his','he','beside oneself「我を忘れて」。'),
+('f','The door opened of (   ).','itself','it','its','it\'s','of itself「ひとりでに」。'),
+('f','I enjoyed (   ) very much at the party.','myself','me','mine','my','enjoy oneself「楽しむ」。enjoy は目的語が必要。'),
+('f','Between (   ), I don\'t like him.','ourselves','us','we','ours','between ourselves「ここだけの話だが」。'),
+('f','The idea is not bad in (   ).','itself','it','its','themselves','in itself「それ自体は」。'),
+('f','He introduced (   ) to the class.','himself','him','his','he','主語と目的語が同じなら再帰代名詞。'),
+# 所有代名詞・その他
+('f','This bag is not mine. It\'s (   ).','hers','her','she','her\'s','所有代名詞 hers ＝ her bag。her\'s という形はない。'),
+('f','He is an old friend of (   ).','mine','me','my','I','a friend of mine。a my friend とは言わない。'),
+('f','"Which do you want, tea or coffee?" "(   ) will do."','Either','Both','Neither','Any of','「どちらでもいい」は Either will do。'),
+('f','I don\'t have (   ) to do today.','anything','nothing','none','no','否定文では anything（not ～ anything ＝ nothing）。'),
+('f','I want (   ) cold to drink.','something','cold something','anything','a something','-thing の語に形容詞は後ろから：something cold。'),
+('f','(   ) knows the answer. It\'s too difficult.','Nobody','Anybody','Somebody','Everybody not','「誰も～ない」は nobody。'),
+('f','Not (   ) can solve this puzzle.','everyone','no one','nobody','anyone','not everyone「みんなが～できるわけではない」（部分否定）。'),
+('f','"Do you know (   ) about the accident?" "No, nothing."','anything','none','nothing','everything','疑問文 → anything。'),
+('f','He is not a child, and should not be treated as (   ).','such','so','it','that','as such「そういうものとして」。'),
+('s','He has no money, and I have none, either.','Neither he nor I have any money.','Both he and I have some money.','Either he or I has money.','He has money, and so do I.','「どちらも～ない」は neither A nor B。'),
+# 正誤
+('e','I [lost] my watch, so I [have to] buy [*it] [tomorrow].','なくした時計そのものは買えない。同じ種類の別の1つは one：it → one。'),
+('e','The [population] of China is larger [than] [*it] of [Japan].','くり返しは that of：it → that。'),
+('e','[*Every] of the students [has] [a] [locker].','every は代名詞にならない：Every → Each。'),
+('e','I have [two] sisters. One is a nurse, and [*another] is [a] [teacher].','2人のうちの残り1人は the other：another → the other。'),
+('e','She [*enjoyed] [at the party] [very] [much].','enjoy は目的語が必要：enjoyed → enjoyed herself。'),
+('e','This is [a] [*my] friend\'s [car], not [mine].','a と所有格は並べない：a my friend\'s → a friend\'s / my friend\'s。'),
+('e','Those [who] [*is] interested [should] [apply].','those who は複数：is → are。'),
+('e','Please [help] [*you] [to] [the sandwiches].','help oneself to：you → yourself。'),
+]
+
+NOTE = {
+'summary': '代名詞は「何を指しているか」を正確につかむ単元。同じそのものなら it、同じ種類の別のものなら one、名詞のくり返しを避けるなら that / those。other 系は「残りが決まっているか（the）」「1つか複数か」で選ぶ。読解の指示語問題にも直結する。',
+'sections': [
+ ('it の用法', [
+   '形式主語 It is ～ to / that、形式目的語 find / make / think it 形容詞 to ～。',
+   '天候・時間・距離・明暗・状況の it（It is getting dark / How far is it）。',
+   '慣用：make it a rule to、take it for granted that、I would appreciate it if、owe it to A that、leave it to A to。',
+ ], [('I make it a rule to walk for thirty minutes a day.', '1日30分歩くことにしている')]),
+ ('one / it / that / those', [
+   'it ＝ the + 名詞（同じそのもの）、one ＝ a + 名詞（同じ種類の別のもの）、ones は複数。',
+   'that of ～ ／ those of ～：前の名詞（the + 名詞）のくり返し。比較の文で頻出。',
+   'those who ～「～する人々」。',
+ ], [('The climate here is milder than that of my hometown.', 'ここの気候は故郷の気候より穏やかだ')]),
+ ('another / other / the other / others', [
+   '2つのうち：one ～ the other。3つ以上で最後の1つ：the other、残り全部：the others。',
+   '不特定の別の1つ：another、不特定の別のもの（複数）：others（some ～ others ...）。',
+   'another + 数詞 + 複数名詞（another three days）、A is one thing, B is another。',
+   'each other / one another「互いに」は代名詞。',
+ ], [('Some like summer; others like winter.', '夏が好きな人もいれば冬が好きな人もいる')]),
+ ('each / every / either / neither / both / all / none', [
+   'each（代名詞・形容詞）、every（形容詞のみ）＋ 単数名詞・単数扱い。every + 数詞 + 複数名詞「～ごとに」。',
+   '2つ：both（両方）、either（どちらか・どちらでも／両側の side）、neither（どちらも～ない）。',
+   '3つ以上：all（すべて）、any、none（どれも～ない）。all of / none of + 不可算名詞は単数扱い。',
+ ], [('Either of the two answers is correct.', '2つの答えのどちらも正しい')]),
+ ('再帰代名詞', [
+   '主語と目的語が同じなら -self：introduce oneself、enjoy oneself。',
+   '慣用：help oneself to、make oneself at home、by oneself（ひとりで）、for oneself（自分のために・独力で）。',
+   'beside oneself（我を忘れて）、of itself（ひとりでに）、in itself（それ自体）、between ourselves（ここだけの話）。',
+ ], [('Please help yourself to the cookies.', 'クッキーをご自由にどうぞ')]),
+ ('所有代名詞・不定代名詞', [
+   'mine / yours / hers / ours / theirs。a friend of mine（a my friend は不可）。',
+   'something / anything / nothing + 形容詞の語順（something cold）。',
+   '肯定文 some-、疑問・否定文 any-。not everyone / not all は部分否定。',
+ ], [('He is a classmate of mine.', '彼は私のクラスメートの1人だ')]),
+],
+'mistakes': [
+ '「I lost my pen, so I\'ll buy it」×→ buy one（別の1本）。',
+ '「larger than it of Japan」×→ than that of Japan。',
+ '「Every of the students」×→ Each of the students。',
+ '「one is ～ and another is」（2つのとき）×→ the other。',
+ '「I enjoyed at the party」×→ I enjoyed myself。',
+ '「cold something」×→ something cold。',
+],
+'exam': [
+ '共通テスト・私大：one / it / that、another / the other / the others、each / every の区別。',
+ '東大・京大・一橋の読解：it / this / that / they が何を指すかを日本語で説明させる設問が頻出。直前の名詞だけでなく文全体を指す場合もある。',
+ '英作文：比較の that of / those of を落とさない。make it a rule to などの形式目的語を使えると表現が締まる。',
+],
+}

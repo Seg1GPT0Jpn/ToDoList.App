@@ -1,0 +1,1048 @@
+{
+  "setId": "english_gx_special",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_special_001",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Never (   ) him lose his temper before.",
+      "choices": [
+        "I have seen",
+        "I saw",
+        "have I seen",
+        "seen have I"
+      ],
+      "answerIndex": 2,
+      "explanation": "否定語 never が文頭 → 疑問文の語順（have I seen）。"
+    },
+    {
+      "id": "english_gx_special_002",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Little (   ) that she would become a famous writer.",
+      "choices": [
+        "I imagined",
+        "did I imagine",
+        "I did imagine",
+        "imagined I"
+      ],
+      "answerIndex": 1,
+      "explanation": "little（少しも～ない）が文頭 → do を使った倒置。"
+    },
+    {
+      "id": "english_gx_special_003",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Rarely (   ) absent from practice.",
+      "choices": [
+        "is he",
+        "he is",
+        "does he",
+        "he does"
+      ],
+      "answerIndex": 0,
+      "explanation": "rarely が文頭。be 動詞の文は be 動詞を前に出す。"
+    },
+    {
+      "id": "english_gx_special_004",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Not until the next morning (   ) that the window was broken.",
+      "choices": [
+        "we noticed",
+        "we did notice",
+        "noticed we",
+        "did we notice"
+      ],
+      "answerIndex": 3,
+      "explanation": "Not until ～ が文頭 → 主節が倒置。"
+    },
+    {
+      "id": "english_gx_special_005",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Only after the war (   ) the truth.",
+      "choices": [
+        "they learned",
+        "they did learn",
+        "did they learn",
+        "learned they"
+      ],
+      "answerIndex": 2,
+      "explanation": "Only + 副詞句が文頭 → 倒置。"
+    },
+    {
+      "id": "english_gx_special_006",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Only then (   ) how serious the problem was.",
+      "choices": [
+        "I realized",
+        "did I realize",
+        "I did realize",
+        "realized I"
+      ],
+      "answerIndex": 1,
+      "explanation": "Only then「そのとき初めて」→ 倒置。"
+    },
+    {
+      "id": "english_gx_special_007",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Under no circumstances (   ) this door be opened.",
+      "choices": [
+        "should",
+        "you should",
+        "it should",
+        "should you"
+      ],
+      "answerIndex": 0,
+      "explanation": "Under no circumstances「どんな場合も～ない」→ 倒置（should this door）。"
+    },
+    {
+      "id": "english_gx_special_008",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "No sooner (   ) home than it began to snow.",
+      "choices": [
+        "I had got",
+        "did I got",
+        "I got",
+        "had I got"
+      ],
+      "answerIndex": 3,
+      "explanation": "No sooner が文頭 → had + S + 過去分詞。"
+    },
+    {
+      "id": "english_gx_special_009",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Hardly (   ) the house when the phone rang.",
+      "choices": [
+        "she had left",
+        "did she left",
+        "had she left",
+        "she left"
+      ],
+      "answerIndex": 2,
+      "explanation": "Hardly が文頭 → 過去完了の倒置。"
+    },
+    {
+      "id": "english_gx_special_010",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Not only (   ) the piano, but she also sings well.",
+      "choices": [
+        "she plays",
+        "does she play",
+        "she does play",
+        "plays she"
+      ],
+      "answerIndex": 1,
+      "explanation": "Not only が文頭 → 倒置。but also 以下は普通の語順。"
+    },
+    {
+      "id": "english_gx_special_011",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Seldom (   ) such a quiet student.",
+      "choices": [
+        "have I met",
+        "I have met",
+        "I met",
+        "met I have"
+      ],
+      "answerIndex": 0,
+      "explanation": "seldom が文頭 → 倒置。"
+    },
+    {
+      "id": "english_gx_special_012",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "In no way (   ) responsible for the accident.",
+      "choices": [
+        "he was",
+        "did he",
+        "he did",
+        "was he"
+      ],
+      "answerIndex": 3,
+      "explanation": "In no way「決して～ない」→ 倒置。"
+    },
+    {
+      "id": "english_gx_special_013",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "At no time (   ) the president tell a lie.",
+      "choices": [
+        "had been",
+        "was",
+        "did",
+        "has been"
+      ],
+      "answerIndex": 2,
+      "explanation": "At no time「一度も～ない」→ did + S + 原形。"
+    },
+    {
+      "id": "english_gx_special_014",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "I had never seen such a beautiful view.",
+      "choices": [
+        "Never I had seen such a beautiful view.",
+        "Never had I seen such a beautiful view.",
+        "Never did I had seen such a beautiful view.",
+        "Never seen had I such a beautiful view."
+      ],
+      "answerIndex": 1,
+      "explanation": "完了形の倒置は had + S + 過去分詞。"
+    },
+    {
+      "id": "english_gx_special_015",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "We did not know the truth until last week.",
+      "choices": [
+        "Not until last week did we know the truth.",
+        "Not until last week we knew the truth.",
+        "Until last week did we not know the truth.",
+        "Not until last week knew we the truth."
+      ],
+      "answerIndex": 0,
+      "explanation": "not until ～ を前に出すと主節が倒置。"
+    },
+    {
+      "id": "english_gx_special_016",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "She not only speaks English but also writes it well.",
+      "choices": [
+        "Not only she speaks English, but she also writes it well.",
+        "Not only speaks she English, but she also writes it well.",
+        "Not only does she speaks English, but she also writes it well.",
+        "Not only does she speak English, but she also writes it well."
+      ],
+      "answerIndex": 3,
+      "explanation": "Not only + does + S + 原形。"
+    },
+    {
+      "id": "english_gx_special_017",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"I am hungry.\" \"So (   ).\"",
+      "choices": [
+        "I am",
+        "do I",
+        "am I",
+        "I do"
+      ],
+      "answerIndex": 2,
+      "explanation": "So + be / 助動詞 + S「S もそうだ」。"
+    },
+    {
+      "id": "english_gx_special_018",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"I have finished my homework.\" \"So (   ) Tom.\"",
+      "choices": [
+        "is",
+        "has",
+        "does",
+        "did"
+      ],
+      "answerIndex": 1,
+      "explanation": "完了形への同意は has。"
+    },
+    {
+      "id": "english_gx_special_019",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He can't swim, and (   ) can his sister.",
+      "choices": [
+        "neither",
+        "so",
+        "either",
+        "too"
+      ],
+      "answerIndex": 0,
+      "explanation": "否定への同意 neither + 助動詞 + S。"
+    },
+    {
+      "id": "english_gx_special_020",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I didn't enjoy the movie, (   ) did my wife.",
+      "choices": [
+        "so",
+        "or",
+        "either",
+        "nor"
+      ],
+      "answerIndex": 3,
+      "explanation": "nor + 助動詞 + S「～もまた…ない」。"
+    },
+    {
+      "id": "english_gx_special_021",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"You look tired.\" \"So (   )! I worked all night.\"",
+      "choices": [
+        "am I",
+        "do I",
+        "I am",
+        "I do"
+      ],
+      "answerIndex": 2,
+      "explanation": "So I am は「本当にそうだ」（同意・確認）。So am I は「私もだ」。"
+    },
+    {
+      "id": "english_gx_special_022",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He worked hard, and so (   ) his brother.",
+      "choices": [
+        "was",
+        "did",
+        "had",
+        "does"
+      ],
+      "answerIndex": 1,
+      "explanation": "前の動詞 worked（過去）を受ける did。"
+    },
+    {
+      "id": "english_gx_special_023",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "On the hill (   ) an old castle.",
+      "choices": [
+        "stands",
+        "does stand",
+        "standing",
+        "stand"
+      ],
+      "answerIndex": 0,
+      "explanation": "場所の副詞句が文頭 → V + S の倒置（主語は an old castle）。"
+    },
+    {
+      "id": "english_gx_special_024",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Here (   ) the bus!",
+      "choices": [
+        "come",
+        "is coming to",
+        "does come",
+        "comes"
+      ],
+      "answerIndex": 3,
+      "explanation": "Here / There + V + 名詞主語。主語が代名詞なら Here it comes。"
+    },
+    {
+      "id": "english_gx_special_025",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Here (   ).",
+      "choices": [
+        "comes it",
+        "come it",
+        "it comes",
+        "it come"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語が代名詞のときは倒置しない：Here it comes."
+    },
+    {
+      "id": "english_gx_special_026",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Down (   ) the rain.",
+      "choices": [
+        "did come",
+        "came",
+        "coming",
+        "come"
+      ],
+      "answerIndex": 1,
+      "explanation": "方向の副詞が文頭 → V + S。"
+    },
+    {
+      "id": "english_gx_special_027",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Happy (   ) those who have true friends.",
+      "choices": [
+        "are",
+        "is",
+        "do",
+        "have"
+      ],
+      "answerIndex": 0,
+      "explanation": "補語が文頭 → V + S（主語は those）。"
+    },
+    {
+      "id": "english_gx_special_028",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "So kind (   ) that everyone loved her.",
+      "choices": [
+        "she was",
+        "did she",
+        "she did",
+        "was she"
+      ],
+      "answerIndex": 3,
+      "explanation": "So + 形容詞 + V + S + that ～。"
+    },
+    {
+      "id": "english_gx_special_029",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Such (   ) his anger that he couldn't speak.",
+      "choices": [
+        "were",
+        "did",
+        "was",
+        "had"
+      ],
+      "answerIndex": 2,
+      "explanation": "Such was + 名詞 + that ～「～はたいへんなもので…」。"
+    },
+    {
+      "id": "english_gx_special_030",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Among the guests (   ) a famous actor.",
+      "choices": [
+        "were",
+        "was",
+        "did",
+        "had"
+      ],
+      "answerIndex": 1,
+      "explanation": "場所の句が文頭 → V + S。主語 a famous actor に一致。"
+    },
+    {
+      "id": "english_gx_special_031",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I known about the party, I would have joined you.",
+      "choices": [
+        "Had",
+        "If",
+        "Should",
+        "Were"
+      ],
+      "answerIndex": 0,
+      "explanation": "If I had known → Had I known（if の省略による倒置）。"
+    },
+    {
+      "id": "english_gx_special_032",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I in your place, I would accept the offer.",
+      "choices": [
+        "Was",
+        "Had",
+        "If",
+        "Were"
+      ],
+      "answerIndex": 3,
+      "explanation": "If I were → Were I。"
+    },
+    {
+      "id": "english_gx_special_033",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you need any help, please call me.",
+      "choices": [
+        "Would",
+        "Had",
+        "Should",
+        "Were"
+      ],
+      "answerIndex": 2,
+      "explanation": "If you should need → Should you need。"
+    },
+    {
+      "id": "english_gx_special_034",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "If it were not for water, nothing could live.",
+      "choices": [
+        "Were not it for water, nothing could live.",
+        "Were it not for water, nothing could live.",
+        "Had it not for water, nothing could live.",
+        "It were not for water, nothing could live."
+      ],
+      "answerIndex": 1,
+      "explanation": "If it were not for → Were it not for。"
+    },
+    {
+      "id": "english_gx_special_035",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "If she had studied harder, she would have passed.",
+      "choices": [
+        "Had she studied harder, she would have passed.",
+        "Did she study harder, she would have passed.",
+        "Has she studied harder, she would have passed.",
+        "She had studied harder, she would have passed."
+      ],
+      "answerIndex": 0,
+      "explanation": "If S had p.p. → Had S p.p.。"
+    },
+    {
+      "id": "english_gx_special_036",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was Mary (   ) broke the window.",
+      "choices": [
+        "what",
+        "which",
+        "whom",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "It is A that ～ の強調構文。人なら who も可。"
+    },
+    {
+      "id": "english_gx_special_037",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was in this room (   ) the meeting was held.",
+      "choices": [
+        "which",
+        "what",
+        "that",
+        "where it"
+      ],
+      "answerIndex": 2,
+      "explanation": "副詞句を強調するときも that。"
+    },
+    {
+      "id": "english_gx_special_038",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was not until he got home (   ) he noticed his mistake.",
+      "choices": [
+        "when",
+        "that",
+        "until",
+        "which"
+      ],
+      "answerIndex": 1,
+      "explanation": "It is not until A that B。"
+    },
+    {
+      "id": "english_gx_special_039",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "What was it (   ) you wanted to tell me?",
+      "choices": [
+        "that",
+        "what",
+        "which",
+        "it"
+      ],
+      "answerIndex": 0,
+      "explanation": "疑問詞の強調：What is it that ～?"
+    },
+    {
+      "id": "english_gx_special_040",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Who was it (   ) called you last night?",
+      "choices": [
+        "what",
+        "which",
+        "where",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "Who was it that ～?「～したのはいったい誰か」。"
+    },
+    {
+      "id": "english_gx_special_041",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) want to see you again.",
+      "choices": [
+        "am",
+        "have",
+        "do",
+        "did to"
+      ],
+      "answerIndex": 2,
+      "explanation": "do / does / did + 原形で動詞を強調。"
+    },
+    {
+      "id": "english_gx_special_042",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) tell the truth, but nobody believed her.",
+      "choices": [
+        "was",
+        "did",
+        "had",
+        "does"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去の強調は did + 原形。"
+    },
+    {
+      "id": "english_gx_special_043",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the (   ) book I have been looking for.",
+      "choices": [
+        "very",
+        "much",
+        "so",
+        "too"
+      ],
+      "answerIndex": 0,
+      "explanation": "the very + 名詞「まさにその」。"
+    },
+    {
+      "id": "english_gx_special_044",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have no idea (   ).",
+      "choices": [
+        "what ever",
+        "however",
+        "whenever",
+        "whatever"
+      ],
+      "answerIndex": 3,
+      "explanation": "否定文・疑問文の後の whatever ＝ at all（まったく）。"
+    },
+    {
+      "id": "english_gx_special_045",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "What (   ) do you mean?",
+      "choices": [
+        "in earth",
+        "at earth",
+        "on earth",
+        "of earth"
+      ],
+      "answerIndex": 2,
+      "explanation": "疑問詞 + on earth / in the world「いったい」。"
+    },
+    {
+      "id": "english_gx_special_046",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Ken found the key in the garden.",
+      "choices": [
+        "It was in the garden which Ken found the key.",
+        "It was in the garden that Ken found the key.",
+        "It was the garden that Ken found the key.",
+        "It was in the garden what Ken found the key."
+      ],
+      "answerIndex": 1,
+      "explanation": "場所の副詞句の強調は It was in the garden that ～。"
+    },
+    {
+      "id": "english_gx_special_047",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "When (   ) young, he lived in Kyoto.",
+      "choices": [
+        "he was",
+        "he was being",
+        "being he",
+        "was he"
+      ],
+      "answerIndex": 0,
+      "explanation": "When he was young。主節と同じ主語 + be は省略して When young とも言える。"
+    },
+    {
+      "id": "english_gx_special_048",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Fill in the form if (   ).",
+      "choices": [
+        "necessarily",
+        "need",
+        "needing",
+        "necessary"
+      ],
+      "answerIndex": 3,
+      "explanation": "if necessary ＝ if it is necessary。"
+    },
+    {
+      "id": "english_gx_special_049",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Correct the mistakes, if (   ).",
+      "choices": [
+        "some",
+        "ever",
+        "any",
+        "much"
+      ],
+      "answerIndex": 2,
+      "explanation": "if any「もしあれば」。"
+    },
+    {
+      "id": "english_gx_special_050",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There are few, if (   ), mistakes in this essay.",
+      "choices": [
+        "none",
+        "any",
+        "some",
+        "ever"
+      ],
+      "answerIndex": 1,
+      "explanation": "few, if any「たとえあってもごくわずか」。"
+    },
+    {
+      "id": "english_gx_special_051",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He seldom, if (   ), goes to the movies.",
+      "choices": [
+        "ever",
+        "any",
+        "never",
+        "not"
+      ],
+      "answerIndex": 0,
+      "explanation": "seldom, if ever「たとえあってもめったに～ない」。"
+    },
+    {
+      "id": "english_gx_special_052",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "\"Will he come?\" \"I think (   ).\"",
+      "choices": [
+        "it",
+        "that",
+        "such",
+        "so"
+      ],
+      "answerIndex": 3,
+      "explanation": "I think so ＝ I think he will come。"
+    },
+    {
+      "id": "english_gx_special_053",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You can come with us if you want (   ).",
+      "choices": [
+        "it",
+        "so",
+        "to",
+        "that"
+      ],
+      "answerIndex": 2,
+      "explanation": "代不定詞 to：if you want to (come with us)。"
+    },
+    {
+      "id": "english_gx_special_054",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Though (   ) tired, she went on working.",
+      "choices": [
+        "she very",
+        "very",
+        "being very she",
+        "was very"
+      ],
+      "answerIndex": 1,
+      "explanation": "Though (she was) very tired の省略。"
+    },
+    {
+      "id": "english_gx_special_055",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "While he was staying in London, he met her.",
+      "choices": [
+        "While staying in London, he met her.",
+        "While stayed in London, he met her.",
+        "While being stayed in London, he met her.",
+        "While he staying in London, he met her."
+      ],
+      "answerIndex": 0,
+      "explanation": "副詞節の S + be は省略できる。"
+    },
+    {
+      "id": "english_gx_special_056",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The news (   ) he had won the prize surprised us.",
+      "choices": [
+        "which",
+        "what",
+        "of which",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "同格の that「～という」。"
+    },
+    {
+      "id": "english_gx_special_057",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Mr. Smith, (   ) teacher, is very kind.",
+      "choices": [
+        "who our English",
+        "is our English",
+        "our English",
+        "that our English"
+      ],
+      "answerIndex": 2,
+      "explanation": "名詞を並べて同格（Mr. Smith ＝ our English teacher）。"
+    },
+    {
+      "id": "english_gx_special_058",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is, (   ) I know, an honest man.",
+      "choices": [
+        "as long as",
+        "as far as",
+        "so far as to",
+        "so long"
+      ],
+      "answerIndex": 1,
+      "explanation": "挿入句 as far as I know。"
+    },
+    {
+      "id": "english_gx_special_059",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Never ①［I have］ ②［heard］ ③［such］ a ④［strange］ story.",
+      "choices": [
+        "① I have",
+        "② heard",
+        "③ such",
+        "④ strange"
+      ],
+      "answerIndex": 0,
+      "explanation": "否定語が文頭なら倒置：I have → have I。"
+    },
+    {
+      "id": "english_gx_special_060",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Not until he came home ①［he realized］ ②［that］ he ③［had lost］ ④［his key］.",
+      "choices": [
+        "① he realized",
+        "② that",
+        "③ had lost",
+        "④ his key"
+      ],
+      "answerIndex": 0,
+      "explanation": "Not until ～ が文頭なら主節は倒置：he realized → did he realize。"
+    },
+    {
+      "id": "english_gx_special_061",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "It was ①［yesterday］ ②［which］ I ③［met］ ④［her］ at the station.",
+      "choices": [
+        "① yesterday",
+        "② which",
+        "③ met",
+        "④ her"
+      ],
+      "answerIndex": 1,
+      "explanation": "強調構文は that：which → that。"
+    },
+    {
+      "id": "english_gx_special_062",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Only ①［yesterday］ ②［I found］ ③［out］ ④［the truth］.",
+      "choices": [
+        "① yesterday",
+        "② I found",
+        "③ out",
+        "④ the truth"
+      ],
+      "answerIndex": 1,
+      "explanation": "Only + 副詞が文頭 → 倒置：I found → did I find。"
+    },
+    {
+      "id": "english_gx_special_063",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "\"I can't drive.\" \"①［So］ ②［can］ ③［I］. I have ④［never］ learned.\"",
+      "choices": [
+        "① So",
+        "② can",
+        "③ I",
+        "④ never"
+      ],
+      "answerIndex": 0,
+      "explanation": "否定への同意は Neither can I：So → Neither。"
+    },
+    {
+      "id": "english_gx_special_064",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "On the top of the hill ①［stand］ ②［an old］ ③［church］ ④［with］ a tall tower.",
+      "choices": [
+        "① stand",
+        "② an old",
+        "③ church",
+        "④ with"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語は an old church（単数）：stand → stands。"
+    },
+    {
+      "id": "english_gx_special_065",
+      "unit": "english.eng.structure.special.inversion",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Was］ I in your position, I ②［would］ ③［tell］ ④［her］ the truth.",
+      "choices": [
+        "① Was",
+        "② would",
+        "③ tell",
+        "④ her"
+      ],
+      "answerIndex": 0,
+      "explanation": "If I were の倒置は Were I：Was → Were。"
+    }
+  ]
+}

@@ -16,8 +16,8 @@ final Map<String, List<String>> curriculumUnitSets = {
 };
 
 const _counts = r'''
-english 2623
-english.eng 2623
+english 2825
+english.eng 2825
 english.eng.vocab 375
 english.eng.vocab.basic 169
 english.eng.vocab.basic.meaning 139
@@ -35,7 +35,7 @@ english.eng.vocab.idiom.collocation 1
 english.eng.vocab.synonym 11
 english.eng.vocab.synonym.synonym 10
 english.eng.vocab.synonym.usage 1
-english.eng.grammar 1667
+english.eng.grammar 1804
 english.eng.grammar.sentence 37
 english.eng.grammar.sentence.pattern 12
 english.eng.grammar.sentence.verb 14
@@ -85,9 +85,9 @@ english.eng.grammar.conj 136
 english.eng.grammar.conj.coordinate 12
 english.eng.grammar.conj.subordinate 19
 english.eng.grammar.conj.noun 7
-english.eng.grammar.pronoun 41
-english.eng.grammar.pronoun.noun 5
-english.eng.grammar.pronoun.pronoun 16
+english.eng.grammar.pronoun 178
+english.eng.grammar.pronoun.noun 76
+english.eng.grammar.pronoun.pronoun 82
 english.eng.grammar.pronoun.article 10
 english.eng.grammar.adjadv 21
 english.eng.grammar.adjadv.adjective 7
@@ -96,9 +96,9 @@ english.eng.grammar.adjadv.preposition 9
 english.eng.grammar.negation 85
 english.eng.grammar.negation.partial 5
 english.eng.grammar.negation.idiom 7
-english.eng.structure 222
-english.eng.structure.special 88
-english.eng.structure.special.inversion 30
+english.eng.structure 287
+english.eng.structure.special 153
+english.eng.structure.special.inversion 95
 english.eng.structure.special.emphasis 16
 english.eng.structure.special.ellipsis 16
 english.eng.structure.special.apposition 5
@@ -1678,8 +1678,8 @@ english.eng.grammar.conj.coordinate english_grammar_exam_03 english_shonan_104_e
 english.eng.grammar.conj.subordinate english_grammar_exam_03 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 sea_g1_11
 english.eng.grammar.conj.noun english_grammar_exam_03 english_grammar_exam_05 sea_g1_11 sea_g2_11
 english.eng.grammar.pronoun sea_g1_12
-english.eng.grammar.pronoun.noun english_formats_01 english_grammar_exam_04 english_grammar_exam_05
-english.eng.grammar.pronoun.pronoun english_grammar_exam_04 english_shonan_104_ec1_grammar_01 sea_g1_12
+english.eng.grammar.pronoun.noun english_formats_01 english_grammar_exam_04 english_grammar_exam_05 english_gx_noun
+english.eng.grammar.pronoun.pronoun english_grammar_exam_04 english_gx_pron english_shonan_104_ec1_grammar_01 sea_g1_12
 english.eng.grammar.pronoun.article english_grammar_exam_04 english_shonan_104_ec1_02 english_shonan_104_ec1_03 english_v4_02
 english.eng.grammar.adjadv.adjective english_grammar_exam_04 english_v4_01 sea_g1_12
 english.eng.grammar.adjadv.adverb english_grammar_exam_04 english_v4_01
@@ -1688,7 +1688,7 @@ english.eng.grammar.negation english_gx_neg sea_g2_09
 english.eng.grammar.negation.partial english_grammar_exam_04 sea_g2_09
 english.eng.grammar.negation.idiom english_grammar_exam_04 sea_g2_09
 english.eng.structure.special english_stage_13 sea_g2_10 sea_g3_03 sea_g3_04 sea_g3_05
-english.eng.structure.special.inversion english_grammar_exam_04 english_stage_13 sea_g2_10 sea_g3_03
+english.eng.structure.special.inversion english_grammar_exam_04 english_gx_special english_stage_13 sea_g2_10 sea_g3_03
 english.eng.structure.special.emphasis english_grammar_exam_04 english_stage_13 sea_g2_10 sea_g3_05
 english.eng.structure.special.ellipsis english_grammar_exam_04 english_stage_13 sea_g3_04
 english.eng.structure.special.apposition sea_g3_05

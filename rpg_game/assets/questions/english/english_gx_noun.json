@@ -1,0 +1,1144 @@
+{
+  "setId": "english_gx_noun",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_noun_001",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She gave me some useful (   ).",
+      "choices": [
+        "advices",
+        "an advice",
+        "many advice",
+        "advice"
+      ],
+      "answerIndex": 3,
+      "explanation": "advice は不可算名詞。数えるなら a piece of advice。"
+    },
+    {
+      "id": "english_gx_noun_002",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have (   ) homework to do tonight.",
+      "choices": [
+        "many",
+        "a",
+        "a lot of",
+        "several"
+      ],
+      "answerIndex": 2,
+      "explanation": "homework は不可算。many / a / several は使えない。"
+    },
+    {
+      "id": "english_gx_noun_003",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We bought some new (   ) for the living room.",
+      "choices": [
+        "furnitures",
+        "furniture",
+        "a furniture",
+        "furniture pieces of"
+      ],
+      "answerIndex": 1,
+      "explanation": "furniture は家具の総称で不可算。"
+    },
+    {
+      "id": "english_gx_noun_004",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "How (   ) baggage do you have?",
+      "choices": [
+        "much",
+        "many",
+        "few",
+        "a few"
+      ],
+      "answerIndex": 0,
+      "explanation": "baggage / luggage は不可算 → much。"
+    },
+    {
+      "id": "english_gx_noun_005",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a lot of information on this website.",
+      "choices": [
+        "are",
+        "were",
+        "have",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "information は不可算 → 単数扱い。"
+    },
+    {
+      "id": "english_gx_noun_006",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I need (   ) to buy a new car.",
+      "choices": [
+        "more moneys",
+        "a money",
+        "more money",
+        "many money"
+      ],
+      "answerIndex": 2,
+      "explanation": "money は不可算。"
+    },
+    {
+      "id": "english_gx_noun_007",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He gave me two (   ) of information.",
+      "choices": [
+        "piece",
+        "pieces",
+        "informations",
+        "a piece"
+      ],
+      "answerIndex": 1,
+      "explanation": "不可算名詞を数えるときは two pieces of ～。"
+    },
+    {
+      "id": "english_gx_noun_008",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Could I have a (   ) of water?",
+      "choices": [
+        "glass",
+        "piece",
+        "sheet",
+        "loaf"
+      ],
+      "answerIndex": 0,
+      "explanation": "a glass of water。a sheet of paper、a loaf of bread、a piece of cake。"
+    },
+    {
+      "id": "english_gx_noun_009",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Please give me a (   ) of paper.",
+      "choices": [
+        "glass",
+        "cup",
+        "bar",
+        "sheet"
+      ],
+      "answerIndex": 3,
+      "explanation": "紙は a sheet / piece of paper。"
+    },
+    {
+      "id": "english_gx_noun_010",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The scientist has made great (   ) in his research.",
+      "choices": [
+        "progresses",
+        "a progress",
+        "progress",
+        "many progress"
+      ],
+      "answerIndex": 2,
+      "explanation": "progress は不可算。"
+    },
+    {
+      "id": "english_gx_noun_011",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We had (   ) this morning.",
+      "choices": [
+        "a heavy rains",
+        "heavy rain",
+        "heavy rains of",
+        "many rain"
+      ],
+      "answerIndex": 1,
+      "explanation": "rain は通常不可算（ただし a heavy rain と形容詞つきで a をつけることもある）。"
+    },
+    {
+      "id": "english_gx_noun_012",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He gave me a lot of advice.",
+      "choices": [
+        "He gave me much advice.",
+        "He gave me many advices.",
+        "He gave me a lot of advices.",
+        "He gave me an advice."
+      ],
+      "answerIndex": 0,
+      "explanation": "advice は不可算：much advice。"
+    },
+    {
+      "id": "english_gx_noun_013",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My family (   ) all early risers.",
+      "choices": [
+        "is",
+        "has",
+        "does",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "家族の一人ひとりを考えるときは複数扱い（衆多名詞）。"
+    },
+    {
+      "id": "english_gx_noun_014",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My family (   ) a large one.",
+      "choices": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answerIndex": 2,
+      "explanation": "家族をひとまとまりと考えるときは単数扱い（集合名詞）。"
+    },
+    {
+      "id": "english_gx_noun_015",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The police (   ) searching the area for the missing boy.",
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "has been"
+      ],
+      "answerIndex": 1,
+      "explanation": "police は常に複数扱い。"
+    },
+    {
+      "id": "english_gx_noun_016",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Cattle (   ) grazing in the field.",
+      "choices": [
+        "are",
+        "is",
+        "was",
+        "has"
+      ],
+      "answerIndex": 0,
+      "explanation": "cattle（牛）は常に複数扱い。"
+    },
+    {
+      "id": "english_gx_noun_017",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The audience at the concert (   ) larger than expected.",
+      "choices": [
+        "were",
+        "are",
+        "have",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "audience を全体として見ると単数扱い（large / small で大きさを言う）。"
+    },
+    {
+      "id": "english_gx_noun_018",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There were (   ) people in the hall.",
+      "choices": [
+        "much",
+        "a great deal of",
+        "many",
+        "a large amount of"
+      ],
+      "answerIndex": 2,
+      "explanation": "people は複数扱い → many。"
+    },
+    {
+      "id": "english_gx_noun_019",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A large (   ) of people gathered in the square.",
+      "choices": [
+        "many",
+        "crowd",
+        "lot",
+        "deal"
+      ],
+      "answerIndex": 1,
+      "explanation": "a large crowd of people。number なら a large number of。"
+    },
+    {
+      "id": "english_gx_noun_020",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I need a new pair of (   ).",
+      "choices": [
+        "glasses",
+        "glass",
+        "glasse",
+        "glasses pair"
+      ],
+      "answerIndex": 0,
+      "explanation": "対になったもの（glasses / scissors / trousers）は複数形。"
+    },
+    {
+      "id": "english_gx_noun_021",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "These (   ) are very expensive.",
+      "choices": [
+        "scissor",
+        "scissors pair",
+        "pair scissors",
+        "scissors"
+      ],
+      "answerIndex": 3,
+      "explanation": "scissors は複数扱い。"
+    },
+    {
+      "id": "english_gx_noun_022",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Mathematics (   ) my favorite subject.",
+      "choices": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answerIndex": 2,
+      "explanation": "学問名 -ics（mathematics / physics / economics）は単数扱い。"
+    },
+    {
+      "id": "english_gx_noun_023",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The news (   ) very shocking.",
+      "choices": [
+        "were",
+        "was",
+        "are",
+        "have"
+      ],
+      "answerIndex": 1,
+      "explanation": "news は不可算で単数扱い。"
+    },
+    {
+      "id": "english_gx_noun_024",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I shook (   ) with him.",
+      "choices": [
+        "hands",
+        "hand",
+        "a hand",
+        "the hand"
+      ],
+      "answerIndex": 0,
+      "explanation": "shake hands with ～（相互複数）。"
+    },
+    {
+      "id": "english_gx_noun_025",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I changed (   ) at Shinjuku.",
+      "choices": [
+        "train",
+        "a train",
+        "the trains of",
+        "trains"
+      ],
+      "answerIndex": 3,
+      "explanation": "change trains（乗りかえる）。"
+    },
+    {
+      "id": "english_gx_noun_026",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She made (   ) with her classmates quickly.",
+      "choices": [
+        "friend",
+        "a friend",
+        "friends",
+        "the friends"
+      ],
+      "answerIndex": 2,
+      "explanation": "make friends with ～。"
+    },
+    {
+      "id": "english_gx_noun_027",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I took a (   ) walk in the park.",
+      "choices": [
+        "ten-minutes",
+        "ten-minute",
+        "ten minute's",
+        "tens-minute"
+      ],
+      "answerIndex": 1,
+      "explanation": "数詞 + 名詞のハイフン形容詞では名詞は単数（a ten-minute walk）。"
+    },
+    {
+      "id": "english_gx_noun_028",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The station is within ten (   ) walk.",
+      "choices": [
+        "minutes'",
+        "minute",
+        "minutes",
+        "minute's"
+      ],
+      "answerIndex": 0,
+      "explanation": "ten minutes' walk（所有格の形）。"
+    },
+    {
+      "id": "english_gx_noun_029",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The (   ) of the two cities are very different.",
+      "choices": [
+        "climate",
+        "climate's",
+        "climates'",
+        "climates"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語は複数 the climates。"
+    },
+    {
+      "id": "english_gx_noun_030",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The (   ) at this hotel are reasonable.",
+      "choices": [
+        "fees",
+        "fares",
+        "rates",
+        "tolls"
+      ],
+      "answerIndex": 2,
+      "explanation": "ホテルの料金 rate。fare（運賃）、fee（謝礼・入場料）。"
+    },
+    {
+      "id": "english_gx_noun_031",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "How much is the bus (   ) to the airport?",
+      "choices": [
+        "fee",
+        "fare",
+        "charge",
+        "price"
+      ],
+      "answerIndex": 1,
+      "explanation": "乗り物の運賃は fare。"
+    },
+    {
+      "id": "english_gx_noun_032",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The lawyer's (   ) was very high.",
+      "choices": [
+        "fee",
+        "fare",
+        "toll",
+        "rent"
+      ],
+      "answerIndex": 0,
+      "explanation": "専門職への謝礼・料金は fee。"
+    },
+    {
+      "id": "english_gx_noun_033",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This hotel has many (   ) from abroad.",
+      "choices": [
+        "customers",
+        "clients",
+        "visitors to",
+        "guests"
+      ],
+      "answerIndex": 3,
+      "explanation": "ホテルの客は guest。店の客は customer、弁護士の客は client。"
+    },
+    {
+      "id": "english_gx_noun_034",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The shop was full of (   ) looking for bargains.",
+      "choices": [
+        "guests",
+        "clients",
+        "customers",
+        "audiences"
+      ],
+      "answerIndex": 2,
+      "explanation": "店の客は customer。"
+    },
+    {
+      "id": "english_gx_noun_035",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have an (   ) with the dentist at three.",
+      "choices": [
+        "promise",
+        "appointment",
+        "reservation",
+        "engagement to"
+      ],
+      "answerIndex": 1,
+      "explanation": "人と会う約束（予約）は appointment。promise は「約束事」。"
+    },
+    {
+      "id": "english_gx_noun_036",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'd like to make a (   ) for two at seven.",
+      "choices": [
+        "reservation",
+        "appointment",
+        "promise",
+        "booking for"
+      ],
+      "answerIndex": 0,
+      "explanation": "レストラン・ホテルの予約は reservation（booking も可）。"
+    },
+    {
+      "id": "english_gx_noun_037",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There isn't enough (   ) for another desk in this room.",
+      "choices": [
+        "rooms",
+        "a room",
+        "the rooms",
+        "room"
+      ],
+      "answerIndex": 3,
+      "explanation": "room（不可算）は「空間・余地」。"
+    },
+    {
+      "id": "english_gx_noun_038",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is a good (   ) of mine.",
+      "choices": [
+        "friends",
+        "friendship",
+        "friend",
+        "the friend"
+      ],
+      "answerIndex": 2,
+      "explanation": "a friend of mine（不定の1人）。"
+    },
+    {
+      "id": "english_gx_noun_039",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'm on good (   ) with my neighbors.",
+      "choices": [
+        "term",
+        "terms",
+        "relation",
+        "relationship"
+      ],
+      "answerIndex": 1,
+      "explanation": "be on good terms with ～「～と仲がよい」。"
+    },
+    {
+      "id": "english_gx_noun_040",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have no (   ) of selling my car.",
+      "choices": [
+        "intention",
+        "intend",
+        "intent to",
+        "meaning"
+      ],
+      "answerIndex": 0,
+      "explanation": "have no intention of -ing「～するつもりはない」。"
+    },
+    {
+      "id": "english_gx_noun_041",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He plays (   ) piano very well.",
+      "choices": [
+        "a",
+        "an",
+        "（なし）",
+        "the"
+      ],
+      "answerIndex": 3,
+      "explanation": "楽器を演奏するときは the（play the piano）。"
+    },
+    {
+      "id": "english_gx_noun_042",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They play (   ) every Sunday.",
+      "choices": [
+        "the tennis",
+        "a tennis",
+        "tennis",
+        "tennises"
+      ],
+      "answerIndex": 2,
+      "explanation": "スポーツは無冠詞。"
+    },
+    {
+      "id": "english_gx_noun_043",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The sun rises in (   ) east.",
+      "choices": [
+        "an",
+        "the",
+        "a",
+        "（なし）"
+      ],
+      "answerIndex": 1,
+      "explanation": "方角は the east。"
+    },
+    {
+      "id": "english_gx_noun_044",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I go to school by (   ).",
+      "choices": [
+        "bus",
+        "a bus",
+        "the bus",
+        "buses"
+      ],
+      "answerIndex": 0,
+      "explanation": "by + 交通手段は無冠詞。"
+    },
+    {
+      "id": "english_gx_noun_045",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She caught me by (   ) arm.",
+      "choices": [
+        "my",
+        "her",
+        "an",
+        "the"
+      ],
+      "answerIndex": 3,
+      "explanation": "catch + 人 + by the + 体の部分。所有格ではなく the。"
+    },
+    {
+      "id": "english_gx_noun_046",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He looked me in (   ) eye.",
+      "choices": [
+        "my",
+        "his",
+        "the",
+        "an"
+      ],
+      "answerIndex": 2,
+      "explanation": "look + 人 + in the eye「目をまっすぐ見る」。"
+    },
+    {
+      "id": "english_gx_noun_047",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Sugar is sold by (   ) kilogram.",
+      "choices": [
+        "a",
+        "the",
+        "an",
+        "（なし）"
+      ],
+      "answerIndex": 1,
+      "explanation": "by the + 単位「～単位で」。"
+    },
+    {
+      "id": "english_gx_noun_048",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I go to the gym twice (   ) week.",
+      "choices": [
+        "a",
+        "the",
+        "one",
+        "per the"
+      ],
+      "answerIndex": 0,
+      "explanation": "a ＝ per「～につき」。"
+    },
+    {
+      "id": "english_gx_noun_049",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is (   ) honest answer.",
+      "choices": [
+        "a",
+        "the a",
+        "one an",
+        "an"
+      ],
+      "answerIndex": 3,
+      "explanation": "母音の音で始まる語には an（honest の h は発音しない）。"
+    },
+    {
+      "id": "english_gx_noun_050",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is (   ) university student.",
+      "choices": [
+        "an",
+        "the an",
+        "a",
+        "one an"
+      ],
+      "answerIndex": 2,
+      "explanation": "university は「ユ」の音で始まる → a。"
+    },
+    {
+      "id": "english_gx_noun_051",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) Edison of Japan.",
+      "choices": [
+        "an",
+        "the",
+        "a",
+        "（なし）"
+      ],
+      "answerIndex": 1,
+      "explanation": "the + 固有名詞「～のような人物」（ここでは日本のエジソン）。"
+    },
+    {
+      "id": "english_gx_noun_052",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) rich are not always happy.",
+      "choices": [
+        "The",
+        "A",
+        "An",
+        "（なし）"
+      ],
+      "answerIndex": 0,
+      "explanation": "the + 形容詞 ＝ 複数の人々（the rich ＝ rich people）。"
+    },
+    {
+      "id": "english_gx_noun_053",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was elected (   ) of the club.",
+      "choices": [
+        "a president",
+        "the presidents",
+        "an president",
+        "president"
+      ],
+      "answerIndex": 3,
+      "explanation": "役職が補語のときは無冠詞。"
+    },
+    {
+      "id": "english_gx_noun_054",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We had (   ) lunch at noon.",
+      "choices": [
+        "a",
+        "an",
+        "（なし）",
+        "the each"
+      ],
+      "answerIndex": 2,
+      "explanation": "食事名は通常無冠詞（have lunch）。"
+    },
+    {
+      "id": "english_gx_noun_055",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was (   ) pleasant evening.",
+      "choices": [
+        "such",
+        "a",
+        "（なし）",
+        "an"
+      ],
+      "answerIndex": 1,
+      "explanation": "形容詞がつくと a + 形容詞 + 食事・時間名詞も可（a pleasant evening）。"
+    },
+    {
+      "id": "english_gx_noun_056",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The book is (   ) interesting that I read it twice.",
+      "choices": [
+        "so",
+        "such",
+        "such an",
+        "so an"
+      ],
+      "answerIndex": 0,
+      "explanation": "so + 形容詞 + that。"
+    },
+    {
+      "id": "english_gx_noun_057",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is (   ) interesting book.",
+      "choices": [
+        "an quite",
+        "quite a",
+        "a quite",
+        "quite an"
+      ],
+      "answerIndex": 3,
+      "explanation": "quite / such / what は a / an の前：quite an interesting book。"
+    },
+    {
+      "id": "english_gx_noun_058",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is too difficult (   ) problem for me to solve.",
+      "choices": [
+        "the",
+        "an",
+        "a",
+        "such"
+      ],
+      "answerIndex": 2,
+      "explanation": "too + 形容詞 + a + 名詞の語順：too difficult a problem。"
+    },
+    {
+      "id": "english_gx_noun_059",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He is such a kind man that everyone likes him.",
+      "choices": [
+        "He is so a kind man that everyone likes him.",
+        "He is so kind a man that everyone likes him.",
+        "He is such kind a man that everyone likes him.",
+        "He is a so kind man that everyone likes him."
+      ],
+      "answerIndex": 1,
+      "explanation": "so + 形容詞 + a + 名詞 ＝ such a + 形容詞 + 名詞。"
+    },
+    {
+      "id": "english_gx_noun_060",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is my (   ) house.",
+      "choices": [
+        "uncle's",
+        "uncles",
+        "uncle",
+        "uncles's"
+      ],
+      "answerIndex": 0,
+      "explanation": "人を表す名詞の所有格は 's。"
+    },
+    {
+      "id": "english_gx_noun_061",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I bought it at the (   ).",
+      "choices": [
+        "baker",
+        "bakers",
+        "bakers's",
+        "baker's"
+      ],
+      "answerIndex": 3,
+      "explanation": "baker's (shop) のように店は所有格だけで表す。"
+    },
+    {
+      "id": "english_gx_noun_062",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is a friend of (   ).",
+      "choices": [
+        "my sister",
+        "my sister's friend",
+        "my sister's",
+        "her sister"
+      ],
+      "answerIndex": 2,
+      "explanation": "a friend of + 所有代名詞 / 名詞's（二重所有格）。"
+    },
+    {
+      "id": "english_gx_noun_063",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I bought a (   ) magazine.",
+      "choices": [
+        "womens'",
+        "women's",
+        "woman's's",
+        "womens"
+      ],
+      "answerIndex": 1,
+      "explanation": "-s で終わらない複数形には 's（women's）。"
+    },
+    {
+      "id": "english_gx_noun_064",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［gave］ me ②［many］ ③［useful］ ④［information］.",
+      "choices": [
+        "① gave",
+        "② many",
+        "③ useful",
+        "④ information"
+      ],
+      "answerIndex": 1,
+      "explanation": "information は不可算：many → much（または a lot of）。"
+    },
+    {
+      "id": "english_gx_noun_065",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The police ①［is］ ②［investigating］ ③［the］ ④［case］.",
+      "choices": [
+        "① is",
+        "② investigating",
+        "③ the",
+        "④ case"
+      ],
+      "answerIndex": 0,
+      "explanation": "police は複数扱い：is → are。"
+    },
+    {
+      "id": "english_gx_noun_066",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［took］ ②［a ten-minutes］ walk ③［to］ ④［the station］.",
+      "choices": [
+        "① took",
+        "② a ten-minutes",
+        "③ to",
+        "④ the station"
+      ],
+      "answerIndex": 1,
+      "explanation": "ハイフン形容詞の名詞は単数：a ten-minutes → a ten-minute。"
+    },
+    {
+      "id": "english_gx_noun_067",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［caught］ me ②［by］ ③［my］ ④［arm］.",
+      "choices": [
+        "① caught",
+        "② by",
+        "③ my",
+        "④ arm"
+      ],
+      "answerIndex": 2,
+      "explanation": "catch + 人 + by the + 体の部分：my → the。"
+    },
+    {
+      "id": "english_gx_noun_068",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She is ①［an］ ②［university］ student ③［who］ ④［studies］ law.",
+      "choices": [
+        "① an",
+        "② university",
+        "③ who",
+        "④ studies"
+      ],
+      "answerIndex": 0,
+      "explanation": "university は子音の音で始まる：an → a。"
+    },
+    {
+      "id": "english_gx_noun_069",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［I］ ②［made a friend］ ③［with］ Ken ④［last year］.",
+      "choices": [
+        "① I",
+        "② made a friend",
+        "③ with",
+        "④ last year"
+      ],
+      "answerIndex": 1,
+      "explanation": "make friends with ～：made a friend → made friends。"
+    },
+    {
+      "id": "english_gx_noun_070",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "It was ①［a quite］ ②［interesting］ ③［movie］ ④［to］ watch.",
+      "choices": [
+        "① a quite",
+        "② interesting",
+        "③ movie",
+        "④ to"
+      ],
+      "answerIndex": 0,
+      "explanation": "quite は a の前：a quite → quite an。"
+    },
+    {
+      "id": "english_gx_noun_071",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Economics ①［are］ ②［one of］ the ③［most popular］ subjects ④［here］.",
+      "choices": [
+        "① are",
+        "② one of",
+        "③ most popular",
+        "④ here"
+      ],
+      "answerIndex": 0,
+      "explanation": "学問名は単数扱い：are → is。"
+    }
+  ]
+}

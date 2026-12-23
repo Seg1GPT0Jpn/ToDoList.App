@@ -832,4 +832,272 @@ const grammarCourseUnits = <GrammarUnit>[
       '英作文：「～して初めて」を It was not until ～ that で、「～せずにはいられない」を cannot help -ing で書けるか。'
     ],
   ),
+  GrammarUnit(
+    key: 'special',
+    title: '倒置・強調・省略',
+    setId: 'english_gx_special',
+    questionCount: 65,
+    summary:
+        '倒置・強調・省略は「ふつうの語順からどうずれているか」を見抜く単元。否定語や only が文頭に出たら疑問文の語順、場所の句や補語が文頭に出たら V + S、It is ～ that は強調構文、くり返しの部分は省かれる。元の文に戻せれば意味は取れる。',
+    sections: [
+      GrammarNoteSection(
+        heading: '否定語・only の前置による倒置',
+        points: [
+          'never / little / rarely / seldom / hardly / no sooner / not until / not only / under no circumstances / at no time / in no way が文頭 → 疑問文の語順。',
+          'Only + 副詞（句・節）が文頭のときも倒置：Only then did I understand.',
+          '倒置するのは主節だけ。Not until he came home の came home は普通の語順。'
+        ],
+        examples: [
+          (
+            'Little did he know what was waiting for him.',
+            '何が待ち受けているか、彼は知るよしもなかった'
+          )
+        ],
+      ),
+      GrammarNoteSection(
+        heading: 'So / Neither / Nor による倒置',
+        points: [
+          '肯定への同意：So + 助動詞 / be + S「S もそうだ」。',
+          '否定への同意：Neither / Nor + 助動詞 / be + S「S もそうではない」。',
+          'So + S + 助動詞 は「本当にそうだ」で、意味が違う（So I am / So it is）。'
+        ],
+        examples: [('"I love jazz." "So do I."', '「ジャズが好きだ」「私も」')],
+      ),
+      GrammarNoteSection(
+        heading: '場所・方向の句、補語の前置',
+        points: [
+          '場所・方向の副詞句が文頭 → V + S（On the hill stands a castle / Down came the rain）。',
+          '主語が代名詞なら倒置しない：Here it comes. ／ Here comes the bus.',
+          '補語の前置：Happy are those who ～、So + 形容詞 + be + S + that、Such was ～ that。'
+        ],
+        examples: [
+          (
+            'Such was his joy that he burst into tears.',
+            '彼の喜びはたいへんなもので、泣き出してしまった'
+          )
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '仮定法の if の省略',
+        points: [
+          'If I were → Were I、If I had p.p. → Had I p.p.、If S should → Should S。',
+          'Were it not for ～ ／ Had it not been for ～「～がなければ／なかったら」。'
+        ],
+        examples: [
+          ('Should you have any questions, please ask me.', '万一質問があれば聞いてください')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '強調',
+        points: [
+          '強調構文 It is A that ～：A に名詞・副詞句・副詞節を置く。人なら who も可。',
+          '見分け方：It is と that を取り去って完全な文が残れば強調構文。',
+          '疑問詞の強調 What is it that ～?、動詞の強調 do / does / did + 原形。',
+          'the very + 名詞、疑問詞 + on earth / in the world、否定 + whatever / at all。'
+        ],
+        examples: [
+          ('It was in Kyoto that I first met her.', '私が初めて彼女に会ったのは京都だった')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '省略・同格・挿入',
+        points: [
+          '副詞節で主節と同じ主語 + be は省略：When young / While staying / Though tired。',
+          'if necessary / if possible / if any / if ever / if anything。',
+          '代不定詞 to（want to / used to）、I think so / I hope not。',
+          '同格：名詞 + that 節（the fact that）、名詞 + 名詞（Mr. Smith, our teacher）。'
+        ],
+        examples: [
+          (
+            'There are few, if any, errors in this report.',
+            'この報告書には誤りがあるとしてもほとんどない'
+          )
+        ],
+      ),
+    ],
+    mistakes: [
+      '「Never I have seen」×→ Never have I seen。',
+      '「Only yesterday I found out」×→ Only yesterday did I find out。',
+      '「Here comes it」×→ Here it comes。',
+      '「It was yesterday which I met her」×→ It was yesterday that I met her。',
+      '「So can\'t I」×→ Neither can I。'
+    ],
+    examTips: [
+      '共通テスト・私大：否定語の倒置の語順、Were / Had / Should による if の省略、強調構文と関係詞の見分け。',
+      '東大・京大・一橋：長文中の倒置文を元の語順に戻して和訳する。主語を取り違えない。',
+      '英作文：Not until ～、It is ～ that で強調を自然に表せると表現の幅が広がる。'
+    ],
+  ),
+  GrammarUnit(
+    key: 'noun',
+    title: '名詞・冠詞',
+    setId: 'english_gx_noun',
+    questionCount: 71,
+    summary:
+        '名詞は「数えられるか」と「単数扱いか複数扱いか」、冠詞は「聞き手がどれのことかわかるか」が基本。日本語にない区別なので、入試では不可算名詞・集合名詞の一致、冠詞の有無と語順、意味の近い名詞の使い分けが繰り返し問われる。',
+    sections: [
+      GrammarNoteSection(
+        heading: '不可算名詞',
+        points: [
+          '物質（water / money）、抽象（advice / information / progress / news）、総称（furniture / baggage / luggage / equipment）は不可算。',
+          'a をつけず、複数形にせず、many ではなく much / a lot of / little を使う。',
+          '数えるときは a piece of advice、a sheet of paper、a glass of water、a loaf of bread。'
+        ],
+        examples: [
+          ('She gave me a useful piece of advice.', '彼女は役に立つ助言を1つくれた')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: '集合名詞と単数・複数の一致',
+        points: [
+          'family / class / team / audience：全体なら単数、一人ひとりなら複数扱い。',
+          'police / cattle / people は常に複数扱い。',
+          '学問名 -ics（mathematics / economics）、news は単数扱い。scissors / glasses / trousers は複数。'
+        ],
+        examples: [('The police are investigating the case.', '警察がその事件を調べている')],
+      ),
+      GrammarNoteSection(
+        heading: '複数形を使う慣用表現・名詞の形',
+        points: [
+          'shake hands / change trains / make friends with / be on good terms with（相互複数）。',
+          'ハイフン形容詞の名詞は単数：a ten-minute walk。所有格なら ten minutes\' walk。',
+          '所有格：the baker\'s（店）、a friend of my sister\'s（二重所有格）、women\'s。'
+        ],
+        examples: [('I changed trains at Shinjuku.', '新宿で電車を乗りかえた')],
+      ),
+      GrammarNoteSection(
+        heading: '意味の近い名詞の使い分け',
+        points: [
+          '料金：fare（運賃）、fee（専門職への謝礼・入場料）、rate（単位あたりの料金）、toll（通行料）、rent（家賃）。',
+          '客：guest（招待客・宿泊客）、customer（店の客）、client（弁護士など専門職の依頼人）、audience（聴衆）、passenger（乗客）。',
+          '約束・予約：appointment（人と会う約束、医者の予約）、reservation（席・部屋の予約）、promise（約束事）。',
+          'room（不可算）「空間・余地」。'
+        ],
+        examples: [('I have an appointment with the dentist.', '歯医者の予約がある')],
+      ),
+      GrammarNoteSection(
+        heading: '冠詞の基本',
+        points: [
+          'a / an は音で決める：an hour、an honest man、a university、a European。',
+          'the：1つに決まるもの（the sun / the east）、楽器（play the piano）、by the + 単位、the + 形容詞 ＝ 人々。',
+          'catch + 人 + by the arm ／ look + 人 + in the eye：体の部分は所有格ではなく the。',
+          '無冠詞：スポーツ、食事名、by bus、役職が補語（elected president）、go to school（本来の目的）。',
+          'a ＝ per：twice a week、100 yen a kilo。'
+        ],
+        examples: [('He was elected captain of the team.', '彼はチームの主将に選ばれた')],
+      ),
+      GrammarNoteSection(
+        heading: '冠詞の語順',
+        points: [
+          'such a + 形容詞 + 名詞 ／ quite a + 形容詞 + 名詞 ／ what a + 形容詞 + 名詞。',
+          'so / too / as / how + 形容詞 + a + 名詞：so kind a man、too difficult a problem。',
+          'all / both / half + the + 名詞：all the students、half the price。'
+        ],
+        examples: [('It was too good a chance to miss.', '逃すにはあまりにもよい機会だった')],
+      ),
+    ],
+    mistakes: [
+      '「many informations」×→ much information。',
+      '「an advice」×→ a piece of advice。',
+      '「The police is」×→ The police are。',
+      '「a ten-minutes walk」×→ a ten-minute walk。',
+      '「make a friend with」×→ make friends with。',
+      '「a quite interesting book」×→ quite an interesting book。'
+    ],
+    examTips: [
+      '共通テスト・私大：不可算名詞の数え方、集合名詞の一致、fare / fee / rate、guest / customer / client の使い分け。',
+      '国公立の英作文：可算・不可算の取り違え、冠詞の付け忘れは減点の常連。名詞を書くたびに a / the / 複数形を確かめる。',
+      '和訳・読解：the + 形容詞（the poor ＝ 貧しい人々）、the + 固有名詞（the Edison of Japan）を正しく訳す。'
+    ],
+  ),
+  GrammarUnit(
+    key: 'pron',
+    title: '代名詞',
+    setId: 'english_gx_pron',
+    questionCount: 66,
+    summary:
+        '代名詞は「何を指しているか」を正確につかむ単元。同じそのものなら it、同じ種類の別のものなら one、名詞のくり返しを避けるなら that / those。other 系は「残りが決まっているか（the）」「1つか複数か」で選ぶ。読解の指示語問題にも直結する。',
+    sections: [
+      GrammarNoteSection(
+        heading: 'it の用法',
+        points: [
+          '形式主語 It is ～ to / that、形式目的語 find / make / think it 形容詞 to ～。',
+          '天候・時間・距離・明暗・状況の it（It is getting dark / How far is it）。',
+          '慣用：make it a rule to、take it for granted that、I would appreciate it if、owe it to A that、leave it to A to。'
+        ],
+        examples: [
+          (
+            'I make it a rule to walk for thirty minutes a day.',
+            '1日30分歩くことにしている'
+          )
+        ],
+      ),
+      GrammarNoteSection(
+        heading: 'one / it / that / those',
+        points: [
+          'it ＝ the + 名詞（同じそのもの）、one ＝ a + 名詞（同じ種類の別のもの）、ones は複数。',
+          'that of ～ ／ those of ～：前の名詞（the + 名詞）のくり返し。比較の文で頻出。',
+          'those who ～「～する人々」。'
+        ],
+        examples: [
+          (
+            'The climate here is milder than that of my hometown.',
+            'ここの気候は故郷の気候より穏やかだ'
+          )
+        ],
+      ),
+      GrammarNoteSection(
+        heading: 'another / other / the other / others',
+        points: [
+          '2つのうち：one ～ the other。3つ以上で最後の1つ：the other、残り全部：the others。',
+          '不特定の別の1つ：another、不特定の別のもの（複数）：others（some ～ others ...）。',
+          'another + 数詞 + 複数名詞（another three days）、A is one thing, B is another。',
+          'each other / one another「互いに」は代名詞。'
+        ],
+        examples: [
+          ('Some like summer; others like winter.', '夏が好きな人もいれば冬が好きな人もいる')
+        ],
+      ),
+      GrammarNoteSection(
+        heading: 'each / every / either / neither / both / all / none',
+        points: [
+          'each（代名詞・形容詞）、every（形容詞のみ）＋ 単数名詞・単数扱い。every + 数詞 + 複数名詞「～ごとに」。',
+          '2つ：both（両方）、either（どちらか・どちらでも／両側の side）、neither（どちらも～ない）。',
+          '3つ以上：all（すべて）、any、none（どれも～ない）。all of / none of + 不可算名詞は単数扱い。'
+        ],
+        examples: [('Either of the two answers is correct.', '2つの答えのどちらも正しい')],
+      ),
+      GrammarNoteSection(
+        heading: '再帰代名詞',
+        points: [
+          '主語と目的語が同じなら -self：introduce oneself、enjoy oneself。',
+          '慣用：help oneself to、make oneself at home、by oneself（ひとりで）、for oneself（自分のために・独力で）。',
+          'beside oneself（我を忘れて）、of itself（ひとりでに）、in itself（それ自体）、between ourselves（ここだけの話）。'
+        ],
+        examples: [('Please help yourself to the cookies.', 'クッキーをご自由にどうぞ')],
+      ),
+      GrammarNoteSection(
+        heading: '所有代名詞・不定代名詞',
+        points: [
+          'mine / yours / hers / ours / theirs。a friend of mine（a my friend は不可）。',
+          'something / anything / nothing + 形容詞の語順（something cold）。',
+          '肯定文 some-、疑問・否定文 any-。not everyone / not all は部分否定。'
+        ],
+        examples: [('He is a classmate of mine.', '彼は私のクラスメートの1人だ')],
+      ),
+    ],
+    mistakes: [
+      '「I lost my pen, so I\'ll buy it」×→ buy one（別の1本）。',
+      '「larger than it of Japan」×→ than that of Japan。',
+      '「Every of the students」×→ Each of the students。',
+      '「one is ～ and another is」（2つのとき）×→ the other。',
+      '「I enjoyed at the party」×→ I enjoyed myself。',
+      '「cold something」×→ something cold。'
+    ],
+    examTips: [
+      '共通テスト・私大：one / it / that、another / the other / the others、each / every の区別。',
+      '東大・京大・一橋の読解：it / this / that / they が何を指すかを日本語で説明させる設問が頻出。直前の名詞だけでなく文全体を指す場合もある。',
+      '英作文：比較の that of / those of を落とさない。make it a rule to などの形式目的語を使えると表現が締まる。'
+    ],
+  ),
 ];
