@@ -979,16 +979,23 @@ class MapLayer extends PositionComponent {
       final paint = ui.Paint()..filterQuality = ui.FilterQuality.medium;
       for (var cy = r0; cy <= r1; cy++) {
         for (var cx = c0; cx <= c1; cx++) {
-          final dst = Rect.fromLTWH(cx * _chunk, cy * _chunk, _chunk, _chunk);
+          // となりのチャンクと少し重ねて、切れ目に細い線が出ないようにする
+          const o = 1.0;
+          final dst = Rect.fromLTWH(
+            cx * _chunk - o,
+            cy * _chunk - o,
+            _chunk + o * 2,
+            _chunk + o * 2,
+          );
           final img = _images[(cx, cy)];
           if (img != null) {
             canvas.drawImageRect(
               img,
               Rect.fromLTWH(
-                _pad * _rasterScale,
-                _pad * _rasterScale,
-                _chunk * _rasterScale,
-                _chunk * _rasterScale,
+                (_pad - o) * _rasterScale,
+                (_pad - o) * _rasterScale,
+                (_chunk + o * 2) * _rasterScale,
+                (_chunk + o * 2) * _rasterScale,
               ),
               dst,
               paint,

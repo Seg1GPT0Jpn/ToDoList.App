@@ -91,6 +91,9 @@ final List<String> _serifFallback = [
   _bundled ? _bundledFamily : GoogleFonts.notoSansJp().fontFamily!,
 ];
 
+/// 本文のフォントの名前（Flame の中で字を描くときに使う）
+String get bodyFontFamily => _serifFallback.first;
+
 /// 見出しの文字（太字）。sansOnly のときは本文のフォントを太く描く（別の太さのファイルは読みこまない）
 TextStyle _heading(TextStyle? base) => sansOnly || lightEdition
     ? (base ?? const TextStyle()).copyWith(fontWeight: FontWeight.w700)

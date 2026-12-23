@@ -4,10 +4,12 @@ import 'dart:ui' as ui;
 import 'package:flame/components.dart';
 import 'package:flame/events.dart';
 import 'package:flame/game.dart';
+import 'package:flutter/painting.dart' show TextPainter, TextSpan, TextStyle;
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart' show KeyEventResult;
 import 'package:rpg_game/rpg_game.dart';
 
+import '../app/theme.dart' show bodyFontFamily;
 import '../art/enemy_painter.dart';
 import '../art/hero_painter.dart';
 import '../field/field_game.dart' show MapLayer, NpcToken, tileSize;
@@ -154,13 +156,29 @@ class OverworldGame extends FlameGame with KeyboardEvents {
         NpcToken((col: n.col, row: n.row), color: (n.col * 7 + n.row) % 6),
       );
     }
+    for (final e in data.exits) {
+      world.add(ExitMarker(e, data.width, data.height));
+    }
     player = Roamer(
       Vector2((start.$1 + 0.5) * tileSize, (start.$2 + 0.5) * tileSize),
     );
     world.add(player);
     _spawnMonsters();
-    camera.follow(player, snap: true);
     _fitZoom();
+    _followCamera();
+  }
+
+  /// 主人公を画面のまん中に。ただし地図の外が映らないよう端では止める
+  void _followCamera() {
+    final vf = camera.viewfinder;
+    final visible = camera.viewport.virtualSize / vf.zoom;
+    final w = data.width * tileSize, h = data.height * tileSize;
+    double clamp(double v, double view, double total) =>
+        view >= total ? total / 2 : v.clamp(view / 2, total - view / 2);
+    vf.position = Vector2(
+      clamp(player.position.x, visible.x, w),
+      clamp(player.position.y, visible.y, h),
+    );
   }
 
   void _fitZoom() {
@@ -172,7 +190,10 @@ class OverworldGame extends FlameGame with KeyboardEvents {
   @override
   void onGameResize(Vector2 size) {
     super.onGameResize(size);
-    if (isLoaded) _fitZoom();
+    if (isLoaded) {
+      _fitZoom();
+      _followCamera();
+    }
   }
 
   void _spawnMonsters() {
@@ -333,6 +354,7 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     }
     if (dir.length > 1) dir.normalize();
     _move(dir, dt);
+    _followCamera();
     _checkExit();
     _checkMonsters();
   }
@@ -658,5 +680,86 @@ class WildMonster extends PositionComponent
         mark,
       );
     }
+  }
+}
+
+/// 出口のしるし：矢印と行き先の名前。木のすき間だけだと出口が分かりにくいため
+class ExitMarker extends PositionComponent {
+  ExitMarker(this.exit, int width, int height)
+    : super(anchor: Anchor.center, priority: 400) {
+    final mid = (exit.from + exit.to + 1) / 2;
+    position = switch (exit.side) {
+      Side.north => Vector2(mid * tileSize, 1.5 * tileSize),
+      Side.south => Vector2(mid * tileSize, (height - 1.5) * tileSize),
+      Side.west => Vector2(1.5 * tileSize, mid * tileSize),
+      Side.east => Vector2((width - 1.5) * tileSize, mid * tileSize),
+    };
+    final area = Overworld.areaOrNull(exit.target);
+    final name = area == null
+        ? ''
+        : area.kind == AreaKind.town
+        ? area.name
+        : '${area.name} Lv${area.level}';
+    _label = TextPainter(
+      text: TextSpan(
+        text: name,
+        style: TextStyle(
+          fontFamily: bodyFontFamily,
+          fontSize: 11,
+          color: const ui.Color(0xFF4A3B2C),
+        ),
+      ),
+      textDirection: ui.TextDirection.ltr,
+    )..layout();
+  }
+
+  final OverworldExit exit;
+  late final TextPainter _label;
+  double _t = 0;
+
+  @override
+  void update(double dt) => _t += dt;
+
+  @override
+  void render(ui.Canvas canvas) {
+    // 出口の向きへ、ゆっくり前後に動く矢印
+    final (dx, dy) = switch (exit.side) {
+      Side.north => (0.0, -1.0),
+      Side.south => (0.0, 1.0),
+      Side.west => (-1.0, 0.0),
+      Side.east => (1.0, 0.0),
+    };
+    final bob = sin(_t * 3) * 3;
+    final c = ui.Offset(dx * (6 + bob), dy * (6 + bob));
+    const a = 7.0;
+    final path = ui.Path()
+      ..moveTo(c.dx + dx * a, c.dy + dy * a)
+      ..lineTo(c.dx - dx * a * 0.6 - dy * a, c.dy - dy * a * 0.6 + dx * a)
+      ..lineTo(c.dx - dx * a * 0.6 + dy * a, c.dy - dy * a * 0.6 - dx * a)
+      ..close();
+    canvas.drawPath(path, ui.Paint()..color = const ui.Color(0xE6FFF8E7));
+    canvas.drawPath(
+      path,
+      ui.Paint()
+        ..color = const ui.Color(0xFF4A3B2C)
+        ..style = ui.PaintingStyle.stroke
+        ..strokeWidth = 1.4,
+    );
+    if (_label.width == 0) return;
+    // 名前は矢印の内側（地図の中寄り）に出す
+    // 東西の出口では、地図の端で切れないよう、矢印の上の内側に寄せる
+    final lc = dy != 0
+        ? ui.Offset(0, -dy * 16)
+        : ui.Offset(-dx * (_label.width / 2 - 2), -16);
+    final box = ui.Rect.fromCenter(
+      center: lc,
+      width: _label.width + 10,
+      height: _label.height + 4,
+    );
+    canvas.drawRRect(
+      ui.RRect.fromRectAndRadius(box, const ui.Radius.circular(6)),
+      ui.Paint()..color = const ui.Color(0xD9FFF8E7),
+    );
+    _label.paint(canvas, box.topLeft + const ui.Offset(5, 2));
   }
 }
