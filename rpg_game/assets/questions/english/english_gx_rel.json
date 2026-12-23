@@ -1,0 +1,1096 @@
+{
+  "setId": "english_gx_rel",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_rel_001",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) lives next door is a lawyer.",
+      "choices": [
+        "whom",
+        "whose",
+        "who",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人で、関係詞節の中で主語＝主格 who。"
+    },
+    {
+      "id": "english_gx_rel_002",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The book (   ) cover is torn belongs to me.",
+      "choices": [
+        "which",
+        "whose",
+        "that",
+        "of which it"
+      ],
+      "answerIndex": 1,
+      "explanation": "「その表紙が」所有格 whose（物にも使う）。"
+    },
+    {
+      "id": "english_gx_rel_003",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the camera (   ) I bought in Germany.",
+      "choices": [
+        "which",
+        "what",
+        "where",
+        "whose"
+      ],
+      "answerIndex": 0,
+      "explanation": "bought の目的語が欠けている＝目的格 which。"
+    },
+    {
+      "id": "english_gx_rel_004",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is the man (   ) I believe will win.",
+      "choices": [
+        "whom",
+        "whose",
+        "which",
+        "who"
+      ],
+      "answerIndex": 3,
+      "explanation": "連鎖関係詞：I believe をはずすと who will win（主格）。"
+    },
+    {
+      "id": "english_gx_rel_005",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is the girl (   ) I think you met yesterday.",
+      "choices": [
+        "who is",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "I think をはずすと you met whom（目的格）。"
+    },
+    {
+      "id": "english_gx_rel_006",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the house in (   ) Shakespeare was born.",
+      "choices": [
+        "that",
+        "which",
+        "where",
+        "what"
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞の直後に that や where は置けない。in which ＝ where。"
+    },
+    {
+      "id": "english_gx_rel_007",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the hotel (   ) we stayed last summer.",
+      "choices": [
+        "where",
+        "which",
+        "what",
+        "that it"
+      ],
+      "answerIndex": 0,
+      "explanation": "stayed は自動詞で目的語がない。場所の関係副詞 where。"
+    },
+    {
+      "id": "english_gx_rel_008",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the hotel (   ) we chose for our trip.",
+      "choices": [
+        "where",
+        "in which",
+        "what",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "chose の目的語が欠けている。where は不可。"
+    },
+    {
+      "id": "english_gx_rel_009",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you remember the day (   ) we first met?",
+      "choices": [
+        "which",
+        "where",
+        "when",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "時を表す先行詞＋関係副詞 when。"
+    },
+    {
+      "id": "english_gx_rel_010",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'll never forget the day (   ) we spent together.",
+      "choices": [
+        "when",
+        "that",
+        "where",
+        "what"
+      ],
+      "answerIndex": 1,
+      "explanation": "spent の目的語が欠けている＝関係代名詞 that / which。"
+    },
+    {
+      "id": "english_gx_rel_011",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "That is the reason (   ) I quit my job.",
+      "choices": [
+        "why",
+        "which",
+        "what",
+        "where"
+      ],
+      "answerIndex": 0,
+      "explanation": "the reason why ～。"
+    },
+    {
+      "id": "english_gx_rel_012",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "That is (   ) he solved the puzzle.",
+      "choices": [
+        "the way how",
+        "which",
+        "what",
+        "how"
+      ],
+      "answerIndex": 3,
+      "explanation": "how ＝ the way（the way how とは言わない）。"
+    },
+    {
+      "id": "english_gx_rel_013",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The town, (   ) I visited last year, is famous for its hot springs.",
+      "choices": [
+        "that",
+        "where",
+        "which",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "非制限用法（カンマ）では that は使えない。visited の目的語なので which。"
+    },
+    {
+      "id": "english_gx_rel_014",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I went to Kyoto, (   ) I met an old friend.",
+      "choices": [
+        "which",
+        "where",
+        "that",
+        "what"
+      ],
+      "answerIndex": 1,
+      "explanation": "非制限用法の関係副詞 where「そしてそこで」。"
+    },
+    {
+      "id": "english_gx_rel_015",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He tried to open the box, (   ) he found impossible.",
+      "choices": [
+        "which",
+        "that",
+        "what",
+        "it"
+      ],
+      "answerIndex": 0,
+      "explanation": "非制限用法の which が「箱を開けること」を受ける。"
+    },
+    {
+      "id": "english_gx_rel_016",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She kept silent, (   ) worried her parents.",
+      "choices": [
+        "that",
+        "what",
+        "it",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "前の文全体を先行詞にする which。"
+    },
+    {
+      "id": "english_gx_rel_017",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have three sisters, all of (   ) are teachers.",
+      "choices": [
+        "who",
+        "them",
+        "whom",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "数量 + of + whom。them では接続詞がなく文がつながらない。"
+    },
+    {
+      "id": "english_gx_rel_018",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I bought two books, neither of (   ) was interesting.",
+      "choices": [
+        "them",
+        "which",
+        "that",
+        "what"
+      ],
+      "answerIndex": 1,
+      "explanation": "物の場合は of which。"
+    },
+    {
+      "id": "english_gx_rel_019",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) surprised me was his calm attitude.",
+      "choices": [
+        "What",
+        "That",
+        "Which",
+        "It"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞をふくむ what「～すること・もの」。"
+    },
+    {
+      "id": "english_gx_rel_020",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is not (   ) I ordered.",
+      "choices": [
+        "that",
+        "which",
+        "who",
+        "what"
+      ],
+      "answerIndex": 3,
+      "explanation": "what I ordered「私が注文したもの」。"
+    },
+    {
+      "id": "english_gx_rel_021",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is not (   ) she was ten years ago.",
+      "choices": [
+        "who",
+        "that",
+        "what",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "what S was「昔の S」。"
+    },
+    {
+      "id": "english_gx_rel_022",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He gave me (   ) little money he had.",
+      "choices": [
+        "that",
+        "what",
+        "which",
+        "how"
+      ],
+      "answerIndex": 1,
+      "explanation": "what little + 名詞「少ないながらすべての～」。"
+    },
+    {
+      "id": "english_gx_rel_023",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) we call a self-made man.",
+      "choices": [
+        "what",
+        "that",
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "explanation": "what we call ～ ＝ what is called ～「いわゆる」。"
+    },
+    {
+      "id": "english_gx_rel_024",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) is more important, he is honest.",
+      "choices": [
+        "That",
+        "Which",
+        "It",
+        "What"
+      ],
+      "answerIndex": 3,
+      "explanation": "what is more + 比較級「さらに～なことには」。"
+    },
+    {
+      "id": "english_gx_rel_025",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You may invite (   ) you like.",
+      "choices": [
+        "whomever if",
+        "who",
+        "whoever",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "複合関係代名詞「～する人はだれでも」。"
+    },
+    {
+      "id": "english_gx_rel_026",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I'll give this book to (   ) wants to read it.",
+      "choices": [
+        "whomever",
+        "whoever",
+        "who",
+        "whom"
+      ],
+      "answerIndex": 1,
+      "explanation": "節の中で wants の主語なので主格 whoever。前置詞の後でも主格。"
+    },
+    {
+      "id": "english_gx_rel_027",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you do, do your best.",
+      "choices": [
+        "Whatever",
+        "However",
+        "Whenever",
+        "Whoever"
+      ],
+      "answerIndex": 0,
+      "explanation": "whatever「何を～しても」。"
+    },
+    {
+      "id": "english_gx_rel_028",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) tired you are, you must finish it.",
+      "choices": [
+        "Whatever",
+        "Though",
+        "Even",
+        "However"
+      ],
+      "answerIndex": 3,
+      "explanation": "however + 形容詞 + S + V「どんなに～でも」。"
+    },
+    {
+      "id": "english_gx_rel_029",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you travel, take this map with you.",
+      "choices": [
+        "Whatever",
+        "Whoever",
+        "Wherever",
+        "However"
+      ],
+      "answerIndex": 2,
+      "explanation": "wherever「どこへ～しても」。"
+    },
+    {
+      "id": "english_gx_rel_030",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You can take (   ) of the two cakes you like.",
+      "choices": [
+        "whatever",
+        "whichever",
+        "whoever",
+        "however"
+      ],
+      "answerIndex": 1,
+      "explanation": "2つのうち「どちらでも」は whichever。"
+    },
+    {
+      "id": "english_gx_rel_031",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) the weather, we will start tomorrow.",
+      "choices": [
+        "Whatever",
+        "However",
+        "Whenever",
+        "Whichever"
+      ],
+      "answerIndex": 0,
+      "explanation": "Whatever the weather (may be)「天気がどうであれ」。"
+    },
+    {
+      "id": "english_gx_rel_032",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is the only person (   ) I can trust.",
+      "choices": [
+        "which",
+        "whose",
+        "what",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞に the only / the first / 最上級がつくと that が好まれる。"
+    },
+    {
+      "id": "english_gx_rel_033",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Look at the boy and his dog (   ) are running in the park.",
+      "choices": [
+        "who",
+        "which",
+        "that",
+        "whom"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人＋動物のときは that。"
+    },
+    {
+      "id": "english_gx_rel_034",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Who (   ) knows him would believe such a story?",
+      "choices": [
+        "who",
+        "that",
+        "which",
+        "whom"
+      ],
+      "answerIndex": 1,
+      "explanation": "疑問詞 who の後の関係代名詞は that（who who を避ける）。"
+    },
+    {
+      "id": "english_gx_rel_035",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is not such a fool (   ) he looks.",
+      "choices": [
+        "as",
+        "that",
+        "what",
+        "which"
+      ],
+      "answerIndex": 0,
+      "explanation": "such ～ as ...（関係代名詞 as）。"
+    },
+    {
+      "id": "english_gx_rel_036",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the same bag (   ) I lost.",
+      "choices": [
+        "what",
+        "whose",
+        "where",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "the same ～ that「同一の物」（as なら「同種の物」）。"
+    },
+    {
+      "id": "english_gx_rel_037",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) is often the case, he was late again.",
+      "choices": [
+        "Which",
+        "What",
+        "As",
+        "That"
+      ],
+      "answerIndex": 2,
+      "explanation": "As is often the case「よくあることだが」（文頭可）。"
+    },
+    {
+      "id": "english_gx_rel_038",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There are few people (   ) don't know his name.",
+      "choices": [
+        "that not",
+        "but",
+        "as",
+        "who no"
+      ],
+      "answerIndex": 1,
+      "explanation": "否定の先行詞＋ but（＝ that ～ not）。古い用法だが入試に出る。"
+    },
+    {
+      "id": "english_gx_rel_039",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The singer (   ) concert we saw is from Korea.",
+      "choices": [
+        "whose",
+        "who",
+        "which",
+        "of whom"
+      ],
+      "answerIndex": 0,
+      "explanation": "所有格 whose「その人のコンサートを」。"
+    },
+    {
+      "id": "english_gx_rel_040",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the place (   ) the accident happened.",
+      "choices": [
+        "which",
+        "what",
+        "who",
+        "where"
+      ],
+      "answerIndex": 3,
+      "explanation": "happened は自動詞。場所の関係副詞 where。"
+    },
+    {
+      "id": "english_gx_rel_041",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We reached a point (   ) we could see the sea.",
+      "choices": [
+        "which",
+        "what",
+        "where",
+        "when"
+      ],
+      "answerIndex": 2,
+      "explanation": "point / case / situation も「場所」として where をとる。"
+    },
+    {
+      "id": "english_gx_rel_042",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There are cases (   ) this rule doesn't apply.",
+      "choices": [
+        "which",
+        "where",
+        "what",
+        "that it"
+      ],
+      "answerIndex": 1,
+      "explanation": "case + where「～する場合」。"
+    },
+    {
+      "id": "english_gx_rel_043",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The time will come (   ) you will understand.",
+      "choices": [
+        "when",
+        "where",
+        "which",
+        "what"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞 The time が関係副詞 when 節と離れている。"
+    },
+    {
+      "id": "english_gx_rel_044",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The people (   ) I worked were very kind.",
+      "choices": [
+        "whom",
+        "who",
+        "with who",
+        "with whom"
+      ],
+      "answerIndex": 3,
+      "explanation": "work with the people の関係。前置詞 + whom。"
+    },
+    {
+      "id": "english_gx_rel_045",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the tool (   ) I opened the box.",
+      "choices": [
+        "which",
+        "where",
+        "with which",
+        "by what"
+      ],
+      "answerIndex": 2,
+      "explanation": "open the box with the tool の関係。"
+    },
+    {
+      "id": "english_gx_rel_046",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The building, (   ) roof is red, is our school.",
+      "choices": [
+        "which",
+        "whose",
+        "that",
+        "its"
+      ],
+      "answerIndex": 1,
+      "explanation": "非制限用法の whose。"
+    },
+    {
+      "id": "english_gx_rel_047",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I met a man (   ) name I can't remember.",
+      "choices": [
+        "whose",
+        "who",
+        "that",
+        "of which"
+      ],
+      "answerIndex": 0,
+      "explanation": "所有格 whose。"
+    },
+    {
+      "id": "english_gx_rel_048",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He has two sons, (   ) became doctors.",
+      "choices": [
+        "that",
+        "whom",
+        "they",
+        "who"
+      ],
+      "answerIndex": 3,
+      "explanation": "非制限用法の主格 who「そして2人とも医者になった」。"
+    },
+    {
+      "id": "english_gx_rel_049",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) I thought was honest lied to me.",
+      "choices": [
+        "whom",
+        "whose",
+        "who",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "連鎖関係詞：I thought をはずすと who was honest。"
+    },
+    {
+      "id": "english_gx_rel_050",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I gave him (   ) money I had.",
+      "choices": [
+        "that",
+        "what",
+        "which",
+        "how much"
+      ],
+      "answerIndex": 1,
+      "explanation": "what + 名詞「（少ないが）あるだけの～」。"
+    },
+    {
+      "id": "english_gx_rel_051",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have no idea (   ) he went.",
+      "choices": [
+        "where",
+        "which",
+        "what",
+        "that"
+      ],
+      "answerIndex": 0,
+      "explanation": "この where は疑問詞（間接疑問）。関係詞との区別。"
+    },
+    {
+      "id": "english_gx_rel_052",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) she said surprised everyone.",
+      "choices": [
+        "That",
+        "Which",
+        "Who",
+        "What"
+      ],
+      "answerIndex": 3,
+      "explanation": "said の目的語が欠けている → what。that 節は完全な文。"
+    },
+    {
+      "id": "english_gx_rel_053",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The fact (   ) he lied made me sad.",
+      "choices": [
+        "which",
+        "what",
+        "that",
+        "whose"
+      ],
+      "answerIndex": 2,
+      "explanation": "同格の that（the fact の内容。後ろは完全な文）。"
+    },
+    {
+      "id": "english_gx_rel_054",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The rumor (   ) he spread was false.",
+      "choices": [
+        "what",
+        "that",
+        "whose",
+        "where"
+      ],
+      "answerIndex": 1,
+      "explanation": "spread の目的語が欠けている＝関係代名詞 that（同格ではない）。"
+    },
+    {
+      "id": "english_gx_rel_055",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You should read such books (   ) will help you.",
+      "choices": [
+        "as",
+        "that",
+        "what",
+        "which"
+      ],
+      "answerIndex": 0,
+      "explanation": "such + 名詞 + as（関係代名詞）。"
+    },
+    {
+      "id": "english_gx_rel_056",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "More money was spent (   ) was planned.",
+      "choices": [
+        "as",
+        "that",
+        "which",
+        "than"
+      ],
+      "answerIndex": 3,
+      "explanation": "比較の than が関係代名詞的に主語の役割をする。"
+    },
+    {
+      "id": "english_gx_rel_057",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He had three sons, and they all became doctors.",
+      "choices": [
+        "He had three sons, all of who became doctors.",
+        "He had three sons, who all of them became doctors.",
+        "He had three sons, all of whom became doctors.",
+        "He had three sons, all of which became doctors."
+      ],
+      "answerIndex": 2,
+      "explanation": "数量 + of + whom。"
+    },
+    {
+      "id": "english_gx_rel_058",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "This is the town in which I was born.",
+      "choices": [
+        "This is the town which I was born.",
+        "This is the town where I was born.",
+        "This is the town what I was born in.",
+        "This is the town where I was born in."
+      ],
+      "answerIndex": 1,
+      "explanation": "in which ＝ where。where のときは前置詞を残さない。"
+    },
+    {
+      "id": "english_gx_rel_059",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Anyone who wants the ticket can have it.",
+      "choices": [
+        "Whoever wants the ticket can have it.",
+        "Whatever wants the ticket can have it.",
+        "Who wants the ticket can have it.",
+        "Whomever wants the ticket can have it."
+      ],
+      "answerIndex": 0,
+      "explanation": "anyone who ＝ whoever。"
+    },
+    {
+      "id": "english_gx_rel_060",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "No matter how hard you try, you can't do it in a day.",
+      "choices": [
+        "Whatever hard you try, you can't do it in a day.",
+        "How hard you try, you can't do it in a day.",
+        "However you try hard, you can't do it in a day.",
+        "However hard you try, you can't do it in a day."
+      ],
+      "answerIndex": 3,
+      "explanation": "no matter how ＝ however。形容詞・副詞をすぐ後に置く。"
+    },
+    {
+      "id": "english_gx_rel_061",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "This is the thing that I want.",
+      "choices": [
+        "This is which I want.",
+        "This is that I want.",
+        "This is what I want.",
+        "This is the thing what I want."
+      ],
+      "answerIndex": 2,
+      "explanation": "the thing that ＝ what。"
+    },
+    {
+      "id": "english_gx_rel_062",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "This is the park ①［where］ I ②［often］ ③［visit］ ④［with］ my dog.",
+      "choices": [
+        "① where",
+        "② often",
+        "③ visit",
+        "④ with"
+      ],
+      "answerIndex": 0,
+      "explanation": "visit は他動詞（目的語が欠けている）：where → which / that。"
+    },
+    {
+      "id": "english_gx_rel_063",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I have ①［two brothers］, ②［both of them］ are ③［students］ ④［in］ Tokyo.",
+      "choices": [
+        "① two brothers",
+        "② both of them",
+        "③ students",
+        "④ in"
+      ],
+      "answerIndex": 1,
+      "explanation": "接続詞がない：both of them → both of whom。"
+    },
+    {
+      "id": "english_gx_rel_064",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［That］ he wants ②［is］ a ③［quiet］ ④［place］ to live.",
+      "choices": [
+        "① That",
+        "② is",
+        "③ quiet",
+        "④ place"
+      ],
+      "answerIndex": 0,
+      "explanation": "wants の目的語が欠けている：That → What。"
+    },
+    {
+      "id": "english_gx_rel_065",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The man ①［whom］ I thought ②［was］ my ③［friend］ ④［betrayed］ me.",
+      "choices": [
+        "① whom",
+        "② was",
+        "③ friend",
+        "④ betrayed"
+      ],
+      "answerIndex": 0,
+      "explanation": "連鎖関係詞は主格：whom → who。"
+    },
+    {
+      "id": "english_gx_rel_066",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "This is the ①［house］, ②［that］ my ③［grandfather］ built ④［in］ 1950.",
+      "choices": [
+        "① house",
+        "② that",
+        "③ grandfather",
+        "④ in"
+      ],
+      "answerIndex": 1,
+      "explanation": "非制限用法（カンマの後）で that は使えない：that → which。"
+    },
+    {
+      "id": "english_gx_rel_067",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I don't know ①［the way how］ he ②［solved］ the ③［problem］ ④［so］ quickly.",
+      "choices": [
+        "① the way how",
+        "② solved",
+        "③ problem",
+        "④ so"
+      ],
+      "answerIndex": 0,
+      "explanation": "the way how とは言わない：the way か how。"
+    },
+    {
+      "id": "english_gx_rel_068",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Give it to ①［whomever］ ②［needs］ it ③［most］, ④［please］.",
+      "choices": [
+        "① whomever",
+        "② needs",
+        "③ most",
+        "④ please"
+      ],
+      "answerIndex": 0,
+      "explanation": "needs の主語なので主格：whomever → whoever。"
+    }
+  ]
+}

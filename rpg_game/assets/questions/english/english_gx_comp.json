@@ -1,0 +1,1032 @@
+{
+  "setId": "english_gx_comp",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_gx_comp_001",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This bridge is twice as (   ) as that one.",
+      "choices": [
+        "longer",
+        "longest",
+        "length",
+        "long"
+      ],
+      "answerIndex": 3,
+      "explanation": "倍数 + as + 原級 + as。"
+    },
+    {
+      "id": "english_gx_comp_002",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This bridge is twice (   ) of that one.",
+      "choices": [
+        "as long",
+        "longer",
+        "the length",
+        "the long"
+      ],
+      "answerIndex": 2,
+      "explanation": "倍数 + the + 名詞（length / size / number）+ of ～ でも表せる。"
+    },
+    {
+      "id": "english_gx_comp_003",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She has (   ) books as I have.",
+      "choices": [
+        "three times many",
+        "three times as many",
+        "as three times many",
+        "three as many times"
+      ],
+      "answerIndex": 1,
+      "explanation": "倍数 + as many + 複数名詞 + as。"
+    },
+    {
+      "id": "english_gx_comp_004",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I don't have (   ) money as you.",
+      "choices": [
+        "as much",
+        "as many",
+        "so many",
+        "much as"
+      ],
+      "answerIndex": 0,
+      "explanation": "不可算名詞は as much ～ as。"
+    },
+    {
+      "id": "english_gx_comp_005",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is not so much a teacher (   ) a scholar.",
+      "choices": [
+        "than",
+        "but",
+        "that",
+        "as"
+      ],
+      "answerIndex": 3,
+      "explanation": "not so much A as B「A というよりむしろ B」。"
+    },
+    {
+      "id": "english_gx_comp_006",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He can't (   ) write his own name.",
+      "choices": [
+        "as much as",
+        "so as",
+        "so much as",
+        "much as so"
+      ],
+      "answerIndex": 2,
+      "explanation": "not so much as ～ ＝ not even ～「～さえしない」。"
+    },
+    {
+      "id": "english_gx_comp_007",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Please reply as soon as (   ).",
+      "choices": [
+        "possibly",
+        "possible",
+        "you possible",
+        "can possible"
+      ],
+      "answerIndex": 1,
+      "explanation": "as ～ as possible ＝ as ～ as S can。"
+    },
+    {
+      "id": "english_gx_comp_008",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is as brave as (   ) soldier in the army.",
+      "choices": [
+        "any",
+        "all",
+        "every",
+        "some"
+      ],
+      "answerIndex": 0,
+      "explanation": "as ～ as any + 単数名詞「どの～にも劣らず」（最上級に近い）。"
+    },
+    {
+      "id": "english_gx_comp_009",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is as kind a person as (   ) lived.",
+      "choices": [
+        "never",
+        "always",
+        "still",
+        "ever"
+      ],
+      "answerIndex": 3,
+      "explanation": "as ～ as ever lived「古今まれな」。"
+    },
+    {
+      "id": "english_gx_comp_010",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is (   ) the best way to learn.",
+      "choices": [
+        "very",
+        "much more",
+        "by far",
+        "so"
+      ],
+      "answerIndex": 2,
+      "explanation": "最上級の強調 by far / much / the very。"
+    },
+    {
+      "id": "english_gx_comp_011",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the (   ) best way to learn.",
+      "choices": [
+        "much",
+        "very",
+        "far",
+        "more"
+      ],
+      "answerIndex": 1,
+      "explanation": "the very + 最上級。"
+    },
+    {
+      "id": "english_gx_comp_012",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) younger than he looks.",
+      "choices": [
+        "much",
+        "very",
+        "more",
+        "most"
+      ],
+      "answerIndex": 0,
+      "explanation": "比較級の強調は much / far / even / still / a lot。"
+    },
+    {
+      "id": "english_gx_comp_013",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Of the two, Tom is (   ).",
+      "choices": [
+        "taller",
+        "tallest",
+        "the tallest",
+        "the taller"
+      ],
+      "answerIndex": 3,
+      "explanation": "2者の比較は the + 比較級 + of the two。"
+    },
+    {
+      "id": "english_gx_comp_014",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Which do you like (   ), coffee or tea?",
+      "choices": [
+        "more good",
+        "best",
+        "better",
+        "well"
+      ],
+      "answerIndex": 2,
+      "explanation": "like A better than B。2つのうちどちらが好きか。"
+    },
+    {
+      "id": "english_gx_comp_015",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I like summer (   ) of all the seasons.",
+      "choices": [
+        "better",
+        "best",
+        "most good",
+        "the better"
+      ],
+      "answerIndex": 1,
+      "explanation": "3つ以上の中でいちばんは best。"
+    },
+    {
+      "id": "english_gx_comp_016",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The (   ) you study, the more you learn.",
+      "choices": [
+        "more",
+        "most",
+        "much",
+        "many"
+      ],
+      "answerIndex": 0,
+      "explanation": "the + 比較級 ..., the + 比較級 ～。"
+    },
+    {
+      "id": "english_gx_comp_017",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The sooner, the (   ).",
+      "choices": [
+        "best",
+        "good",
+        "well",
+        "better"
+      ],
+      "answerIndex": 3,
+      "explanation": "the 比較級, the 比較級 の省略形「早ければ早いほどよい」。"
+    },
+    {
+      "id": "english_gx_comp_018",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He became (   ) as he grew older.",
+      "choices": [
+        "wise and wise",
+        "more wiser",
+        "wiser and wiser",
+        "the wiser"
+      ],
+      "answerIndex": 2,
+      "explanation": "比較級 and 比較級「ますます～」。"
+    },
+    {
+      "id": "english_gx_comp_019",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I like him all the (   ) for his faults.",
+      "choices": [
+        "best",
+        "better",
+        "good",
+        "more good"
+      ],
+      "answerIndex": 1,
+      "explanation": "all the + 比較級 + for ～「～だからいっそう」。"
+    },
+    {
+      "id": "english_gx_comp_020",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I don't like him (   ) the better for his wealth.",
+      "choices": [
+        "any",
+        "no",
+        "none",
+        "all"
+      ],
+      "answerIndex": 0,
+      "explanation": "not ～ any the 比較級 for ...「…だからといって少しも～ない」。"
+    },
+    {
+      "id": "english_gx_comp_021",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is none the (   ) for his failure.",
+      "choices": [
+        "bad",
+        "worst",
+        "badly",
+        "worse"
+      ],
+      "answerIndex": 3,
+      "explanation": "none the + 比較級 + for ～「～だからといって少しも…ない」。"
+    },
+    {
+      "id": "english_gx_comp_022",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is no (   ) than a child.",
+      "choices": [
+        "good",
+        "best",
+        "better",
+        "well"
+      ],
+      "answerIndex": 2,
+      "explanation": "no better than ～「～も同然だ」。"
+    },
+    {
+      "id": "english_gx_comp_023",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It cost me no (   ) than 1,000 yen.",
+      "choices": [
+        "less",
+        "more",
+        "most",
+        "many"
+      ],
+      "answerIndex": 1,
+      "explanation": "no more than ～ ＝ only「たった～」。"
+    },
+    {
+      "id": "english_gx_comp_024",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I paid no (   ) than 10,000 yen for it.",
+      "choices": [
+        "less",
+        "more",
+        "fewer",
+        "little"
+      ],
+      "answerIndex": 0,
+      "explanation": "no less than ～ ＝ as much as「～も」。"
+    },
+    {
+      "id": "english_gx_comp_025",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He has not (   ) than three cars.",
+      "choices": [
+        "less",
+        "fewer",
+        "many",
+        "more"
+      ],
+      "answerIndex": 3,
+      "explanation": "not more than ～ ＝ at most「せいぜい～」。"
+    },
+    {
+      "id": "english_gx_comp_026",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She has not (   ) than five children.",
+      "choices": [
+        "more",
+        "fewer than",
+        "less",
+        "little"
+      ],
+      "answerIndex": 2,
+      "explanation": "not less than ～ ＝ at least「少なくとも～」。"
+    },
+    {
+      "id": "english_gx_comp_027",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A whale is no more a fish (   ) a horse is.",
+      "choices": [
+        "as",
+        "than",
+        "that",
+        "so"
+      ],
+      "answerIndex": 1,
+      "explanation": "くじらの構文：A is no more B than C is (D)。"
+    },
+    {
+      "id": "english_gx_comp_028",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is no less beautiful (   ) her sister.",
+      "choices": [
+        "than",
+        "as",
+        "that",
+        "so"
+      ],
+      "answerIndex": 0,
+      "explanation": "A is no less B than C「A は C と同じくらい B だ」。"
+    },
+    {
+      "id": "english_gx_comp_029",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I can't afford a car, (   ) a house.",
+      "choices": [
+        "much more",
+        "still more",
+        "no less",
+        "much less"
+      ],
+      "answerIndex": 3,
+      "explanation": "否定文の後 much / still less「まして～ない」。"
+    },
+    {
+      "id": "english_gx_comp_030",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He knows (   ) than to do such a thing.",
+      "choices": [
+        "more",
+        "well",
+        "better",
+        "best"
+      ],
+      "answerIndex": 2,
+      "explanation": "know better than to ～「～するほどばかではない」。"
+    },
+    {
+      "id": "english_gx_comp_031",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I would rather stay home (   ) go out.",
+      "choices": [
+        "to",
+        "than",
+        "as",
+        "for"
+      ],
+      "answerIndex": 1,
+      "explanation": "would rather A than B。"
+    },
+    {
+      "id": "english_gx_comp_032",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I prefer reading (   ) watching TV.",
+      "choices": [
+        "to",
+        "than",
+        "more than",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "prefer A to B。than は使わない。"
+    },
+    {
+      "id": "english_gx_comp_033",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is superior (   ) that in quality.",
+      "choices": [
+        "than",
+        "from",
+        "with",
+        "to"
+      ],
+      "answerIndex": 3,
+      "explanation": "superior to ～。ラテン比較級は to。"
+    },
+    {
+      "id": "english_gx_comp_034",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is senior (   ) me by three years.",
+      "choices": [
+        "than",
+        "over",
+        "to",
+        "from"
+      ],
+      "answerIndex": 2,
+      "explanation": "senior to ～「～より年上・先輩」。"
+    },
+    {
+      "id": "english_gx_comp_035",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The meeting was held prior (   ) the event.",
+      "choices": [
+        "than",
+        "to",
+        "before",
+        "for"
+      ],
+      "answerIndex": 1,
+      "explanation": "prior to ～「～より前に」。"
+    },
+    {
+      "id": "english_gx_comp_036",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "No other city in Japan is (   ) than Tokyo.",
+      "choices": [
+        "larger",
+        "largest",
+        "as large",
+        "the larger"
+      ],
+      "answerIndex": 0,
+      "explanation": "No other ～ is 比較級 than ...（最上級の意味）。"
+    },
+    {
+      "id": "english_gx_comp_037",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tokyo is larger than any other (   ) in Japan.",
+      "choices": [
+        "cities",
+        "the cities",
+        "one cities",
+        "city"
+      ],
+      "answerIndex": 3,
+      "explanation": "比較級 than any other + 単数名詞。"
+    },
+    {
+      "id": "english_gx_comp_038",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Nothing is (   ) precious than time.",
+      "choices": [
+        "most",
+        "as",
+        "more",
+        "so"
+      ],
+      "answerIndex": 2,
+      "explanation": "Nothing is 比較級 than ～（最上級の意味）。"
+    },
+    {
+      "id": "english_gx_comp_039",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The climate here is milder than (   ) of Hokkaido.",
+      "choices": [
+        "it",
+        "that",
+        "this",
+        "one"
+      ],
+      "answerIndex": 1,
+      "explanation": "比較の対象をそろえる：the climate → that。"
+    },
+    {
+      "id": "english_gx_comp_040",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "His books are more popular than (   ) of his brother.",
+      "choices": [
+        "those",
+        "that",
+        "them",
+        "ones"
+      ],
+      "answerIndex": 0,
+      "explanation": "複数名詞のくりかえしは those。"
+    },
+    {
+      "id": "english_gx_comp_041",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is (   ) than intelligent.",
+      "choices": [
+        "cleverer",
+        "clever more",
+        "most clever",
+        "more clever"
+      ],
+      "answerIndex": 3,
+      "explanation": "同一人物の2つの性質を比べるときは more A than B（-er にしない）。"
+    },
+    {
+      "id": "english_gx_comp_042",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is (   ) than I thought.",
+      "choices": [
+        "more cold",
+        "coldest",
+        "colder",
+        "the colder"
+      ],
+      "answerIndex": 2,
+      "explanation": "1音節の形容詞は -er。"
+    },
+    {
+      "id": "english_gx_comp_043",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The population of India is (   ) than that of Japan.",
+      "choices": [
+        "very larger",
+        "much larger",
+        "much large",
+        "many larger"
+      ],
+      "answerIndex": 1,
+      "explanation": "人口は large / small で表す。強調は much。"
+    },
+    {
+      "id": "english_gx_comp_044",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the (   ) interesting book that I have ever read.",
+      "choices": [
+        "most",
+        "more",
+        "much",
+        "very"
+      ],
+      "answerIndex": 0,
+      "explanation": "最上級 + that I have ever ～。"
+    },
+    {
+      "id": "english_gx_comp_045",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Lake Biwa is the (   ) lake in Japan.",
+      "choices": [
+        "larger",
+        "most large",
+        "large",
+        "largest"
+      ],
+      "answerIndex": 3,
+      "explanation": "最上級 the + -est。"
+    },
+    {
+      "id": "english_gx_comp_046",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This lake is (   ) at this point.",
+      "choices": [
+        "the deepest",
+        "deeper",
+        "deepest",
+        "the most deep"
+      ],
+      "answerIndex": 2,
+      "explanation": "同一のものの中の比較（場所による）では the をつけない。"
+    },
+    {
+      "id": "english_gx_comp_047",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She looks happiest (   ) she is with her family.",
+      "choices": [
+        "than",
+        "when",
+        "as",
+        "that"
+      ],
+      "answerIndex": 1,
+      "explanation": "同一人物の状況による比較は the なしの最上級。"
+    },
+    {
+      "id": "english_gx_comp_048",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is the (   ) person to tell a lie.",
+      "choices": [
+        "last",
+        "least",
+        "latest",
+        "late"
+      ],
+      "answerIndex": 0,
+      "explanation": "the last ～ to ...「最も…しそうにない～」。"
+    },
+    {
+      "id": "english_gx_comp_049",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have (   ) money than you.",
+      "choices": [
+        "fewer",
+        "little",
+        "few",
+        "less"
+      ],
+      "answerIndex": 3,
+      "explanation": "不可算名詞は little - less - least。"
+    },
+    {
+      "id": "english_gx_comp_050",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There were (   ) people than we expected.",
+      "choices": [
+        "less",
+        "little",
+        "fewer",
+        "few"
+      ],
+      "answerIndex": 2,
+      "explanation": "可算名詞の複数は few - fewer - fewest。"
+    },
+    {
+      "id": "english_gx_comp_051",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is the (   ) of the three sisters.",
+      "choices": [
+        "younger",
+        "youngest",
+        "most young",
+        "young"
+      ],
+      "answerIndex": 1,
+      "explanation": "3人の中では最上級。"
+    },
+    {
+      "id": "english_gx_comp_052",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The more he earns, the (   ) he spends.",
+      "choices": [
+        "more",
+        "much",
+        "most",
+        "many"
+      ],
+      "answerIndex": 0,
+      "explanation": "the 比較級, the 比較級。spend の目的語なので more。"
+    },
+    {
+      "id": "english_gx_comp_053",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The (   ) the mountain, the colder the air.",
+      "choices": [
+        "high",
+        "highest",
+        "more high",
+        "higher"
+      ],
+      "answerIndex": 3,
+      "explanation": "the + 比較級（be 動詞が省略されている）。"
+    },
+    {
+      "id": "english_gx_comp_054",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "At (   ), it will take an hour.",
+      "choices": [
+        "more",
+        "the most",
+        "most",
+        "much"
+      ],
+      "answerIndex": 2,
+      "explanation": "at most「せいぜい」。"
+    },
+    {
+      "id": "english_gx_comp_055",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You should sleep at (   ) seven hours a day.",
+      "choices": [
+        "less",
+        "least",
+        "little",
+        "the less"
+      ],
+      "answerIndex": 1,
+      "explanation": "at least「少なくとも」。"
+    },
+    {
+      "id": "english_gx_comp_056",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "Nothing is more important than health.",
+      "choices": [
+        "Health is the most important thing.",
+        "Health is more important than nothing.",
+        "Health is as important as anything.",
+        "Nothing is so important as money."
+      ],
+      "answerIndex": 0,
+      "explanation": "Nothing is 比較級 than A ＝ A is the 最上級。"
+    },
+    {
+      "id": "english_gx_comp_057",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He has only 500 yen.",
+      "choices": [
+        "He has no less than 500 yen.",
+        "He has not less than 500 yen.",
+        "He has more than 500 yen.",
+        "He has no more than 500 yen."
+      ],
+      "answerIndex": 3,
+      "explanation": "only ＝ no more than。"
+    },
+    {
+      "id": "english_gx_comp_058",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "A bat is not a bird, just as a rat is not a bird.",
+      "choices": [
+        "A bat is no less a bird than a rat is.",
+        "A bat is more a bird than a rat is.",
+        "A bat is no more a bird than a rat is.",
+        "A bat is not more a bird than a rat."
+      ],
+      "answerIndex": 2,
+      "explanation": "くじらの構文。"
+    },
+    {
+      "id": "english_gx_comp_059",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "ほぼ同じ意味を表す英文は？",
+      "sentence": "He is more a writer than a teacher.",
+      "choices": [
+        "He is not so much a writer as a teacher.",
+        "He is not so much a teacher as a writer.",
+        "He is as much a teacher as a writer.",
+        "He is less a writer than a teacher."
+      ],
+      "answerIndex": 1,
+      "explanation": "more A than B ＝ not so much B as A。"
+    },
+    {
+      "id": "english_gx_comp_060",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I have ①［less］ friends ②［than］ my ③［sister］ ④［does］.",
+      "choices": [
+        "① less",
+        "② than",
+        "③ sister",
+        "④ does"
+      ],
+      "answerIndex": 0,
+      "explanation": "friends は可算名詞の複数：less → fewer。"
+    },
+    {
+      "id": "english_gx_comp_061",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "This is ①［the most］ ②［best］ book ③［I have］ ④［ever］ read.",
+      "choices": [
+        "① the most",
+        "② best",
+        "③ I have",
+        "④ ever"
+      ],
+      "answerIndex": 1,
+      "explanation": "best がすでに最上級：the most best → the best。"
+    },
+    {
+      "id": "english_gx_comp_062",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［prefer］ tea ②［than］ ③［coffee］ ④［in］ the morning.",
+      "choices": [
+        "① prefer",
+        "② than",
+        "③ coffee",
+        "④ in"
+      ],
+      "answerIndex": 1,
+      "explanation": "prefer A to B：than → to。"
+    },
+    {
+      "id": "english_gx_comp_063",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She is ①［more taller］ than ②［her］ mother ③［by］ ④［five］ centimeters.",
+      "choices": [
+        "① more taller",
+        "② her",
+        "③ by",
+        "④ five"
+      ],
+      "answerIndex": 0,
+      "explanation": "taller がすでに比較級：more taller → taller。"
+    },
+    {
+      "id": "english_gx_comp_064",
+      "unit": "english.eng.grammar.comparison",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The ①［population］ of Tokyo is ②［more］ than ③［that］ of ④［Osaka］.",
+      "choices": [
+        "① population",
+        "② more",
+        "③ that",
+        "④ Osaka"
+      ],
+      "answerIndex": 1,
+      "explanation": "人口の多さは large / small：more → larger。"
+    }
+  ]
+}
