@@ -871,11 +871,20 @@ mixin OnScreenOnly on PositionComponent {
 
 /// 地形をまとめて1枚の絵にしておくレイヤー
 class MapLayer extends PositionComponent {
-  MapLayer(this.map, {this.worldId = '', this.view, this.zoom})
-    : super(
-        size: Vector2(map.width * tileSize, map.height * tileSize),
-        priority: -1,
-      );
+  MapLayer(
+    this.map, {
+    this.worldId = '',
+    this.view,
+    this.zoom,
+    this.painter,
+    int layer = -1,
+  }) : super(
+         size: Vector2(map.width * tileSize, map.height * tileSize),
+         priority: layer,
+       );
+
+  /// 地図の描き方を外からあたえる（ツヅリ大陸）。[area] があれば、その範囲だけ描けばよい
+  final void Function(ui.Canvas c, ui.Rect? area)? painter;
 
   final FieldMap map;
 
@@ -905,7 +914,10 @@ class MapLayer extends PositionComponent {
   @override
   Future<void> onLoad() async {
     final recorder = ui.PictureRecorder();
-    _paintMap(ui.Canvas(recorder));
+    // 外から描き方をもらうときは、チャンクごとに描くので、全体の絵は作らない
+    // （キャンバスを作らずに録画を終えると Web で落ちるので、必ず作る）
+    final canvas = ui.Canvas(recorder);
+    if (painter == null) _paintMap(canvas);
     _picture = recorder.endRecording();
   }
 
@@ -935,7 +947,19 @@ class MapLayer extends PositionComponent {
         _chunk + _pad * 2,
       ),
     );
-    c.drawPicture(_picture);
+    if (painter case final p?) {
+      p(
+        c,
+        Rect.fromLTWH(
+          cx * _chunk - _pad,
+          cy * _chunk - _pad,
+          _chunk + _pad * 2,
+          _chunk + _pad * 2,
+        ),
+      );
+    } else {
+      c.drawPicture(_picture);
+    }
     final px = ((_chunk + _pad * 2) * s).ceil();
     final img = await rec.endRecording().toImage(px, px);
     _pending.remove(key);
@@ -951,7 +975,11 @@ class MapLayer extends PositionComponent {
   void render(ui.Canvas canvas) {
     final v = view?.call();
     if (v == null || v.isEmpty) {
-      canvas.drawPicture(_picture);
+      if (painter case final p?) {
+        p(canvas, null);
+      } else {
+        canvas.drawPicture(_picture);
+      }
     } else {
       // 画面の細かさ（拡大率 × 画面の密度）に合わせる。上げすぎると重いので 3 まで
       final dpr =
@@ -1009,7 +1037,11 @@ class MapLayer extends PositionComponent {
           if (dst.overlaps(v)) {
             canvas.save();
             canvas.clipRect(dst);
-            canvas.drawPicture(_picture);
+            if (painter case final p?) {
+              p(canvas, dst);
+            } else {
+              canvas.drawPicture(_picture);
+            }
             canvas.restore();
           }
         }

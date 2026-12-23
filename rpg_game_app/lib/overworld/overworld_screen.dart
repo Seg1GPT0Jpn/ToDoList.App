@@ -372,6 +372,30 @@ class _OverworldScreenState extends State<OverworldScreen> {
                 ),
               ),
             ),
+            // 日の光：上から少しあたたかい光、画面のふちはほんのり暗く
+            const Positioned.fill(
+              child: IgnorePointer(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [Color(0x1FFFE3A8), Color(0x00FFE3A8)],
+                      stops: [0, 0.55],
+                    ),
+                  ),
+                  child: DecoratedBox(
+                    decoration: BoxDecoration(
+                      gradient: RadialGradient(
+                        radius: 1.05,
+                        colors: [Color(0x00000000), Color(0x40000000)],
+                        stops: [0.62, 1],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
             // 上：場所の名前・目安のレベル・地図・もどる
             SafeArea(
               child: Padding(

@@ -14,6 +14,7 @@ import '../art/enemy_painter.dart';
 import '../art/hero_painter.dart';
 import '../field/field_game.dart' show MapLayer, NpcToken, tileSize;
 import '../field/field_map.dart';
+import 'ow_art.dart';
 
 /// ツヅリ大陸の地図を、フィールドの絵の部品（MapLayer）で描けるようにする
 FieldMap overworldFieldMap(OverworldMapData d) {
@@ -138,19 +139,41 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     return false;
   }
 
+  OverworldArt? _art;
+
+  @override
+  void onRemove() {
+    _art?.dispose();
+    super.onRemove();
+  }
+
   @override
   ui.Color backgroundColor() => const ui.Color(0xFF2E3A2E);
 
   @override
   Future<void> onLoad() async {
+    // 光と影のある絵で描く（地面の層と、主人公より手前に出る木や家の層）
+    final art = OverworldArt(data);
+    _art = art;
+    await art.prepare();
     world.add(
       MapLayer(
         fieldMap,
-        worldId: data.area.worldId ?? '',
+        painter: art.paintGround,
         view: () => camera.visibleWorldRect,
         zoom: () => camera.viewfinder.zoom,
       ),
     );
+    world.add(
+      MapLayer(
+        fieldMap,
+        painter: art.paintObjects,
+        layer: 350,
+        view: () => camera.visibleWorldRect,
+        zoom: () => camera.viewfinder.zoom,
+      ),
+    );
+    world.add(OverworldAtmosphere(art, view: () => camera.visibleWorldRect));
     for (final n in data.npcs) {
       world.add(
         NpcToken((col: n.col, row: n.row), color: (n.col * 7 + n.row) % 6),
