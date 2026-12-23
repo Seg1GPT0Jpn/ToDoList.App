@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:math';
 
@@ -42,6 +43,7 @@ class _OverworldScreenState extends State<OverworldScreen> {
 
   /// 場所に入ったときの名前の帯
   bool _banner = true;
+  Timer? _bannerTimer;
   bool _ready = false;
 
   OverworldArea get _area => Overworld.area(_areaId);
@@ -70,6 +72,7 @@ class _OverworldScreenState extends State<OverworldScreen> {
 
   @override
   void dispose() {
+    _bannerTimer?.cancel();
     _savePos();
     _focus.dispose();
     super.dispose();
@@ -107,7 +110,8 @@ class _OverworldScreenState extends State<OverworldScreen> {
       onThing: _onThing,
     );
     _banner = true;
-    Future.delayed(const Duration(milliseconds: 2600), () {
+    _bannerTimer?.cancel();
+    _bannerTimer = Timer(const Duration(milliseconds: 2600), () {
       if (mounted) setState(() => _banner = false);
     });
     prefs.setString(
