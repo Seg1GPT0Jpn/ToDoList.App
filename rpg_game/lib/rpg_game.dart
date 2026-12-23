@@ -118,3 +118,4 @@ export 'src/versus/ghost.dart';
 export 'src/learning/final_check.dart';
 export 'src/learning/study_boost.dart';
 export 'src/labyrinth/labyrinth.dart';
+export 'src/overworld/overworld.dart';

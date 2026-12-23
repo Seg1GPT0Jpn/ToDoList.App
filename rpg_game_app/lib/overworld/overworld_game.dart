@@ -1,0 +1,662 @@
+import 'dart:math';
+import 'dart:ui' as ui;
+
+import 'package:flame/components.dart';
+import 'package:flame/events.dart';
+import 'package:flame/game.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter/widgets.dart' show KeyEventResult;
+import 'package:rpg_game/rpg_game.dart';
+
+import '../art/enemy_painter.dart';
+import '../art/hero_painter.dart';
+import '../field/field_game.dart' show MapLayer, NpcToken, tileSize;
+import '../field/field_map.dart';
+
+/// ツヅリ大陸の地図を、フィールドの絵の部品（MapLayer）で描けるようにする
+FieldMap overworldFieldMap(OverworldMapData d) {
+  final kinds = {for (final k in LandmarkKind.values) k.name: k};
+  return FieldMap(
+    [for (final r in d.rows) r.replaceAll('N', '.')],
+    id: 'ow_${d.area.id}',
+    terrainGrid: d.terrain,
+    areaGrid: List.generate(d.height, (_) => List.filled(d.width, 0)),
+    enemySpots: const {},
+    safeCells: const {},
+    landmarks: [
+      for (final l in d.landmarks)
+        if (kinds[l.kind] case final k?)
+          (at: (col: l.col, row: l.row), w: l.w, h: l.h, kind: k),
+    ],
+    portals: {
+      if (d.find('O') case (final x, final y))
+        (col: x, row: y): (target: 'gate', label: '試練の門'),
+    },
+    signText: d.signText,
+  );
+}
+
+/// 地図の上で話しかけられるもの
+enum OverworldThing { npc, sign, inn, gate }
+
+/// 道を歩く魔物の種類（見た目・名前のもとにする敵と、問題を出すエリア）
+class WildKind {
+  const WildKind({required this.enemy, required this.source});
+  final EnemyDef enemy;
+
+  /// 問題を出すエリア
+  final StageDef source;
+}
+
+/// ツヅリ大陸の1か所。十字キー・スティック・タップで、自由に歩き回る。
+class OverworldGame extends FlameGame with KeyboardEvents {
+  OverworldGame({
+    required this.data,
+    required this.kinds,
+    required this.start,
+    required this.onExit,
+    required this.onEncounter,
+    required this.onThing,
+    this.calm = false,
+  });
+
+  final OverworldMapData data;
+
+  /// この場所に出る魔物（町では空）
+  final List<WildKind> kinds;
+
+  /// 立つ位置（マス）
+  final (int, int) start;
+
+  /// 地図のはしの切れ目から外へ出た
+  final void Function(OverworldExit exit) onExit;
+
+  /// 魔物にぶつかった
+  final void Function(WildMonster monster) onEncounter;
+
+  /// 住人・看板・宿・門に話しかけた（[npc] は住人のとき）
+  final void Function(OverworldThing thing, OverworldNpc? npc) onThing;
+
+  /// 動きをへらす（設定）
+  final bool calm;
+
+  late final FieldMap fieldMap = overworldFieldMap(data);
+  late final Roamer player;
+  final List<WildMonster> monsters = [];
+
+  /// スティック・十字キーの向き（長さ 0〜1）
+  Vector2 stick = Vector2.zero();
+  final Set<LogicalKeyboardKey> _keys = {};
+
+  /// 魔物にぶつかったあと、しばらくは戦わない（秒）
+  double _safe = 1.5;
+
+  /// 外へ出る・戦うなどで止めているあいだは動かない
+  bool frozen = false;
+
+  /// タップした場所までの道（マスの中心をたどる）
+  final List<Vector2> _route = [];
+
+  final Random _random = Random();
+
+  bool _blockedTile(int col, int row) => !data.walkable(col, row);
+
+  /// その位置に、半径 [r] の体を置けるか
+  bool canStand(Vector2 p, double r) {
+    final c0 = ((p.x - r) / tileSize).floor();
+    final c1 = ((p.x + r) / tileSize).floor();
+    final r0 = ((p.y - r) / tileSize).floor();
+    final r1 = ((p.y + r) / tileSize).floor();
+    for (var row = r0; row <= r1; row++) {
+      for (var col = c0; col <= c1; col++) {
+        // 地図の外：切れ目なら通れる（外へ出る判定はあとで）
+        if (col < 0 || row < 0 || col >= data.width || row >= data.height) {
+          if (!_inOpening(col, row)) return false;
+          continue;
+        }
+        if (_blockedTile(col, row)) return false;
+      }
+    }
+    return true;
+  }
+
+  /// 地図の外のマスが、切れ目のすぐ外か
+  bool _inOpening(int col, int row) {
+    for (final e in data.exits) {
+      switch (e.side) {
+        case Side.north when row < 0 && col >= e.from && col <= e.to:
+        case Side.south when row >= data.height && col >= e.from && col <= e.to:
+        case Side.west when col < 0 && row >= e.from && row <= e.to:
+        case Side.east when col >= data.width && row >= e.from && row <= e.to:
+          return true;
+        default:
+          break;
+      }
+    }
+    return false;
+  }
+
+  @override
+  ui.Color backgroundColor() => const ui.Color(0xFF2E3A2E);
+
+  @override
+  Future<void> onLoad() async {
+    world.add(
+      MapLayer(
+        fieldMap,
+        worldId: data.area.worldId ?? '',
+        view: () => camera.visibleWorldRect,
+        zoom: () => camera.viewfinder.zoom,
+      ),
+    );
+    for (final n in data.npcs) {
+      world.add(
+        NpcToken((col: n.col, row: n.row), color: (n.col * 7 + n.row) % 6),
+      );
+    }
+    player = Roamer(
+      Vector2((start.$1 + 0.5) * tileSize, (start.$2 + 0.5) * tileSize),
+    );
+    world.add(player);
+    _spawnMonsters();
+    camera.follow(player, snap: true);
+    _fitZoom();
+  }
+
+  void _fitZoom() {
+    // スマホでも大きく見えるよう、横に 11〜15 マスほど見える拡大率にする
+    final across = size.x < 500 ? 11.0 : 15.0;
+    camera.viewfinder.zoom = max(0.6, size.x / (across * tileSize));
+  }
+
+  @override
+  void onGameResize(Vector2 size) {
+    super.onGameResize(size);
+    if (isLoaded) _fitZoom();
+  }
+
+  void _spawnMonsters() {
+    if (kinds.isEmpty || data.spawnCells.isEmpty) return;
+    final count = (data.spawnCells.length / 95).round().clamp(6, 12);
+    final cells = [...data.spawnCells]..shuffle(_random);
+    final px = start.$1, py = start.$2;
+    var i = 0;
+    for (final (x, y) in cells) {
+      if (monsters.length >= count) break;
+      // 立っている場所のすぐ近くには出さない
+      if ((x - px).abs() + (y - py).abs() < 7) continue;
+      final kind = kinds[i++ % kinds.length];
+      final m = WildMonster(
+        kind: kind,
+        home: (x, y),
+        // 3体に1体は、気づくと追いかけてくる
+        bold: _random.nextInt(3) == 0,
+        seed: _random.nextInt(1 << 20),
+      );
+      monsters.add(m);
+      world.add(m);
+    }
+  }
+
+  /// 魔物を消す（倒したとき）
+  void defeat(WildMonster m) {
+    monsters.remove(m);
+    m.removeFromParent();
+  }
+
+  /// 負けた・にげたとき：少し下がって、しばらく戦わない
+  void retreat(WildMonster m) {
+    _safe = 3;
+    final away = player.position - m.position;
+    if (away.length2 > 0) {
+      final target = player.position + away.normalized() * tileSize * 1.5;
+      if (canStand(target, Roamer.radius)) player.position = target;
+    }
+  }
+
+  /// 画面をタップした（マップの座標）。話しかけられるものなら、近くまで行って話す
+  void tapAt(Vector2 p) {
+    if (frozen) return;
+    final col = (p.x / tileSize).floor(), row = (p.y / tileSize).floor();
+    final me = player.cell;
+    final near = (col - me.$1).abs() + (row - me.$2).abs() <= 1;
+    final thing = _thingAt(col, row);
+    if (thing != null && near) {
+      player.faceToward(
+        Vector2((col + 0.5) * tileSize, (row + 0.5) * tileSize),
+      );
+      _interactCell(col, row);
+      return;
+    }
+    // 歩ける場所（話しかけられるものならとなり）まで、道をさがす
+    final path = findFieldPath(
+      (col: me.$1, row: me.$2),
+      (col: col.clamp(0, data.width - 1), row: row.clamp(0, data.height - 1)),
+      (c) => data.walkable(c.col, c.row),
+    );
+    _route
+      ..clear()
+      ..addAll([
+        for (final c in path ?? const <Cell>[])
+          Vector2((c.col + 0.5) * tileSize, (c.row + 0.5) * tileSize),
+      ]);
+    _pendingTalk = thing == null ? null : (col, row);
+  }
+
+  (int, int)? _pendingTalk;
+
+  OverworldThing? _thingAt(int col, int row) => switch (data.tileAt(col, row)) {
+    'N' => OverworldThing.npc,
+    'S' => OverworldThing.sign,
+    'I' => OverworldThing.inn,
+    'O' => OverworldThing.gate,
+    _ => null,
+  };
+
+  void _interactCell(int col, int row) {
+    final thing = _thingAt(col, row);
+    if (thing == null) return;
+    final npc = thing == OverworldThing.npc
+        ? data.npcs.where((n) => n.col == col && n.row == row).firstOrNull
+        : null;
+    stick.setZero();
+    _route.clear();
+    onThing(thing, npc);
+  }
+
+  /// 「しらべる」：向いている先のマスに話しかける
+  void interact() {
+    if (frozen) return;
+    final f = player.facingDelta;
+    final c = player.cell;
+    for (final d in [1, 2]) {
+      final col = c.$1 + f.$1 * d, row = c.$2 + f.$2 * d;
+      if (_thingAt(col, row) != null) {
+        _interactCell(col, row);
+        return;
+      }
+      if (!data.walkable(col, row)) break;
+    }
+    // まわり（ななめもふくむ）にあれば、それに話しかける
+    for (final (dx, dy) in const [
+      (0, -1),
+      (1, 0),
+      (0, 1),
+      (-1, 0),
+      (1, 1),
+      (-1, 1),
+      (1, -1),
+      (-1, -1),
+    ]) {
+      if (_thingAt(c.$1 + dx, c.$2 + dy) != null) {
+        player.faceToward(
+          Vector2((c.$1 + dx + 0.5) * tileSize, (c.$2 + dy + 0.5) * tileSize),
+        );
+        _interactCell(c.$1 + dx, c.$2 + dy);
+        return;
+      }
+    }
+  }
+
+  /// 宿・門にぶつかったときは、しらべなくても入る（何度も続けて開かない）
+  double _bumpWait = 0;
+
+  @override
+  void update(double dt) {
+    super.update(dt);
+    if (frozen) {
+      player.moving = false;
+      return;
+    }
+    _safe = max(0, _safe - dt);
+    _bumpWait = max(0, _bumpWait - dt);
+    var dir = _keyVector();
+    if (dir.length2 == 0) dir = stick.clone();
+    if (dir.length2 > 0) {
+      _route.clear();
+      _pendingTalk = null;
+    } else if (_route.isNotEmpty) {
+      final to = _route.first - player.position;
+      if (to.length < 3) {
+        _route.removeAt(0);
+        if (_route.isEmpty && _pendingTalk != null) {
+          final (col, row) = _pendingTalk!;
+          _pendingTalk = null;
+          player.faceToward(
+            Vector2((col + 0.5) * tileSize, (row + 0.5) * tileSize),
+          );
+          _interactCell(col, row);
+        }
+      } else {
+        dir = to.normalized();
+      }
+    }
+    if (dir.length > 1) dir.normalize();
+    _move(dir, dt);
+    _checkExit();
+    _checkMonsters();
+  }
+
+  Vector2 _keyVector() {
+    bool on(LogicalKeyboardKey a, LogicalKeyboardKey b) =>
+        _keys.contains(a) || _keys.contains(b);
+    final v = Vector2(
+      (on(LogicalKeyboardKey.arrowRight, LogicalKeyboardKey.keyD) ? 1 : 0) -
+          (on(LogicalKeyboardKey.arrowLeft, LogicalKeyboardKey.keyA) ? 1.0 : 0),
+      (on(LogicalKeyboardKey.arrowDown, LogicalKeyboardKey.keyS) ? 1 : 0) -
+          (on(LogicalKeyboardKey.arrowUp, LogicalKeyboardKey.keyW) ? 1.0 : 0),
+    );
+    return v.length2 > 0 ? v.normalized() : v;
+  }
+
+  void _move(Vector2 dir, double dt) {
+    if (dir.length2 < 0.01) {
+      player.moving = false;
+      return;
+    }
+    player.moving = true;
+    player.setFacing(dir);
+    final step = dir * Roamer.speed * tileSize * dt;
+    final p = player.position;
+    final nx = Vector2(p.x + step.x, p.y);
+    if (canStand(nx, Roamer.radius)) {
+      p.x = nx.x;
+    } else {
+      _bump(Vector2(p.x + step.x.sign * tileSize * 0.6, p.y));
+    }
+    final ny = Vector2(p.x, p.y + step.y);
+    if (canStand(ny, Roamer.radius)) {
+      p.y = ny.y;
+    } else {
+      _bump(Vector2(p.x, p.y + step.y.sign * tileSize * 0.6));
+    }
+  }
+
+  /// 宿・門にぶつかったら入る
+  void _bump(Vector2 at) {
+    if (_bumpWait > 0) return;
+    final col = (at.x / tileSize).floor(), row = (at.y / tileSize).floor();
+    final t = data.tileAt(col, row);
+    if (t == 'I' || t == 'O') {
+      _bumpWait = 1.2;
+      _interactCell(col, row);
+    }
+  }
+
+  void _checkExit() {
+    final p = player.position;
+    final col = (p.x / tileSize).floor(), row = (p.y / tileSize).floor();
+    Side? side;
+    if (row < 0) side = Side.north;
+    if (row >= data.height) side = Side.south;
+    if (col < 0) side = Side.west;
+    if (col >= data.width) side = Side.east;
+    if (side == null) return;
+    final e = data.exits.where((x) => x.side == side).firstOrNull;
+    if (e == null) return;
+    frozen = true;
+    onExit(e);
+  }
+
+  void _checkMonsters() {
+    for (final m in monsters) {
+      m.playerAt = player.position;
+      if (_safe > 0) continue;
+      if (m.position.distanceTo(player.position) < tileSize * 0.75) {
+        frozen = true;
+        _route.clear();
+        stick.setZero();
+        _keys.clear();
+        onEncounter(m);
+        return;
+      }
+    }
+  }
+
+  @override
+  KeyEventResult onKeyEvent(
+    KeyEvent event,
+    Set<LogicalKeyboardKey> keysPressed,
+  ) {
+    _keys
+      ..clear()
+      ..addAll(keysPressed);
+    if (event is KeyDownEvent &&
+        (event.logicalKey == LogicalKeyboardKey.space ||
+            event.logicalKey == LogicalKeyboardKey.enter ||
+            event.logicalKey == LogicalKeyboardKey.keyZ)) {
+      interact();
+    }
+    return KeyEventResult.handled;
+  }
+
+  /// 戦いのあと・話のあとに、また動けるようにする
+  void resume() {
+    frozen = false;
+    _keys.clear();
+    stick.setZero();
+  }
+}
+
+/// 自由に歩く主人公
+class Roamer extends PositionComponent {
+  Roamer(Vector2 at)
+    : super(position: at, size: Vector2.all(tileSize), anchor: Anchor.center);
+
+  /// 1秒に進むマスの数
+  static const speed = 4.2;
+
+  /// 体の大きさ（当たり判定。マスの大きさに対する割合）
+  static const radius = tileSize * 0.3;
+
+  bool moving = false;
+  Facing facing = Facing.down;
+  double _walk = 0;
+
+  (int, int) get cell =>
+      ((position.x / tileSize).floor(), (position.y / tileSize).floor());
+
+  (int, int) get facingDelta => switch (facing) {
+    Facing.up => (0, -1),
+    Facing.down => (0, 1),
+    Facing.left => (-1, 0),
+    Facing.right => (1, 0),
+  };
+
+  void setFacing(Vector2 d) {
+    facing = d.x.abs() > d.y.abs()
+        ? (d.x > 0 ? Facing.right : Facing.left)
+        : (d.y > 0 ? Facing.down : Facing.up);
+  }
+
+  void faceToward(Vector2 p) => setFacing(p - position);
+
+  @override
+  void update(double dt) {
+    priority = (position.y / tileSize * 10).round() + 5;
+    if (moving) _walk += dt / 0.36;
+  }
+
+  @override
+  void render(ui.Canvas canvas) {
+    // 足もとの影
+    canvas.drawOval(
+      ui.Rect.fromCenter(
+        center: ui.Offset(size.x / 2, size.y * 0.92),
+        width: size.x * 0.6,
+        height: size.y * 0.18,
+      ),
+      ui.Paint()..color = const ui.Color(0x33000000),
+    );
+    paintHero(canvas, size.x, facing: facing, walk: _walk, moving: moving);
+  }
+}
+
+/// 道を歩き回る魔物。気の強い魔物は、近づくと追いかけてくる
+class WildMonster extends PositionComponent
+    with HasGameReference<OverworldGame> {
+  WildMonster({
+    required this.kind,
+    required this.home,
+    required this.bold,
+    required int seed,
+  }) : _random = Random(seed),
+       super(
+         position: Vector2(
+           (home.$1 + 0.5) * tileSize,
+           (home.$2 + 0.5) * tileSize,
+         ),
+         size: Vector2.all(tileSize * 1.05),
+         anchor: Anchor.center,
+       );
+
+  final WildKind kind;
+  final (int, int) home;
+
+  /// 近づくと追いかけてくる
+  final bool bold;
+  final Random _random;
+
+  /// 主人公の位置（ゲームが毎フレーム入れる）
+  Vector2 playerAt = Vector2.zero();
+
+  Vector2? _target;
+  double _wait = 0;
+  double _t = 0;
+
+  /// 主人公に気づいている（頭の上に「！」）
+  bool chasing = false;
+
+  static const _radius = tileSize * 0.3;
+
+  @override
+  void update(double dt) {
+    _t += dt;
+    priority = (position.y / tileSize * 10).round() + 4;
+    final toPlayer = playerAt - position;
+    final dist = toPlayer.length / tileSize;
+    if (bold && dist < 4.2) {
+      chasing = true;
+    } else if (dist > 7) {
+      chasing = false;
+    }
+    if (game.frozen) return;
+    if (chasing) {
+      _step(toPlayer, 2.3, dt);
+      return;
+    }
+    if (_wait > 0) {
+      _wait -= dt;
+      return;
+    }
+    final t = _target;
+    if (t == null || (t - position).length < 2) {
+      _target = _pickTarget();
+      _wait = 0.6 + _random.nextDouble() * 2.2;
+      return;
+    }
+    if (!_step(t - position, 1.1, dt)) _target = null;
+  }
+
+  Vector2? _pickTarget() {
+    for (var i = 0; i < 8; i++) {
+      final c = home.$1 + _random.nextInt(9) - 4;
+      final r = home.$2 + _random.nextInt(9) - 4;
+      if (game.data.walkable(c, r)) {
+        return Vector2((c + 0.5) * tileSize, (r + 0.5) * tileSize);
+      }
+    }
+    return null;
+  }
+
+  /// [dir] の向きへ進む。進めなければ false
+  bool _step(Vector2 dir, double speed, double dt) {
+    if (dir.length2 == 0) return false;
+    final v = dir.normalized() * speed * tileSize * dt;
+    var moved = false;
+    final nx = Vector2(position.x + v.x, position.y);
+    if (_ok(nx)) {
+      position.x = nx.x;
+      moved = true;
+    }
+    final ny = Vector2(position.x, position.y + v.y);
+    if (_ok(ny)) {
+      position.y = ny.y;
+      moved = true;
+    }
+    return moved;
+  }
+
+  /// 地図の中の、歩ける地面だけ（町への切れ目からは出ない）
+  bool _ok(Vector2 p) {
+    final g = game;
+    final c0 = ((p.x - _radius) / tileSize).floor();
+    final c1 = ((p.x + _radius) / tileSize).floor();
+    final r0 = ((p.y - _radius) / tileSize).floor();
+    final r1 = ((p.y + _radius) / tileSize).floor();
+    for (var r = r0; r <= r1; r++) {
+      for (var c = c0; c <= c1; c++) {
+        if (c <= 0 ||
+            r <= 0 ||
+            c >= g.data.width - 1 ||
+            r >= g.data.height - 1) {
+          return false;
+        }
+        if (!g.data.walkable(c, r)) return false;
+      }
+    }
+    return true;
+  }
+
+  @override
+  void render(ui.Canvas canvas) {
+    final s = size.x;
+    canvas.drawOval(
+      ui.Rect.fromCenter(
+        center: ui.Offset(s / 2, s * 0.9),
+        width: s * 0.62,
+        height: s * 0.16,
+      ),
+      ui.Paint()..color = const ui.Color(0x33000000),
+    );
+    final hop = sin(_t * (chasing ? 12 : 5)).abs() * s * 0.05;
+    canvas.save();
+    canvas.translate(0, -hop);
+    paintEnemy(canvas, s, kind.enemy.look, _t, color: kind.enemy.color);
+    canvas.restore();
+    if (chasing) {
+      // 気づいた：「！」の吹き出し
+      final bubble = ui.Rect.fromCenter(
+        center: ui.Offset(s * 0.78, -s * 0.12),
+        width: s * 0.34,
+        height: s * 0.36,
+      );
+      canvas.drawRRect(
+        ui.RRect.fromRectAndRadius(bubble, ui.Radius.circular(s * 0.1)),
+        ui.Paint()..color = const ui.Color(0xFFFFFFFF),
+      );
+      canvas.drawRRect(
+        ui.RRect.fromRectAndRadius(bubble, ui.Radius.circular(s * 0.1)),
+        ui.Paint()
+          ..color = const ui.Color(0xFFC62828)
+          ..style = ui.PaintingStyle.stroke
+          ..strokeWidth = 1.5,
+      );
+      final mark = ui.Paint()..color = const ui.Color(0xFFC62828);
+      canvas.drawRect(
+        ui.Rect.fromLTWH(
+          bubble.center.dx - 1.5,
+          bubble.top + 3,
+          3,
+          bubble.height * 0.45,
+        ),
+        mark,
+      );
+      canvas.drawCircle(
+        ui.Offset(bubble.center.dx, bubble.bottom - 4),
+        1.8,
+        mark,
+      );
+    }
+  }
+}

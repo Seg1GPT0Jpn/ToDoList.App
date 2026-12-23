@@ -895,8 +895,8 @@ class _BattleScreenState extends State<BattleScreen>
     final summary = _engine.summary();
     services.music.jingle(summary.won ? 'victory' : 'defeat');
     final latest = await services.repository.load();
-    final result = widget.trial
-        // 練習（確認用・定期テストの海・試験対策）では経験値を出さない
+    final result = widget.trial || _mode == BattleMode.wild
+        // 練習（確認用・定期テストの海・試験対策）・大陸の魔物は、練習の経験値
         ? StageClearResult(
             expResult: Progression.applyPractice(latest, summary),
             firstClear: false,
@@ -948,7 +948,8 @@ class _BattleScreenState extends State<BattleScreen>
           result: result,
           ghost: widget.ghost,
           backLabel: switch (_mode) {
-            BattleMode.rpg || BattleMode.ghost => 'フィールドにもどる',
+            BattleMode.rpg || BattleMode.ghost || BattleMode.wild =>
+              'フィールドにもどる',
             BattleMode.sea => '単元の一覧にもどる',
             BattleMode.review => '復習の塔にもどる',
             BattleMode.exam => 'ワールドにもどる',

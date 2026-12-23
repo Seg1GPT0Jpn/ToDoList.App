@@ -27,6 +27,7 @@ import '../meta/home_sections.dart';
 import '../study/realm_style.dart';
 import '../study/sea_home_screen.dart';
 import '../study/sky_home_screen.dart';
+import '../overworld/continent_banner.dart';
 import 'gate_screen.dart';
 import 'promo_code_dialog.dart';
 import 'world_atlas.dart';
@@ -319,7 +320,14 @@ class WorldMapScreen extends StatelessWidget {
               ),
           ],
           // 追加コンテンツ：ノートの世界とは別の場所（資格試験）
-          rpgTop: [if (!juniorEdition) const GateBanner()],
+          rpgTop: [
+            // 広い世界を自由に歩く冒険（小中学生版はまだ）
+            if (!juniorEdition) ...[
+              const ContinentBanner(),
+              const SizedBox(height: 10),
+            ],
+            if (!juniorEdition) const GateBanner(),
+          ],
           rpgMap: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -331,7 +339,7 @@ class WorldMapScreen extends StatelessWidget {
               const SizedBox(height: 8),
               WorldAtlas(
                 progress: progress,
-                onOpen: (w) => _openWorld(context, w, progress),
+                onOpen: (w) => openWorldField(context, w, progress),
               ),
               const SizedBox(height: 18),
               Text('冒険の行き先をえらぶ', style: serif(16)),
@@ -371,7 +379,12 @@ class WorldMapScreen extends StatelessWidget {
 }
 
 /// ワールドへ旅立つ（まだ遊べないワールドは、行き方を案内する）
-void _openWorld(BuildContext context, WorldDef world, RpgProgress progress) {
+/// ワールド（教科の国）のフィールドを開く。まだ遊べない国なら、開き方を案内する
+void openWorldField(
+  BuildContext context,
+  WorldDef world,
+  RpgProgress progress,
+) {
   final availability = RpgServices.of(context).unlock
       .availabilityOf(progress, world);
   if (availability == WorldAvailability.playable) {
@@ -536,7 +549,7 @@ class _WorldCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         child: InkWell(
           borderRadius: BorderRadius.circular(16),
-          onTap: () => _openWorld(context, world, progress),
+          onTap: () => openWorldField(context, world, progress),
           child: Container(
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(16),
