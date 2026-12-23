@@ -258,7 +258,120 @@ class FieldGame extends FlameGame with KeyboardEvents {
 
   /// 画面の十字ボタンで押されている方向
   Facing? padDirection;
-  Facing? _keyDirection;
+
+  /// 画面のスティックの向き（長さ 0〜1）。マス目にしばられず自由に歩く
+  Vector2 stick = Vector2.zero();
+
+  /// 押しているキー（ななめ歩き・走る）
+  final Set<LogicalKeyboardKey> _held = {};
+
+  /// 主人公の当たり判定の半径（マス）と歩く速さ（マス／秒）
+  static const _radius = 0.3;
+  static const walkSpeed = 4.4;
+
+  /// 自由に歩くときの向き（スティック→キー→十字ボタン）
+  Vector2 _inputVector() {
+    if (stick.length2 > 0.0001) return stick.clone();
+    bool on(LogicalKeyboardKey a, LogicalKeyboardKey b) =>
+        _held.contains(a) || _held.contains(b);
+    final k = Vector2(
+      (on(LogicalKeyboardKey.arrowRight, LogicalKeyboardKey.keyD) ? 1.0 : 0) -
+          (on(LogicalKeyboardKey.arrowLeft, LogicalKeyboardKey.keyA) ? 1 : 0),
+      (on(LogicalKeyboardKey.arrowDown, LogicalKeyboardKey.keyS) ? 1.0 : 0) -
+          (on(LogicalKeyboardKey.arrowUp, LogicalKeyboardKey.keyW) ? 1 : 0),
+    );
+    if (k.length2 > 0) return k.normalized();
+    final p = padDirection;
+    if (p != null) {
+      return Vector2(p.delta.col.toDouble(), p.delta.row.toDouble());
+    }
+    return Vector2.zero();
+  }
+
+  /// 主人公がその位置（マップの座標・中心）に立てるか。今いるマスはいつでも立てる
+  bool _standable(double x, double y) {
+    final r = _radius * tileSize;
+    for (final (dx, dy) in [(-r, -r), (r, -r), (-r, r), (r, r)]) {
+      final c = (
+        col: ((x + dx) / tileSize).floor(),
+        row: ((y + dy) / tileSize).floor(),
+      );
+      if (c == player.cell) continue;
+      if (!walkable(c)) return false;
+    }
+    return true;
+  }
+
+  static Facing _facingOf(Vector2 v) => v.x.abs() > v.y.abs()
+      ? (v.x > 0 ? Facing.right : Facing.left)
+      : (v.y > 0 ? Facing.down : Facing.up);
+
+  /// 自由に歩く。向いている方向がふさがれていたら true
+  bool _freeMove(Vector2 v, double dt) {
+    final run =
+        v.length > 0.95 ||
+        _held.contains(LogicalKeyboardKey.shiftLeft) ||
+        _held.contains(LogicalKeyboardKey.shiftRight);
+    final dir = v.length > 1 ? v.normalized() : v;
+    var total = walkSpeed * (run ? 1.6 : 1) * tileSize * dt;
+    final facing = _facingOf(v);
+    player.facing = facing;
+    var p = player.position.clone();
+    var blocked = false;
+    // 壁をすりぬけないよう、少しずつ進める
+    while (total > 0) {
+      final d = min(total, 5.0);
+      total -= d;
+      final sx = dir.x * d, sy = dir.y * d;
+      var bx = false, by = false;
+      if (sx != 0) {
+        if (_standable(p.x + sx, p.y)) {
+          p.x += sx;
+        } else {
+          bx = true;
+        }
+      }
+      if (sy != 0) {
+        if (_standable(p.x, p.y + sy)) {
+          p.y += sy;
+        } else {
+          by = true;
+        }
+      }
+      final vertical = facing == Facing.up || facing == Facing.down;
+      if (vertical ? by : bx) {
+        blocked = true;
+        // 角に引っかかったら、マスの中心の線へ少しずらす（1マスの通路に入りやすく）
+        final cell = (
+          col: (p.x / tileSize).floor(),
+          row: (p.y / tileSize).floor(),
+        );
+        final ahead = (
+          col: cell.col + facing.delta.col,
+          row: cell.row + facing.delta.row,
+        );
+        if (walkable(ahead)) {
+          if (vertical) {
+            final tx = (cell.col + 0.5) * tileSize;
+            final nx = p.x + (tx - p.x).clamp(-d, d);
+            if (_standable(nx, p.y)) p.x = nx;
+          } else {
+            final ty = (cell.row + 0.5) * tileSize;
+            final ny = p.y + (ty - p.y).clamp(-d, d);
+            if (_standable(p.x, ny)) p.y = ny;
+          }
+        }
+      }
+    }
+    final moved = p.distanceTo(player.position) > 0.01;
+    player.position = p;
+    player.cell = (
+      col: (p.x / tileSize).floor(),
+      row: (p.y / tileSize).floor(),
+    );
+    player.glide = moved;
+    return blocked;
+  }
 
   /// 短く押しただけの方向（歩いている途中に押されても、次の1歩として必ず進む）
   Facing? _queued;
@@ -651,7 +764,9 @@ class FieldGame extends FlameGame with KeyboardEvents {
         press(dir);
       }
     }
-    _keyDirection = dir;
+    _held
+      ..clear()
+      ..addAll(keysPressed);
     return KeyEventResult.handled;
   }
 
@@ -667,12 +782,28 @@ class FieldGame extends FlameGame with KeyboardEvents {
     if (area.value != label) area.value = label;
     final no = map.areaAt(player.cell.col, player.cell.row);
     if (areaNo.value != no) areaNo.value = no;
-    final dir = padDirection ?? _keyDirection ?? _queued;
+    final v = _inputVector();
+    final free = v.length2 > 0.01;
+    final dir = free ? _facingOf(v) : _queued;
     if (dir != null) cancelRoute();
     if (dir != _bumpedDirection) _bumpedDirection = null;
+    player.glide = false;
     if (inputLocked) {
       _queued = null;
       cancelRoute();
+    } else if (free && !player.moving) {
+      // スティック・キー・十字ボタンで、マス目にしばられず自由に歩く
+      _queued = null;
+      final blocked = _freeMove(v, dt);
+      final f = player.facing;
+      if (blocked && f != _bumpedDirection) {
+        final ahead = (
+          col: player.cell.col + f.delta.col,
+          row: player.cell.row + f.delta.row,
+        );
+        // ふさいでいるのが人・看板・宝箱・敵などなら、話しかける・戦う
+        if (!walkable(ahead)) _tryStep(f, walk: false);
+      }
     } else if (!player.moving && _route.isNotEmpty) {
       final next = _route.removeAt(0);
       final d = next.col - player.cell.col;
@@ -765,7 +896,7 @@ class FieldGame extends FlameGame with KeyboardEvents {
     );
   }
 
-  void _tryStep(Facing dir) {
+  void _tryStep(Facing dir, {bool walk = true}) {
     player.facing = dir;
     final target = (
       col: player.cell.col + dir.delta.col,
@@ -786,7 +917,7 @@ class FieldGame extends FlameGame with KeyboardEvents {
     }
     switch (map.tileAt(target.col, target.row)) {
       case 'H' || 'D' when isOpen(target):
-        player.walkTo(target);
+        if (walk) player.walkTo(target);
         return;
       case 'H':
         _bumpedDirection = dir;
@@ -856,7 +987,7 @@ class FieldGame extends FlameGame with KeyboardEvents {
         if (mark != null) onMessage('${mark.kind.label}：${mark.kind.text}');
         return;
     }
-    if (map.isFloor(target.col, target.row)) player.walkTo(target);
+    if (walk && map.isFloor(target.col, target.row)) player.walkTo(target);
   }
 }
 
@@ -1484,6 +1615,9 @@ class PlayerToken extends PositionComponent {
   Facing facing = Facing.up;
   bool moving = false;
 
+  /// 自由に歩いている（マスからマスへの移動ではない）
+  bool glide = false;
+
   /// そのマスで乗る乗り物（航路なら船・潜水艦・飛行船・ロケット）
   Vehicle? Function(Cell cell)? vehicleAt;
 
@@ -1510,7 +1644,12 @@ class PlayerToken extends PositionComponent {
     _t += dt;
     if (facing == Facing.left || facing == Facing.right) _side = facing;
     if (!moving) {
-      _idle += dt;
+      if (glide) {
+        _idle = 0;
+        _walk += dt / (stepSeconds * 2);
+      } else {
+        _idle += dt;
+      }
       return;
     }
     _idle = 0;

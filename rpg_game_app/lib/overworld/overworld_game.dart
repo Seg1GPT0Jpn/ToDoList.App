@@ -21,7 +21,10 @@ import 'tsukumo_ui.dart' show paintTsukumo;
 FieldMap overworldFieldMap(OverworldMapData d) {
   final kinds = {for (final k in LandmarkKind.values) k.name: k};
   return FieldMap(
-    [for (final r in d.rows) r.replaceAll('N', '.')],
+    [
+      for (final r in d.rows)
+        r.replaceAll('N', '.').replaceAll('g', '.').replaceAll('J', '#'),
+    ],
     id: 'ow_${d.area.id}',
     terrainGrid: d.terrain,
     areaGrid: List.generate(d.height, (_) => List.filled(d.width, 0)),
@@ -63,7 +66,29 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     required this.onThing,
     this.calm = false,
     this.party = const [],
+    this.takenItems = const {},
+    this.onItem,
   });
+
+  /// もう拾った落とし物（マス）
+  final Set<(int, int)> takenItems;
+
+  /// 落とし物を拾った
+  final void Function((int, int) cell)? onItem;
+
+  final List<RockToken> rocks = [];
+  final List<ItemSparkle> items = [];
+
+  /// 岩を押しつづけている時間
+  double _push = 0;
+
+  /// 段差を飛びおりているところ
+  ({Vector2 from, Vector2 to, double t})? _hop;
+
+  /// 草むらから飛び出した魔物（少し間をおいて戦う）
+  WildMonster? _ambush;
+  double _ambushWait = 0;
+  (int, int)? _lastCell;
 
   final OverworldMapData data;
 
@@ -111,7 +136,12 @@ class OverworldGame extends FlameGame with KeyboardEvents {
 
   final Random _random = Random();
 
-  bool _blockedTile(int col, int row) => !data.walkable(col, row);
+  /// 主人公が入れないマス（水は泳げる。岩は押さないと通れない）
+  bool _blockedTile(int col, int row) {
+    if (data.tileAt(col, row) == '~') return false;
+    if (!data.walkable(col, row)) return true;
+    return rocks.any((r) => r.cell == (col, row));
+  }
 
   /// その位置に、半径 [r] の体を置けるか
   bool canStand(Vector2 p, double r) {
@@ -196,6 +226,17 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     );
     world.add(player);
     _addFollowers();
+    for (final c in data.rocks) {
+      final r = RockToken(c);
+      rocks.add(r);
+      world.add(r);
+    }
+    for (final c in data.items) {
+      if (takenItems.contains(c)) continue;
+      final it = ItemSparkle(c);
+      items.add(it);
+      world.add(it);
+    }
     _spawnMonsters();
     _fitZoom();
     _followCamera();
@@ -358,8 +399,32 @@ class OverworldGame extends FlameGame with KeyboardEvents {
   @override
   void update(double dt) {
     super.update(dt);
+    if (_ambush case final m?) {
+      // 草むらから飛び出した魔物：「！」を見せてから戦う
+      _ambushWait -= dt;
+      if (_ambushWait <= 0) {
+        _ambush = null;
+        onEncounter(m);
+      }
+      return;
+    }
     if (frozen) {
       player.moving = false;
+      return;
+    }
+    if (_hop case final h?) {
+      // 段差を飛びおりる（弧をえがいて着地）
+      final t = min(1.0, h.t + dt / 0.42);
+      player.position = h.from + (h.to - h.from) * t;
+      player.hop = sin(t * pi);
+      player.moving = true;
+      _hop = t >= 1 ? null : (from: h.from, to: h.to, t: t);
+      if (t >= 1) {
+        player.hop = 0;
+        _safe = max(_safe, 0.3);
+      }
+      _leaveTrail();
+      _followCamera();
       return;
     }
     _safe = max(0, _safe - dt);
@@ -390,7 +455,50 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     _leaveTrail();
     _followCamera();
     _checkExit();
+    _afterStep();
     _checkMonsters();
+  }
+
+  /// 歩いたあと：泳ぐ・草むら・落とし物
+  void _afterStep() {
+    final c = player.cell;
+    final tile = data.tileAt(c.$1, c.$2);
+    player.swimming = tile == '~';
+    player.inGrass = tile == 'g';
+    for (final it in [...items]) {
+      if (it.position.distanceTo(player.position) < tileSize * 0.6) {
+        items.remove(it);
+        it.removeFromParent();
+        onItem?.call(it.cell);
+      }
+    }
+    if (c == _lastCell) return;
+    _lastCell = c;
+    // 草むらに入ると、ときどき魔物が飛び出してくる
+    if (tile == 'g' &&
+        _safe <= 0 &&
+        kinds.isNotEmpty &&
+        _random.nextDouble() < 0.08) {
+      final kind = kinds[_random.nextInt(kinds.length)];
+      final m = WildMonster(
+        kind: kind,
+        home: c,
+        bold: true,
+        seed: _random.nextInt(1 << 20),
+      );
+      final (fx, fy) = player.facingDelta;
+      m.position = player.position + Vector2(fx * 0.8, fy * 0.8) * tileSize;
+      m.chasing = true;
+      monsters.add(m);
+      world.add(m);
+      frozen = true;
+      player.moving = false;
+      _route.clear();
+      stick.setZero();
+      _keys.clear();
+      _ambush = m;
+      _ambushWait = 0.55;
+    }
   }
 
   void _leaveTrail() {
@@ -443,20 +551,78 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     }
     player.moving = true;
     player.setFacing(dir);
-    final step = dir * Roamer.speed * tileSize * dt;
+    // スティックをいっぱいに倒す・Shift で走る。泳いでいるときはゆっくり
+    final run =
+        (stick.length2 > 0 && stick.length > 0.95) ||
+        _keys.contains(LogicalKeyboardKey.shiftLeft) ||
+        _keys.contains(LogicalKeyboardKey.shiftRight);
+    player.running = run && !player.swimming;
+    final speed =
+        Roamer.speed *
+        (player.running ? 1.6 : 1) *
+        (player.swimming ? 0.65 : 1);
+    final step = dir * speed * tileSize * dt;
     final p = player.position;
+    var pushing = false;
     final nx = Vector2(p.x + step.x, p.y);
     if (canStand(nx, Roamer.radius)) {
       p.x = nx.x;
-    } else {
-      _bump(Vector2(p.x + step.x.sign * tileSize * 0.6, p.y));
+    } else if (step.x != 0) {
+      final at = Vector2(p.x + step.x.sign * tileSize * 0.6, p.y);
+      pushing |= _tryPush(at, (step.x.sign.toInt(), 0), dt);
+      _bump(at);
     }
     final ny = Vector2(p.x, p.y + step.y);
     if (canStand(ny, Roamer.radius)) {
       p.y = ny.y;
-    } else {
-      _bump(Vector2(p.x, p.y + step.y.sign * tileSize * 0.6));
+    } else if (step.y != 0) {
+      final at = Vector2(p.x, p.y + step.y.sign * tileSize * 0.6);
+      final col = (p.x / tileSize).floor();
+      final row = ((p.y + step.y + Roamer.radius + 1) / tileSize).floor();
+      // 段差：上から下へは飛びおりられる
+      if (step.y > 0 &&
+          data.tileAt(col, row) == 'J' &&
+          dir.y > dir.x.abs() * 0.6 &&
+          data.walkable(col, row + 1)) {
+        _hop = (
+          from: p.clone(),
+          to: Vector2((col + 0.5) * tileSize, (row + 1.5) * tileSize),
+          t: 0,
+        );
+        return;
+      }
+      pushing |= _tryPush(at, (0, step.y.sign.toInt()), dt);
+      _bump(at);
     }
+    if (!pushing) _push = 0;
+  }
+
+  /// 目の前の岩を押す（しばらく押しつづけると、1マス動く）
+  bool _tryPush(Vector2 at, (int, int) d, double dt) {
+    final cell = ((at.x / tileSize).floor(), (at.y / tileSize).floor());
+    final rock = rocks.where((r) => r.cell == cell && !r.sliding).firstOrNull;
+    if (rock == null) return false;
+    _push += dt;
+    if (_push < 0.3) return true;
+    _push = 0;
+    final dest = (cell.$1 + d.$1, cell.$2 + d.$2);
+    final free =
+        data.walkable(dest.$1, dest.$2) &&
+        dest.$1 > 0 &&
+        dest.$2 > 0 &&
+        dest.$1 < data.width - 1 &&
+        dest.$2 < data.height - 1 &&
+        !rocks.any((r) => r.cell == dest) &&
+        !items.any((i) => i.cell == dest) &&
+        !monsters.any(
+          (m) =>
+              m.position.distanceTo(
+                Vector2((dest.$1 + 0.5) * tileSize, (dest.$2 + 0.5) * tileSize),
+              ) <
+              tileSize,
+        );
+    if (free) rock.slideTo(dest);
+    return true;
   }
 
   /// 宿・門にぶつかったら入る
@@ -539,6 +705,15 @@ class Roamer extends PositionComponent {
   bool moving = false;
   Facing facing = Facing.down;
   double _walk = 0;
+  double _time = 0;
+
+  /// 泳いでいる・草むらにいる・走っている
+  bool swimming = false;
+  bool inGrass = false;
+  bool running = false;
+
+  /// 段差を飛んでいる高さ（0〜1）
+  double hop = 0;
 
   (int, int) get cell =>
       ((position.x / tileSize).floor(), (position.y / tileSize).floor());
@@ -561,12 +736,68 @@ class Roamer extends PositionComponent {
   @override
   void update(double dt) {
     priority = (position.y / tileSize * 10).round() + 5;
-    if (moving) _walk += dt / 0.36;
+    _time += dt;
+    if (moving) _walk += dt / (running ? 0.26 : 0.36);
   }
 
   @override
   void render(ui.Canvas canvas) {
-    paintHero(canvas, size.x, facing: facing, walk: _walk, moving: moving);
+    final s = size.x;
+    if (swimming) {
+      // 泳ぐ：体の上半分だけが水から出て、まわりに波の輪
+      canvas.save();
+      canvas.clipRect(ui.Rect.fromLTWH(-s, -s, s * 3, s * 1.62));
+      canvas.translate(0, s * 0.22 + sin(_time * 3) * 1.2);
+      paintHero(canvas, s, facing: facing, walk: _walk, moving: false);
+      canvas.restore();
+      for (var i = 0; i < 2; i++) {
+        final k = (_time * 0.8 + i * 0.5) % 1;
+        canvas.drawOval(
+          ui.Rect.fromCenter(
+            center: ui.Offset(s / 2, s * 0.84),
+            width: s * (0.55 + k * 0.5),
+            height: s * (0.2 + k * 0.16),
+          ),
+          ui.Paint()
+            ..style = ui.PaintingStyle.stroke
+            ..strokeWidth = 1.2
+            ..color = ui.Color.fromRGBO(255, 255, 255, 0.6 * (1 - k)),
+        );
+      }
+      return;
+    }
+    if (hop > 0) {
+      canvas.drawOval(
+        ui.Rect.fromCenter(
+          center: ui.Offset(s / 2, s * 0.93),
+          width: s * 0.45 * (1 - hop * 0.3),
+          height: s * 0.1,
+        ),
+        ui.Paint()..color = const ui.Color(0x33000000),
+      );
+      canvas.save();
+      canvas.translate(0, -hop * s * 0.55);
+    }
+    paintHero(canvas, s, facing: facing, walk: _walk, moving: moving);
+    if (hop > 0) canvas.restore();
+    if (inGrass) {
+      // 草むら：足もとが草にかくれる
+      final blade = ui.Paint()
+        ..strokeWidth = 1.6
+        ..strokeCap = ui.StrokeCap.round;
+      for (var i = 0; i < 9; i++) {
+        final x = s * (0.12 + i * 0.095);
+        final sway = sin(_time * 4 + i) * (moving ? 2.2 : 0.8);
+        blade.color = i.isEven
+            ? const ui.Color(0xFF3F7A2C)
+            : const ui.Color(0xFF5E9A3A);
+        canvas.drawLine(
+          ui.Offset(x, s * 0.98),
+          ui.Offset(x + sway, s * (0.66 + (i % 3) * 0.04)),
+          blade,
+        );
+      }
+    }
   }
 }
 
@@ -866,9 +1097,145 @@ class Follower extends PositionComponent {
       ),
       ui.Paint()..color = const ui.Color(0x38000000),
     );
+    // 仲間のしるし：足もとの金色の輪（道の魔物と見分ける）
+    canvas.drawOval(
+      ui.Rect.fromCenter(
+        center: ui.Offset(s / 2, s * 0.88),
+        width: s * 0.62,
+        height: s * 0.18,
+      ),
+      ui.Paint()
+        ..style = ui.PaintingStyle.stroke
+        ..strokeWidth = 1.4
+        ..color = const ui.Color(0xCCF2C94C),
+    );
     canvas.save();
     canvas.translate(0, -sin(_hop).abs() * s * 0.08);
     paintTsukumo(canvas, s, look.look, look.color, look.form, _t);
     canvas.restore();
+  }
+}
+
+/// 押して動かせる岩
+class RockToken extends PositionComponent {
+  RockToken(this.cell)
+    : super(
+        position: Vector2(
+          (cell.$1 + 0.5) * tileSize,
+          (cell.$2 + 0.5) * tileSize,
+        ),
+        size: Vector2.all(tileSize),
+        anchor: Anchor.center,
+      );
+
+  (int, int) cell;
+  Vector2? _to;
+  bool get sliding => _to != null;
+
+  void slideTo((int, int) c) {
+    cell = c;
+    _to = Vector2((c.$1 + 0.5) * tileSize, (c.$2 + 0.5) * tileSize);
+  }
+
+  @override
+  void update(double dt) {
+    if (_to case final to?) {
+      final d = to - position;
+      final step = tileSize * 4 * dt;
+      if (d.length <= step) {
+        position = to;
+        _to = null;
+      } else {
+        position += d.normalized() * step;
+      }
+    }
+    priority = (position.y / tileSize * 10).round() + 3;
+  }
+
+  @override
+  void render(ui.Canvas canvas) {
+    final s = size.x;
+    canvas.drawOval(
+      ui.Rect.fromCenter(
+        center: ui.Offset(s * 0.56, s * 0.86),
+        width: s * 0.9,
+        height: s * 0.26,
+      ),
+      ui.Paint()
+        ..color = const ui.Color(0x47000000)
+        ..maskFilter = const ui.MaskFilter.blur(ui.BlurStyle.normal, 2),
+    );
+    final body = ui.Path()
+      ..moveTo(s * 0.1, s * 0.82)
+      ..quadraticBezierTo(s * 0.04, s * 0.42, s * 0.34, s * 0.2)
+      ..quadraticBezierTo(s * 0.62, s * 0.06, s * 0.84, s * 0.3)
+      ..quadraticBezierTo(s * 1.0, s * 0.56, s * 0.9, s * 0.84)
+      ..close();
+    canvas.drawPath(
+      body,
+      ui.Paint()
+        ..shader = ui.Gradient.radial(
+          ui.Offset(s * 0.36, s * 0.3),
+          s * 0.8,
+          const [
+            ui.Color(0xFFD9D4CA),
+            ui.Color(0xFF9A9286),
+            ui.Color(0xFF5E574E),
+          ],
+          const [0, 0.5, 1],
+        ),
+    );
+    canvas.drawLine(
+      ui.Offset(s * 0.42, s * 0.36),
+      ui.Offset(s * 0.56, s * 0.58),
+      ui.Paint()
+        ..color = const ui.Color(0x664A443C)
+        ..strokeWidth = 1,
+    );
+  }
+}
+
+/// 地面できらきら光る落とし物
+class ItemSparkle extends PositionComponent {
+  ItemSparkle(this.cell)
+    : super(
+        position: Vector2(
+          (cell.$1 + 0.5) * tileSize,
+          (cell.$2 + 0.5) * tileSize,
+        ),
+        size: Vector2.all(tileSize),
+        anchor: Anchor.center,
+        priority: 2,
+      );
+
+  final (int, int) cell;
+  double _t = Random().nextDouble() * 5;
+
+  @override
+  void update(double dt) => _t += dt;
+
+  @override
+  void render(ui.Canvas canvas) {
+    final s = size.x;
+    final c = ui.Offset(s / 2, s * 0.6);
+    final tw = (sin(_t * 3) + 1) / 2;
+    canvas.drawCircle(
+      c,
+      s * 0.28,
+      ui.Paint()..color = ui.Color.fromRGBO(255, 240, 170, 0.18 + tw * 0.2),
+    );
+    final r = s * (0.12 + tw * 0.08);
+    final star = ui.Path()
+      ..moveTo(c.dx, c.dy - r)
+      ..lineTo(c.dx + r * 0.25, c.dy)
+      ..lineTo(c.dx, c.dy + r)
+      ..lineTo(c.dx - r * 0.25, c.dy)
+      ..close()
+      ..moveTo(c.dx - r, c.dy)
+      ..lineTo(c.dx, c.dy + r * 0.25)
+      ..lineTo(c.dx + r, c.dy)
+      ..lineTo(c.dx, c.dy - r * 0.25)
+      ..close();
+    canvas.drawPath(star, ui.Paint()..color = const ui.Color(0xFFFFF6C8));
   }
 }

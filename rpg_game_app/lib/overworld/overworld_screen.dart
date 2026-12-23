@@ -12,6 +12,7 @@ import '../audio/music_director.dart';
 import '../audio/music_scope.dart';
 import '../battle/battle_screen.dart';
 import '../world/world_map_screen.dart' show openWorldField;
+import '../field/move_stick.dart';
 import 'overworld_game.dart';
 import 'tsukumo_ui.dart';
 
@@ -27,6 +28,13 @@ class OverworldScreen extends StatefulWidget {
 
   /// 最後に休んだ宿の場所（負けたらここから）
   static const innKey = 'overworld_inn_v1';
+
+  /// テスト用：最後に作ったゲーム
+  @visibleForTesting
+  static OverworldGame? debugLastGame;
+
+  /// 拾った落とし物（場所:列:行）
+  static const itemsKey = 'overworld_items_v1';
 
   @override
   State<OverworldScreen> createState() => _OverworldScreenState();
@@ -102,7 +110,7 @@ class _OverworldScreenState extends State<OverworldScreen> {
     final seen = _seen..add(_areaId);
     prefs.setStringList(OverworldScreen.seenKey, seen.toList());
     final data = Overworld.mapOf(_areaId);
-    _game = OverworldGame(
+    _game = OverworldScreen.debugLastGame = OverworldGame(
       data: data,
       kinds: _kindsFor(_area),
       start: _start,
@@ -110,6 +118,14 @@ class _OverworldScreenState extends State<OverworldScreen> {
       onEncounter: _onEncounter,
       onThing: _onThing,
       party: _partyLooks(_progressCache),
+      takenItems: {
+        for (final k
+            in prefs.getStringList(OverworldScreen.itemsKey) ??
+                const <String>[])
+          if (k.split(':') case [final a, final x, final y] when a == _areaId)
+            (int.tryParse(x) ?? -1, int.tryParse(y) ?? -1),
+      },
+      onItem: _onItem,
     );
     _banner = true;
     _bannerTimer?.cancel();
@@ -177,6 +193,33 @@ class _OverworldScreenState extends State<OverworldScreen> {
     _game?.setParty(_partyLooks(_progressCache));
     _game?.resume();
     _focus.requestFocus();
+  }
+
+  /// 落とし物を拾った：冒険の経験値と、連れているつくもの経験値
+  Future<void> _onItem((int, int) cell) async {
+    final prefs = _services.personalBooks.prefs;
+    final taken = prefs.getStringList(OverworldScreen.itemsKey) ?? <String>[];
+    await prefs.setStringList(OverworldScreen.itemsKey, [
+      ...taken,
+      '$_areaId:${cell.$1}:${cell.$2}',
+    ]);
+    _services.music.se('se_correct');
+    var p = await _services.repository.load();
+    final exp = _area.level * 10;
+    p = Progression.addExp(p, exp).progress;
+    final (grown, growth) = TsukumoBox.gainExp(p, exp);
+    p = grown;
+    await _services.repository.save(p);
+    _progressCache = p;
+    if (!mounted) return;
+    _game?.setParty(_partyLooks(p));
+    _say([
+      'きらきら光る「ことばの欠片」を拾った！',
+      growth.isEmpty ? '冒険の経験値 +$exp' : '冒険の経験値 +$exp　つくもも経験値 +$exp',
+    ]);
+    if (growth.any((g) => g.leveledUp)) {
+      await showGrowthDialog(context, growth);
+    }
   }
 
   /// 勝ったあと：連れている仲間が育ち、倒した魔物が仲間になりたがることがある
@@ -554,7 +597,10 @@ class _OverworldScreenState extends State<OverworldScreen> {
                     child: Row(
                       crossAxisAlignment: CrossAxisAlignment.end,
                       children: [
-                        _Stick(onChanged: (v) => game.stick = v),
+                        MoveStick(
+                          key: const ValueKey('ow-stick'),
+                          onChanged: (v) => game.stick = v,
+                        ),
                         const Spacer(),
                         _RoundButton(
                           key: const ValueKey('ow-action'),
@@ -664,73 +710,6 @@ class _RoundButton extends StatelessWidget {
 }
 
 /// 画面のスティック（指で動かした向きと強さで歩く）
-class _Stick extends StatefulWidget {
-  const _Stick({required this.onChanged});
-  final void Function(Vector2 v) onChanged;
-
-  @override
-  State<_Stick> createState() => _StickState();
-}
-
-class _StickState extends State<_Stick> {
-  static const _r = 56.0;
-  Offset _knob = Offset.zero;
-
-  void _set(Offset local) {
-    var d = local - const Offset(_r, _r);
-    if (d.distance > _r) d = d / d.distance * _r;
-    setState(() => _knob = d);
-    final v = Vector2(d.dx / _r, d.dy / _r);
-    // 少しだけ動かしたときは止まる
-    widget.onChanged(v.length < 0.18 ? Vector2.zero() : v);
-  }
-
-  void _end() {
-    setState(() => _knob = Offset.zero);
-    widget.onChanged(Vector2.zero());
-  }
-
-  @override
-  Widget build(BuildContext context) => GestureDetector(
-    key: const ValueKey('ow-stick'),
-    onPanStart: (d) => _set(d.localPosition),
-    onPanUpdate: (d) => _set(d.localPosition),
-    onPanEnd: (_) => _end(),
-    onPanCancel: _end,
-    child: SizedBox.square(
-      dimension: _r * 2,
-      child: CustomPaint(painter: _StickPainter(_knob, _r)),
-    ),
-  );
-}
-
-class _StickPainter extends CustomPainter {
-  _StickPainter(this.knob, this.r);
-  final Offset knob;
-  final double r;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final c = Offset(r, r);
-    canvas.drawCircle(c, r, Paint()..color = const Color(0x55000000));
-    canvas.drawCircle(
-      c,
-      r,
-      Paint()
-        ..color = const Color(0x88FFFFFF)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 2,
-    );
-    canvas.drawCircle(
-      c + knob,
-      r * 0.42,
-      Paint()..color = const Color(0xCCFFFFFF),
-    );
-  }
-
-  @override
-  bool shouldRepaint(_StickPainter old) => old.knob != knob;
-}
 
 /// 大陸の地図。行ったことのある場所だけ名前が出る。町へは、ひとっとびで行ける
 class _ContinentSheet extends StatelessWidget {

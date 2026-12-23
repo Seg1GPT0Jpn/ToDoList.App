@@ -108,4 +108,48 @@ void main() {
     expect(a, isNotEmpty);
     expect(Overworld.mapOf('leaf_forest').rows.join('\n'), a);
   });
+
+  test('道には草むら・段差・押せる岩・落とし物があり、岩をどかさなくても進める', () {
+    var grass = 0, ledges = 0;
+    for (final a in Overworld.areas.where((a) => !a.kind.isTown)) {
+      final m = Overworld.mapOf(a.id);
+      grass += m.rows.join().split('g').length - 1;
+      for (var y = 0; y < m.height; y++) {
+        for (var x = 0; x < m.width; x++) {
+          if (m.tileAt(x, y) != 'J') continue;
+          ledges++;
+          // 段差の上と下は歩ける
+          expect(m.walkable(x, y - 1), isTrue, reason: '${a.id} $x,$y');
+          expect(m.walkable(x, y + 1), isTrue, reason: '${a.id} $x,$y');
+        }
+      }
+      for (final (x, y) in [...m.rocks, ...m.items]) {
+        expect(m.walkable(x, y), isTrue, reason: '${a.id} $x,$y');
+      }
+      expect(m.items, isNotEmpty, reason: a.id);
+      // 岩を通れないものとしても、すべての地面がつながっている
+      final rocks = m.rocks.toSet();
+      final start = m.center;
+      final seen = {start};
+      final q = [start];
+      while (q.isNotEmpty) {
+        final (x, y) = q.removeLast();
+        for (final (dx, dy) in const [(1, 0), (-1, 0), (0, 1), (0, -1)]) {
+          final n = (x + dx, y + dy);
+          if (m.walkable(n.$1, n.$2) && !rocks.contains(n) && seen.add(n)) {
+            q.add(n);
+          }
+        }
+      }
+      var floor = 0;
+      for (var y = 0; y < m.height; y++) {
+        for (var x = 0; x < m.width; x++) {
+          if (m.walkable(x, y) && !rocks.contains((x, y))) floor++;
+        }
+      }
+      expect(seen.length, floor, reason: a.id);
+    }
+    expect(grass, greaterThan(100));
+    expect(ledges, greaterThan(5));
+  });
 }

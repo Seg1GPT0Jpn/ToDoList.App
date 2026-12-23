@@ -20,6 +20,7 @@ import '../story/story_player.dart';
 import '../battle/deck_screen.dart';
 import '../study/review_notebook_screen.dart';
 import 'field_game.dart';
+import 'move_stick.dart';
 import 'field_map.dart';
 
 /// ワールドの中を歩き回る画面
@@ -985,7 +986,12 @@ class _FieldScreenState extends State<FieldScreen> with RouteAware {
             Positioned(
               left: 16,
               bottom: 24,
-              child: SafeArea(child: _DPad(game: _game)),
+              child: SafeArea(
+                child: MoveStick(
+                  key: const ValueKey('field-stick'),
+                  onChanged: (v) => _game.stick = v,
+                ),
+              ),
             ),
           // しらべる（向いている先の人・看板・宝箱などに話しかける）
           if (_dialog == null)
@@ -1640,60 +1646,6 @@ class EnemyArt extends CustomPainter {
 
   @override
   bool shouldRepaint(EnemyArt old) => old.t != t || old.enemy != enemy;
-}
-
-/// 画面左下の十字ボタン（押している間歩き続ける）
-class _DPad extends StatelessWidget {
-  const _DPad({required this.game});
-  final FieldGame game;
-
-  @override
-  Widget build(BuildContext context) {
-    Widget button(Facing dir, IconData icon) => Listener(
-      onPointerDown: (_) {
-        game.padDirection = dir;
-        game.press(dir);
-      },
-      onPointerUp: (_) {
-        if (game.padDirection == dir) game.padDirection = null;
-      },
-      onPointerCancel: (_) => game.padDirection = null,
-      child: Container(
-        width: 52,
-        height: 52,
-        decoration: BoxDecoration(
-          color: TsuzuriColors.card.withValues(alpha: 0.85),
-          borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: TsuzuriColors.accent, width: 1.5),
-        ),
-        child: Icon(icon, color: TsuzuriColors.accent, size: 30),
-      ),
-    );
-    return SizedBox(
-      width: 160,
-      height: 160,
-      child: Stack(
-        children: [
-          Align(
-            alignment: Alignment.topCenter,
-            child: button(Facing.up, Icons.keyboard_arrow_up),
-          ),
-          Align(
-            alignment: Alignment.bottomCenter,
-            child: button(Facing.down, Icons.keyboard_arrow_down),
-          ),
-          Align(
-            alignment: Alignment.centerLeft,
-            child: button(Facing.left, Icons.keyboard_arrow_left),
-          ),
-          Align(
-            alignment: Alignment.centerRight,
-            child: button(Facing.right, Icons.keyboard_arrow_right),
-          ),
-        ],
-      ),
-    );
-  }
 }
 
 /// 宝箱・泉のミニクイズ（ダイアログの中で解く）

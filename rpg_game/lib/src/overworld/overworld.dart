@@ -135,6 +135,8 @@ class OverworldExit {
 ///   .  地面（歩ける）   T  木・岩など（地面の種類で変わる。通れない）
 ///   ~  水（通れない）   B  橋（歩ける）   #  がけ・壁（通れない）
 ///   L  目印（家・噴水など。通れない）   I  宿   O  試練の門   S  看板   N  住人
+///   g  草むら（歩ける。魔物がひそんでいる）
+///   J  段差（北から南へ飛びおりるだけ。のぼれない）
 class OverworldMapData {
   OverworldMapData({
     required this.area,
@@ -145,7 +147,15 @@ class OverworldMapData {
     required this.npcs,
     required this.spawnCells,
     required this.signText,
+    this.rocks = const [],
+    this.items = const [],
   });
+
+  /// 押して動かせる岩（はじめの位置）
+  final List<(int, int)> rocks;
+
+  /// 地面に落ちている、きらきら光るもの
+  final List<(int, int)> items;
 
   final OverworldArea area;
   final List<String> rows;
@@ -168,7 +178,7 @@ class OverworldMapData {
 
   /// 歩けるマス
   bool walkable(int col, int row) =>
-      const {'.', 'B'}.contains(tileAt(col, row));
+      const {'.', 'B', 'g'}.contains(tileAt(col, row));
 
   /// [side] の切れ目から来たときに立つマス（切れ目の少し内側）
   (int, int) entryFrom(Side side) {
@@ -458,6 +468,102 @@ class _Generator {
   final List<OverworldLandmark> landmarks = [];
   final List<OverworldNpc> npcs = [];
   final List<OverworldExit> exits = [];
+  final List<(int, int)> rocks = [];
+  final List<(int, int)> items = [];
+
+  bool _nearExit(int x, int y, int d) => exits.any((e) {
+        final (ex, ey) = _exitCell(e);
+        return (ex - x).abs() + (ey - y).abs() < d;
+      });
+
+  /// 歩ける地面がすべてつながっているか（[blocked] は通れないものとして調べる）
+  bool _allConnected([Set<(int, int)> blocked = const {}]) {
+    (int, int)? start;
+    var total = 0;
+    for (var y = 0; y < h; y++) {
+      for (var x = 0; x < w; x++) {
+        final c = g[y][x];
+        if ((c == '.' || c == 'B' || c == 'g') && !blocked.contains((x, y))) {
+          total++;
+          start ??= (x, y);
+        }
+      }
+    }
+    if (start == null) return true;
+    final seen = <(int, int)>{start};
+    final q = Queue<(int, int)>()..add(start);
+    while (q.isNotEmpty) {
+      final (x, y) = q.removeFirst();
+      for (final (dx, dy) in const [(1, 0), (-1, 0), (0, 1), (0, -1)]) {
+        final n = (x + dx, y + dy);
+        if (n.$1 < 0 || n.$2 < 0 || n.$1 >= w || n.$2 >= h) continue;
+        final c = g[n.$2][n.$1];
+        if ((c == '.' || c == 'B' || c == 'g') &&
+            !blocked.contains(n) &&
+            seen.add(n)) {
+          q.add(n);
+        }
+      }
+    }
+    return seen.length == total;
+  }
+
+  /// 道の楽しみ：草むら・段差・押せる岩・落とし物
+  void _extras() {
+    // 草むら（魔物がひそむ）
+    final patches = 3 + _r(4);
+    for (var i = 0; i < patches; i++) {
+      final cx = 4 + _r(w - 8), cy = 4 + _r(h - 8);
+      final rx = 2 + _r(3), ry = 1 + _r(3);
+      for (var y = cy - ry; y <= cy + ry; y++) {
+        for (var x = cx - rx; x <= cx + rx; x++) {
+          if (x < 1 || y < 1 || x >= w - 1 || y >= h - 1) continue;
+          final dx = (x - cx) / (rx + 0.5), dy = (y - cy) / (ry + 0.5);
+          if (dx * dx + dy * dy > 1 || g[y][x] != '.') continue;
+          if (_nearExit(x, y, 4)) continue;
+          g[y][x] = 'g';
+        }
+      }
+    }
+    // 段差（飛びおりられる。まわり道があるところだけ）
+    var ledges = 0;
+    for (var tries = 0; tries < 40 && ledges < 3; tries++) {
+      final y = 4 + _r(h - 9), x0 = 2 + _r(w - 9), len = 3 + _r(3);
+      final cells = [for (var x = x0; x < x0 + len; x++) (x, y)];
+      final ok = cells.every((c) {
+        final (x, yy) = c;
+        bool floor(int a, int b) => g[b][a] == '.' || g[b][a] == 'g';
+        return floor(x, yy) && floor(x, yy - 1) && floor(x, yy + 1);
+      });
+      if (!ok || cells.any((c) => _nearExit(c.$1, c.$2, 5))) continue;
+      for (final (x, yy) in cells) {
+        g[yy][x] = 'J';
+      }
+      if (_allConnected()) {
+        ledges++;
+      } else {
+        for (final (x, yy) in cells) {
+          g[yy][x] = '.';
+        }
+      }
+    }
+    // 押せる岩（どかさなくても先へ進める場所だけ）
+    for (var tries = 0; tries < 60 && rocks.length < 3; tries++) {
+      final x = 3 + _r(w - 6), y = 3 + _r(h - 6);
+      if (g[y][x] != '.' || _nearExit(x, y, 6) || rocks.contains((x, y))) {
+        continue;
+      }
+      if (_allConnected({...rocks, (x, y)})) rocks.add((x, y));
+    }
+    // 落とし物（きらきら光る）
+    for (var tries = 0; tries < 80 && items.length < 3; tries++) {
+      final x = 2 + _r(w - 4), y = 2 + _r(h - 4);
+      if (g[y][x] != '.' && g[y][x] != 'g') continue;
+      if (_nearExit(x, y, 8) || rocks.contains((x, y))) continue;
+      if (items.any((i) => (i.$1 - x).abs() + (i.$2 - y).abs() < 8)) continue;
+      items.add((x, y));
+    }
+  }
 
   int _r(int n) {
     _seed = (_seed * 1103515245 + 12345) & 0x7fffffff;
@@ -514,11 +620,13 @@ class _Generator {
       _wild();
     }
     _connect();
+    if (!area.kind.isTown) _extras();
     final spawn = <(int, int)>[];
     if (!area.kind.isTown) {
       for (var y = 2; y < h - 2; y++) {
         for (var x = 2; x < w - 2; x++) {
-          if (g[y][x] != '.') continue;
+          if (g[y][x] != '.' && g[y][x] != 'g') continue;
+          if (rocks.contains((x, y))) continue;
           // 入口のすぐそばには出さない
           final nearExit = exits.any((e) {
             final (ex, ey) = _exitCell(e);
@@ -537,6 +645,8 @@ class _Generator {
       npcs: npcs,
       spawnCells: spawn,
       signText: _signText(links),
+      rocks: rocks,
+      items: items,
     );
   }
 
@@ -787,7 +897,7 @@ class _Generator {
         final n = (x + dx, y + dy);
         if (n.$1 < 0 || n.$2 < 0 || n.$1 >= w || n.$2 >= h) continue;
         final c = g[n.$2][n.$1];
-        if ((c == '.' || c == 'B') && seen.add(n)) q.add(n);
+        if ((c == '.' || c == 'B' || c == 'g') && seen.add(n)) q.add(n);
       }
     }
     return seen;

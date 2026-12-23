@@ -209,7 +209,7 @@ class OverworldArt {
 
   bool _pass(int x, int y) {
     final c = _tile(x, y);
-    return c == '.' || c == 'B' || c == 'N';
+    return c == '.' || c == 'B' || c == 'N' || c == 'g';
   }
 
   /// 広場から出口・宿・門へ、くねった道をつなぐ
@@ -549,6 +549,7 @@ class OverworldArt {
     final y1 = min(h - 1, (view.bottom / _t).ceil());
     _details(c, x0, x1, y0, y1);
     _bridges(c, x0, x1, y0, y1);
+    _ledges(c, x0, x1, y0, y1);
     final near = view.inflate(_t * 3);
     for (final o in _objects) {
       if (o.bounds.overlaps(near)) _shadowOf(c, o);
@@ -569,6 +570,11 @@ class OverworldArt {
         if (ch == 'L') continue;
         final b = _biomes[y * w + x];
         final s = y * 977 + x * 131;
+        if (ch == 'g') {
+          misc.add(() => _tallGrass(c, x, y, b));
+          continue;
+        }
+        if (ch == 'J') continue;
         // 道の小石
         for (var k = 0; k < 3; k++) {
           final px = x + _h(s, k, 3), py = y + _h(s, k, 4);
@@ -938,6 +944,116 @@ class OverworldArt {
         c.drawRect(
           Rect.fromLTWH(deck.left, deck.top, deck.width, 1.2),
           ui.Paint()..color = _c(0xFFFFFF, 0.2),
+        );
+      }
+    }
+  }
+
+  /// 草むら：背の高い草のかたまり
+  void _tallGrass(ui.Canvas c, int x, int y, _Biome b) {
+    final dry = b.kind == _Ground.sand;
+    final cool = b.kind == _Ground.rock;
+    final dark = dry ? 0x8A7A3A : (cool ? 0x2E5A6A : 0x2C5A22);
+    final mid = dry ? 0xB8A050 : (cool ? 0x4A8A9A : 0x4C8A30);
+    final light = dry ? 0xE0CC7A : (cool ? 0x8AD0D8 : 0x8CC456);
+    final s = y * 389 + x * 71;
+    // 下の暗いかげ
+    c.drawOval(
+      Rect.fromLTWH(x * _t, y * _t, _t, _t).inflate(5),
+      ui.Paint()
+        ..color = _c(dark, 0.22)
+        ..maskFilter = _blur,
+    );
+    final paths = [ui.Path(), ui.Path(), ui.Path()];
+    for (var k = 0; k < 14; k++) {
+      final rx = (x + _h(s, k, 1)) * _t;
+      final ry = (y + 0.35 + _h(s, k, 2) * 0.65) * _t;
+      final hgt = 9 + _h(s, k, 3) * 8;
+      final lean = (_h(s, k, 4) - 0.5) * 6;
+      final p = paths[(_h(s, k, 5) * 3).floor()];
+      for (final off in const [-2.0, 0.0, 2.0]) {
+        p
+          ..moveTo(rx + off, ry)
+          ..quadraticBezierTo(
+            rx + off + lean * 0.3,
+            ry - hgt * 0.6,
+            rx + off * 1.6 + lean,
+            ry - hgt + off.abs(),
+          );
+      }
+    }
+    final st = ui.Paint()
+      ..style = ui.PaintingStyle.stroke
+      ..strokeWidth = 1.5
+      ..strokeCap = ui.StrokeCap.round;
+    for (final (i, col) in [dark, mid, light].indexed) {
+      c.drawPath(paths[i], st..color = _c(col));
+    }
+  }
+
+  /// 段差：北から南へ飛びおりられるがけ
+  void _ledges(ui.Canvas c, int x0, int x1, int y0, int y1) {
+    for (var y = y0; y <= y1; y++) {
+      for (var x = x0; x <= x1; x++) {
+        if (data.rows[y][x] != 'J') continue;
+        final b = _biomes[y * w + x];
+        final (top, face) = switch (b.kind) {
+          _Ground.sand => (0xD9B06A, 0x9C7444),
+          _Ground.rock => (0x6E7A90, 0x3A4252),
+          _ => (0x8A6A44, 0x5A4230),
+        };
+        final left = x * _t, lip = y * _t + _t * 0.5;
+        final leftOpen = x == 0 || data.rows[y][x - 1] != 'J';
+        final rightOpen = x == w - 1 || data.rows[y][x + 1] != 'J';
+        final faceRect = Rect.fromLTRB(
+          left + (leftOpen ? 3 : 0),
+          lip,
+          left + _t - (rightOpen ? 3 : 0),
+          lip + _t * 0.34,
+        );
+        // がけの影
+        c.drawRect(
+          Rect.fromLTWH(faceRect.left, faceRect.bottom, faceRect.width, 6),
+          ui.Paint()
+            ..shader = ui.Gradient.linear(
+              Offset(0, faceRect.bottom),
+              Offset(0, faceRect.bottom + 6),
+              [_c(0x000000, 0.28), _c(0x000000, 0)],
+            ),
+        );
+        c.drawRRect(
+          RRect.fromRectAndRadius(faceRect, const Radius.circular(3)),
+          ui.Paint()
+            ..shader = ui.Gradient.linear(
+              faceRect.topCenter,
+              faceRect.bottomCenter,
+              [_c(top), _c(face)],
+            ),
+        );
+        // 地層の線
+        for (final f in const [0.4, 0.72]) {
+          final yy = faceRect.top + faceRect.height * f;
+          c.drawLine(
+            Offset(faceRect.left + 2, yy),
+            Offset(faceRect.right - 2, yy),
+            ui.Paint()
+              ..color = _c(face, 0.7)
+              ..strokeWidth = 0.8,
+          );
+        }
+        // 上のふち（草のへり）
+        final rim = ui.Path()..moveTo(faceRect.left, lip + 1);
+        for (var k = 0; k <= 6; k++) {
+          final xx = faceRect.left + faceRect.width * k / 6;
+          rim.lineTo(xx, lip + (k.isEven ? -1.5 : 2));
+        }
+        c.drawPath(
+          rim,
+          ui.Paint()
+            ..style = ui.PaintingStyle.stroke
+            ..strokeWidth = 2.4
+            ..strokeCap = ui.StrokeCap.round
+            ..color = _c(_mixInt(b.dark, 0x000000, 0.1)),
         );
       }
     }
