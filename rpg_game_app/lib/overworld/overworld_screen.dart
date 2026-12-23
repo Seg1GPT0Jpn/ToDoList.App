@@ -29,6 +29,12 @@ class OverworldScreen extends StatefulWidget {
   /// 最後に休んだ宿の場所（負けたらここから）
   static const innKey = 'overworld_inn_v1';
 
+  /// 場所ごとに道の魔物に勝った数（頼みごと用）
+  static const winsKey = 'overworld_wins_v1';
+
+  /// はじめの案内を見た
+  static const introKey = 'overworld_intro_v1';
+
   /// テスト用：最後に作ったゲーム
   @visibleForTesting
   static OverworldGame? debugLastGame;
@@ -82,6 +88,7 @@ class _OverworldScreenState extends State<OverworldScreen> {
   @override
   void dispose() {
     _bannerTimer?.cancel();
+    _arrivalTimer?.cancel();
     _savePos();
     _focus.dispose();
     super.dispose();
@@ -126,6 +133,29 @@ class _OverworldScreenState extends State<OverworldScreen> {
             (int.tryParse(x) ?? -1, int.tryParse(y) ?? -1),
       },
       onItem: _onItem,
+      allowExit: (e) =>
+          Journey.canEnter(_progressCache, Overworld.area(e.target)),
+      onBlockedExit: (e) {
+        final next = Overworld.area(e.target);
+        final need = Journey.requiredBadges(next);
+        _say([
+          'この先は「${next.name}」。強い魔物がいるので、町の人に止められた。',
+          'バッジが$need個あれば通れる。（いま${Journey.badgeCount(_progressCache)}個）',
+        ]);
+      },
+      lockedExits: {
+        for (final e in data.exits)
+          if (!Journey.canEnter(_progressCache, Overworld.area(e.target)))
+            e.side: Journey.requiredBadges(Overworld.area(e.target)),
+      },
+      questNpc: switch (Journey.questOf(_areaId)) {
+        final q?
+            when !Journey.questDone(_progressCache, q) &&
+                data.npcs.isNotEmpty =>
+          (data.npcs.first.col, data.npcs.first.row),
+        _ => null,
+      },
+      masterColor: Journey.masterOf(_areaId)?.color,
     );
     _banner = true;
     _bannerTimer?.cancel();
@@ -224,6 +254,12 @@ class _OverworldScreenState extends State<OverworldScreen> {
 
   /// 勝ったあと：連れている仲間が育ち、倒した魔物が仲間になりたがることがある
   Future<void> _afterWin(WildMonster m, BattleSummary s) async {
+    final wins = _wins();
+    wins[_areaId] = (wins[_areaId] ?? 0) + 1;
+    await _services.personalBooks.prefs.setString(
+      OverworldScreen.winsKey,
+      jsonEncode(wins),
+    );
     var p = await _services.repository.load();
     final (grown, growth) = TsukumoBox.gainExp(
       p,
@@ -276,7 +312,292 @@ class _OverworldScreenState extends State<OverworldScreen> {
         _enter();
         _banner = true;
       });
+      _arrival();
     });
+  }
+
+  /// 場所に着いたときの出来事（はじめの案内・ライバル）
+  Timer? _arrivalTimer;
+
+  void _arrival([int tries = 0]) {
+    _arrivalTimer?.cancel();
+    _arrivalTimer = Timer(const Duration(milliseconds: 900), () async {
+      if (!mounted || _lines.isNotEmpty) return;
+      // 地図の準備ができるまで待つ
+      if (!(_game?.isLoaded ?? false)) {
+        if (tries < 10) _arrival(tries + 1);
+        return;
+      }
+      final prefs = _services.personalBooks.prefs;
+      if (_areaId == Overworld.startId &&
+          !(prefs.getBool(OverworldScreen.introKey) ?? false)) {
+        await prefs.setBool(OverworldScreen.introKey, true);
+        _game?.showVisitor(0xFF3F7A6A);
+        _sayThen([
+          'ようこそ、ツヅリ大陸へ。わたしは旅の案内人、シオリ。',
+          'この大陸には7つの町があって、それぞれに「町の主」がいるの。',
+          '主に勝つとバッジがもらえる。バッジが多いほど、強い魔物のいる遠くの場所へ行けるわ。',
+          '道の魔物に勝つと、仲間の「つくも」になってくれることもある。',
+          'まずは南の「ことばの小道」を通って、「ことばの町」の主に会いに行ってみて！',
+        ], () => _game?.hideVisitor());
+        return;
+      }
+      final rival = Journey.rivalAt(_progressCache, _areaId);
+      if (rival != null) _meetRival(rival);
+    });
+  }
+
+  /// 話し終わったら [then] をする
+  VoidCallback? _afterLines;
+
+  void _sayThen(List<String> lines, VoidCallback then) {
+    _say(lines);
+    _afterLines = then;
+  }
+
+  /// 町の主・ライバルとのバトル（問題はその国の、クリアしたエリアから）
+  Future<BattleSummary?> _fight({
+    required String worldId,
+    required EnemyDef enemy,
+    required int level,
+    double hpRate = 1,
+  }) async {
+    final world = RpgCatalog.world(worldId);
+    final progress = await _services.repository.load();
+    if (!mounted) return null;
+    final stages = world.stages.where((s) => s.order > 0).toList();
+    if (stages.isEmpty) return null;
+    final cleared = [
+      for (final s in stages)
+        if (progress.clearedStageIds.contains(s.id)) s,
+    ];
+    final sources = cleared.isNotEmpty
+        ? cleared
+        : stages.where((s) => s.order <= 2).toList();
+    final src = sources[Random().nextInt(sources.length)];
+    final base = PlayerStats.forLevel(level);
+    final stage = _wildStage(
+      Overworld.area(_areaId),
+      WildKind(
+        enemy: enemy.copyWith(
+          maxHp: max(1, (base.attack * (3.2 + level / 25) * hpRate).round()),
+          attack: max(1, (base.maxHp * 0.12 + base.defense / 2).round()),
+        ),
+        source: src,
+      ),
+      keepEnemy: true,
+      worldId: worldId,
+      level: level,
+    );
+    final pool = await _services.loadStagePool(stage);
+    if (!mounted || pool == null || pool.questions.isEmpty) return null;
+    BattleSummary? summary;
+    _game?.frozen = true;
+    _services.music.se('se_boss_appear');
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => BattleScreen(
+          world: world,
+          stage: stage,
+          questions: pool.questions,
+          progress: progress,
+          mode: BattleMode.wild,
+          relativePower: true,
+          onFinished: (s) => summary = s,
+        ),
+      ),
+    );
+    return summary;
+  }
+
+  bool _playable(String worldId) =>
+      _services.unlock.availabilityOf(
+        _progressCache,
+        RpgCatalog.world(worldId),
+      ) ==
+      WorldAvailability.playable;
+
+  Future<void> _meetRival(RivalMeeting r) async {
+    _game?.showVisitor(0xFF2E5AAC);
+    _sayThen(['？？？「おーい！」', ...r.lines], () async {
+      final worldId = _area.worldId != null && _playable(_area.worldId!)
+          ? _area.worldId!
+          : 'english';
+      final s = await _fight(
+        worldId: worldId,
+        enemy: EnemyDef(
+          id: 'rival_${r.id}',
+          name: 'カイのつくも',
+          maxHp: 1,
+          attack: 1,
+          look: r.look,
+          color: r.color,
+          introLine: 'いけっ、おれのつくも！',
+          defeatLine: 'うそだろ…！',
+        ),
+        level: _area.level + 1,
+        hpRate: 1.3,
+      );
+      if (!mounted) return;
+      _game?.hideVisitor();
+      if (s?.won ?? false) {
+        var p = await _services.repository.load();
+        p = Journey.beatRival(p, r);
+        p = Progression.addExp(p, _area.level * 20).progress;
+        await _services.repository.save(p);
+        _progressCache = p;
+        if (mounted) _say(['カイ「${r.after}」', '冒険の経験値 +${_area.level * 20}']);
+      } else {
+        _game?.resume();
+        if (mounted) _say(['カイ「へへっ、おれの勝ち！ また勝負しような！」']);
+      }
+    });
+  }
+
+  /// 町の主に話しかけた
+  Future<void> _talkMaster() async {
+    final m = Journey.masterOf(_areaId);
+    if (m == null) return;
+    final worldId = _area.worldId!;
+    if (Journey.hasBadge(_progressCache, m.townId)) {
+      _say(['${m.name}「${m.badge}を持つ者よ。ほかの町の主にも挑んでみなさい。」']);
+      return;
+    }
+    if (!_playable(worldId)) {
+      final world = RpgCatalog.world(worldId);
+      _say([
+        '${m.name}「わたしと戦うには、「${world.name}」の問題を解けるようにしておいで。」',
+        '（ホームから「${world.name}」を開く：購入・コード）',
+      ]);
+      return;
+    }
+    _sayThen([for (final l in m.greeting) '${m.name}「$l」'], () async {
+      final s = await _fight(
+        worldId: worldId,
+        enemy: EnemyDef(
+          id: 'master_${m.townId}',
+          name: '${m.name}のつくも',
+          maxHp: 1,
+          attack: 1,
+          look: m.look,
+          color: m.color,
+          introLine: 'さあ、来なさい！',
+          defeatLine: 'みごとだ…！',
+        ),
+        level: _area.level + 4,
+        hpRate: 1.8,
+      );
+      if (!mounted) return;
+      if (s?.won ?? false) {
+        var p = await _services.repository.load();
+        p = Journey.awardBadge(p, m.townId);
+        final exp = _area.level * 25;
+        p = Progression.addExp(p, exp).progress;
+        await _services.repository.save(p);
+        _progressCache = p;
+        if (!mounted) return;
+        _services.music.se('se_level_up');
+        _sayThen(
+          [
+            '${m.name}「${m.defeat}」',
+            '「${m.badge}」を手に入れた！（バッジ ${Journey.badgeCount(p)}/${Journey.masters.length}）',
+            '冒険の経験値 +$exp',
+          ],
+          () {
+            // 出口の札（必要なバッジ）を新しくする
+            setState(() {
+              _start = _game?.player.cell ?? _start;
+              _enter();
+            });
+          },
+        );
+      } else {
+        _game?.resume();
+        _say(['${m.name}「まだまだだね。力をつけて、また来なさい。」']);
+      }
+    });
+  }
+
+  /// 頼みごとのある住人に話しかけた
+  Future<void> _talkQuest(TownQuest q) async {
+    final prefs = _services.personalBooks.prefs;
+    final wins = _wins();
+    final items =
+        (prefs.getStringList(OverworldScreen.itemsKey) ?? const []).length;
+    final now = Journey.questProgress(
+      _progressCache,
+      q,
+      wins: wins,
+      items: items,
+    );
+    if (now < q.count) {
+      final unit = switch (q.kind) {
+        TownQuestKind.defeat => '体',
+        TownQuestKind.items => '個',
+        TownQuestKind.tsukumo => 'Lv',
+      };
+      _say([
+        q.ask,
+        q.kind == TownQuestKind.tsukumo
+            ? '（いま連れている中でいちばん高いのは Lv$now）'
+            : '（いま $now / ${q.count}$unit）',
+      ]);
+      return;
+    }
+    var p = await _services.repository.load();
+    p = Journey.finishQuest(p, q);
+    p = Progression.addExp(p, q.rewardExp).progress;
+    final (grown, growth) = TsukumoBox.gainExp(p, q.rewardExp ~/ 2);
+    p = grown;
+    await _services.repository.save(p);
+    _progressCache = p;
+    if (!mounted) return;
+    _services.music.se('se_level_up');
+    _sayThen(
+      [
+        'ありがとう！ 本当に助かったよ！',
+        'お礼に、冒険の経験値 +${q.rewardExp}${growth.isEmpty ? '' : '　つくもの経験値 +${q.rewardExp ~/ 2}'}',
+      ],
+      () {
+        setState(() {
+          _start = _game?.player.cell ?? _start;
+          _enter();
+        });
+      },
+    );
+    if (growth.any((g) => g.leveledUp)) {
+      await showGrowthDialog(context, growth);
+    }
+  }
+
+  Map<String, int> _wins() {
+    try {
+      final m = jsonDecode(
+        _services.personalBooks.prefs.getString(OverworldScreen.winsKey) ??
+            '{}',
+      ) as Map<String, dynamic>;
+      return {for (final e in m.entries) e.key: (e.value as num).toInt()};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  /// 次にやること（画面の上に出す）
+  String _goal() {
+    final p = _progressCache;
+    final n = Journey.badgeCount(p);
+    final total = Journey.masters.length;
+    if (!p.fieldFlags.contains(Journey.rivals.first.flag) && n == 0) {
+      return '南の「ことばの小道」へ行ってみよう';
+    }
+    for (final m in Journey.masters) {
+      if (Journey.hasBadge(p, m.townId)) continue;
+      if (!Journey.canEnter(p, m.town)) continue;
+      if (!_playable(m.town.worldId!)) continue;
+      return '「${m.town.name}」の主に挑もう（バッジ $n/$total）';
+    }
+    if (n >= total) return 'すべてのバッジを集めた！ 大陸の英雄だ';
+    return '道の魔物と戦って力をつけよう（バッジ $n/$total）';
   }
 
   void _onExit(OverworldExit exit) {
@@ -287,6 +608,7 @@ class _OverworldScreenState extends State<OverworldScreen> {
       _start = data.entryFrom(exit.side.opposite);
       _enter();
     });
+    _arrival();
   }
 
   Future<void> _onEncounter(WildMonster m) async {
@@ -343,16 +665,24 @@ class _OverworldScreenState extends State<OverworldScreen> {
   }
 
   /// 道の魔物のバトル（強さは場所の目安のレベルで決まる。エリアのクリアにはならない）
-  StageDef _wildStage(OverworldArea area, WildKind k) {
+  StageDef _wildStage(
+    OverworldArea area,
+    WildKind k, {
+    bool keepEnemy = false,
+    String? worldId,
+    int? level,
+  }) {
     final base = PlayerStats.forLevel(area.level);
     final s = k.source;
-    final enemy = k.enemy.copyWith(
-      maxHp: max(1, (base.attack * (3.2 + area.level / 25)).round()),
-      attack: max(1, (base.maxHp * 0.12 + base.defense / 2).round()),
-    );
+    final enemy = keepEnemy
+        ? k.enemy
+        : k.enemy.copyWith(
+            maxHp: max(1, (base.attack * (3.2 + area.level / 25)).round()),
+            attack: max(1, (base.maxHp * 0.12 + base.defense / 2).round()),
+          );
     return StageDef(
       id: 'wild_${area.id}',
-      worldId: area.worldId!,
+      worldId: worldId ?? area.worldId!,
       order: s.order,
       name: area.name,
       enemy: enemy,
@@ -361,7 +691,7 @@ class _OverworldScreenState extends State<OverworldScreen> {
       timeLimitSeconds: s.timeLimitSeconds,
       readingTimeLimitSeconds: s.readingTimeLimitSeconds,
       region: s.region,
-      recommendedLevel: area.level,
+      recommendedLevel: level ?? area.level,
       grammarTheme: s.grammarTheme,
       vocabLevel: s.vocabLevel,
       branch: s.branch,
@@ -373,7 +703,19 @@ class _OverworldScreenState extends State<OverworldScreen> {
     final g = _game!;
     switch (thing) {
       case OverworldThing.npc:
+        final q = Journey.questOf(_areaId);
+        final data = Overworld.mapOf(_areaId);
+        if (q != null &&
+            npc != null &&
+            data.npcs.isNotEmpty &&
+            npc == data.npcs.first &&
+            !Journey.questDone(_progressCache, q)) {
+          await _talkQuest(q);
+          return;
+        }
         _say(npc?.lines ?? const ['……']);
+      case OverworldThing.master:
+        await _talkMaster();
       case OverworldThing.sign:
         _say(Overworld.mapOf(_areaId).signText.split('\n'));
       case OverworldThing.inn:
@@ -410,8 +752,11 @@ class _OverworldScreenState extends State<OverworldScreen> {
       if (_lines.isNotEmpty) _lines.removeAt(0);
     });
     if (_lines.isEmpty) {
+      final then = _afterLines;
+      _afterLines = null;
       _game?.resume();
       _focus.requestFocus();
+      then?.call();
     }
   }
 
@@ -544,6 +889,49 @@ class _OverworldScreenState extends State<OverworldScreen> {
                       onTap: _openMap,
                     ),
                   ],
+                ),
+              ),
+            ),
+            // 次にやること
+            SafeArea(
+              child: Align(
+                alignment: Alignment.topCenter,
+                child: Padding(
+                  padding: const EdgeInsets.only(top: 58, left: 16, right: 16),
+                  child: IgnorePointer(
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 12,
+                        vertical: 6,
+                      ),
+                      decoration: BoxDecoration(
+                        color: const Color(0xB3201C2A),
+                        borderRadius: BorderRadius.circular(14),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          const Icon(
+                            Icons.flag,
+                            size: 15,
+                            color: Color(0xFFF2C94C),
+                          ),
+                          const SizedBox(width: 6),
+                          Flexible(
+                            child: Text(
+                              _goal(),
+                              key: const ValueKey('ow-goal'),
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontSize: 12,
+                              ),
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
                 ),
               ),
             ),

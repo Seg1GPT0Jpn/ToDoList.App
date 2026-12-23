@@ -1170,7 +1170,32 @@ class OverworldArt {
 
   void _treeFor(ui.Canvas c, _Obj o, double cx, double base, double seed) {
     final b = _biomes[o.row * w + o.col];
-    final jx = (_h(seed, 1, 2) - 0.5) * 5;
+    // 森の奥（まわりがみな木）は、位置と大きさをばらつかせて、並木に見えないようにする
+    var inner = true;
+    for (final (dx, dy) in const [(1, 0), (-1, 0), (0, 1), (0, -1)]) {
+      if (_tile(o.col + dx, o.row + dy) != 'T') inner = false;
+    }
+    final jx = (_h(seed, 1, 2) - 0.5) * (inner ? 16 : 5);
+    base += inner ? (_h(seed, 2, 7) - 0.5) * 12 : 0;
+    final grow = inner ? 0.85 + _h(seed, 4, 9) * 0.5 : 1.0;
+    if (inner && _h(seed, 6, 1) < 0.12) return; // ところどころ木のない地面
+    c.save();
+    c.translate(cx + jx, base);
+    c.scale(grow);
+    c.translate(-(cx + jx), -base);
+    _treeKind(c, o, b, cx, base, seed, jx);
+    c.restore();
+  }
+
+  void _treeKind(
+    ui.Canvas c,
+    _Obj o,
+    _Biome b,
+    double cx,
+    double base,
+    double seed,
+    double jx,
+  ) {
     switch (b.kind) {
       case _Ground.sand:
         if (_h(seed, 3, 4) < 0.35) {

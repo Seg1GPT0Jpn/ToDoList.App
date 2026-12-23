@@ -129,6 +129,8 @@ class RecordMerge {
       claimedRewards: {...base.claimedRewards, ...other.claimedRewards},
       masteryExp: _maxMap(base.masteryExp, other.masteryExp),
       masteryVersion: max(base.masteryVersion, other.masteryVersion),
+      // バッジ・ライバル・頼みごと・開けた扉などは、どちらかで済んでいれば済み
+      fieldFlags: {...base.fieldFlags, ...other.fieldFlags},
       tsukumo: TsukumoBox.merge(base.tsukumo, other.tsukumo),
       tsukumoParty:
           base.tsukumoParty.isNotEmpty ? base.tsukumoParty : other.tsukumoParty,

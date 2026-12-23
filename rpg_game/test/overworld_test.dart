@@ -80,7 +80,8 @@ void main() {
       }
       for (var y = 0; y < m.height; y++) {
         for (var x = 0; x < m.width; x++) {
-          if (!const {'I', 'O', 'S', 'N'}.contains(m.tileAt(x, y))) continue;
+          if (!const {'I', 'O', 'S', 'N', 'M'}.contains(m.tileAt(x, y)))
+            continue;
           final near = [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)];
           expect(near.any(reach.contains), isTrue,
               reason: '${a.id} ${m.tileAt(x, y)} ($x,$y)');

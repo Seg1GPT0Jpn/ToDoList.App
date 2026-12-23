@@ -17,6 +17,13 @@ Future<OverworldGame> _open(WidgetTester t, String area, (int, int) at) async {
     size: const Size(420, 900),
     prefs: {
       OverworldScreen.posKey: jsonEncode({'a': area, 'x': at.$1, 'y': at.$2}),
+      // はじめの案内・ライバルは済ませておく（歩くのを止めないように）
+      OverworldScreen.introKey: true,
+      'rpg_progress_v1': jsonEncode(
+        const RpgProgress(
+          fieldFlags: {'rival:first', 'rival:second', 'rival:third'},
+        ).toMap(),
+      ),
     },
   );
   // 地面の絵を作り終えるまで待つ
@@ -28,6 +35,7 @@ Future<OverworldGame> _open(WidgetTester t, String area, (int, int) at) async {
   }
   final g = OverworldScreen.debugLastGame!;
   expect(g.isLoaded, isTrue);
+  g.ambushChance = 0;
   return g;
 }
 
@@ -111,6 +119,20 @@ void main() {
     await _frames(t, 12);
     expect(g.player.swimming, isTrue);
     expect(g.player.cell.$1, greaterThan(shore.$1));
+    expect(t.takeException(), isNull);
+  });
+
+  testWidgets('バッジが足りない場所へは出られず、必要な数を教えてくれる', (t) async {
+    final m = Overworld.mapOf(Overworld.startId);
+    final north = m.exits.firstWhere((e) => e.side == Side.north);
+    final g = await _open(t, Overworld.startId, (north.middle, 1));
+    expect(Overworld.area(north.target).level, greaterThan(8));
+    g.stick = Vector2(0, -0.6);
+    await _frames(t, 20);
+    g.stick = Vector2.zero();
+    await _frames(t, 4);
+    expect(find.textContaining('町の人に止められた'), findsOneWidget);
+    expect(g.player.cell.$2, greaterThanOrEqualTo(0));
     expect(t.takeException(), isNull);
   });
 }

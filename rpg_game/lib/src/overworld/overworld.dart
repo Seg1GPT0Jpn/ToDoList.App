@@ -135,6 +135,7 @@ class OverworldExit {
 ///   .  地面（歩ける）   T  木・岩など（地面の種類で変わる。通れない）
 ///   ~  水（通れない）   B  橋（歩ける）   #  がけ・壁（通れない）
 ///   L  目印（家・噴水など。通れない）   I  宿   O  試練の門   S  看板   N  住人
+///   M  町の主（勝つとバッジ）
 ///   g  草むら（歩ける。魔物がひそんでいる）
 ///   J  段差（北から南へ飛びおりるだけ。のぼれない）
 class OverworldMapData {
@@ -556,7 +557,7 @@ class _Generator {
       if (_allConnected({...rocks, (x, y)})) rocks.add((x, y));
     }
     // 落とし物（きらきら光る）
-    for (var tries = 0; tries < 80 && items.length < 3; tries++) {
+    for (var tries = 0; tries < 80 && items.length < 5; tries++) {
       final x = 2 + _r(w - 4), y = 2 + _r(h - 4);
       if (g[y][x] != '.' && g[y][x] != 'g') continue;
       if (_nearExit(x, y, 8) || rocks.contains((x, y))) continue;
@@ -621,6 +622,21 @@ class _Generator {
     }
     _connect();
     if (!area.kind.isTown) _extras();
+    // 最後に、行けなくなった地面があれば森にもどす（閉じこめられる場所をつくらない）
+    final reach = _reach(_exitCell(exits.first));
+    for (var y = 0; y < h; y++) {
+      for (var x = 0; x < w; x++) {
+        final t = g[y][x];
+        if ((t == '.' || t == 'B' || t == 'g') && !reach.contains((x, y))) {
+          g[y][x] = 'T';
+        }
+      }
+    }
+    // 森にうもれた落とし物は消す
+    items.removeWhere((c) {
+      final t = g[c.$2][c.$1];
+      return t != '.' && t != 'g';
+    });
     final spawn = <(int, int)>[];
     if (!area.kind.isTown) {
       for (var y = 2; y < h - 2; y++) {
@@ -706,6 +722,8 @@ class _Generator {
     _put(cx - 4, cy - 5, 'I');
     if (area.worldId != null) _put(cx + 4, cy + 5, 'O');
     _put(cx + 2, cy - 2, 'S');
+    // 町の主（教科の町だけ。宿の向かい）
+    if (area.worldId != null) _put(cx + 4, cy - 5, 'M');
     // 家
     final spots = [
       (cx - 12, cy - 8),
@@ -759,35 +777,119 @@ class _Generator {
   }
 
   /// 道・森など：地面の種類に合わせて、木・岩・水を置く
+  /// 道の場所：森をくりぬいて、くねった本道・広場・寄り道・川をつくる。
+  /// （ただ木を散らすと、どこも同じ景色の広い原っぱになってしまうため）
   void _wild() {
-    final density = switch (area.kind) {
-      AreaKind.forest => 26,
-      AreaKind.valley => 18,
-      AreaKind.plateau => 9,
-      AreaKind.hill => 11,
-      AreaKind.lakeside => 8,
-      _ => 12,
-    };
-    // かたまりで置く（林・岩場）
-    final clusters = (w * h * density / 100 / 7).round();
-    for (var i = 0; i < clusters; i++) {
-      final cx = 2 + _r(w - 4), cy = 2 + _r(h - 4);
-      final n = 3 + _r(8);
-      var x = cx, y = cy;
-      for (var k = 0; k < n; k++) {
-        _put(x, y, 'T');
-        x += _r(3) - 1;
-        y += _r(3) - 1;
+    // 1) まずは全部を森（木・岩）にする
+    for (var y = 1; y < h - 1; y++) {
+      for (var x = 1; x < w - 1; x++) {
+        g[y][x] = 'T';
       }
     }
-    // 湖畔は大きな湖、ほかは小さな池
-    if (area.kind == AreaKind.lakeside) {
-      _lake(w ~/ 2, h ~/ 2, w ~/ 4, h ~/ 4);
-    } else if (area.kind != AreaKind.plateau) {
-      for (var i = 0; i < 2; i++) {
-        _lake(6 + _r(w - 12), 6 + _r(h - 12), 2 + _r(3), 2 + _r(2));
+    // 2) 本道：出口どうしを、寄り道しながらくねくねつなぐ
+    final hub = (w ~/ 2 + _r(9) - 4, h ~/ 2 + _r(7) - 3);
+    final path = <(int, int)>[];
+    for (final e in exits) {
+      final (ex, ey) = _exitCell(e);
+      final inner = switch (e.side) {
+        Side.north => (ex, 2),
+        Side.south => (ex, h - 3),
+        Side.west => (2, ey),
+        Side.east => (w - 3, ey),
+      };
+      _carveLine((ex, ey), inner, 1, path);
+      final mid = (
+        ((inner.$1 + hub.$1) ~/ 2 + _r(11) - 5).clamp(4, w - 5),
+        ((inner.$2 + hub.$2) ~/ 2 + _r(9) - 4).clamp(4, h - 5),
+      );
+      final width = 1 + _r(2);
+      _carveWander(inner, mid, width, path);
+      _carveWander(mid, hub, width, path);
+    }
+    _carveBlob(hub.$1, hub.$2, 3 + _r(2), 2 + _r(2));
+    // 3) 広場：本道のわきに、いろいろな広場をつくる
+    final features = <String>['pond', 'meadow', 'landmark', 'grove', 'plain'];
+    if (area.kind == AreaKind.lakeside) features.insert(0, 'lake');
+    final clearings = <(int, int, String)>[];
+    for (var i = 0, tries = 0; i < 5 && tries < 60; tries++) {
+      final (px, py) = path[_r(path.length)];
+      final ang = _r(8);
+      const dirs = [
+        (1, 0),
+        (1, 1),
+        (0, 1),
+        (-1, 1),
+        (-1, 0),
+        (-1, -1),
+        (0, -1),
+        (1, -1)
+      ];
+      final dist = 4 + _r(4);
+      final cx = px + dirs[ang].$1 * dist, cy = py + dirs[ang].$2 * dist;
+      final rx = 3 + _r(3), ry = 2 + _r(3);
+      if (cx - rx < 2 || cy - ry < 2 || cx + rx > w - 3 || cy + ry > h - 3) {
+        continue;
+      }
+      if (clearings.any((c) => (c.$1 - cx).abs() + (c.$2 - cy).abs() < 8)) {
+        continue;
+      }
+      final kind = features[i % features.length];
+      _carveBlob(cx, cy, rx, ry);
+      _carveLine((px, py), (cx, cy), 1, null);
+      clearings.add((cx, cy, kind));
+      i++;
+    }
+    // 4) 寄り道：細い道の先の小部屋に、落とし物
+    for (var i = 0, tries = 0; i < 3 && tries < 40; tries++) {
+      final (sx, sy) = path[_r(path.length)];
+      const dirs = [(1, 0), (-1, 0), (0, 1), (0, -1)];
+      final (dx, dy) = dirs[_r(4)];
+      final len = 4 + _r(4);
+      final ex = sx + dx * len, ey = sy + dy * len;
+      if (ex < 3 || ey < 3 || ex > w - 4 || ey > h - 4) continue;
+      if (_nearExit(ex, ey, 8)) continue;
+      // 行き止まりの先が、まだ森の中であること
+      if (g[ey][ex] != 'T') continue;
+      _carveLine((sx, sy), (ex, ey), 0, null);
+      _carveBlob(ex, ey, 1, 1);
+      items.add((ex, ey));
+      i++;
+    }
+    // 5) 川：水辺の場所は、地図を横切る川と橋
+    if (area.terrain == Terrain.river ||
+        area.terrain == Terrain.forest ||
+        area.kind == AreaKind.lakeside) {
+      _river();
+    }
+    // 6) 広場の中身
+    for (final (cx, cy, kind) in clearings) {
+      switch (kind) {
+        case 'lake':
+          _lake(cx, cy, 4, 3);
+        case 'pond':
+          if (area.kind != AreaKind.plateau) _lake(cx, cy, 2, 1 + _r(2));
+        case 'meadow':
+          // 一面の草むら（魔物がひそむ）
+          for (var y = cy - 4; y <= cy + 4; y++) {
+            for (var x = cx - 5; x <= cx + 5; x++) {
+              if (x < 1 || y < 1 || x >= w - 1 || y >= h - 1) continue;
+              if (g[y][x] == '.' && _r(6) > 0) g[y][x] = 'g';
+            }
+          }
+        case 'grove':
+          // 木立の中の小道
+          for (var k = 0; k < 6; k++) {
+            final x = cx + _r(7) - 3, y = cy + _r(5) - 2;
+            if (g[y][x] == '.' && (x - cx).abs() + (y - cy).abs() > 1) {
+              _put(x, y, 'T');
+            }
+          }
+          if (g[cy][cx] == '.') items.add((cx, cy));
+        default:
+          break;
       }
     }
+    _clearingKinds = clearings;
     // 道の目印（大きな木・地面に合う目印）
     final kinds = switch (area.terrain) {
       Terrain.forest => ['ancientTree'],
@@ -797,9 +899,21 @@ class _Generator {
       Terrain.river => ['windmill'],
       _ => ['bigTree', 'windmill'],
     };
+    final spots = [
+      for (final c in _clearingKinds)
+        if (c.$3 == 'landmark' || c.$3 == 'plain') (c.$1, c.$2),
+    ];
     for (var i = 0; i < 2; i++) {
       final kind = kinds[_r(kinds.length)];
       final bw = kind == 'pyramid' ? 3 : 2;
+      // 広場のまん中に置く（なければ、空いているところ）
+      if (i < spots.length) {
+        final (sx, sy) = spots[i];
+        if (_free(sx - 1, sy - 1, bw, 2, margin: 0)) {
+          _landmark(kind, sx - 1, sy - 1, bw, 2);
+          continue;
+        }
+      }
       for (var tries = 0; tries < 30; tries++) {
         final x = 3 + _r(w - 6 - bw), y = 3 + _r(h - 8);
         if (_free(x, y, bw, 2)) {
@@ -848,6 +962,110 @@ class _Generator {
     }
   }
 
+  List<(int, int, String)> _clearingKinds = const [];
+
+  /// まるく地面をくりぬく
+  void _carveBlob(int cx, int cy, int rx, int ry) {
+    for (var y = cy - ry - 1; y <= cy + ry + 1; y++) {
+      for (var x = cx - rx - 1; x <= cx + rx + 1; x++) {
+        if (x < 1 || y < 1 || x >= w - 1 || y >= h - 1) continue;
+        final dx = (x - cx) / (rx + 0.5), dy = (y - cy) / (ry + 0.5);
+        if (dx * dx + dy * dy <= 1.0 + (_r(10) - 5) / 30) g[y][x] = '.';
+      }
+    }
+  }
+
+  /// [r] の太さで地面をくりぬく
+  void _carveAt(int x, int y, int r, List<(int, int)>? out) {
+    for (var dy = -r; dy <= r; dy++) {
+      for (var dx = -r; dx <= r; dx++) {
+        final xx = x + dx, yy = y + dy;
+        if (xx < 1 || yy < 1 || xx >= w - 1 || yy >= h - 1) continue;
+        if (dx * dx + dy * dy > r * r + r) continue;
+        g[yy][xx] = '.';
+      }
+    }
+    out?.add((x, y));
+  }
+
+  /// まっすぐ（ななめもふくむ）くりぬく
+  void _carveLine((int, int) a, (int, int) b, int r, List<(int, int)>? out) {
+    var (x, y) = a;
+    _carveAt(x, y, r, out);
+    while ((x, y) != b) {
+      if (x != b.$1 && (y == b.$2 || _r(2) == 0)) {
+        x += (b.$1 - x).sign;
+      } else {
+        y += (b.$2 - y).sign;
+      }
+      _carveAt(x, y, r, out);
+    }
+  }
+
+  /// 寄り道しながら、くねくねとくりぬく
+  void _carveWander((int, int) a, (int, int) b, int r, List<(int, int)> out) {
+    var (x, y) = a;
+    var guard = 0;
+    while ((x - b.$1).abs() + (y - b.$2).abs() > 1 && guard++ < 400) {
+      final dx = (b.$1 - x).sign, dy = (b.$2 - y).sign;
+      final roll = _r(10);
+      if (roll < 6) {
+        // 目的地へ
+        if ((b.$1 - x).abs() > (b.$2 - y).abs()) {
+          x += dx;
+        } else {
+          y += dy;
+        }
+      } else if (roll < 8) {
+        // 横へそれる
+        if ((b.$1 - x).abs() > (b.$2 - y).abs()) {
+          y += _r(2) == 0 ? 1 : -1;
+        } else {
+          x += _r(2) == 0 ? 1 : -1;
+        }
+      } else {
+        if (dx != 0) x += dx;
+        if (dy != 0) y += dy;
+      }
+      x = x.clamp(2, w - 3);
+      y = y.clamp(2, h - 3);
+      // ところどころ太く・細く
+      _carveAt(x, y, (r + (_r(5) == 0 ? 1 : 0)).clamp(0, 3), out);
+    }
+    _carveLine((x, y), b, r, out);
+  }
+
+  /// 地図を横切る川（道と交わるところは橋）
+  void _river() {
+    final vertical = _r(2) == 0;
+    final len = vertical ? h : w;
+    var c = (vertical ? w : h) ~/ 3 + _r((vertical ? w : h) ~/ 3);
+    for (var i = 1; i < len - 1; i++) {
+      if (_r(3) == 0) c += _r(3) - 1;
+      c = c.clamp(4, (vertical ? w : h) - 5);
+      for (var k = 0; k < 2 + (_r(4) == 0 ? 1 : 0); k++) {
+        final x = vertical ? c + k : i, y = vertical ? i : c + k;
+        if (x < 1 || y < 1 || x >= w - 1 || y >= h - 1) continue;
+        if (_nearExit(x, y, 3)) continue;
+        // 橋は、あとで道をつなぐときに必要なところだけにかける
+        g[y][x] = '~';
+      }
+    }
+    // 川岸の森を少しひらいて、水辺を見せる
+    for (var y = 1; y < h - 1; y++) {
+      for (var x = 1; x < w - 1; x++) {
+        if (g[y][x] != 'T') continue;
+        final nearWater = [
+          g[y][x - 1],
+          g[y][x + 1],
+          g[y - 1][x],
+          g[y + 1][x],
+        ].contains('~');
+        if (nearWater && _r(3) > 0) g[y][x] = '.';
+      }
+    }
+  }
+
   void _lake(int cx, int cy, int rx, int ry) {
     for (var y = cy - ry; y <= cy + ry; y++) {
       for (var x = cx - rx; x <= cx + rx; x++) {
@@ -864,7 +1082,9 @@ class _Generator {
       for (final e in exits) _exitCell(e),
       for (var y = 0; y < h; y++)
         for (var x = 0; x < w; x++)
-          if (const {'I', 'O', 'S', 'N'}.contains(g[y][x])) (x, y),
+          if (const {'I', 'O', 'S', 'N', 'M'}.contains(g[y][x])) (x, y),
+      // 寄り道の先の落とし物にも行けるように
+      ...items,
     ];
     if (targets.isEmpty) return;
     final hub = (w ~/ 2, h ~/ 2 + (area.kind.isTown ? 2 : 0));
@@ -906,7 +1126,7 @@ class _Generator {
   /// [a] から [b]（建物・住人ならそのとなり）まで道を掘る。
   /// 木は切り、水には橋をかける。建物・住人は回りこむ。少しだけゆらぎを入れて、まっすぐすぎない道にする
   void _dig((int, int) a, (int, int) b) {
-    const blocked = {'L', 'I', 'O', 'S', 'N'};
+    const blocked = {'L', 'I', 'O', 'S', 'N', 'M'};
     final goalIsThing = blocked.contains(g[b.$2][b.$1]);
     bool isGoal((int, int) p) =>
         goalIsThing ? (p.$1 - b.$1).abs() + (p.$2 - b.$2).abs() == 1 : p == b;
