@@ -1,0 +1,648 @@
+{
+  "setId": "english_grammar_exam_01",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_grammar_exam_01_001",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "By the time you get home, I (   ) the dishes.",
+      "choices": [
+        "will wash",
+        "have washed",
+        "washed",
+        "will have washed"
+      ],
+      "answerIndex": 3,
+      "explanation": "未来のある時点までの完了は未来完了 will have + 過去分詞。By the time 節は現在形で未来を表す。"
+    },
+    {
+      "id": "english_grammar_exam_01_002",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I will call you as soon as I (   ) at the airport.",
+      "choices": [
+        "will arrive",
+        "arrived",
+        "arrive",
+        "would arrive"
+      ],
+      "answerIndex": 2,
+      "explanation": "時・条件の副詞節（as soon as）では、未来のことも現在形で表す。"
+    },
+    {
+      "id": "english_grammar_exam_01_003",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I don't know if he (   ) tomorrow.",
+      "choices": [
+        "comes",
+        "will come",
+        "came",
+        "has come"
+      ],
+      "answerIndex": 1,
+      "explanation": "if 節が know の目的語（名詞節「～かどうか」）なら、未来は will で表す。副詞節との区別が本質。"
+    },
+    {
+      "id": "english_grammar_exam_01_004",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) in Paris for three years before she moved to London.",
+      "choices": [
+        "had lived",
+        "has lived",
+        "lived",
+        "has been living"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去のある時点（moved）までの継続は過去完了 had + 過去分詞。"
+    },
+    {
+      "id": "english_grammar_exam_01_005",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It (   ) five years since we last met.",
+      "choices": [
+        "is being",
+        "was",
+        "had been",
+        "has been"
+      ],
+      "answerIndex": 3,
+      "explanation": "It has been + 期間 + since ～「～して以来…になる」（It is ～ since も可）。"
+    },
+    {
+      "id": "english_grammar_exam_01_006",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "By the time we reached the hut, the sun (   ).",
+      "choices": [
+        "already set",
+        "has already set",
+        "had already set",
+        "was already setting"
+      ],
+      "answerIndex": 2,
+      "explanation": "着いた時点より前に沈んでいた＝大過去なので過去完了。"
+    },
+    {
+      "id": "english_grammar_exam_01_007",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) for you for an hour. Where have you been?",
+      "choices": [
+        "am waiting",
+        "have been waiting",
+        "was waiting",
+        "have waited for"
+      ],
+      "answerIndex": 1,
+      "explanation": "今まで続いている動作の継続は現在完了進行形。"
+    },
+    {
+      "id": "english_grammar_exam_01_008",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This bag (   ) to my sister.",
+      "choices": [
+        "belongs",
+        "is belonging",
+        "has belonged to",
+        "belonged to it"
+      ],
+      "answerIndex": 0,
+      "explanation": "belong は状態動詞なので進行形にしない。"
+    },
+    {
+      "id": "english_grammar_exam_01_009",
+      "unit": "english.eng.grammar.tense.agreement",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said that he (   ) tired.",
+      "choices": [
+        "is being",
+        "has been",
+        "will be",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "時制の一致：主節が過去なら従属節も過去にずらす。"
+    },
+    {
+      "id": "english_grammar_exam_01_010",
+      "unit": "english.eng.grammar.tense.agreement",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Our teacher told us that light (   ) faster than sound.",
+      "choices": [
+        "traveled",
+        "had traveled",
+        "travels",
+        "would travel"
+      ],
+      "answerIndex": 2,
+      "explanation": "不変の真理は時制の一致を受けず現在形のまま。"
+    },
+    {
+      "id": "english_grammar_exam_01_011",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The bridge (   ) now, so we have to take another road.",
+      "choices": [
+        "is repairing",
+        "is being repaired",
+        "has repaired",
+        "repairs"
+      ],
+      "answerIndex": 1,
+      "explanation": "進行形の受動態は be being + 過去分詞「～されているところ」。"
+    },
+    {
+      "id": "english_grammar_exam_01_012",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I was spoken (   ) by a stranger on the street.",
+      "choices": [
+        "to",
+        "by",
+        "with",
+        "at"
+      ],
+      "answerIndex": 0,
+      "explanation": "speak to の受動態は was spoken to by ～。前置詞 to を落とさない。"
+    },
+    {
+      "id": "english_grammar_exam_01_013",
+      "unit": "english.eng.grammar.passive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is said (   ) a famous singer when he was young.",
+      "choices": [
+        "to be",
+        "being",
+        "that he was",
+        "to have been"
+      ],
+      "answerIndex": 3,
+      "explanation": "「（過去に）～だったと言われている」は is said to have + 過去分詞（完了不定詞）。"
+    },
+    {
+      "id": "english_grammar_exam_01_014",
+      "unit": "english.eng.grammar.passive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The children were made (   ) their rooms.",
+      "choices": [
+        "clean",
+        "cleaning",
+        "to clean",
+        "cleaned"
+      ],
+      "answerIndex": 2,
+      "explanation": "使役の make の受動態では原形が to 不定詞になる（be made to ～）。"
+    },
+    {
+      "id": "english_grammar_exam_01_015",
+      "unit": "english.eng.grammar.passive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The festival will (   ) next month.",
+      "choices": [
+        "hold",
+        "be held",
+        "be holding",
+        "have held"
+      ],
+      "answerIndex": 1,
+      "explanation": "「開催される」は be held。助動詞の後ろの受動態は be + 過去分詞。"
+    },
+    {
+      "id": "english_grammar_exam_01_016",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The mountain is covered (   ) snow all year round.",
+      "choices": [
+        "with",
+        "by",
+        "of",
+        "from"
+      ],
+      "answerIndex": 0,
+      "explanation": "be covered with ～「～でおおわれている」。状態の受動態は by 以外の前置詞をとることが多い。"
+    },
+    {
+      "id": "english_grammar_exam_01_017",
+      "unit": "english.eng.grammar.auxiliary.perfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) the key. Otherwise the door wouldn't be open.",
+      "choices": [
+        "must use",
+        "should use",
+        "can't have used",
+        "must have used"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去への強い推量「～したにちがいない」は must have + 過去分詞。"
+    },
+    {
+      "id": "english_grammar_exam_01_018",
+      "unit": "english.eng.grammar.auxiliary.perfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) him the truth. He was very hurt.",
+      "choices": [
+        "must have told",
+        "should tell",
+        "should have told",
+        "had to tell"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去の行為への後悔・非難「～すべきだったのに」は should have + 過去分詞。"
+    },
+    {
+      "id": "english_grammar_exam_01_019",
+      "unit": "english.eng.grammar.auxiliary.perfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) the email; she was in the mountains with no internet.",
+      "choices": [
+        "must have read",
+        "can't have read",
+        "should have read",
+        "may have read"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去への否定の確信「～したはずがない」は can't have + 過去分詞。"
+    },
+    {
+      "id": "english_grammar_exam_01_020",
+      "unit": "english.eng.grammar.auxiliary.perfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) bought so much food. We already had plenty.",
+      "choices": [
+        "needn't have",
+        "mustn't have",
+        "didn't need",
+        "shouldn't"
+      ],
+      "answerIndex": 0,
+      "explanation": "needn't have + 過去分詞「～する必要はなかったのに（実際はした）」。"
+    },
+    {
+      "id": "english_grammar_exam_01_021",
+      "unit": "english.eng.grammar.auxiliary.idiom",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You may (   ) call him a genius.",
+      "choices": [
+        "good",
+        "better",
+        "best",
+        "well"
+      ],
+      "answerIndex": 3,
+      "explanation": "may well ～「～するのももっともだ／たぶん～だろう」。"
+    },
+    {
+      "id": "english_grammar_exam_01_022",
+      "unit": "english.eng.grammar.auxiliary.idiom",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I would (   ) stay home than go out in this rain.",
+      "choices": [
+        "better",
+        "sooner than",
+        "rather",
+        "prefer"
+      ],
+      "answerIndex": 2,
+      "explanation": "would rather A than B「B するよりむしろ A したい」。"
+    },
+    {
+      "id": "english_grammar_exam_01_023",
+      "unit": "english.eng.grammar.auxiliary.idiom",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) better leave now, or you'll miss the bus.",
+      "choices": [
+        "would",
+        "had",
+        "should",
+        "have"
+      ],
+      "answerIndex": 1,
+      "explanation": "had better ～「～したほうがよい（さもないとまずい）」。"
+    },
+    {
+      "id": "english_grammar_exam_01_024",
+      "unit": "english.eng.grammar.auxiliary.idiom",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) to play in this park when we were kids.",
+      "choices": [
+        "used",
+        "were used",
+        "are used",
+        "use"
+      ],
+      "answerIndex": 0,
+      "explanation": "used to ～「（以前は）よく～したものだ」。be used to ～ing（慣れている）との区別が頻出。"
+    },
+    {
+      "id": "english_grammar_exam_01_025",
+      "unit": "english.eng.grammar.auxiliary.idiom",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I am not used to (   ) up so early.",
+      "choices": [
+        "get",
+        "be getting",
+        "got",
+        "getting"
+      ],
+      "answerIndex": 3,
+      "explanation": "be used to ～ing「～に慣れている」の to は前置詞。"
+    },
+    {
+      "id": "english_grammar_exam_01_026",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If it (   ) for your advice, I would have failed.",
+      "choices": [
+        "were not",
+        "was not",
+        "had not been",
+        "has not been"
+      ],
+      "answerIndex": 2,
+      "explanation": "If it had not been for ～「～がなかったら」（仮定法過去完了）。"
+    },
+    {
+      "id": "english_grammar_exam_01_027",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If it (   ) for water, nothing could live on the earth.",
+      "choices": [
+        "had not been",
+        "were not",
+        "is not",
+        "will not be"
+      ],
+      "answerIndex": 1,
+      "explanation": "If it were not for ～「（今）～がなければ」（仮定法過去）。"
+    },
+    {
+      "id": "english_grammar_exam_01_028",
+      "unit": "english.eng.grammar.subjunctive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you need any help, please let me know.",
+      "choices": [
+        "Should",
+        "Would",
+        "Had",
+        "Were"
+      ],
+      "answerIndex": 0,
+      "explanation": "If you should ～ の if を省略した倒置 Should you ～「万一～なら」。"
+    },
+    {
+      "id": "english_grammar_exam_01_029",
+      "unit": "english.eng.grammar.subjunctive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I in your position, I would accept the offer.",
+      "choices": [
+        "Had",
+        "Should",
+        "Was",
+        "Were"
+      ],
+      "answerIndex": 3,
+      "explanation": "If I were ～ の倒置 Were I ～。"
+    },
+    {
+      "id": "english_grammar_exam_01_030",
+      "unit": "english.eng.grammar.subjunctive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is high time we (   ) a decision.",
+      "choices": [
+        "make",
+        "will make",
+        "made",
+        "have made"
+      ],
+      "answerIndex": 2,
+      "explanation": "It is (high) time + 仮定法過去「もう～すべき時だ」。"
+    },
+    {
+      "id": "english_grammar_exam_01_031",
+      "unit": "english.eng.grammar.subjunctive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The doctor insisted that he (   ) smoking.",
+      "choices": [
+        "stopped",
+        "stop",
+        "stops",
+        "would stop"
+      ],
+      "answerIndex": 1,
+      "explanation": "要求・主張の動詞（insist, demand など）の that 節では動詞の原形（仮定法現在、英では should + 原形）。"
+    },
+    {
+      "id": "english_grammar_exam_01_032",
+      "unit": "english.eng.grammar.subjunctive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She acted as though nothing (   ).",
+      "choices": [
+        "had happened",
+        "happened",
+        "has happened",
+        "would happen"
+      ],
+      "answerIndex": 0,
+      "explanation": "主節の時より前のことを as though で仮定するので過去完了。"
+    },
+    {
+      "id": "english_grammar_exam_01_033",
+      "unit": "english.eng.grammar.subjunctive.wish",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) harder when I was a student.",
+      "choices": [
+        "studied",
+        "would study",
+        "have studied",
+        "had studied"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去の事実への後悔は I wish + 過去完了。"
+    },
+    {
+      "id": "english_grammar_exam_01_034",
+      "unit": "english.eng.grammar.subjunctive.wish",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If only I (   ) her phone number now!",
+      "choices": [
+        "know",
+        "had known",
+        "knew",
+        "will know"
+      ],
+      "answerIndex": 2,
+      "explanation": "If only + 仮定法過去「今～でありさえすれば」。"
+    },
+    {
+      "id": "english_grammar_exam_01_035",
+      "unit": "english.eng.grammar.subjunctive.pastperfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If he had followed my advice then, he (   ) in trouble now.",
+      "choices": [
+        "wouldn't have been",
+        "wouldn't be",
+        "isn't",
+        "won't be"
+      ],
+      "answerIndex": 1,
+      "explanation": "if 節は過去（then）、主節は現在（now）の混合仮定法。"
+    },
+    {
+      "id": "english_grammar_exam_01_036",
+      "unit": "english.eng.grammar.subjunctive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) your help, we could not have finished on time.",
+      "choices": [
+        "But for",
+        "Except",
+        "Unless",
+        "Instead of"
+      ],
+      "answerIndex": 0,
+      "explanation": "But for ～（= Without ～）「～がなかったら」。unless は接続詞なので名詞を続けられない。"
+    },
+    {
+      "id": "english_grammar_exam_01_037",
+      "unit": "english.eng.grammar.subjunctive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "A true friend (   ) not leave you in such a situation.",
+      "choices": [
+        "will",
+        "did",
+        "had",
+        "would"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語に仮定の意味が含まれる「本当の友なら～しないだろう」。"
+    },
+    {
+      "id": "english_grammar_exam_01_038",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Hardly had I sat down (   ) the phone rang.",
+      "choices": [
+        "than",
+        "that",
+        "when",
+        "then"
+      ],
+      "answerIndex": 2,
+      "explanation": "Hardly had S 過去分詞 when ～「～するとすぐに」。No sooner ... than との組み合わせを区別する。"
+    },
+    {
+      "id": "english_grammar_exam_01_039",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "No sooner had she arrived (   ) it started to rain.",
+      "choices": [
+        "when",
+        "than",
+        "before",
+        "as"
+      ],
+      "answerIndex": 1,
+      "explanation": "No sooner had S 過去分詞 than ～。"
+    },
+    {
+      "id": "english_grammar_exam_01_040",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It will not be long (   ) the cherry blossoms come out.",
+      "choices": [
+        "before",
+        "after",
+        "since",
+        "until"
+      ],
+      "answerIndex": 0,
+      "explanation": "It will not be long before ～「まもなく～するだろう」。before 節は現在形。"
+    }
+  ]
+}

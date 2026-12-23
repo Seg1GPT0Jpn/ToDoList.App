@@ -1,0 +1,488 @@
+{
+  "setId": "english_grammar_exam_05",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_grammar_exam_05_001",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "If it ①［will rain］ tomorrow, the game ②［will be］ canceled ③［because of］ the ④［wet］ field.",
+      "choices": [
+        "① will rain",
+        "② will be",
+        "③ because of",
+        "④ wet"
+      ],
+      "answerIndex": 0,
+      "explanation": "条件の副詞節では未来のことも現在形：will rain → rains。"
+    },
+    {
+      "id": "english_grammar_exam_05_002",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［have visited］ Kyoto three years ago ②［with］ my family and ③［enjoyed］ ④［it］ very much.",
+      "choices": [
+        "① have visited",
+        "② with",
+        "③ enjoyed",
+        "④ it"
+      ],
+      "answerIndex": 0,
+      "explanation": "ago は過去の一点を表すので現在完了と使えない：have visited → visited。"
+    },
+    {
+      "id": "english_grammar_exam_05_003",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She ①［has been knowing］ him ②［since］ they ③［were］ in ④［elementary］ school.",
+      "choices": [
+        "① has been knowing",
+        "② since",
+        "③ were",
+        "④ elementary"
+      ],
+      "answerIndex": 0,
+      "explanation": "know は状態動詞で進行形にしない：has been knowing → has known。"
+    },
+    {
+      "id": "english_grammar_exam_05_004",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The letter ①［was written］ by my grandfather ②［was found］ in ③［an old box］ ④［last］ week.",
+      "choices": [
+        "① was written",
+        "② was found",
+        "③ an old box",
+        "④ last"
+      ],
+      "answerIndex": 0,
+      "explanation": "述語動詞が2つある。主語を後ろから修飾するのは分詞：was written → written。"
+    },
+    {
+      "id": "english_grammar_exam_05_005",
+      "unit": "english.eng.grammar.auxiliary.perfect",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "You ①［should study］ harder last year; then you ②［would have passed］ the exam ③［without］ ④［any］ trouble.",
+      "choices": [
+        "① should study",
+        "② would have passed",
+        "③ without",
+        "④ any"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去の行為への後悔は should have + 過去分詞：should study → should have studied。"
+    },
+    {
+      "id": "english_grammar_exam_05_006",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "If I ①［had known］ about the party, I ②［would go］ there ③［with］ my ④［best］ friends.",
+      "choices": [
+        "① had known",
+        "② would go",
+        "③ with",
+        "④ best"
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去完了の主節は would have + 過去分詞：would go → would have gone。"
+    },
+    {
+      "id": "english_grammar_exam_05_007",
+      "unit": "english.eng.grammar.subjunctive.advanced",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The manager ①［demanded］ that he ②［attends］ the meeting ③［held］ ④［on］ Monday.",
+      "choices": [
+        "① demanded",
+        "② attends",
+        "③ held",
+        "④ on"
+      ],
+      "answerIndex": 1,
+      "explanation": "demand that 節は動詞の原形（仮定法現在）：attends → attend。"
+    },
+    {
+      "id": "english_grammar_exam_05_008",
+      "unit": "english.eng.grammar.subjunctive.wish",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I wish I ①［can］ speak English ②［as］ fluently ③［as］ my ④［teacher］ does.",
+      "choices": [
+        "① can",
+        "② as",
+        "③ as",
+        "④ teacher"
+      ],
+      "answerIndex": 0,
+      "explanation": "I wish の後は仮定法過去：can → could。"
+    },
+    {
+      "id": "english_grammar_exam_05_009",
+      "unit": "english.eng.grammar.infinitive.construction",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "This box is ①［too］ heavy ②［for me］ to carry ③［it］ ④［by］ myself.",
+      "choices": [
+        "① too",
+        "② for me",
+        "③ it",
+        "④ by"
+      ],
+      "answerIndex": 2,
+      "explanation": "too ～ to ... で主語と不定詞の目的語が同じなら it を置かない。"
+    },
+    {
+      "id": "english_grammar_exam_05_010",
+      "unit": "english.eng.grammar.infinitive.causative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "My mother ①［made］ me ②［to clean］ my room ③［before］ I ④［went］ out.",
+      "choices": [
+        "① made",
+        "② to clean",
+        "③ before",
+        "④ went"
+      ],
+      "answerIndex": 1,
+      "explanation": "使役の make は原形不定詞：to clean → clean。"
+    },
+    {
+      "id": "english_grammar_exam_05_011",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "My friends said my new haircut ①［looks］ ②［well］, and I ③［felt］ ④［happy］ about it.",
+      "choices": [
+        "① looks",
+        "② well",
+        "③ felt",
+        "④ happy"
+      ],
+      "answerIndex": 1,
+      "explanation": "look は SVC で形容詞が補語：well → good（この well は副詞）。"
+    },
+    {
+      "id": "english_grammar_exam_05_012",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I am ①［looking］ forward ②［to see］ you again ③［when］ you ④［come］ back to Japan.",
+      "choices": [
+        "① looking",
+        "② to see",
+        "③ when",
+        "④ come"
+      ],
+      "answerIndex": 1,
+      "explanation": "look forward to の to は前置詞：to see → to seeing。"
+    },
+    {
+      "id": "english_grammar_exam_05_013",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "He ①［avoided to answer］ the question ②［because］ he ③［didn't want］ to ④［lie］.",
+      "choices": [
+        "① avoided to answer",
+        "② because",
+        "③ didn't want",
+        "④ lie"
+      ],
+      "answerIndex": 0,
+      "explanation": "avoid は動名詞だけを目的語にとる：avoided to answer → avoided answering。"
+    },
+    {
+      "id": "english_grammar_exam_05_014",
+      "unit": "english.eng.grammar.gerund.contrast",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I ①［remember to lock］ the door, ②［but］ when I came back, it ③［was］ ④［open］.",
+      "choices": [
+        "① remember to lock",
+        "② but",
+        "③ was",
+        "④ open"
+      ],
+      "answerIndex": 0,
+      "explanation": "「（過去に）鍵をかけたことを覚えている」は remember ～ing：remember locking。"
+    },
+    {
+      "id": "english_grammar_exam_05_015",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The ①［exciting］ fans ②［cheered］ loudly ③［when］ the team ④［scored］.",
+      "choices": [
+        "① exciting",
+        "② cheered",
+        "③ when",
+        "④ scored"
+      ],
+      "answerIndex": 0,
+      "explanation": "ファンは「興奮させられた」側なので excited。"
+    },
+    {
+      "id": "english_grammar_exam_05_016",
+      "unit": "english.eng.grammar.participle",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Writing］ in easy English, this book ②［is］ popular ③［among］ ④［young］ students.",
+      "choices": [
+        "① Writing",
+        "② is",
+        "③ among",
+        "④ young"
+      ],
+      "answerIndex": 0,
+      "explanation": "本は「書かれた」側なので過去分詞：Writing → Written。"
+    },
+    {
+      "id": "english_grammar_exam_05_017",
+      "unit": "english.eng.grammar.participle",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Walking］ along the street, ②［a strange noise was heard］ by me ③［from］ behind ④［the］ building.",
+      "choices": [
+        "① Walking",
+        "② a strange noise was heard",
+        "③ from",
+        "④ the"
+      ],
+      "answerIndex": 1,
+      "explanation": "懸垂分詞：Walking の主語と主節の主語が合わない。I heard a strange noise にする。"
+    },
+    {
+      "id": "english_grammar_exam_05_018",
+      "unit": "english.eng.grammar.relative.adverb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "This is the town ①［where］ I ②［visited］ many times ③［when］ I was ④［a child］.",
+      "choices": [
+        "① where",
+        "② visited",
+        "③ when",
+        "④ a child"
+      ],
+      "answerIndex": 0,
+      "explanation": "visited は他動詞で目的語が欠けている：where → which（that）。"
+    },
+    {
+      "id": "english_grammar_exam_05_019",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The man ①［who］ I thought ②［he was］ honest ③［turned out］ to be ④［a liar］.",
+      "choices": [
+        "① who",
+        "② he was",
+        "③ turned out",
+        "④ a liar"
+      ],
+      "answerIndex": 1,
+      "explanation": "連鎖関係詞では主語をくりかえさない：he was → was。"
+    },
+    {
+      "id": "english_grammar_exam_05_020",
+      "unit": "english.eng.grammar.relative.nonrestrictive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "I have ①［three sons］, all of ②［them］ are doctors ③［in］ ④［Tokyo］.",
+      "choices": [
+        "① three sons",
+        "② them",
+        "③ in",
+        "④ Tokyo"
+      ],
+      "answerIndex": 1,
+      "explanation": "接続詞がないので関係代名詞が必要：them → whom。"
+    },
+    {
+      "id": "english_grammar_exam_05_021",
+      "unit": "english.eng.grammar.relative.what",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［That］ he told me ②［surprised］ everyone ③［who］ heard ④［the story］.",
+      "choices": [
+        "① That",
+        "② surprised",
+        "③ who",
+        "④ the story"
+      ],
+      "answerIndex": 0,
+      "explanation": "told の目的語が欠けた「彼が言ったこと」は what：That → What。"
+    },
+    {
+      "id": "english_grammar_exam_05_022",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［If］ he will agree with us ②［is］ still ③［unclear］ ④［to］ me.",
+      "choices": [
+        "① If",
+        "② is",
+        "③ unclear",
+        "④ to"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語になる名詞節「～かどうか」は whether：If → Whether。"
+    },
+    {
+      "id": "english_grammar_exam_05_023",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "①［Although］ the bad weather, the plane ②［took off］ ③［on］ time ④［as］ scheduled.",
+      "choices": [
+        "① Although",
+        "② took off",
+        "③ on",
+        "④ as"
+      ],
+      "answerIndex": 0,
+      "explanation": "名詞句の前は前置詞：Although → Despite（In spite of）。"
+    },
+    {
+      "id": "english_grammar_exam_05_024",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "It was ①［so］ a beautiful day ②［that］ we ③［decided］ to go ④［to］ the beach.",
+      "choices": [
+        "① so",
+        "② that",
+        "③ decided",
+        "④ to"
+      ],
+      "answerIndex": 0,
+      "explanation": "a + 形容詞 + 名詞 の前は such：so → such（または so beautiful a day）。"
+    },
+    {
+      "id": "english_grammar_exam_05_025",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "Her score was ①［very］ higher ②［than］ mine ③［in］ the ④［final］ exam.",
+      "choices": [
+        "① very",
+        "② than",
+        "③ in",
+        "④ final"
+      ],
+      "answerIndex": 0,
+      "explanation": "比較級の強調に very は使えない：very → much（far / even）。"
+    },
+    {
+      "id": "english_grammar_exam_05_026",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The climate of Japan ①［is］ ②［milder］ than ③［England］ ④［in］ many ways.",
+      "choices": [
+        "① is",
+        "② milder",
+        "③ England",
+        "④ in"
+      ],
+      "answerIndex": 2,
+      "explanation": "比較の対象をそろえる（気候と気候）：England → that of England。"
+    },
+    {
+      "id": "english_grammar_exam_05_027",
+      "unit": "english.eng.grammar.comparison.latin",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "This new model is ①［superior］ ②［than］ the old one ③［in］ many ④［points］.",
+      "choices": [
+        "① superior",
+        "② than",
+        "③ in",
+        "④ points"
+      ],
+      "answerIndex": 1,
+      "explanation": "superior は to をとる：than → to。"
+    },
+    {
+      "id": "english_grammar_exam_05_028",
+      "unit": "english.eng.grammar.pronoun.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "She gave me ①［many useful informations］ ②［about］ the city ③［before］ ④［my］ trip.",
+      "choices": [
+        "① many useful informations",
+        "② about",
+        "③ before",
+        "④ my"
+      ],
+      "answerIndex": 0,
+      "explanation": "information は不可算名詞：a lot of useful information。"
+    },
+    {
+      "id": "english_grammar_exam_05_029",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "We ①［discussed about］ the problem ②［for］ two hours ③［after］ ④［school］.",
+      "choices": [
+        "① discussed about",
+        "② for",
+        "③ after",
+        "④ school"
+      ],
+      "answerIndex": 0,
+      "explanation": "discuss は他動詞：about は不要。"
+    },
+    {
+      "id": "english_grammar_exam_05_030",
+      "unit": "english.eng.grammar.sentence.verb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "［ ］の部分のうち、誤りを含むものは？",
+      "sentence": "The price of vegetables ①［has］ ②［raised］ sharply ③［because of］ the ④［bad］ weather.",
+      "choices": [
+        "① has",
+        "② raised",
+        "③ because of",
+        "④ bad"
+      ],
+      "answerIndex": 1,
+      "explanation": "「上がる」は自動詞 rise：raised → risen。"
+    }
+  ]
+}

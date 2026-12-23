@@ -1,0 +1,648 @@
+{
+  "setId": "english_grammar_exam_03",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "id": "english_grammar_exam_03_001",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the house (   ) I lived in as a child.",
+      "choices": [
+        "where",
+        "in which",
+        "what",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞 in が文末に残っているので、関係副詞 where や in which は使えない。"
+    },
+    {
+      "id": "english_grammar_exam_03_002",
+      "unit": "english.eng.grammar.relative.adverb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the house (   ) I lived as a child.",
+      "choices": [
+        "which",
+        "that",
+        "where",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "lived は自動詞で目的語をとらない。場所を表す関係副詞 where。"
+    },
+    {
+      "id": "english_grammar_exam_03_003",
+      "unit": "english.eng.grammar.relative.adverb",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the place (   ) I visited last summer.",
+      "choices": [
+        "where",
+        "which",
+        "in which",
+        "when"
+      ],
+      "answerIndex": 1,
+      "explanation": "visited は他動詞で目的語が欠けている。関係代名詞 which（that）。先行詞が場所でも where とは限らない。"
+    },
+    {
+      "id": "english_grammar_exam_03_004",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I met a woman (   ) I thought was a famous actress.",
+      "choices": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "answerIndex": 0,
+      "explanation": "連鎖関係詞：I thought をはずすと「who was a famous actress」で主格。"
+    },
+    {
+      "id": "english_grammar_exam_03_005",
+      "unit": "english.eng.grammar.relative.nonrestrictive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He said he was ill, (   ) was a lie.",
+      "choices": [
+        "that",
+        "what",
+        "it",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "前の文全体を先行詞にする非制限用法の which。カンマの後ろに that は使えない。"
+    },
+    {
+      "id": "english_grammar_exam_03_006",
+      "unit": "english.eng.grammar.relative.nonrestrictive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have two brothers, both of (   ) live in Osaka.",
+      "choices": [
+        "who",
+        "them",
+        "whom",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "数量詞 + of + whom（人）/ which（物）。them では文が2つになり接続詞がない。"
+    },
+    {
+      "id": "english_grammar_exam_03_007",
+      "unit": "english.eng.grammar.relative.nonrestrictive",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She tried to open the door, (   ) she found impossible.",
+      "choices": [
+        "what",
+        "which",
+        "that",
+        "who"
+      ],
+      "answerIndex": 1,
+      "explanation": "非制限用法の which が「ドアを開けること」を受ける。"
+    },
+    {
+      "id": "english_grammar_exam_03_008",
+      "unit": "english.eng.grammar.relative.what",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is not (   ) he was ten years ago.",
+      "choices": [
+        "what",
+        "that",
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "explanation": "what S was「昔の S」。"
+    },
+    {
+      "id": "english_grammar_exam_03_009",
+      "unit": "english.eng.grammar.relative.what",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Reading is to the mind (   ) exercise is to the body.",
+      "choices": [
+        "that",
+        "which",
+        "as",
+        "what"
+      ],
+      "answerIndex": 3,
+      "explanation": "A is to B what C is to D「A と B の関係は C と D の関係と同じ」。"
+    },
+    {
+      "id": "english_grammar_exam_03_010",
+      "unit": "english.eng.grammar.relative.what",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) is more, he is a good cook.",
+      "choices": [
+        "That",
+        "Which",
+        "What",
+        "It"
+      ],
+      "answerIndex": 2,
+      "explanation": "what is more「さらに、その上」。"
+    },
+    {
+      "id": "english_grammar_exam_03_011",
+      "unit": "english.eng.grammar.relative.compound",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) carefully you check it, some mistakes will remain.",
+      "choices": [
+        "Whatever",
+        "However",
+        "Though",
+        "No matter"
+      ],
+      "answerIndex": 1,
+      "explanation": "However + 形容詞・副詞 + S + V「どんなに～しても」。"
+    },
+    {
+      "id": "english_grammar_exam_03_012",
+      "unit": "english.eng.grammar.relative.compound",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) happens, I will support you.",
+      "choices": [
+        "Whatever",
+        "However",
+        "Whenever",
+        "Whoever"
+      ],
+      "answerIndex": 0,
+      "explanation": "Whatever は主語になれる（何が起ころうとも）。"
+    },
+    {
+      "id": "english_grammar_exam_03_013",
+      "unit": "english.eng.grammar.relative.compound",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Give this ticket to (   ) wants it.",
+      "choices": [
+        "whomever",
+        "who",
+        "whom",
+        "whoever"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞 to の後ろでも、節の中で wants の主語なので主格 whoever。"
+    },
+    {
+      "id": "english_grammar_exam_03_014",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There are some people (   ) we think are dangerous.",
+      "choices": [
+        "whom",
+        "which",
+        "who",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "we think をはずすと「who are dangerous」で主格。"
+    },
+    {
+      "id": "english_grammar_exam_03_015",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is a man of few words, (   ) is often the case with scientists.",
+      "choices": [
+        "which",
+        "as",
+        "what",
+        "that"
+      ],
+      "answerIndex": 1,
+      "explanation": "as is often the case with ～「～にはよくあることだが」。"
+    },
+    {
+      "id": "english_grammar_exam_03_016",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Don't trust such people (   ) flatter you.",
+      "choices": [
+        "as",
+        "that",
+        "who are",
+        "what"
+      ],
+      "answerIndex": 0,
+      "explanation": "such ～ as ...（関係代名詞の as）。"
+    },
+    {
+      "id": "english_grammar_exam_03_017",
+      "unit": "english.eng.grammar.relative",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the same watch (   ) I lost last week.",
+      "choices": [
+        "what",
+        "whom",
+        "where",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "the same ～ that / as ...。目的格なので that（as も可）。"
+    },
+    {
+      "id": "english_grammar_exam_03_018",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Hurry up, (   ) you will miss the train.",
+      "choices": [
+        "and",
+        "but",
+        "or",
+        "so"
+      ],
+      "answerIndex": 2,
+      "explanation": "命令文, or ～「～しなさい、さもないと…」。"
+    },
+    {
+      "id": "english_grammar_exam_03_019",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) he is rich, he is not happy.",
+      "choices": [
+        "Despite",
+        "Though",
+        "Because",
+        "Unless"
+      ],
+      "answerIndex": 1,
+      "explanation": "節を導くのは接続詞 though。despite は前置詞で名詞句しかとれない。"
+    },
+    {
+      "id": "english_grammar_exam_03_020",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) the heavy rain, the game was held.",
+      "choices": [
+        "Despite",
+        "Although",
+        "Even if",
+        "However"
+      ],
+      "answerIndex": 0,
+      "explanation": "名詞句 the heavy rain の前は前置詞 despite（in spite of）。"
+    },
+    {
+      "id": "english_grammar_exam_03_021",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You can't go out (   ) you finish your homework.",
+      "choices": [
+        "if",
+        "until not",
+        "because",
+        "unless"
+      ],
+      "answerIndex": 3,
+      "explanation": "unless「～しない限り」（= if ～ not）。"
+    },
+    {
+      "id": "english_grammar_exam_03_022",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Take an umbrella (   ) it rains.",
+      "choices": [
+        "unless",
+        "so that",
+        "in case",
+        "even though"
+      ],
+      "answerIndex": 2,
+      "explanation": "in case「～するといけないから」。"
+    },
+    {
+      "id": "english_grammar_exam_03_023",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He spoke slowly (   ) everyone could understand him.",
+      "choices": [
+        "in order to",
+        "so that",
+        "because of",
+        "in case of"
+      ],
+      "answerIndex": 1,
+      "explanation": "so that S can ～「S が～できるように」（目的）。"
+    },
+    {
+      "id": "english_grammar_exam_03_024",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was (   ) a nice day that we went on a picnic.",
+      "choices": [
+        "such",
+        "so",
+        "very",
+        "too"
+      ],
+      "answerIndex": 0,
+      "explanation": "such + a + 形容詞 + 名詞 + that。so なら so nice a day の語順。"
+    },
+    {
+      "id": "english_grammar_exam_03_025",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The trouble is (   ) we have no money.",
+      "choices": [
+        "what",
+        "which",
+        "if",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "be の補語になる名詞節 that「～ということ」。完全な文が続くので what は不可。"
+    },
+    {
+      "id": "english_grammar_exam_03_026",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) he will come or not is uncertain.",
+      "choices": [
+        "If",
+        "That",
+        "Whether",
+        "What"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語になる名詞節「～かどうか」は whether。if は主語の位置に置けない。"
+    },
+    {
+      "id": "english_grammar_exam_03_027",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I came to the conclusion (   ) he was right.",
+      "choices": [
+        "which",
+        "that",
+        "what",
+        "whether"
+      ],
+      "answerIndex": 1,
+      "explanation": "同格の that：the conclusion の中身を説明する。完全な文が続く。"
+    },
+    {
+      "id": "english_grammar_exam_03_028",
+      "unit": "english.eng.grammar.conj.coordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Not only you (   ) I am responsible for this.",
+      "choices": [
+        "but also",
+        "and also",
+        "or",
+        "but neither"
+      ],
+      "answerIndex": 0,
+      "explanation": "not only A but also B。動詞は B（I）に合わせて am。"
+    },
+    {
+      "id": "english_grammar_exam_03_029",
+      "unit": "english.eng.grammar.conj.coordinate",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Either you or he (   ) to go.",
+      "choices": [
+        "have",
+        "are",
+        "having",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "either A or B の動詞は B に合わせる。"
+    },
+    {
+      "id": "english_grammar_exam_03_030",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is by (   ) the best movie I have ever seen.",
+      "choices": [
+        "very",
+        "much more",
+        "far",
+        "so"
+      ],
+      "answerIndex": 2,
+      "explanation": "最上級の強調は by far / much / the very。very は the very best の語順。"
+    },
+    {
+      "id": "english_grammar_exam_03_031",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is (   ) taller than his brother.",
+      "choices": [
+        "very",
+        "much",
+        "more",
+        "most"
+      ],
+      "answerIndex": 1,
+      "explanation": "比較級の強調は much / far / even / still。very は不可。"
+    },
+    {
+      "id": "english_grammar_exam_03_032",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "No other student in the class is (   ) Tom.",
+      "choices": [
+        "as tall as",
+        "taller",
+        "the tallest",
+        "tall as"
+      ],
+      "answerIndex": 0,
+      "explanation": "No other ～ is as + 原級 + as ...（最上級の意味）。"
+    },
+    {
+      "id": "english_grammar_exam_03_033",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The population of Tokyo is larger than (   ) of Osaka.",
+      "choices": [
+        "it",
+        "one",
+        "this",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "比較の対象をそろえる（人口と人口）ため、くりかえしをさける that。"
+    },
+    {
+      "id": "english_grammar_exam_03_034",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is the (   ) of the two sisters.",
+      "choices": [
+        "tallest",
+        "more tall",
+        "taller",
+        "most tall"
+      ],
+      "answerIndex": 2,
+      "explanation": "2人を比べるとき the + 比較級 + of the two。"
+    },
+    {
+      "id": "english_grammar_exam_03_035",
+      "unit": "english.eng.grammar.comparison.idiom",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He has no (   ) than ten books.",
+      "choices": [
+        "less",
+        "more",
+        "fewer",
+        "many"
+      ],
+      "answerIndex": 1,
+      "explanation": "no more than ～「たった～しか」（少ないと感じる）。"
+    },
+    {
+      "id": "english_grammar_exam_03_036",
+      "unit": "english.eng.grammar.comparison.idiom",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She has no (   ) than five children.",
+      "choices": [
+        "less",
+        "more",
+        "fewer",
+        "little"
+      ],
+      "answerIndex": 0,
+      "explanation": "no less than ～「～も（多くの）」。"
+    },
+    {
+      "id": "english_grammar_exam_03_037",
+      "unit": "english.eng.grammar.comparison.idiom",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I can't speak English, (   ) French.",
+      "choices": [
+        "much more",
+        "still more",
+        "no less",
+        "much less"
+      ],
+      "answerIndex": 3,
+      "explanation": "否定文の後で much less / still less「まして～ない」。"
+    },
+    {
+      "id": "english_grammar_exam_03_038",
+      "unit": "english.eng.grammar.comparison.idiom",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is no more a genius (   ) I am.",
+      "choices": [
+        "as",
+        "that",
+        "than",
+        "if"
+      ],
+      "answerIndex": 2,
+      "explanation": "A is no more B than C is (D)「A が B でないのは C が D でないのと同じ」（くじらの構文）。"
+    },
+    {
+      "id": "english_grammar_exam_03_039",
+      "unit": "english.eng.grammar.comparison.latin",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This model is superior (   ) that one.",
+      "choices": [
+        "than",
+        "to",
+        "from",
+        "over"
+      ],
+      "answerIndex": 1,
+      "explanation": "ラテン比較級 superior / inferior / prior などは than ではなく to。"
+    },
+    {
+      "id": "english_grammar_exam_03_040",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The older he grew, the (   ) he became.",
+      "choices": [
+        "wiser",
+        "wise",
+        "wisest",
+        "more wise"
+      ],
+      "answerIndex": 0,
+      "explanation": "the + 比較級 ..., the + 比較級 ～。"
+    }
+  ]
+}

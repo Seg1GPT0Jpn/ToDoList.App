@@ -16,97 +16,97 @@ final Map<String, List<String>> curriculumUnitSets = {
 };
 
 const _counts = r'''
-english 1405
-english.eng 1405
-english.eng.vocab 255
-english.eng.vocab.basic 133
-english.eng.vocab.basic.meaning 103
+english 1925
+english.eng 1925
+english.eng.vocab 375
+english.eng.vocab.basic 169
+english.eng.vocab.basic.meaning 139
 english.eng.vocab.basic.pos 30
-english.eng.vocab.standard 60
-english.eng.vocab.standard.meaning 57
+english.eng.vocab.standard 103
+english.eng.vocab.standard.meaning 100
 english.eng.vocab.standard.derivation 3
-english.eng.vocab.advanced 20
-english.eng.vocab.advanced.meaning 17
+english.eng.vocab.advanced 33
+english.eng.vocab.advanced.meaning 30
 english.eng.vocab.advanced.abstract 3
-english.eng.vocab.idiom 31
-english.eng.vocab.idiom.phrasal 1
-english.eng.vocab.idiom.idiom 29
+english.eng.vocab.idiom 59
+english.eng.vocab.idiom.phrasal 2
+english.eng.vocab.idiom.idiom 56
 english.eng.vocab.idiom.collocation 1
 english.eng.vocab.synonym 11
 english.eng.vocab.synonym.synonym 10
 english.eng.vocab.synonym.usage 1
-english.eng.grammar 687
-english.eng.grammar.sentence 24
-english.eng.grammar.sentence.pattern 11
-english.eng.grammar.sentence.verb 2
-english.eng.grammar.tense 74
-english.eng.grammar.tense.simple 15
-english.eng.grammar.tense.progressive 6
-english.eng.grammar.tense.perfect 45
-english.eng.grammar.tense.agreement 3
-english.eng.grammar.auxiliary 53
-english.eng.grammar.auxiliary.basic 21
-english.eng.grammar.auxiliary.perfect 3
-english.eng.grammar.auxiliary.idiom 7
-english.eng.grammar.passive 26
-english.eng.grammar.passive.basic 15
-english.eng.grammar.passive.advanced 3
-english.eng.grammar.infinitive 67
-english.eng.grammar.infinitive.usage 13
+english.eng.grammar 969
+english.eng.grammar.sentence 37
+english.eng.grammar.sentence.pattern 12
+english.eng.grammar.sentence.verb 14
+english.eng.grammar.tense 96
+english.eng.grammar.tense.simple 22
+english.eng.grammar.tense.progressive 9
+english.eng.grammar.tense.perfect 53
+english.eng.grammar.tense.agreement 5
+english.eng.grammar.auxiliary 71
+english.eng.grammar.auxiliary.basic 23
+english.eng.grammar.auxiliary.perfect 8
+english.eng.grammar.auxiliary.idiom 12
+english.eng.grammar.passive 33
+english.eng.grammar.passive.basic 19
+english.eng.grammar.passive.advanced 6
+english.eng.grammar.infinitive 98
+english.eng.grammar.infinitive.usage 20
 english.eng.grammar.infinitive.subject 10
-english.eng.grammar.infinitive.construction 6
-english.eng.grammar.infinitive.causative 11
-english.eng.grammar.gerund 54
-english.eng.grammar.gerund.usage 27
-english.eng.grammar.gerund.contrast 11
-english.eng.grammar.gerund.idiom 7
-english.eng.grammar.participle 36
-english.eng.grammar.participle.modifier 30
-english.eng.grammar.participle.complement 1
-english.eng.grammar.construction 44
+english.eng.grammar.infinitive.construction 11
+english.eng.grammar.infinitive.causative 17
+english.eng.grammar.gerund 80
+english.eng.grammar.gerund.usage 37
+english.eng.grammar.gerund.contrast 19
+english.eng.grammar.gerund.idiom 14
+english.eng.grammar.participle 61
+english.eng.grammar.participle.modifier 41
+english.eng.grammar.participle.complement 4
+english.eng.grammar.construction 52
 english.eng.grammar.construction.basic 27
 english.eng.grammar.construction.advanced 5
-english.eng.grammar.comparison 50
-english.eng.grammar.comparison.basic 33
-english.eng.grammar.comparison.idiom 9
-english.eng.grammar.comparison.latin 2
-english.eng.grammar.relative 76
-english.eng.grammar.relative.pronoun 31
-english.eng.grammar.relative.adverb 12
-english.eng.grammar.relative.nonrestrictive 2
-english.eng.grammar.relative.what 5
-english.eng.grammar.relative.compound 6
-english.eng.grammar.subjunctive 77
-english.eng.grammar.subjunctive.past 34
-english.eng.grammar.subjunctive.pastperfect 6
-english.eng.grammar.subjunctive.wish 4
-english.eng.grammar.subjunctive.advanced 14
-english.eng.grammar.conj 48
-english.eng.grammar.conj.coordinate 10
-english.eng.grammar.conj.subordinate 10
-english.eng.grammar.conj.noun 3
-english.eng.grammar.pronoun 30
-english.eng.grammar.pronoun.noun 1
-english.eng.grammar.pronoun.pronoun 12
-english.eng.grammar.pronoun.article 7
-english.eng.grammar.adjadv 12
-english.eng.grammar.adjadv.adjective 4
-english.eng.grammar.adjadv.adverb 3
-english.eng.grammar.adjadv.preposition 5
-english.eng.grammar.negation 16
-english.eng.grammar.negation.partial 3
-english.eng.grammar.negation.idiom 2
-english.eng.structure 164
-english.eng.structure.special 76
-english.eng.structure.special.inversion 24
-english.eng.structure.special.emphasis 13
-english.eng.structure.special.ellipsis 15
+english.eng.grammar.comparison 72
+english.eng.grammar.comparison.basic 48
+english.eng.grammar.comparison.idiom 14
+english.eng.grammar.comparison.latin 4
+english.eng.grammar.relative 113
+english.eng.grammar.relative.pronoun 39
+english.eng.grammar.relative.adverb 18
+english.eng.grammar.relative.nonrestrictive 6
+english.eng.grammar.relative.what 10
+english.eng.grammar.relative.compound 11
+english.eng.grammar.subjunctive 108
+english.eng.grammar.subjunctive.past 46
+english.eng.grammar.subjunctive.pastperfect 8
+english.eng.grammar.subjunctive.wish 7
+english.eng.grammar.subjunctive.advanced 24
+english.eng.grammar.conj 63
+english.eng.grammar.conj.coordinate 12
+english.eng.grammar.conj.subordinate 19
+english.eng.grammar.conj.noun 7
+english.eng.grammar.pronoun 41
+english.eng.grammar.pronoun.noun 5
+english.eng.grammar.pronoun.pronoun 16
+english.eng.grammar.pronoun.article 10
+english.eng.grammar.adjadv 21
+english.eng.grammar.adjadv.adjective 7
+english.eng.grammar.adjadv.adverb 5
+english.eng.grammar.adjadv.preposition 9
+english.eng.grammar.negation 23
+english.eng.grammar.negation.partial 5
+english.eng.grammar.negation.idiom 7
+english.eng.structure 222
+english.eng.structure.special 88
+english.eng.structure.special.inversion 30
+english.eng.structure.special.emphasis 16
+english.eng.structure.special.ellipsis 16
 english.eng.structure.special.apposition 5
-english.eng.structure.complex 57
+english.eng.structure.complex 73
 english.eng.structure.complex.subject 3
-english.eng.structure.complex.nested 2
-english.eng.structure.complex.inanimate 8
-english.eng.structure.order 31
+english.eng.structure.complex.nested 3
+english.eng.structure.complex.inanimate 12
+english.eng.structure.order 61
 english.eng.structure.order.order 1
 english.eng.reading 178
 english.eng.reading.intensive 12
@@ -121,14 +121,14 @@ english.eng.reading.practical 10
 english.eng.reading.practical.notice 2
 english.eng.reading.practical.chart 6
 english.eng.reading.practical.multiple 2
-english.eng.listening 35
-english.eng.listening.listening 35
-english.eng.listening.listening.short 30
+english.eng.listening 65
+english.eng.listening.listening 65
+english.eng.listening.listening.short 60
 english.eng.listening.listening.long 2
 english.eng.listening.listening.phonetic 2
-english.eng.speaking 61
-english.eng.speaking.conversation 31
-english.eng.speaking.conversation.response 26
+english.eng.speaking 91
+english.eng.speaking.conversation 61
+english.eng.speaking.conversation.response 56
 english.eng.speaking.conversation.function 1
 english.eng.speaking.pron 30
 english.eng.speaking.pron.sound 15
@@ -1623,74 +1623,74 @@ english.eng.vocab.standard.meaning english_stage_07 english_stage_08 english_sta
 english.eng.vocab.standard.derivation english_v4_02
 english.eng.vocab.advanced.meaning english_stage_14 english_stage_15
 english.eng.vocab.advanced.abstract english_v4_02
-english.eng.vocab.idiom.phrasal english_stage_13
+english.eng.vocab.idiom.phrasal english_stage_01 english_stage_13
 english.eng.vocab.idiom.idiom english_stage_01 english_stage_02 english_stage_03 english_stage_04 english_stage_05 english_stage_06 english_stage_07 english_stage_08 english_stage_09 english_stage_10 english_stage_11 english_stage_12 english_stage_13 english_stage_14 english_stage_15 english_stage_exam_01
 english.eng.vocab.idiom.collocation english_stage_07
 english.eng.vocab.synonym.synonym english_v4_01
 english.eng.vocab.synonym.usage english_stage_06
 english.eng.grammar.sentence sea_g1_01
-english.eng.grammar.sentence.pattern english_stage_01 sea_g1_01
-english.eng.grammar.sentence.verb english_stage_01
+english.eng.grammar.sentence.pattern english_grammar_exam_05 english_stage_01 sea_g1_01
+english.eng.grammar.sentence.verb english_grammar_exam_04 english_grammar_exam_05 english_stage_01
 english.eng.grammar.tense english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
-english.eng.grammar.tense.simple english_shonan_104_ec1_grammar_01 english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
-english.eng.grammar.tense.progressive english_stage_01 sea_g1_02 sea_g3_08
-english.eng.grammar.tense.perfect english_shonan_104_ec1_01 english_shonan_104_ec1_02 english_shonan_104_ec1_grammar_01 english_stage_01 english_stage_exam_01 sea_g1_02 sea_g2_01 sea_g3_07 sea_g3_08
-english.eng.grammar.tense.agreement english_v4_02
+english.eng.grammar.tense.simple english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
+english.eng.grammar.tense.progressive english_grammar_exam_01 english_grammar_exam_05 english_stage_01 sea_g1_02 sea_g3_08
+english.eng.grammar.tense.perfect english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_01 english_shonan_104_ec1_02 english_shonan_104_ec1_grammar_01 english_stage_01 english_stage_exam_01 sea_g1_02 sea_g2_01 sea_g3_07 sea_g3_08
+english.eng.grammar.tense.agreement english_grammar_exam_01 english_v4_02
 english.eng.grammar.auxiliary english_stage_02 sea_g1_03 sea_g2_02
 english.eng.grammar.auxiliary.basic english_stage_02 sea_g1_03 sea_g2_02 sea_g3_07 sea_g3_08
-english.eng.grammar.auxiliary.perfect english_v4_02
-english.eng.grammar.auxiliary.idiom english_stage_02 sea_g1_03 sea_g2_02
+english.eng.grammar.auxiliary.perfect english_grammar_exam_01 english_grammar_exam_05 english_v4_02
+english.eng.grammar.auxiliary.idiom english_grammar_exam_01 english_stage_02 sea_g1_03 sea_g2_02
 english.eng.grammar.passive sea_g1_07
-english.eng.grammar.passive.basic sea_g1_07 sea_g3_07 sea_g3_08
-english.eng.grammar.passive.advanced english_v4_02
+english.eng.grammar.passive.basic english_grammar_exam_01 english_grammar_exam_05 sea_g1_07 sea_g3_07 sea_g3_08
+english.eng.grammar.passive.advanced english_grammar_exam_01 english_v4_02
 english.eng.grammar.infinitive english_stage_03 english_stage_04 sea_g1_04 sea_g2_03 sea_g3_07
-english.eng.grammar.infinitive.usage english_stage_03 sea_g1_04 sea_g2_03
+english.eng.grammar.infinitive.usage english_grammar_exam_02 english_stage_03 sea_g1_04 sea_g2_03
 english.eng.grammar.infinitive.subject english_stage_04 sea_g1_12 sea_g2_03
-english.eng.grammar.infinitive.construction english_stage_03 sea_g1_04 sea_g2_03
-english.eng.grammar.infinitive.causative english_stage_01 english_stage_03 english_stage_04 sea_g1_04 sea_g2_03 sea_g3_07 sea_g3_08
+english.eng.grammar.infinitive.construction english_grammar_exam_02 english_grammar_exam_05 english_stage_03 sea_g1_04 sea_g2_03
+english.eng.grammar.infinitive.causative english_grammar_exam_02 english_grammar_exam_05 english_stage_01 english_stage_03 english_stage_04 sea_g1_04 sea_g2_03 sea_g3_07 sea_g3_08
 english.eng.grammar.gerund english_stage_05 sea_g1_05 sea_g2_04
-english.eng.grammar.gerund.usage english_stage_05 sea_g1_05 sea_g2_04 sea_g3_07
-english.eng.grammar.gerund.contrast english_formats_01 english_stage_05 sea_g1_05 sea_g2_04 sea_g3_07
-english.eng.grammar.gerund.idiom english_formats_01 sea_g1_05 sea_g2_04 sea_g3_07
-english.eng.grammar.participle english_stage_06 sea_g1_06
-english.eng.grammar.participle.modifier english_stage_06 sea_g1_06 sea_g3_07 sea_g3_08
-english.eng.grammar.participle.complement english_stage_01
+english.eng.grammar.gerund.usage english_grammar_exam_02 english_grammar_exam_05 english_stage_05 sea_g1_05 sea_g2_04 sea_g3_07
+english.eng.grammar.gerund.contrast english_formats_01 english_grammar_exam_02 english_grammar_exam_05 english_stage_05 sea_g1_05 sea_g2_04 sea_g3_07
+english.eng.grammar.gerund.idiom english_formats_01 english_grammar_exam_02 sea_g1_05 sea_g2_04 sea_g3_07
+english.eng.grammar.participle english_grammar_exam_02 english_grammar_exam_05 english_stage_06 sea_g1_06
+english.eng.grammar.participle.modifier english_grammar_exam_02 english_grammar_exam_05 english_stage_01 english_stage_06 sea_g1_06 sea_g3_07 sea_g3_08
+english.eng.grammar.participle.complement english_grammar_exam_02 english_stage_01
 english.eng.grammar.construction english_stage_07 sea_g2_05 sea_g3_06
 english.eng.grammar.construction.basic english_stage_07 sea_g2_05 sea_g3_06
 english.eng.grammar.construction.advanced english_stage_07 sea_g2_05 sea_g3_06
 english.eng.grammar.comparison sea_g1_08 sea_g2_08
-english.eng.grammar.comparison.basic english_stage_08 sea_g1_08 sea_g2_08
-english.eng.grammar.comparison.idiom english_stage_08 sea_g1_08 sea_g2_08
-english.eng.grammar.comparison.latin english_v4_02
-english.eng.grammar.relative english_stage_09 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
-english.eng.grammar.relative.pronoun english_stage_09 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
-english.eng.grammar.relative.adverb english_stage_09 english_stage_10 sea_g1_09 sea_g2_06
-english.eng.grammar.relative.nonrestrictive english_stage_09 sea_g2_06
-english.eng.grammar.relative.what english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
-english.eng.grammar.relative.compound english_stage_10 sea_g2_06 sea_g3_01
+english.eng.grammar.comparison.basic english_grammar_exam_03 english_grammar_exam_05 english_stage_08 sea_g1_08 sea_g2_08
+english.eng.grammar.comparison.idiom english_grammar_exam_03 english_stage_08 sea_g1_08 sea_g2_08
+english.eng.grammar.comparison.latin english_grammar_exam_03 english_grammar_exam_05 english_v4_02
+english.eng.grammar.relative english_grammar_exam_03 english_stage_09 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
+english.eng.grammar.relative.pronoun english_grammar_exam_03 english_grammar_exam_05 english_stage_09 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
+english.eng.grammar.relative.adverb english_grammar_exam_03 english_grammar_exam_05 english_stage_09 english_stage_10 sea_g1_09 sea_g2_06
+english.eng.grammar.relative.nonrestrictive english_grammar_exam_03 english_grammar_exam_05 english_stage_09 sea_g2_06
+english.eng.grammar.relative.what english_grammar_exam_03 english_grammar_exam_05 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
+english.eng.grammar.relative.compound english_grammar_exam_03 english_stage_10 sea_g2_06 sea_g3_01
 english.eng.grammar.subjunctive english_stage_11 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
-english.eng.grammar.subjunctive.past english_formats_01 english_stage_11 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
-english.eng.grammar.subjunctive.pastperfect english_stage_12 sea_g2_07 sea_g3_02
-english.eng.grammar.subjunctive.wish english_stage_11 sea_g2_07 sea_g3_02
-english.eng.grammar.subjunctive.advanced english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
+english.eng.grammar.subjunctive.past english_formats_01 english_grammar_exam_01 english_grammar_exam_05 english_stage_11 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
+english.eng.grammar.subjunctive.pastperfect english_grammar_exam_01 english_stage_12 sea_g2_07 sea_g3_02
+english.eng.grammar.subjunctive.wish english_grammar_exam_01 english_grammar_exam_05 english_stage_11 sea_g2_07 sea_g3_02
+english.eng.grammar.subjunctive.advanced english_grammar_exam_01 english_grammar_exam_05 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
 english.eng.grammar.conj sea_g1_11 sea_g2_11
-english.eng.grammar.conj.coordinate english_shonan_104_ec1_01 english_shonan_104_ec1_grammar_01 sea_g1_11 sea_g1_12
-english.eng.grammar.conj.subordinate english_shonan_104_ec1_grammar_01 sea_g1_11
-english.eng.grammar.conj.noun sea_g1_11 sea_g2_11
+english.eng.grammar.conj.coordinate english_grammar_exam_03 english_shonan_104_ec1_01 english_shonan_104_ec1_grammar_01 sea_g1_11 sea_g1_12
+english.eng.grammar.conj.subordinate english_grammar_exam_03 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 sea_g1_11
+english.eng.grammar.conj.noun english_grammar_exam_03 english_grammar_exam_05 sea_g1_11 sea_g2_11
 english.eng.grammar.pronoun sea_g1_12
-english.eng.grammar.pronoun.noun english_formats_01
-english.eng.grammar.pronoun.pronoun english_shonan_104_ec1_grammar_01 sea_g1_12
-english.eng.grammar.pronoun.article english_shonan_104_ec1_02 english_shonan_104_ec1_03 english_v4_02
-english.eng.grammar.adjadv.adjective english_v4_01 sea_g1_12
-english.eng.grammar.adjadv.adverb english_v4_01
-english.eng.grammar.adjadv.preposition english_stage_exam_01 english_v4_01 sea_g1_12
+english.eng.grammar.pronoun.noun english_formats_01 english_grammar_exam_04 english_grammar_exam_05
+english.eng.grammar.pronoun.pronoun english_grammar_exam_04 english_shonan_104_ec1_grammar_01 sea_g1_12
+english.eng.grammar.pronoun.article english_grammar_exam_04 english_shonan_104_ec1_02 english_shonan_104_ec1_03 english_v4_02
+english.eng.grammar.adjadv.adjective english_grammar_exam_04 english_v4_01 sea_g1_12
+english.eng.grammar.adjadv.adverb english_grammar_exam_04 english_v4_01
+english.eng.grammar.adjadv.preposition english_grammar_exam_04 english_stage_exam_01 english_v4_01 sea_g1_12
 english.eng.grammar.negation sea_g2_09
-english.eng.grammar.negation.partial sea_g2_09
-english.eng.grammar.negation.idiom sea_g2_09
+english.eng.grammar.negation.partial english_grammar_exam_04 sea_g2_09
+english.eng.grammar.negation.idiom english_grammar_exam_04 sea_g2_09
 english.eng.structure.special english_stage_13 sea_g2_10 sea_g3_03 sea_g3_04 sea_g3_05
-english.eng.structure.special.inversion english_stage_13 sea_g2_10 sea_g3_03
-english.eng.structure.special.emphasis english_stage_13 sea_g2_10 sea_g3_05
-english.eng.structure.special.ellipsis english_stage_13 sea_g3_04
+english.eng.structure.special.inversion english_grammar_exam_04 english_stage_13 sea_g2_10 sea_g3_03
+english.eng.structure.special.emphasis english_grammar_exam_04 english_stage_13 sea_g2_10 sea_g3_05
+english.eng.structure.special.ellipsis english_grammar_exam_04 english_stage_13 sea_g3_04
 english.eng.structure.special.apposition sea_g3_05
 english.eng.structure.complex english_stage_14 english_stage_15 sea_g2_12 sea_g3_09
 english.eng.structure.complex.subject english_stage_15 english_stage_exam_01 sea_g3_09
