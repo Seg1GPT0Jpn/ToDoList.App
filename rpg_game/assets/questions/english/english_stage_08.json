@@ -351,6 +351,238 @@
       ],
       "answerIndex": 2,
       "explanation": "倍数 + as 〜 as で「…の～倍」。"
+    },
+    {
+      "id": "en08_025",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「ordinary」の意味は？",
+      "choices": [
+        "ふつうの",
+        "特別な",
+        "奇妙な",
+        "高価な"
+      ],
+      "answerIndex": 0,
+      "explanation": "ordinary は「ふつうの」。"
+    },
+    {
+      "id": "en08_026",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「various」の意味は？",
+      "choices": [
+        "ただひとつの",
+        "さまざまな",
+        "共通の",
+        "平らな"
+      ],
+      "answerIndex": 1,
+      "explanation": "various は「さまざまな」。"
+    },
+    {
+      "id": "en08_027",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「ancestor」の意味は？",
+      "choices": [
+        "子孫",
+        "親類",
+        "先祖",
+        "仲間"
+      ],
+      "answerIndex": 2,
+      "explanation": "ancestor は「先祖」。"
+    },
+    {
+      "id": "en08_028",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「expand」の意味は？",
+      "choices": [
+        "縮小する",
+        "消える",
+        "固まる",
+        "拡大する"
+      ],
+      "answerIndex": 3,
+      "explanation": "expand は「拡大する」。"
+    },
+    {
+      "id": "en08_029",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「demand」の意味は？",
+      "choices": [
+        "需要・要求",
+        "供給",
+        "余り",
+        "損失"
+      ],
+      "answerIndex": 0,
+      "explanation": "demand は「需要・要求」。"
+    },
+    {
+      "id": "en08_030",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「rapid」の意味は？",
+      "choices": [
+        "ゆるやかな",
+        "急速な",
+        "まれな",
+        "一定の"
+      ],
+      "answerIndex": 1,
+      "explanation": "rapid は「急速な」。"
+    },
+    {
+      "id": "en08_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「more and more ～」の意味は？",
+      "choices": [
+        "少しずつ～",
+        "前と同じくらい～",
+        "ますます～",
+        "ほとんど～ない"
+      ],
+      "answerIndex": 2,
+      "explanation": "more and more ～ は「ますます～」。"
+    },
+    {
+      "id": "en08_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「no longer ～」の意味は？",
+      "choices": [
+        "まだ～だ",
+        "すぐに～だ",
+        "ほとんど～だ",
+        "もはや～ない"
+      ],
+      "answerIndex": 3,
+      "explanation": "no longer ～ は「もはや～ない」。"
+    },
+    {
+      "id": "en08_033",
+      "unit": "english.eng.grammar.comparison.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This box is (   ) than that one.",
+      "choices": [
+        "heavier",
+        "heavy",
+        "heaviest",
+        "more heavy"
+      ],
+      "answerIndex": 0,
+      "explanation": "比較級は -er。heavy は y を i に変えて heavier。"
+    },
+    {
+      "id": "en08_034",
+      "unit": "english.eng.grammar.comparison.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom is the (   ) student in the class.",
+      "choices": [
+        "taller",
+        "tall",
+        "most tall",
+        "tallest"
+      ],
+      "answerIndex": 3,
+      "explanation": "最上級 the -est「いちばん～」。"
+    },
+    {
+      "id": "en08_035",
+      "unit": "english.eng.grammar.comparison.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This question is (   ) difficult than that one.",
+      "choices": [
+        "most",
+        "much",
+        "more",
+        "very"
+      ],
+      "answerIndex": 2,
+      "explanation": "長い形容詞は more + 原級で比較級。"
+    },
+    {
+      "id": "en08_036",
+      "unit": "english.eng.grammar.comparison.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She can run as (   ) as her brother.",
+      "choices": [
+        "faster",
+        "fast",
+        "fastest",
+        "more fast"
+      ],
+      "answerIndex": 1,
+      "explanation": "as + 原級 + as「同じくらい～」。"
+    },
+    {
+      "id": "en08_037",
+      "unit": "english.eng.grammar.comparison.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is (   ) better than that.",
+      "choices": [
+        "much",
+        "very",
+        "more",
+        "most"
+      ],
+      "answerIndex": 0,
+      "explanation": "比較級を強めるのは much / far / even。very は使わない。"
+    },
+    {
+      "id": "en08_038",
+      "unit": "english.eng.grammar.comparison.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Mt. Fuji is higher than (   ) other mountain in Japan.",
+      "choices": [
+        "all",
+        "every",
+        "some",
+        "any"
+      ],
+      "answerIndex": 3,
+      "explanation": "比較級 + than any other + 単数名詞 で最上級の意味。"
+    },
+    {
+      "id": "en08_039",
+      "unit": "english.eng.grammar.comparison.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The more you practice, the (   ) you will become.",
+      "choices": [
+        "good",
+        "best",
+        "better",
+        "well"
+      ],
+      "answerIndex": 2,
+      "explanation": "the + 比較級 ..., the + 比較級 ～「…すればするほど～」。"
+    },
+    {
+      "id": "en08_040",
+      "unit": "english.eng.grammar.comparison.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This bag is three times as (   ) as mine.",
+      "choices": [
+        "larger",
+        "large",
+        "largest",
+        "more large"
+      ],
+      "answerIndex": 1,
+      "explanation": "倍数 + as + 原級 + as「～の…倍」。"
     }
   ]
 }

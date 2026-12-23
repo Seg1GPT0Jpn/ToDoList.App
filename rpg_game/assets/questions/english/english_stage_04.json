@@ -351,6 +351,238 @@
       ],
       "answerIndex": 3,
       "explanation": "make + 人 + 原形 を受け身にすると be made to do と to が必要になる。"
+    },
+    {
+      "id": "en04_025",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「polite」の意味は？",
+      "choices": [
+        "礼儀正しい",
+        "失礼な",
+        "乱暴な",
+        "内気な"
+      ],
+      "answerIndex": 0,
+      "explanation": "polite は「礼儀正しい」。"
+    },
+    {
+      "id": "en04_026",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「easy」の意味は？",
+      "choices": [
+        "重要な",
+        "簡単な",
+        "危険な",
+        "特別な"
+      ],
+      "answerIndex": 1,
+      "explanation": "easy は「簡単な」。"
+    },
+    {
+      "id": "en04_027",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「honest」の意味は？",
+      "choices": [
+        "うそつきの",
+        "けちな",
+        "正直な",
+        "ずるい"
+      ],
+      "answerIndex": 2,
+      "explanation": "honest は「正直な」。"
+    },
+    {
+      "id": "en04_028",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「kind」の意味は？",
+      "choices": [
+        "厳しい",
+        "失礼な",
+        "正直な",
+        "親切な"
+      ],
+      "answerIndex": 3,
+      "explanation": "kind は「親切な」。"
+    },
+    {
+      "id": "en04_029",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「careless」の意味は？",
+      "choices": [
+        "不注意な",
+        "注意深い",
+        "かしこい",
+        "勇敢な"
+      ],
+      "answerIndex": 0,
+      "explanation": "careless は「不注意な」。"
+    },
+    {
+      "id": "en04_030",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「impossible」の意味は？",
+      "choices": [
+        "ありえる",
+        "不可能な",
+        "確かな",
+        "便利な"
+      ],
+      "answerIndex": 1,
+      "explanation": "impossible は「不可能な」。"
+    },
+    {
+      "id": "en04_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「be interested in ～」の意味は？",
+      "choices": [
+        "～に驚く",
+        "～に満足する",
+        "～に興味がある",
+        "～に疲れる"
+      ],
+      "answerIndex": 2,
+      "explanation": "be interested in ～ は「～に興味がある」。"
+    },
+    {
+      "id": "en04_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「be ready to ～」の意味は？",
+      "choices": [
+        "～しそうもない",
+        "～したくない",
+        "～しなければならない",
+        "～する準備ができている"
+      ],
+      "answerIndex": 3,
+      "explanation": "be ready to ～ は「～する準備ができている」。"
+    },
+    {
+      "id": "en04_033",
+      "unit": "english.eng.grammar.infinitive.subject",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is important for us (   ) the rules.",
+      "choices": [
+        "to follow",
+        "following",
+        "follow",
+        "followed"
+      ],
+      "answerIndex": 0,
+      "explanation": "It is ～ for 人 to ... 「人が…するのは～だ」。"
+    },
+    {
+      "id": "en04_034",
+      "unit": "english.eng.grammar.infinitive.subject",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was kind (   ) you to help me.",
+      "choices": [
+        "for",
+        "to",
+        "with",
+        "of"
+      ],
+      "answerIndex": 3,
+      "explanation": "人の性質を表す形容詞（kind など）は of 人 を使う。"
+    },
+    {
+      "id": "en04_035",
+      "unit": "english.eng.grammar.infinitive.subject",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is easy for me (   ) this question.",
+      "choices": [
+        "answering",
+        "answer",
+        "to answer",
+        "answered"
+      ],
+      "answerIndex": 2,
+      "explanation": "It is ～ for 人 to ... の形。"
+    },
+    {
+      "id": "en04_036",
+      "unit": "english.eng.grammar.infinitive.subject",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is dangerous (   ) in this river.",
+      "choices": [
+        "swim",
+        "to swim",
+        "swam",
+        "swimming to"
+      ],
+      "answerIndex": 1,
+      "explanation": "It が形式主語で、to 以下が本当の主語。"
+    },
+    {
+      "id": "en04_037",
+      "unit": "english.eng.grammar.infinitive.subject",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was careless (   ) him to forget his key.",
+      "choices": [
+        "of",
+        "for",
+        "by",
+        "to"
+      ],
+      "answerIndex": 0,
+      "explanation": "careless も人の性質なので of 人。"
+    },
+    {
+      "id": "en04_038",
+      "unit": "english.eng.grammar.infinitive.subject",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is necessary (   ) everyone to wear a helmet.",
+      "choices": [
+        "of",
+        "by",
+        "with",
+        "for"
+      ],
+      "answerIndex": 3,
+      "explanation": "necessary は人の性質ではないので for 人。"
+    },
+    {
+      "id": "en04_039",
+      "unit": "english.eng.grammar.infinitive.subject",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It took me two hours (   ) the book.",
+      "choices": [
+        "reading",
+        "read",
+        "to read",
+        "for reading"
+      ],
+      "answerIndex": 2,
+      "explanation": "It takes 人 時間 to ... 「…するのに時間がかかる」。"
+    },
+    {
+      "id": "en04_040",
+      "unit": "english.eng.grammar.infinitive.subject",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Is it possible (   ) there by noon?",
+      "choices": [
+        "getting",
+        "to get",
+        "get",
+        "got"
+      ],
+      "answerIndex": 1,
+      "explanation": "It is possible to ... 「…することは可能だ」。"
     }
   ]
 }

@@ -351,6 +351,238 @@
       ],
       "answerIndex": 2,
       "explanation": "先行詞は物（the watch）で、gave の目的語が欠けているので which。"
+    },
+    {
+      "id": "en09_025",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「decrease」の意味は？",
+      "choices": [
+        "増える",
+        "減る",
+        "続く",
+        "始まる"
+      ],
+      "answerIndex": 1,
+      "explanation": "decrease は「減る」。"
+    },
+    {
+      "id": "en09_026",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「income」の意味は？",
+      "choices": [
+        "支出",
+        "税金",
+        "収入",
+        "借金"
+      ],
+      "answerIndex": 2,
+      "explanation": "income は「収入」。"
+    },
+    {
+      "id": "en09_027",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「origin」の意味は？",
+      "choices": [
+        "結果",
+        "目標",
+        "理由",
+        "起源"
+      ],
+      "answerIndex": 3,
+      "explanation": "origin は「起源」。"
+    },
+    {
+      "id": "en09_028",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「permanent」の意味は？",
+      "choices": [
+        "永久の",
+        "一時的な",
+        "部分的な",
+        "偶然の"
+      ],
+      "answerIndex": 0,
+      "explanation": "permanent は「永久の」。"
+    },
+    {
+      "id": "en09_029",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「reveal」の意味は？",
+      "choices": [
+        "かくす",
+        "明らかにする",
+        "守る",
+        "ためす"
+      ],
+      "answerIndex": 1,
+      "explanation": "reveal は「明らかにする」。"
+    },
+    {
+      "id": "en09_030",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「genuine」の意味は？",
+      "choices": [
+        "にせの",
+        "安っぽい",
+        "本物の",
+        "古い"
+      ],
+      "answerIndex": 2,
+      "explanation": "genuine は「本物の」。"
+    },
+    {
+      "id": "en09_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「take advantage of ～」の意味は？",
+      "choices": [
+        "～をさける",
+        "～を無視する",
+        "～に反対する",
+        "～を利用する"
+      ],
+      "answerIndex": 3,
+      "explanation": "take advantage of ～ は「～を利用する」。"
+    },
+    {
+      "id": "en09_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「make use of ～」の意味は？",
+      "choices": [
+        "～を活用する",
+        "～を捨てる",
+        "～をこわす",
+        "～を節約する"
+      ],
+      "answerIndex": 0,
+      "explanation": "make use of ～ は「～を活用する」。"
+    },
+    {
+      "id": "en09_033",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a friend (   ) lives in London.",
+      "choices": [
+        "which",
+        "who",
+        "whose",
+        "whom"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人で主格なので who。"
+    },
+    {
+      "id": "en09_034",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the book (   ) I bought yesterday.",
+      "choices": [
+        "which",
+        "who",
+        "whose",
+        "where"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物で目的格なので which（that も可）。"
+    },
+    {
+      "id": "en09_035",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I know a girl (   ) father is a pilot.",
+      "choices": [
+        "who",
+        "which",
+        "that",
+        "whose"
+      ],
+      "answerIndex": 3,
+      "explanation": "「その子の父が」所有格の関係代名詞 whose。"
+    },
+    {
+      "id": "en09_036",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The man (   ) I met at the station was kind.",
+      "choices": [
+        "which",
+        "whose",
+        "whom",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人で目的格なので whom（who / that も可）。"
+    },
+    {
+      "id": "en09_037",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Look at the house (   ) roof is red.",
+      "choices": [
+        "which",
+        "whose",
+        "that",
+        "where"
+      ],
+      "answerIndex": 1,
+      "explanation": "「その家の屋根が」所有格 whose は物にも使える。"
+    },
+    {
+      "id": "en09_038",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is the only person (   ) can solve it.",
+      "choices": [
+        "that",
+        "which",
+        "whose",
+        "what"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞に the only などがつくと that が好まれる。"
+    },
+    {
+      "id": "en09_039",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The cake (   ) she made was delicious.",
+      "choices": [
+        "who",
+        "whose",
+        "what",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "目的格の関係代名詞。that / which、または省略。"
+    },
+    {
+      "id": "en09_040",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know the boy (   ) is playing the guitar?",
+      "choices": [
+        "which",
+        "whose",
+        "who",
+        "whom"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人で主格なので who。"
     }
   ]
 }

@@ -351,6 +351,238 @@
       ],
       "answerIndex": 1,
       "explanation": "主節と主語が違う独立分詞構文。Night coming on（夜になったので）。"
+    },
+    {
+      "id": "en07_025",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「convenient」の意味は？",
+      "choices": [
+        "不便な",
+        "危険な",
+        "複雑な",
+        "便利な"
+      ],
+      "answerIndex": 3,
+      "explanation": "convenient は「便利な」。"
+    },
+    {
+      "id": "en07_026",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「accurate」の意味は？",
+      "choices": [
+        "正確な",
+        "あいまいな",
+        "大まかな",
+        "誤った"
+      ],
+      "answerIndex": 0,
+      "explanation": "accurate は「正確な」。"
+    },
+    {
+      "id": "en07_027",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「atmosphere」の意味は？",
+      "choices": [
+        "天候",
+        "雰囲気",
+        "予算",
+        "景色"
+      ],
+      "answerIndex": 1,
+      "explanation": "atmosphere は「雰囲気」。"
+    },
+    {
+      "id": "en07_028",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「preserve」の意味は？",
+      "choices": [
+        "破壊する",
+        "放出する",
+        "保存する",
+        "延期する"
+      ],
+      "answerIndex": 2,
+      "explanation": "preserve は「保存する」。"
+    },
+    {
+      "id": "en07_029",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「contribute」の意味は？",
+      "choices": [
+        "反対する",
+        "消費する",
+        "比較する",
+        "貢献する"
+      ],
+      "answerIndex": 3,
+      "explanation": "contribute は「貢献する」。"
+    },
+    {
+      "id": "en07_030",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「decline」の意味は？",
+      "choices": [
+        "減少する",
+        "増加する",
+        "安定する",
+        "回復する"
+      ],
+      "answerIndex": 0,
+      "explanation": "decline は「減少する」。"
+    },
+    {
+      "id": "en07_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「be likely to ～」の意味は？",
+      "choices": [
+        "～しないだろう",
+        "～しそうだ",
+        "～したがらない",
+        "～する必要がない"
+      ],
+      "answerIndex": 1,
+      "explanation": "be likely to ～ は「～しそうだ」。"
+    },
+    {
+      "id": "en07_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「in order to ～」の意味は？",
+      "choices": [
+        "～の代わりに",
+        "～にもかかわらず",
+        "～するために",
+        "～のせいで"
+      ],
+      "answerIndex": 2,
+      "explanation": "in order to ～ は「～するために」。"
+    },
+    {
+      "id": "en07_033",
+      "unit": "english.eng.grammar.construction.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The news made me (   ).",
+      "choices": [
+        "happily",
+        "happiness",
+        "to happy",
+        "happy"
+      ],
+      "answerIndex": 3,
+      "explanation": "make + O + C（形容詞）「O を C にする」。"
+    },
+    {
+      "id": "en07_034",
+      "unit": "english.eng.grammar.construction.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We call our dog (   ).",
+      "choices": [
+        "to Pochi",
+        "as Pochi",
+        "Pochi",
+        "for Pochi"
+      ],
+      "answerIndex": 2,
+      "explanation": "call + O + C「O を C と呼ぶ」。"
+    },
+    {
+      "id": "en07_035",
+      "unit": "english.eng.grammar.construction.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He became (   ) after the long walk.",
+      "choices": [
+        "hungrily",
+        "hungry",
+        "hunger",
+        "to hungry"
+      ],
+      "answerIndex": 1,
+      "explanation": "become + 形容詞「～になる」（SVC）。"
+    },
+    {
+      "id": "en07_036",
+      "unit": "english.eng.grammar.construction.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My father gave (   ) a watch.",
+      "choices": [
+        "me",
+        "my",
+        "mine",
+        "for me"
+      ],
+      "answerIndex": 0,
+      "explanation": "give + 人 + 物「人に物をあたえる」（SVOO）。"
+    },
+    {
+      "id": "en07_037",
+      "unit": "english.eng.grammar.construction.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He showed his photos (   ) us.",
+      "choices": [
+        "for",
+        "with",
+        "of",
+        "to"
+      ],
+      "answerIndex": 3,
+      "explanation": "give / show 型は「物 to 人」で言いかえる。"
+    },
+    {
+      "id": "en07_038",
+      "unit": "english.eng.grammar.construction.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My mother bought a new bag (   ) me.",
+      "choices": [
+        "to",
+        "of",
+        "for",
+        "at"
+      ],
+      "answerIndex": 2,
+      "explanation": "buy / make 型は「物 for 人」で言いかえる。"
+    },
+    {
+      "id": "en07_039",
+      "unit": "english.eng.grammar.construction.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Leave the window (   ).",
+      "choices": [
+        "closing",
+        "closed",
+        "to close",
+        "closes"
+      ],
+      "answerIndex": 1,
+      "explanation": "leave + O + C「O を C のままにしておく」。"
+    },
+    {
+      "id": "en07_040",
+      "unit": "english.eng.grammar.construction.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I found the book (   ).",
+      "choices": [
+        "interesting",
+        "interestingly",
+        "interest",
+        "to interest"
+      ],
+      "answerIndex": 0,
+      "explanation": "find + O + C「O が C だとわかる」。"
     }
   ]
 }

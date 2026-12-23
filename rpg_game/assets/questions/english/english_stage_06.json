@@ -351,6 +351,238 @@
       ],
       "answerIndex": 2,
       "explanation": "keep + O + 過去分詞 で「O を〜された状態にしておく」。"
+    },
+    {
+      "id": "en06_025",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「broken」の意味は？",
+      "choices": [
+        "新しい",
+        "きれいな",
+        "こわれた",
+        "重い"
+      ],
+      "answerIndex": 2,
+      "explanation": "broken は「こわれた」。"
+    },
+    {
+      "id": "en06_026",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「excited」の意味は？",
+      "choices": [
+        "がっかりした",
+        "退屈した",
+        "おびえた",
+        "わくわくした"
+      ],
+      "answerIndex": 3,
+      "explanation": "excited は「わくわくした」。"
+    },
+    {
+      "id": "en06_027",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「surprised」の意味は？",
+      "choices": [
+        "驚いた",
+        "喜んだ",
+        "怒った",
+        "疲れた"
+      ],
+      "answerIndex": 0,
+      "explanation": "surprised は「驚いた」。"
+    },
+    {
+      "id": "en06_028",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「boring」の意味は？",
+      "choices": [
+        "おもしろい",
+        "退屈な",
+        "危ない",
+        "かわいい"
+      ],
+      "answerIndex": 1,
+      "explanation": "boring は「退屈な」。"
+    },
+    {
+      "id": "en06_029",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「shocked」の意味は？",
+      "choices": [
+        "満足した",
+        "安心した",
+        "ショックを受けた",
+        "感動した"
+      ],
+      "answerIndex": 2,
+      "explanation": "shocked は「ショックを受けた」。"
+    },
+    {
+      "id": "en06_030",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「crowded」の意味は？",
+      "choices": [
+        "空いている",
+        "静かな",
+        "清潔な",
+        "混雑した"
+      ],
+      "answerIndex": 3,
+      "explanation": "crowded は「混雑した」。"
+    },
+    {
+      "id": "en06_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「be filled with ～」の意味は？",
+      "choices": [
+        "～でいっぱいだ",
+        "～が足りない",
+        "～で知られる",
+        "～でできている"
+      ],
+      "answerIndex": 0,
+      "explanation": "be filled with ～ は「～でいっぱいだ」。"
+    },
+    {
+      "id": "en06_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「be known as ～」の意味は？",
+      "choices": [
+        "～に知られていない",
+        "～として知られている",
+        "～と呼ばれたい",
+        "～に似ている"
+      ],
+      "answerIndex": 1,
+      "explanation": "be known as ～ は「～として知られている」。"
+    },
+    {
+      "id": "en06_033",
+      "unit": "english.eng.grammar.participle.modifier",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Look at the boy (   ) under the tree.",
+      "choices": [
+        "sat",
+        "sits",
+        "sitting",
+        "to sitting"
+      ],
+      "answerIndex": 2,
+      "explanation": "「～している」能動の意味は現在分詞が名詞を後ろから修飾。"
+    },
+    {
+      "id": "en06_034",
+      "unit": "english.eng.grammar.participle.modifier",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a car (   ) in Japan.",
+      "choices": [
+        "making",
+        "made",
+        "make",
+        "makes"
+      ],
+      "answerIndex": 1,
+      "explanation": "「作られた」受け身の意味は過去分詞。"
+    },
+    {
+      "id": "en06_035",
+      "unit": "english.eng.grammar.participle.modifier",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The (   ) window was fixed yesterday.",
+      "choices": [
+        "broken",
+        "breaking",
+        "break",
+        "broke"
+      ],
+      "answerIndex": 0,
+      "explanation": "「割れた窓」は過去分詞 broken が前から修飾。"
+    },
+    {
+      "id": "en06_036",
+      "unit": "english.eng.grammar.participle.modifier",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Who is the girl (   ) with Ken?",
+      "choices": [
+        "talked",
+        "talks",
+        "to talk",
+        "talking"
+      ],
+      "answerIndex": 3,
+      "explanation": "「ケンと話している女の子」能動・進行の意味で現在分詞。"
+    },
+    {
+      "id": "en06_037",
+      "unit": "english.eng.grammar.participle.modifier",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a friend (   ) Tom.",
+      "choices": [
+        "naming",
+        "names",
+        "named",
+        "name"
+      ],
+      "answerIndex": 2,
+      "explanation": "「トムと名づけられた」受け身の意味で過去分詞。"
+    },
+    {
+      "id": "en06_038",
+      "unit": "english.eng.grammar.participle.modifier",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The game was really (   ).",
+      "choices": [
+        "excited",
+        "exciting",
+        "excite",
+        "excitement"
+      ],
+      "answerIndex": 1,
+      "explanation": "物事が「わくわくさせる」は -ing。"
+    },
+    {
+      "id": "en06_039",
+      "unit": "english.eng.grammar.participle.modifier",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We were (   ) at the result.",
+      "choices": [
+        "disappointed",
+        "disappointing",
+        "disappoint",
+        "disappoints"
+      ],
+      "answerIndex": 0,
+      "explanation": "人が「がっかりした」は過去分詞 -ed。"
+    },
+    {
+      "id": "en06_040",
+      "unit": "english.eng.grammar.participle.modifier",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The language (   ) in Brazil is Portuguese.",
+      "choices": [
+        "speaking",
+        "speaks",
+        "spoke",
+        "spoken"
+      ],
+      "answerIndex": 3,
+      "explanation": "「話されている言語」受け身で過去分詞。"
     }
   ]
 }

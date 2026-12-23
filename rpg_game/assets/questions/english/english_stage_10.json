@@ -351,6 +351,238 @@
       ],
       "answerIndex": 1,
       "explanation": "数量表現 + of which で前の名詞を受ける。them だと文がつながらない。"
+    },
+    {
+      "id": "en10_025",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「evidence」の意味は？",
+      "choices": [
+        "意見",
+        "予想",
+        "証拠",
+        "うわさ"
+      ],
+      "answerIndex": 2,
+      "explanation": "evidence は「証拠」。"
+    },
+    {
+      "id": "en10_026",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「consume」の意味は？",
+      "choices": [
+        "生産する",
+        "保存する",
+        "輸出する",
+        "消費する"
+      ],
+      "answerIndex": 3,
+      "explanation": "consume は「消費する」。"
+    },
+    {
+      "id": "en10_027",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「region」の意味は？",
+      "choices": [
+        "地域",
+        "国境",
+        "首都",
+        "気候"
+      ],
+      "answerIndex": 0,
+      "explanation": "region は「地域」。"
+    },
+    {
+      "id": "en10_028",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「concentrate」の意味は？",
+      "choices": [
+        "分散する",
+        "集中する",
+        "あきらめる",
+        "休む"
+      ],
+      "answerIndex": 1,
+      "explanation": "concentrate は「集中する」。"
+    },
+    {
+      "id": "en10_029",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「appreciate」の意味は？",
+      "choices": [
+        "うらむ",
+        "軽く見る",
+        "感謝する・正しく評価する",
+        "忘れる"
+      ],
+      "answerIndex": 2,
+      "explanation": "appreciate は「感謝する・正しく評価する」。"
+    },
+    {
+      "id": "en10_030",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「invest」の意味は？",
+      "choices": [
+        "浪費する",
+        "借りる",
+        "盗む",
+        "投資する"
+      ],
+      "answerIndex": 3,
+      "explanation": "invest は「投資する」。"
+    },
+    {
+      "id": "en10_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「be responsible for ～」の意味は？",
+      "choices": [
+        "～に責任がある",
+        "～と関係がない",
+        "～に不満がある",
+        "～を恐れている"
+      ],
+      "answerIndex": 0,
+      "explanation": "be responsible for ～ は「～に責任がある」。"
+    },
+    {
+      "id": "en10_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「result in ～」の意味は？",
+      "choices": [
+        "～が原因である",
+        "～という結果になる",
+        "～をさける",
+        "～をくりかえす"
+      ],
+      "answerIndex": 1,
+      "explanation": "result in ～ は「～という結果になる」。"
+    },
+    {
+      "id": "en10_033",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) he said is true.",
+      "choices": [
+        "That",
+        "Which",
+        "What",
+        "Who"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞をふくむ what「～すること・もの」。"
+    },
+    {
+      "id": "en10_034",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is (   ) I wanted.",
+      "choices": [
+        "which",
+        "what",
+        "that",
+        "who"
+      ],
+      "answerIndex": 1,
+      "explanation": "what は「～するもの」で先行詞が不要。"
+    },
+    {
+      "id": "en10_035",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the hospital (   ) my sister works.",
+      "choices": [
+        "where",
+        "which",
+        "what",
+        "who"
+      ],
+      "answerIndex": 0,
+      "explanation": "場所を表す先行詞 + 関係副詞 where。"
+    },
+    {
+      "id": "en10_036",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know the year (   ) the war ended?",
+      "choices": [
+        "where",
+        "which",
+        "what",
+        "when"
+      ],
+      "answerIndex": 3,
+      "explanation": "時を表す先行詞 + 関係副詞 when。"
+    },
+    {
+      "id": "en10_037",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "That is the reason (   ) he was late.",
+      "choices": [
+        "which",
+        "where",
+        "why",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "the reason + why「～する理由」。"
+    },
+    {
+      "id": "en10_038",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is (   ) she solved the problem.",
+      "choices": [
+        "which",
+        "how",
+        "what",
+        "where"
+      ],
+      "answerIndex": 1,
+      "explanation": "how「～する方法」。the way how とは言わない。"
+    },
+    {
+      "id": "en10_039",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) wants to come is welcome.",
+      "choices": [
+        "Whoever",
+        "Whatever",
+        "Whichever",
+        "However"
+      ],
+      "answerIndex": 0,
+      "explanation": "「～する人はだれでも」は whoever。"
+    },
+    {
+      "id": "en10_040",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You can take (   ) you like.",
+      "choices": [
+        "whoever",
+        "however",
+        "wherever",
+        "whatever"
+      ],
+      "answerIndex": 3,
+      "explanation": "「～するものは何でも」は whatever。"
     }
   ]
 }

@@ -15,15 +15,15 @@ void main() {
       group('エリア${stage.order} ${stage.name}', () {
         final set = loadSet(stage.questionSetId);
 
-        test('24問（意味10・品詞2・文法12）で自作', () {
-          expect(set.questions.length, 24);
+        test('40問（意味18・品詞2・文法20）で自作', () {
+          expect(set.questions.length, 40);
           expect(set.origin, QuestionOrigin.original);
           expect(set.setId, stage.questionSetId);
           int count(QuestionCategory c) =>
               set.questions.where((q) => q.category == c).length;
-          expect(count(QuestionCategory.meaning), 10);
+          expect(count(QuestionCategory.meaning), 18);
           expect(count(QuestionCategory.partOfSpeech), 2);
-          expect(count(QuestionCategory.usage), 12);
+          expect(count(QuestionCategory.usage), 20);
         });
 
         test('文法テーマと単語レベルが設定されている', () {
@@ -55,7 +55,7 @@ void main() {
       for (final order in [16, 17]) {
         final stage = RpgCatalog.englishStages[order - 1];
         expect(stage.questionSetIds, ids);
-        expect(loadStagePool(stage).questions.length, 15 * 24);
+        expect(loadStagePool(stage).questions.length, 15 * 40);
       }
     });
 

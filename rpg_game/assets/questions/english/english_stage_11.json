@@ -351,6 +351,238 @@
       ],
       "answerIndex": 1,
       "explanation": "主節が would pass なので、if 節は過去形。"
+    },
+    {
+      "id": "en11_025",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「fragile」の意味は？",
+      "choices": [
+        "じょうぶな",
+        "重い",
+        "かたい",
+        "こわれやすい"
+      ],
+      "answerIndex": 3,
+      "explanation": "fragile は「こわれやすい」。"
+    },
+    {
+      "id": "en11_026",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「imitate」の意味は？",
+      "choices": [
+        "まねる",
+        "発明する",
+        "改良する",
+        "拒む"
+      ],
+      "answerIndex": 0,
+      "explanation": "imitate は「まねる」。"
+    },
+    {
+      "id": "en11_027",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「ambiguous」の意味は？",
+      "choices": [
+        "明白な",
+        "あいまいな",
+        "正確な",
+        "簡潔な"
+      ],
+      "answerIndex": 1,
+      "explanation": "ambiguous は「あいまいな」。"
+    },
+    {
+      "id": "en11_028",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「severe」の意味は？",
+      "choices": [
+        "おだやかな",
+        "ゆるい",
+        "厳しい",
+        "やさしい"
+      ],
+      "answerIndex": 2,
+      "explanation": "severe は「厳しい」。"
+    },
+    {
+      "id": "en11_029",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「sincere」の意味は？",
+      "choices": [
+        "うその",
+        "気まぐれな",
+        "無礼な",
+        "誠実な"
+      ],
+      "answerIndex": 3,
+      "explanation": "sincere は「誠実な」。"
+    },
+    {
+      "id": "en11_030",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「temporary」の意味は？",
+      "choices": [
+        "一時的な",
+        "永久の",
+        "定期的な",
+        "伝統的な"
+      ],
+      "answerIndex": 0,
+      "explanation": "temporary は「一時的な」。"
+    },
+    {
+      "id": "en11_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「as if ～」の意味は？",
+      "choices": [
+        "もし～ならば",
+        "まるで～のように",
+        "～だけれども",
+        "～するとすぐに"
+      ],
+      "answerIndex": 1,
+      "explanation": "as if ～ は「まるで～のように」。"
+    },
+    {
+      "id": "en11_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「I wish ～」の意味は？",
+      "choices": [
+        "～したことがある",
+        "～するつもりだ",
+        "～ならいいのに",
+        "～にちがいない"
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish ～ は「～ならいいのに」。"
+    },
+    {
+      "id": "en11_033",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would buy a big house.",
+      "choices": [
+        "am",
+        "will be",
+        "have been",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：if 節は過去形（be は were が基本）。"
+    },
+    {
+      "id": "en11_034",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had wings, I (   ) fly to you.",
+      "choices": [
+        "can",
+        "will",
+        "could",
+        "may"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の主節は would / could + 原形。"
+    },
+    {
+      "id": "en11_035",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) a car.",
+      "choices": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "answerIndex": 1,
+      "explanation": "I wish + 仮定法過去「～を持っていたらいいのに」。"
+    },
+    {
+      "id": "en11_036",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He talks as if he (   ) everything.",
+      "choices": [
+        "knew",
+        "knows",
+        "will know",
+        "has known"
+      ],
+      "answerIndex": 0,
+      "explanation": "as if + 仮定法過去「まるで～かのように」。"
+    },
+    {
+      "id": "en11_037",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If it (   ) sunny now, we could go out.",
+      "choices": [
+        "is",
+        "will be",
+        "has been",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在の事実に反する仮定は過去形。"
+    },
+    {
+      "id": "en11_038",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If she (   ) here, she would help us.",
+      "choices": [
+        "is",
+        "will be",
+        "were",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の if 節では be 動詞は were が基本。"
+    },
+    {
+      "id": "en11_039",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It's time you (   ) to bed.",
+      "choices": [
+        "go",
+        "went",
+        "will go",
+        "going"
+      ],
+      "answerIndex": 1,
+      "explanation": "It's time + 仮定法過去「もう～する時間だ」。"
+    },
+    {
+      "id": "en11_040",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I were you, I (   ) apologize to her.",
+      "choices": [
+        "would",
+        "will",
+        "shall",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "If I were you「私があなたなら」+ would。"
     }
   ]
 }

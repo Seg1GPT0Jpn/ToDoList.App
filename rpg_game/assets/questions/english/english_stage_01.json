@@ -351,6 +351,238 @@
       ],
       "answerIndex": 2,
       "explanation": "過去のある時点（電話があったとき）に進行中だった動作は過去進行形。"
+    },
+    {
+      "id": "en01_025",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「answer」の意味は？",
+      "choices": [
+        "借りる",
+        "答える",
+        "眠る",
+        "走る"
+      ],
+      "answerIndex": 1,
+      "explanation": "answer は「答える」。"
+    },
+    {
+      "id": "en01_026",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「begin」の意味は？",
+      "choices": [
+        "終える",
+        "閉じる",
+        "始める",
+        "運ぶ"
+      ],
+      "answerIndex": 2,
+      "explanation": "begin は「始める」。"
+    },
+    {
+      "id": "en01_027",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「climb」の意味は？",
+      "choices": [
+        "泳ぐ",
+        "落とす",
+        "貸す",
+        "登る"
+      ],
+      "answerIndex": 3,
+      "explanation": "climb は「登る」。"
+    },
+    {
+      "id": "en01_028",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「enjoy」の意味は？",
+      "choices": [
+        "楽しむ",
+        "心配する",
+        "怒る",
+        "休む"
+      ],
+      "answerIndex": 0,
+      "explanation": "enjoy は「楽しむ」。"
+    },
+    {
+      "id": "en01_029",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「hurry」の意味は？",
+      "choices": [
+        "待つ",
+        "急ぐ",
+        "止まる",
+        "笑う"
+      ],
+      "answerIndex": 1,
+      "explanation": "hurry は「急ぐ」。"
+    },
+    {
+      "id": "en01_030",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「join」の意味は？",
+      "choices": [
+        "去る",
+        "失う",
+        "参加する",
+        "割る"
+      ],
+      "answerIndex": 2,
+      "explanation": "join は「参加する」。"
+    },
+    {
+      "id": "en01_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「get up」の意味は？",
+      "choices": [
+        "寝る",
+        "座る",
+        "出かける",
+        "起きる"
+      ],
+      "answerIndex": 3,
+      "explanation": "get up は「起きる」。"
+    },
+    {
+      "id": "en01_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「wait for ～」の意味は？",
+      "choices": [
+        "～を待つ",
+        "～を探す",
+        "～を運ぶ",
+        "～を忘れる"
+      ],
+      "answerIndex": 0,
+      "explanation": "wait for ～ は「～を待つ」。"
+    },
+    {
+      "id": "en01_033",
+      "unit": "english.eng.grammar.tense.perfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have (   ) this movie three times.",
+      "choices": [
+        "see",
+        "seen",
+        "saw",
+        "seeing"
+      ],
+      "answerIndex": 1,
+      "explanation": "have + 過去分詞で経験。see の過去分詞は seen。"
+    },
+    {
+      "id": "en01_034",
+      "unit": "english.eng.grammar.tense.perfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She has lived here (   ) 2015.",
+      "choices": [
+        "since",
+        "for",
+        "from",
+        "at"
+      ],
+      "answerIndex": 0,
+      "explanation": "「～以来」は since。for は期間の長さに使う。"
+    },
+    {
+      "id": "en01_035",
+      "unit": "english.eng.grammar.tense.perfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We have known each other (   ) ten years.",
+      "choices": [
+        "since",
+        "during",
+        "in",
+        "for"
+      ],
+      "answerIndex": 3,
+      "explanation": "「10年間」という期間の長さは for。"
+    },
+    {
+      "id": "en01_036",
+      "unit": "english.eng.grammar.tense.perfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Have you ever (   ) to Kyoto?",
+      "choices": [
+        "gone",
+        "went",
+        "been",
+        "go"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の「行ったことがある」は have been to。"
+    },
+    {
+      "id": "en01_037",
+      "unit": "english.eng.grammar.tense.perfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) his homework yet.",
+      "choices": [
+        "didn't finish",
+        "hasn't finished",
+        "doesn't finish",
+        "isn't finishing"
+      ],
+      "answerIndex": 1,
+      "explanation": "yet は現在完了の否定文・疑問文でよく使う。"
+    },
+    {
+      "id": "en01_038",
+      "unit": "english.eng.grammar.tense.perfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) breakfast an hour ago.",
+      "choices": [
+        "ate",
+        "have eaten",
+        "eat",
+        "have ate"
+      ],
+      "answerIndex": 0,
+      "explanation": "ago は過去の一点を表すので、現在完了ではなく過去形。"
+    },
+    {
+      "id": "en01_039",
+      "unit": "english.eng.grammar.tense.perfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They have just (   ) home.",
+      "choices": [
+        "arrive",
+        "arriving",
+        "arrives",
+        "arrived"
+      ],
+      "answerIndex": 3,
+      "explanation": "just は現在完了の完了用法「ちょうど～したところ」。"
+    },
+    {
+      "id": "en01_040",
+      "unit": "english.eng.grammar.tense.perfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "How long (   ) you studied English?",
+      "choices": [
+        "did",
+        "are",
+        "have",
+        "do"
+      ],
+      "answerIndex": 2,
+      "explanation": "How long + have + 主語 + 過去分詞 で継続の期間をたずねる。"
     }
   ]
 }

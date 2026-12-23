@@ -351,6 +351,238 @@
       ],
       "answerIndex": 2,
       "explanation": "might have done で「〜したかもしれない」。not sure と合う。"
+    },
+    {
+      "id": "en02_025",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「library」の意味は？",
+      "choices": [
+        "病院",
+        "公園",
+        "図書館",
+        "駅"
+      ],
+      "answerIndex": 2,
+      "explanation": "library は「図書館」。"
+    },
+    {
+      "id": "en02_026",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「neighbor」の意味は？",
+      "choices": [
+        "先生",
+        "親せき",
+        "客",
+        "近所の人"
+      ],
+      "answerIndex": 3,
+      "explanation": "neighbor は「近所の人」。"
+    },
+    {
+      "id": "en02_027",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「tired」の意味は？",
+      "choices": [
+        "疲れた",
+        "空腹の",
+        "幸せな",
+        "退屈な"
+      ],
+      "answerIndex": 0,
+      "explanation": "tired は「疲れた」。"
+    },
+    {
+      "id": "en02_028",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「empty」の意味は？",
+      "choices": [
+        "いっぱいの",
+        "空っぽの",
+        "重い",
+        "古い"
+      ],
+      "answerIndex": 1,
+      "explanation": "empty は「空っぽの」。"
+    },
+    {
+      "id": "en02_029",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「repair」の意味は？",
+      "choices": [
+        "こわす",
+        "買う",
+        "修理する",
+        "捨てる"
+      ],
+      "answerIndex": 2,
+      "explanation": "repair は「修理する」。"
+    },
+    {
+      "id": "en02_030",
+      "unit": "english.eng.vocab.basic.meaning",
+      "category": "meaning",
+      "prompt": "「shout」の意味は？",
+      "choices": [
+        "ささやく",
+        "歌う",
+        "泣く",
+        "さけぶ"
+      ],
+      "answerIndex": 3,
+      "explanation": "shout は「さけぶ」。"
+    },
+    {
+      "id": "en02_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「take off ～」の意味は？",
+      "choices": [
+        "～を脱ぐ",
+        "～を着る",
+        "～を拾う",
+        "～を消す"
+      ],
+      "answerIndex": 0,
+      "explanation": "take off ～ は「～を脱ぐ」。"
+    },
+    {
+      "id": "en02_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「be good at ～」の意味は？",
+      "choices": [
+        "～が苦手だ",
+        "～が得意だ",
+        "～に飽きる",
+        "～をこわがる"
+      ],
+      "answerIndex": 1,
+      "explanation": "be good at ～ は「～が得意だ」。"
+    },
+    {
+      "id": "en02_033",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) wear a seat belt in the car.",
+      "choices": [
+        "may",
+        "can",
+        "must",
+        "might"
+      ],
+      "answerIndex": 2,
+      "explanation": "義務「～しなければならない」は must。"
+    },
+    {
+      "id": "en02_034",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I use your pen?",
+      "choices": [
+        "Must",
+        "May",
+        "Should",
+        "Will"
+      ],
+      "answerIndex": 1,
+      "explanation": "許可を求める May I ～? 「～してもいいですか」。"
+    },
+    {
+      "id": "en02_035",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) not run in the hallway.",
+      "choices": [
+        "must",
+        "need",
+        "have",
+        "will"
+      ],
+      "answerIndex": 0,
+      "explanation": "must not は禁止「～してはいけない」。"
+    },
+    {
+      "id": "en02_036",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You don't (   ) to come tomorrow.",
+      "choices": [
+        "must",
+        "should",
+        "can",
+        "have"
+      ],
+      "answerIndex": 3,
+      "explanation": "don't have to は「～する必要はない」。"
+    },
+    {
+      "id": "en02_037",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It (   ) rain this afternoon. Take an umbrella.",
+      "choices": [
+        "must not",
+        "can't",
+        "may",
+        "need not"
+      ],
+      "answerIndex": 2,
+      "explanation": "推量「～かもしれない」は may。"
+    },
+    {
+      "id": "en02_038",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) be tired. He worked all day.",
+      "choices": [
+        "can",
+        "must",
+        "shall",
+        "may not"
+      ],
+      "answerIndex": 1,
+      "explanation": "根拠のある強い推量「～にちがいない」は must。"
+    },
+    {
+      "id": "en02_039",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) see a doctor if you feel sick.",
+      "choices": [
+        "should",
+        "shall",
+        "would",
+        "could not"
+      ],
+      "answerIndex": 0,
+      "explanation": "助言「～したほうがよい」は should。"
+    },
+    {
+      "id": "en02_040",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you open the window, please?",
+      "choices": [
+        "Must",
+        "Should",
+        "Shall I",
+        "Could"
+      ],
+      "answerIndex": 3,
+      "explanation": "ていねいな依頼 Could you ～? 「～していただけますか」。"
     }
   ]
 }

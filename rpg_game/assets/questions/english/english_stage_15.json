@@ -351,6 +351,238 @@
       ],
       "answerIndex": 1,
       "explanation": "as far as I know（私の知る限り）は挿入句。"
+    },
+    {
+      "id": "en15_025",
+      "unit": "english.eng.vocab.advanced.meaning",
+      "category": "meaning",
+      "prompt": "「intrinsic」の意味は？",
+      "choices": [
+        "外的な",
+        "表面的な",
+        "一時的な",
+        "本質的な"
+      ],
+      "answerIndex": 3,
+      "explanation": "intrinsic は「本質的な」。"
+    },
+    {
+      "id": "en15_026",
+      "unit": "english.eng.vocab.advanced.meaning",
+      "category": "meaning",
+      "prompt": "「sustainable」の意味は？",
+      "choices": [
+        "持続可能な",
+        "使い捨ての",
+        "一時的な",
+        "有害な"
+      ],
+      "answerIndex": 0,
+      "explanation": "sustainable は「持続可能な」。"
+    },
+    {
+      "id": "en15_027",
+      "unit": "english.eng.vocab.advanced.meaning",
+      "category": "meaning",
+      "prompt": "「pragmatic」の意味は？",
+      "choices": [
+        "理想主義の",
+        "実用的な",
+        "空想的な",
+        "感情的な"
+      ],
+      "answerIndex": 1,
+      "explanation": "pragmatic は「実用的な」。"
+    },
+    {
+      "id": "en15_028",
+      "unit": "english.eng.vocab.advanced.meaning",
+      "category": "meaning",
+      "prompt": "「transparent」の意味は？",
+      "choices": [
+        "不透明な",
+        "あいまいな",
+        "透明な・見えすいた",
+        "複雑な"
+      ],
+      "answerIndex": 2,
+      "explanation": "transparent は「透明な・見えすいた」。"
+    },
+    {
+      "id": "en15_029",
+      "unit": "english.eng.vocab.advanced.meaning",
+      "category": "meaning",
+      "prompt": "「unprecedented」の意味は？",
+      "choices": [
+        "よくある",
+        "伝統的な",
+        "予想どおりの",
+        "前例のない"
+      ],
+      "answerIndex": 3,
+      "explanation": "unprecedented は「前例のない」。"
+    },
+    {
+      "id": "en15_030",
+      "unit": "english.eng.vocab.advanced.meaning",
+      "category": "meaning",
+      "prompt": "「vulnerable」の意味は？",
+      "choices": [
+        "傷つきやすい",
+        "がんじょうな",
+        "安全な",
+        "無敵の"
+      ],
+      "answerIndex": 0,
+      "explanation": "vulnerable は「傷つきやすい」。"
+    },
+    {
+      "id": "en15_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「as far as ～ is concerned」の意味は？",
+      "choices": [
+        "～するやいなや",
+        "～に関する限り",
+        "～しない限り",
+        "～と同じくらい"
+      ],
+      "answerIndex": 1,
+      "explanation": "as far as ～ is concerned は「～に関する限り」。"
+    },
+    {
+      "id": "en15_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「on the contrary」の意味は？",
+      "choices": [
+        "同様に",
+        "その結果",
+        "それどころか",
+        "要するに"
+      ],
+      "answerIndex": 2,
+      "explanation": "on the contrary は「それどころか」。"
+    },
+    {
+      "id": "en15_033",
+      "unit": "english.eng.structure.complex",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The problem is (   ) we don't have enough time.",
+      "choices": [
+        "what",
+        "which",
+        "whether to",
+        "that"
+      ],
+      "answerIndex": 3,
+      "explanation": "be 動詞の補語になる that 節「～ということ」。"
+    },
+    {
+      "id": "en15_034",
+      "unit": "english.eng.structure.complex",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is not clear (   ) he will come.",
+      "choices": [
+        "that",
+        "what",
+        "whether",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "「来るかどうか」は whether（if も可）。"
+    },
+    {
+      "id": "en15_035",
+      "unit": "english.eng.structure.complex",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The fact (   ) she won surprised everyone.",
+      "choices": [
+        "which",
+        "that",
+        "what",
+        "whose"
+      ],
+      "answerIndex": 1,
+      "explanation": "同格の that「～という事実」。"
+    },
+    {
+      "id": "en15_036",
+      "unit": "english.eng.structure.complex",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have no idea (   ) to solve this.",
+      "choices": [
+        "how",
+        "what",
+        "which",
+        "that"
+      ],
+      "answerIndex": 0,
+      "explanation": "how to ～「～する方法」。"
+    },
+    {
+      "id": "en15_037",
+      "unit": "english.eng.structure.complex",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "What I want to know is (   ) she said.",
+      "choices": [
+        "that",
+        "which",
+        "whom",
+        "what"
+      ],
+      "answerIndex": 3,
+      "explanation": "補語にも先行詞をふくむ what が使える。"
+    },
+    {
+      "id": "en15_038",
+      "unit": "english.eng.structure.complex",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The question of (   ) we should go remains unanswered.",
+      "choices": [
+        "that",
+        "if not",
+        "whether",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞の後ろでは if ではなく whether。"
+    },
+    {
+      "id": "en15_039",
+      "unit": "english.eng.structure.complex",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There is no doubt (   ) he is honest.",
+      "choices": [
+        "whether",
+        "that",
+        "what",
+        "which"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is no doubt that ～「～ということは疑いない」。"
+    },
+    {
+      "id": "en15_040",
+      "unit": "english.eng.structure.complex",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is not (   ) he used to be.",
+      "choices": [
+        "what",
+        "that",
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "explanation": "what he used to be「昔の彼」。"
     }
   ]
 }

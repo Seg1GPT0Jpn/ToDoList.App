@@ -351,6 +351,238 @@
       ],
       "answerIndex": 1,
       "explanation": "want to (go) の go を省略した代不定詞。to は残す。"
+    },
+    {
+      "id": "en13_025",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「eager」の意味は？",
+      "choices": [
+        "無関心な",
+        "熱望して",
+        "不安な",
+        "うんざりした"
+      ],
+      "answerIndex": 1,
+      "explanation": "eager は「熱望して」。"
+    },
+    {
+      "id": "en13_026",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「vivid」の意味は？",
+      "choices": [
+        "ぼんやりした",
+        "暗い",
+        "あざやかな",
+        "単調な"
+      ],
+      "answerIndex": 2,
+      "explanation": "vivid は「あざやかな」。"
+    },
+    {
+      "id": "en13_027",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「reinforce」の意味は？",
+      "choices": [
+        "弱める",
+        "こわす",
+        "放置する",
+        "強化する"
+      ],
+      "answerIndex": 3,
+      "explanation": "reinforce は「強化する」。"
+    },
+    {
+      "id": "en13_028",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「diverse」の意味は？",
+      "choices": [
+        "多様な",
+        "単一の",
+        "似たような",
+        "せまい"
+      ],
+      "answerIndex": 0,
+      "explanation": "diverse は「多様な」。"
+    },
+    {
+      "id": "en13_029",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「frequent」の意味は？",
+      "choices": [
+        "まれな",
+        "ひんぱんな",
+        "一度だけの",
+        "おそい"
+      ],
+      "answerIndex": 1,
+      "explanation": "frequent は「ひんぱんな」。"
+    },
+    {
+      "id": "en13_030",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「obtain」の意味は？",
+      "choices": [
+        "失う",
+        "ゆずる",
+        "手に入れる",
+        "こばむ"
+      ],
+      "answerIndex": 2,
+      "explanation": "obtain は「手に入れる」。"
+    },
+    {
+      "id": "en13_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「not only A but also B」の意味は？",
+      "choices": [
+        "A か B のどちらか",
+        "A でも B でもない",
+        "A よりむしろ B",
+        "A だけでなく B も"
+      ],
+      "answerIndex": 3,
+      "explanation": "not only A but also B は「A だけでなく B も」。"
+    },
+    {
+      "id": "en13_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「no sooner ～ than ...」の意味は？",
+      "choices": [
+        "～するとすぐに…",
+        "～するまで…しない",
+        "～だからこそ…",
+        "～しても…ない"
+      ],
+      "answerIndex": 0,
+      "explanation": "no sooner ～ than ... は「～するとすぐに…」。"
+    },
+    {
+      "id": "en13_033",
+      "unit": "english.eng.structure.special.inversion",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Rarely (   ) late for school.",
+      "choices": [
+        "he is",
+        "is he",
+        "he was",
+        "was he not"
+      ],
+      "answerIndex": 1,
+      "explanation": "否定的な副詞 rarely が文頭で倒置。"
+    },
+    {
+      "id": "en13_034",
+      "unit": "english.eng.structure.special.inversion",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Little (   ) that he was watching us.",
+      "choices": [
+        "did we know",
+        "we knew",
+        "we did know",
+        "knew we"
+      ],
+      "answerIndex": 0,
+      "explanation": "Little が文頭で倒置。did + 主語 + 原形。"
+    },
+    {
+      "id": "en13_035",
+      "unit": "english.eng.structure.special.inversion",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Not until yesterday (   ) the truth.",
+      "choices": [
+        "I learned",
+        "I did learn",
+        "learned I",
+        "did I learn"
+      ],
+      "answerIndex": 3,
+      "explanation": "Not until ～ が文頭で倒置。"
+    },
+    {
+      "id": "en13_036",
+      "unit": "english.eng.structure.special.inversion",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It was in this park (   ) I lost my key.",
+      "choices": [
+        "which",
+        "what",
+        "that",
+        "whose"
+      ],
+      "answerIndex": 2,
+      "explanation": "強調構文：場所の語句を It was ～ that ... ではさむ。"
+    },
+    {
+      "id": "en13_037",
+      "unit": "english.eng.structure.special.inversion",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) finish it on time.",
+      "choices": [
+        "do",
+        "did",
+        "does",
+        "done"
+      ],
+      "answerIndex": 1,
+      "explanation": "動詞の前の do / did で強調「本当に～した」。"
+    },
+    {
+      "id": "en13_038",
+      "unit": "english.eng.structure.special.inversion",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "So tired (   ) that I fell asleep at once.",
+      "choices": [
+        "was I",
+        "I was",
+        "I am",
+        "am I"
+      ],
+      "answerIndex": 0,
+      "explanation": "So + 形容詞 が文頭で倒置。"
+    },
+    {
+      "id": "en13_039",
+      "unit": "english.eng.structure.special.inversion",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He can swim, and so (   ) I.",
+      "choices": [
+        "do",
+        "am",
+        "have",
+        "can"
+      ],
+      "answerIndex": 3,
+      "explanation": "so + 助動詞 + 主語「～もそうだ」。前の文の can に合わせる。"
+    },
+    {
+      "id": "en13_040",
+      "unit": "english.eng.structure.special.inversion",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Hardly (   ) home when it began to rain.",
+      "choices": [
+        "I had got",
+        "I got",
+        "had I got",
+        "got I"
+      ],
+      "answerIndex": 2,
+      "explanation": "Hardly had + S + 過去分詞 when ...「～するとすぐに」。"
     }
   ]
 }

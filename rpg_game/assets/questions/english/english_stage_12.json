@@ -351,6 +351,238 @@
       ],
       "answerIndex": 2,
       "explanation": "but for 〜 で「〜がなかったら」（= without）。Without for とは言わない。"
+    },
+    {
+      "id": "en12_025",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「regret」の意味は？",
+      "choices": [
+        "後悔する",
+        "期待する",
+        "楽しむ",
+        "認める"
+      ],
+      "answerIndex": 0,
+      "explanation": "regret は「後悔する」。"
+    },
+    {
+      "id": "en12_026",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「neglect」の意味は？",
+      "choices": [
+        "大切にする",
+        "おろそかにする",
+        "改善する",
+        "調べる"
+      ],
+      "answerIndex": 1,
+      "explanation": "neglect は「おろそかにする」。"
+    },
+    {
+      "id": "en12_027",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「remarkable」の意味は？",
+      "choices": [
+        "ありふれた",
+        "あやしい",
+        "注目すべき",
+        "退屈な"
+      ],
+      "answerIndex": 2,
+      "explanation": "remarkable は「注目すべき」。"
+    },
+    {
+      "id": "en12_028",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「precise」の意味は？",
+      "choices": [
+        "大ざっぱな",
+        "不十分な",
+        "ゆるい",
+        "正確な"
+      ],
+      "answerIndex": 3,
+      "explanation": "precise は「正確な」。"
+    },
+    {
+      "id": "en12_029",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「abundant」の意味は？",
+      "choices": [
+        "豊富な",
+        "わずかな",
+        "貴重な",
+        "不足した"
+      ],
+      "answerIndex": 0,
+      "explanation": "abundant は「豊富な」。"
+    },
+    {
+      "id": "en12_030",
+      "unit": "english.eng.vocab.standard.meaning",
+      "category": "meaning",
+      "prompt": "「tolerate」の意味は？",
+      "choices": [
+        "拒む",
+        "がまんする",
+        "楽しむ",
+        "要求する"
+      ],
+      "answerIndex": 1,
+      "explanation": "tolerate は「がまんする」。"
+    },
+    {
+      "id": "en12_031",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「but for ～」の意味は？",
+      "choices": [
+        "～のおかげで",
+        "～のかわりに",
+        "～がなければ",
+        "～に加えて"
+      ],
+      "answerIndex": 2,
+      "explanation": "but for ～ は「～がなければ」。"
+    },
+    {
+      "id": "en12_032",
+      "unit": "english.eng.vocab.idiom.idiom",
+      "category": "meaning",
+      "prompt": "「in case ～」の意味は？",
+      "choices": [
+        "～したあとで",
+        "～するまで",
+        "～だけれども",
+        "～するといけないから"
+      ],
+      "answerIndex": 3,
+      "explanation": "in case ～ は「～するといけないから」。"
+    },
+    {
+      "id": "en12_033",
+      "unit": "english.eng.grammar.subjunctive.pastperfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had studied harder, I (   ) the exam.",
+      "choices": [
+        "would have passed",
+        "would pass",
+        "will pass",
+        "passed"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去完了の主節は would have + 過去分詞。"
+    },
+    {
+      "id": "en12_034",
+      "unit": "english.eng.grammar.subjunctive.pastperfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If she (   ) earlier, she could have caught the train.",
+      "choices": [
+        "left",
+        "leaves",
+        "would leave",
+        "had left"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去の事実に反する仮定は had + 過去分詞。"
+    },
+    {
+      "id": "en12_035",
+      "unit": "english.eng.grammar.subjunctive.pastperfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) the movie last night.",
+      "choices": [
+        "saw",
+        "have seen",
+        "had seen",
+        "would see"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去のことへの願望は I wish + 過去完了。"
+    },
+    {
+      "id": "en12_036",
+      "unit": "english.eng.grammar.subjunctive.pastperfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Without your help, I (   ) have finished it.",
+      "choices": [
+        "can't",
+        "couldn't",
+        "won't",
+        "don't"
+      ],
+      "answerIndex": 1,
+      "explanation": "Without ～「～がなければ」+ 仮定法過去完了。"
+    },
+    {
+      "id": "en12_037",
+      "unit": "english.eng.grammar.subjunctive.pastperfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) I known, I would have told you.",
+      "choices": [
+        "Had",
+        "If",
+        "Have",
+        "Did"
+      ],
+      "answerIndex": 0,
+      "explanation": "If の省略による倒置：Had I known = If I had known。"
+    },
+    {
+      "id": "en12_038",
+      "unit": "english.eng.grammar.subjunctive.pastperfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If he had taken the medicine, he (   ) better now.",
+      "choices": [
+        "would have felt",
+        "feels",
+        "felt",
+        "would feel"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去の仮定 + 現在の結果（混合仮定法）。"
+    },
+    {
+      "id": "en12_039",
+      "unit": "english.eng.grammar.subjunctive.pastperfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "It is necessary that he (   ) the meeting.",
+      "choices": [
+        "attends",
+        "attended",
+        "attend",
+        "will attend"
+      ],
+      "answerIndex": 2,
+      "explanation": "necessary that の節では動詞の原形（仮定法現在）。"
+    },
+    {
+      "id": "en12_040",
+      "unit": "english.eng.grammar.subjunctive.pastperfect",
+      "category": "usage",
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I suggested that she (   ) a rest.",
+      "choices": [
+        "took",
+        "take",
+        "takes",
+        "taking"
+      ],
+      "answerIndex": 1,
+      "explanation": "suggest that ～ の節では原形（should 省略）。"
     }
   ]
 }
