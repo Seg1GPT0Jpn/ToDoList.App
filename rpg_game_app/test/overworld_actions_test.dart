@@ -135,4 +135,37 @@ void main() {
     expect(g.player.cell.$2, greaterThanOrEqualTo(0));
     expect(t.takeException(), isNull);
   });
+
+  testWidgets('洞くつ：岩をスイッチにのせると扉が開き、出ると入口の前にもどる', (t) async {
+    final cave = CaveDef.all.first;
+    final m = Overworld.mapOf(cave.id);
+    final exit = m.exits.single;
+    final g = await _open(t, cave.id, (exit.middle, m.height - 2));
+    expect(g.doorOpen, isFalse);
+    g.rocks.first.slideTo(m.find('P')!);
+    await _frames(t, 40);
+    expect(g.doorOpen, isTrue);
+    expect(find.textContaining('ゴゴゴ'), findsOneWidget);
+    // 会話を閉じてから、下の出口へ歩く
+    for (var i = 0; i < 5; i++) {
+      final talk = find.byKey(const ValueKey('ow-talk'));
+      if (talk.evaluate().isEmpty) break;
+      await t.tap(talk);
+      await _frames(t, 4);
+    }
+    final cur = OverworldScreen.debugLastGame!;
+    cur.stick = Vector2(0, 0.6);
+    await _frames(t, 20);
+    for (var i = 0; i < 20; i++) {
+      await t.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 30)),
+      );
+      await t.pump(const Duration(milliseconds: 50));
+    }
+    final back = OverworldScreen.debugLastGame!;
+    expect(back.data.area.id, cave.parentId);
+    final mouth = back.data.find('C')!;
+    expect(back.start, (mouth.$1, mouth.$2 + 1));
+    expect(t.takeException(), isNull);
+  });
 }

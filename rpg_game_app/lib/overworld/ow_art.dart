@@ -66,6 +66,13 @@ _Biome _biomeOf(Terrain t) => switch (t) {
     0xA67C45,
     _Ground.sand,
   ),
+  Terrain.cave => const _Biome(
+    0x2A2F3C,
+    0x4A5266,
+    0x5E6478,
+    0x464B5C,
+    _Ground.rock,
+  ),
   Terrain.crystal => const _Biome(
     0x3F4D63,
     0x6E7F99,
@@ -97,7 +104,7 @@ _Biome _biomeOf(Terrain t) => switch (t) {
   _ => const _Biome(0x4E8A34, 0x8DBF4F, 0xC9AC7C, 0xA88A5C, _Ground.grass),
 };
 
-enum _ObjKind { tree, landmark, inn, gate, sign }
+enum _ObjKind { tree, landmark, inn, gate, sign, cave }
 
 class _Obj {
   _Obj(this.kind, this.col, this.row, {this.w = 1, this.h = 1, this.name});
@@ -179,6 +186,7 @@ class OverworldArt {
         if (ch == 'I') _objects.add(_Obj(_ObjKind.inn, x, y));
         if (ch == 'O') _objects.add(_Obj(_ObjKind.gate, x, y));
         if (ch == 'S') _objects.add(_Obj(_ObjKind.sign, x, y));
+        if (ch == 'C') _objects.add(_Obj(_ObjKind.cave, x, y));
         final terrain = data.terrain[y][x];
         final town = terrain == Terrain.town || terrain == Terrain.workshop;
         // 砂漠や地底の町は、芝生ではなく、まわりと同じ地面にする
@@ -214,6 +222,7 @@ class OverworldArt {
 
   /// 広場から出口・宿・門へ、くねった道をつなぐ
   void _roads() {
+    if (data.area.kind == AreaKind.cave) return;
     (int, int)? start;
     final (cx, cy) = data.center;
     for (var r = 0; r < 8 && start == null; r++) {
@@ -575,6 +584,10 @@ class OverworldArt {
           continue;
         }
         if (ch == 'J') continue;
+        if (ch == 'P') {
+          misc.add(() => _plate(c, x, y));
+          continue;
+        }
         // 道の小石
         for (var k = 0; k < 3; k++) {
           final px = x + _h(s, k, 3), py = y + _h(s, k, 4);
@@ -949,6 +962,105 @@ class OverworldArt {
     }
   }
 
+  /// 洞くつの岩のかべ（すきまなくつながる）
+  void _caveWall(ui.Canvas c, int x, int y) {
+    final r = Rect.fromLTWH(x * _t - 1, y * _t - 10, _t + 2, _t + 10);
+    c.drawRect(
+      r,
+      ui.Paint()
+        ..shader = ui.Gradient.linear(
+          r.topCenter,
+          r.bottomCenter,
+          [_c(0x5A6072), _c(0x3A3F4E), _c(0x262A36)],
+          [0, 0.55, 1],
+        ),
+    );
+    // 下が地面なら、かべの正面（明るい岩肌）を見せる
+    if (_tile(x, y + 1) != 'T') {
+      final face = Rect.fromLTWH(x * _t, y * _t + _t * 0.45, _t, _t * 0.55);
+      c.drawRect(
+        face,
+        ui.Paint()
+          ..shader = ui.Gradient.linear(face.topCenter, face.bottomCenter, [
+            _c(0x7A8296),
+            _c(0x4E5466),
+          ]),
+      );
+      c.drawLine(
+        face.topLeft,
+        face.topRight,
+        ui.Paint()
+          ..color = _c(0xB8C0D0, 0.5)
+          ..strokeWidth = 1.2,
+      );
+    }
+    final s = x * 31.0 + y * 17;
+    if (_h(s, 1, 1) < 0.18)
+      _crystal(c, (x + 0.5) * _t, y * _t + _t * 0.5, 0.45, s);
+  }
+
+  /// 洞くつの入口：岩山にあいた暗い穴
+  void _caveMouth(ui.Canvas c, double cx, double base) {
+    final hill = ui.Path()
+      ..moveTo(cx - 26, base)
+      ..quadraticBezierTo(cx - 24, base - 34, cx, base - 40)
+      ..quadraticBezierTo(cx + 24, base - 34, cx + 26, base)
+      ..close();
+    c.drawPath(
+      hill,
+      ui.Paint()
+        ..shader = ui.Gradient.linear(
+          Offset(cx - 26, base - 40),
+          Offset(cx + 26, base),
+          [_c(0x9A9286), _c(0x6A645A), _c(0x3E3A34)],
+          [0, 0.5, 1],
+        ),
+    );
+    final hole = ui.Path()
+      ..moveTo(cx - 12, base)
+      ..lineTo(cx - 12, base - 14)
+      ..quadraticBezierTo(cx, base - 28, cx + 12, base - 14)
+      ..lineTo(cx + 12, base)
+      ..close();
+    c.drawPath(
+      hole,
+      ui.Paint()
+        ..shader = ui.Gradient.radial(Offset(cx, base - 4), 22, [
+          _c(0x000000),
+          _c(0x1A1612),
+        ]),
+    );
+    c.drawLine(
+      Offset(cx - 18, base - 26),
+      Offset(cx - 8, base - 33),
+      ui.Paint()
+        ..color = _c(0xFFFFFF, 0.25)
+        ..strokeWidth = 1.2,
+    );
+  }
+
+  /// 床のスイッチ（岩をのせると扉が開く）
+  void _plate(ui.Canvas c, int x, int y) {
+    final r = Rect.fromLTWH(x * _t + 4, y * _t + 6, _t - 8, _t - 12);
+    c.drawOval(r.translate(0, 2), ui.Paint()..color = _c(0x000000, 0.35));
+    c.drawOval(
+      r,
+      ui.Paint()
+        ..shader = ui.Gradient.radial(
+          r.center.translate(-3, -3),
+          r.width * 0.7,
+          [_c(0xB8C4D8), _c(0x6A7890)],
+        ),
+    );
+    c.drawOval(
+      r.deflate(5),
+      ui.Paint()
+        ..style = ui.PaintingStyle.stroke
+        ..strokeWidth = 1.4
+        ..color = _c(0x7FF6FF, 0.8),
+    );
+  }
+
   /// 草むら：背の高い草のかたまり
   void _tallGrass(ui.Canvas c, int x, int y, _Biome b) {
     final dry = b.kind == _Ground.sand;
@@ -1106,6 +1218,8 @@ class OverworldArt {
             height: 16,
           ),
         );
+      case _ObjKind.cave:
+        break;
       case _ObjKind.sign:
         _softShadow(
           c,
@@ -1162,6 +1276,8 @@ class OverworldArt {
           _gate(c, cx, base - 2);
         case _ObjKind.sign:
           _sign(c, cx, base - 4);
+        case _ObjKind.cave:
+          _caveMouth(c, cx, base);
         case _ObjKind.landmark:
           _landmark(c, o, cx, base, seed);
       }
@@ -1170,6 +1286,10 @@ class OverworldArt {
 
   void _treeFor(ui.Canvas c, _Obj o, double cx, double base, double seed) {
     final b = _biomes[o.row * w + o.col];
+    if (data.area.kind == AreaKind.cave) {
+      _caveWall(c, o.col, o.row);
+      return;
+    }
     // 森の奥（まわりがみな木）は、位置と大きさをばらつかせて、並木に見えないようにする
     var inner = true;
     for (final (dx, dy) in const [(1, 0), (-1, 0), (0, 1), (0, -1)]) {

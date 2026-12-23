@@ -44,7 +44,7 @@ FieldMap overworldFieldMap(OverworldMapData d) {
 }
 
 /// 地図の上で話しかけられるもの
-enum OverworldThing { npc, sign, inn, gate, master }
+enum OverworldThing { npc, sign, inn, gate, master, cave, boss }
 
 /// 道を歩く魔物の種類（見た目・名前のもとにする敵と、問題を出すエリア）
 class WildKind {
@@ -73,7 +73,23 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     this.lockedExits = const {},
     this.questNpc,
     this.masterColor,
+    this.doorOpen = false,
+    this.bossDefeated = false,
+    this.bossLook,
+    this.onDoorOpened,
   });
+
+  /// 洞くつの扉が開いている・ボスを倒した
+  bool doorOpen;
+  bool bossDefeated;
+
+  /// 洞くつのボスの姿
+  final ({String look, int color})? bossLook;
+
+  /// 岩をスイッチにのせて扉が開いた
+  final void Function()? onDoorOpened;
+  DoorToken? _door;
+  BossToken? _boss;
 
   /// その出口から出てよいか（バッジが足りないと出られない）
   final bool Function(OverworldExit exit)? allowExit;
@@ -253,6 +269,12 @@ class OverworldGame extends FlameGame with KeyboardEvents {
                 Vector2(cx, (row + 1) * tileSize - 7),
                 tileSize * 0.22,
               );
+            case 'C':
+              p = _outOfRect(p, r, cell.deflate(2));
+            case 'D' when !doorOpen:
+              p = _outOfRect(p, r, cell);
+            case 'K' when !bossDefeated:
+              p = _outOfCircle(p, r, Vector2(cx, cy), tileSize * 0.45);
             case 'N' || 'M':
               p = _outOfCircle(p, r, Vector2(cx, cy + 4), tileSize * 0.3);
             case 'J':
@@ -365,6 +387,17 @@ class OverworldGame extends FlameGame with KeyboardEvents {
           color: _villagerColors[(n.col * 7 + n.row) % _villagerColors.length],
         )..quest = questNpc == (n.col, n.row),
       );
+    }
+    if (data.find('D') case (final x, final y)) {
+      _door = DoorToken((x, y))..open = doorOpen;
+      world.add(_door!);
+    }
+    if (data.find('K') case (final x, final y) when !bossDefeated) {
+      final b = bossLook;
+      if (b != null) {
+        _boss = BossToken((x, y), b.look, b.color);
+        world.add(_boss!);
+      }
     }
     if (data.find('M') case (final x, final y)) {
       world.add(MasterToken((x, y), masterColor ?? 0xFF6D4C41));
@@ -507,6 +540,8 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     'I' => OverworldThing.inn,
     'O' => OverworldThing.gate,
     'M' => OverworldThing.master,
+    'C' => OverworldThing.cave,
+    'K' when !bossDefeated => OverworldThing.boss,
     _ => null,
   };
 
@@ -623,7 +658,26 @@ class OverworldGame extends FlameGame with KeyboardEvents {
   }
 
   /// 歩いたあと：泳ぐ・草むら・落とし物
+  /// ボスを倒した（姿を消す）
+  void defeatBoss() {
+    bossDefeated = true;
+    _boss?.removeFromParent();
+    _boss = null;
+  }
+
+  void _checkPlate() {
+    if (doorOpen) return;
+    final plate = data.find('P');
+    if (plate == null) return;
+    if (rocks.any((r) => r.cell == plate && !r.sliding)) {
+      doorOpen = true;
+      _door?.open = true;
+      onDoorOpened?.call();
+    }
+  }
+
   void _afterStep() {
+    _checkPlate();
     final c = player.cell;
     final tile = data.tileAt(c.$1, c.$2);
     player.swimming = tile == '~';
@@ -809,7 +863,7 @@ class OverworldGame extends FlameGame with KeyboardEvents {
     if (_bumpWait > 0) return;
     final col = (at.x / tileSize).floor(), row = (at.y / tileSize).floor();
     final t = data.tileAt(col, row);
-    if (t == 'I' || t == 'O') {
+    if (t == 'I' || t == 'O' || t == 'C') {
       _bumpWait = 1.2;
       _interactCell(col, row);
     }
@@ -1469,5 +1523,111 @@ class MasterToken extends PositionComponent {
         ..strokeWidth = 1
         ..color = const ui.Color(0xFF8A6A1E),
     );
+  }
+}
+
+/// 洞くつの石の扉（スイッチで開く）
+class DoorToken extends PositionComponent {
+  DoorToken((int, int) cell)
+    : super(
+        position: Vector2(cell.$1 * tileSize, cell.$2 * tileSize),
+        size: Vector2.all(tileSize),
+        priority: cell.$2 * 10 + 3,
+      );
+
+  bool open = false;
+  double _lift = 0;
+
+  @override
+  void update(double dt) {
+    if (open) _lift = min(1, _lift + dt * 1.2);
+  }
+
+  @override
+  void render(ui.Canvas canvas) {
+    final s = size.x;
+    if (_lift >= 1) {
+      // 開いたあとは、床に溝だけがのこる
+      canvas.drawRect(
+        ui.Rect.fromLTWH(2, s * 0.42, s - 4, s * 0.16),
+        ui.Paint()..color = const ui.Color(0x55000000),
+      );
+      return;
+    }
+    canvas.save();
+    canvas.clipRect(ui.Rect.fromLTWH(0, -s, s, s * 2));
+    final h = s * 1.3 * (1 - _lift);
+    final r = ui.Rect.fromLTWH(1, s - h, s - 2, h);
+    canvas.drawRect(
+      r,
+      ui.Paint()
+        ..shader = ui.Gradient.linear(r.topLeft, r.bottomRight, const [
+          ui.Color(0xFF8E96A6),
+          ui.Color(0xFF4E5566),
+        ]),
+    );
+    final line = ui.Paint()
+      ..color = const ui.Color(0x88262A33)
+      ..strokeWidth = 1;
+    for (var y = r.top + 8; y < r.bottom; y += 8) {
+      canvas.drawLine(ui.Offset(r.left, y), ui.Offset(r.right, y), line);
+    }
+    // スイッチとつながっている青い紋様
+    canvas.drawCircle(
+      ui.Offset(s / 2, r.top + h * 0.45),
+      s * 0.14,
+      ui.Paint()
+        ..style = ui.PaintingStyle.stroke
+        ..strokeWidth = 1.6
+        ..color = const ui.Color(0xCC7FF6FF),
+    );
+    canvas.restore();
+  }
+}
+
+/// 洞くつのボス（大きな魔物）
+class BossToken extends PositionComponent {
+  BossToken((int, int) cell, this.look, this.color)
+    : super(
+        position: Vector2(
+          (cell.$1 + 0.5) * tileSize,
+          (cell.$2 + 0.5) * tileSize,
+        ),
+        size: Vector2.all(tileSize * 1.9),
+        anchor: const Anchor(0.5, 0.75),
+        priority: cell.$2 * 10 + 6,
+      );
+
+  final String look;
+  final int color;
+  double _t = 0;
+
+  @override
+  void update(double dt) => _t += dt;
+
+  @override
+  void render(ui.Canvas canvas) {
+    final s = size.x;
+    canvas.drawCircle(
+      ui.Offset(s / 2, s * 0.55),
+      s * 0.5,
+      ui.Paint()
+        ..shader = ui.Gradient.radial(ui.Offset(s / 2, s * 0.55), s * 0.5, [
+          ui.Color.fromRGBO(255, 80, 120, 0.25 + sin(_t * 2) * 0.08),
+          const ui.Color(0x00FF5078),
+        ]),
+    );
+    canvas.drawOval(
+      ui.Rect.fromCenter(
+        center: ui.Offset(s / 2, s * 0.9),
+        width: s * 0.7,
+        height: s * 0.16,
+      ),
+      ui.Paint()..color = const ui.Color(0x55000000),
+    );
+    canvas.save();
+    canvas.translate(0, -sin(_t * 1.6).abs() * s * 0.03);
+    paintEnemy(canvas, s, look, _t, color: color);
+    canvas.restore();
   }
 }

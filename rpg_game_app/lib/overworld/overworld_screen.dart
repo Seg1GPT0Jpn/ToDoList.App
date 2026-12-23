@@ -156,6 +156,19 @@ class _OverworldScreenState extends State<OverworldScreen> {
         _ => null,
       },
       masterColor: Journey.masterOf(_areaId)?.color,
+      doorOpen: switch (CaveDef.byId(_areaId)) {
+        final c? => _progressCache.fieldFlags.contains(c.doorFlag),
+        null => false,
+      },
+      bossDefeated: switch (CaveDef.byId(_areaId)) {
+        final c? => _progressCache.fieldFlags.contains(c.bossFlag),
+        null => false,
+      },
+      bossLook: switch (CaveDef.byId(_areaId)) {
+        final c? => (look: c.bossLook, color: c.bossColor),
+        null => null,
+      },
+      onDoorOpened: _doorOpened,
     );
     _banner = true;
     _bannerTimer?.cancel();
@@ -454,6 +467,69 @@ class _OverworldScreenState extends State<OverworldScreen> {
     });
   }
 
+  Future<void> _doorOpened() async {
+    final cave = CaveDef.byId(_areaId);
+    if (cave == null) return;
+    var p = await _services.repository.load();
+    p = p.copyWith(fieldFlags: {...p.fieldFlags, cave.doorFlag});
+    await _services.repository.save(p);
+    _progressCache = p;
+    _services.music.se('se_thud');
+    if (mounted) _say(['ゴゴゴゴ…', '岩がスイッチを押して、奥の扉が開いた！']);
+  }
+
+  /// 洞くつのボス
+  Future<void> _talkBoss() async {
+    final cave = CaveDef.byId(_areaId);
+    if (cave == null) return;
+    _sayThen(cave.bossLines, () async {
+      final worldId =
+          cave.parent.worldId != null && _playable(cave.parent.worldId!)
+          ? cave.parent.worldId!
+          : 'english';
+      final s = await _fight(
+        worldId: worldId,
+        enemy: EnemyDef(
+          id: 'boss_${cave.id}',
+          name: cave.bossName,
+          maxHp: 1,
+          attack: 1,
+          look: cave.bossLook,
+          color: cave.bossColor,
+          introLine: '…ためしてやろう。',
+          defeatLine: 'み、みごと…。',
+        ),
+        level: cave.level,
+        hpRate: 2.2,
+      );
+      if (!mounted) return;
+      if (s?.won ?? false) {
+        var p = await _services.repository.load();
+        p = p.copyWith(fieldFlags: {...p.fieldFlags, cave.bossFlag});
+        final exp = cave.level * 30;
+        p = Progression.addExp(p, exp).progress;
+        final (grown, growth) = TsukumoBox.gainExp(p, exp);
+        p = grown;
+        await _services.repository.save(p);
+        _progressCache = p;
+        if (!mounted) return;
+        _game?.defeatBoss();
+        _services.music.jingle('levelup');
+        _say([
+          cave.bossDefeat,
+          '「${cave.name}」を制覇した！',
+          '冒険の経験値 +$exp${growth.isEmpty ? '' : '　つくもの経験値 +$exp'}',
+        ]);
+        if (growth.any((g) => g.leveledUp)) {
+          await showGrowthDialog(context, growth);
+        }
+      } else {
+        _game?.resume();
+        _say(['ボスの力に押しもどされた…。', '力をつけて、また来よう。']);
+      }
+    });
+  }
+
   /// 町の主に話しかけた
   Future<void> _talkMaster() async {
     final m = Journey.masterOf(_areaId);
@@ -496,7 +572,7 @@ class _OverworldScreenState extends State<OverworldScreen> {
         await _services.repository.save(p);
         _progressCache = p;
         if (!mounted) return;
-        _services.music.se('se_level_up');
+        _services.music.jingle('levelup');
         _sayThen(
           [
             '${m.name}「${m.defeat}」',
@@ -552,7 +628,7 @@ class _OverworldScreenState extends State<OverworldScreen> {
     await _services.repository.save(p);
     _progressCache = p;
     if (!mounted) return;
-    _services.music.se('se_level_up');
+    _services.music.jingle('levelup');
     _sayThen(
       [
         'ありがとう！ 本当に助かったよ！',
@@ -603,9 +679,13 @@ class _OverworldScreenState extends State<OverworldScreen> {
   void _onExit(OverworldExit exit) {
     final next = Overworld.area(exit.target);
     final data = Overworld.mapOf(next.id);
+    final fromCave = CaveDef.byId(_areaId) != null;
+    final mouth = data.find('C');
     setState(() {
       _areaId = next.id;
-      _start = data.entryFrom(exit.side.opposite);
+      _start = fromCave && mouth != null
+          ? (mouth.$1, mouth.$2 + 1)
+          : data.entryFrom(exit.side.opposite);
       _enter();
     });
     _arrival();
@@ -716,6 +796,19 @@ class _OverworldScreenState extends State<OverworldScreen> {
         _say(npc?.lines ?? const ['……']);
       case OverworldThing.master:
         await _talkMaster();
+      case OverworldThing.cave:
+        final cave = CaveDef.inParent(_areaId);
+        if (cave == null) return;
+        final m = Overworld.mapOf(cave.id);
+        _services.music.se('se_thud');
+        setState(() {
+          _areaId = cave.id;
+          _start = (m.exits.single.middle, m.height - 2);
+          _enter();
+        });
+        _say(['「${cave.name}」に入った。', '奥のほうで、何かが光っている…。']);
+      case OverworldThing.boss:
+        await _talkBoss();
       case OverworldThing.sign:
         _say(Overworld.mapOf(_areaId).signText.split('\n'));
       case OverworldThing.inn:

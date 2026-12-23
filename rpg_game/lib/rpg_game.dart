@@ -119,5 +119,6 @@ export 'src/learning/final_check.dart';
 export 'src/learning/study_boost.dart';
 export 'src/labyrinth/labyrinth.dart';
 export 'src/overworld/overworld.dart';
+export 'src/overworld/cave.dart';
 export 'src/overworld/journey.dart';
 export 'src/overworld/tsukumo.dart';

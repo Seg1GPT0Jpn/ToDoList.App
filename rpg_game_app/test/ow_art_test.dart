@@ -8,7 +8,7 @@ import 'package:rpg_game_app/overworld/ow_art.dart';
 void main() {
   test('どの場所の絵も、エラーなく描ける', () async {
     final out = Platform.environment['OW_SHOTS'];
-    for (final a in Overworld.areas) {
+    for (final a in [...Overworld.areas, for (final c in CaveDef.all) c.area]) {
       final art = OverworldArt(Overworld.mapOf(a.id));
       await art.prepare();
       final rec = ui.PictureRecorder();

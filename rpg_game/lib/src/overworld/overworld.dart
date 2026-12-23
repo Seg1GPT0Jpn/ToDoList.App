@@ -1,6 +1,7 @@
 import 'dart:collection';
 
 import '../world/terrain.dart';
+import 'cave.dart';
 
 /// ツヅリ大陸：町・道・森がつながった広い世界（自由に歩いて探索する）。
 ///
@@ -19,7 +20,8 @@ enum AreaKind {
   valley('谷'),
   plateau('高原'),
   lakeside('湖畔'),
-  hill('丘');
+  hill('丘'),
+  cave('洞くつ');
 
   const AreaKind(this.label);
   final String label;
@@ -137,6 +139,7 @@ class OverworldExit {
 ///   L  目印（家・噴水など。通れない）   I  宿   O  試練の門   S  看板   N  住人
 ///   M  町の主（勝つとバッジ）
 ///   g  草むら（歩ける。魔物がひそんでいる）
+///   C  洞くつの入口   P  床のスイッチ（洞くつ）   D  扉   K  ボス
 ///   J  段差（北から南へ飛びおりるだけ。のぼれない）
 class OverworldMapData {
   OverworldMapData({
@@ -179,7 +182,7 @@ class OverworldMapData {
 
   /// 歩けるマス
   bool walkable(int col, int row) =>
-      const {'.', 'B', 'g'}.contains(tileAt(col, row));
+      const {'.', 'B', 'g', 'P'}.contains(tileAt(col, row));
 
   /// [side] の切れ目から来たときに立つマス（切れ目の少し内側）
   (int, int) entryFrom(Side side) {
@@ -426,11 +429,11 @@ abstract final class Overworld {
     ('lakeside', Side.east, 'melody_hill'),
   ];
 
-  static OverworldArea area(String id) =>
-      areas.firstWhere((a) => a.id == id, orElse: () => areas.first);
+  static OverworldArea area(String id) => areaOrNull(id) ?? areas.first;
 
+  /// 場所（洞くつもふくむ）
   static OverworldArea? areaOrNull(String id) =>
-      areas.where((a) => a.id == id).firstOrNull;
+      areas.where((a) => a.id == id).firstOrNull ?? CaveDef.byId(id)?.area;
 
   /// 場所 [id] の、はし → 行き先
   static Map<Side, String> linksOf(String id) => {
@@ -443,8 +446,10 @@ abstract final class Overworld {
   static final Map<String, OverworldMapData> _cache = {};
 
   /// 場所の地図（毎回同じ形になる）
-  static OverworldMapData mapOf(String id) =>
-      _cache.putIfAbsent(id, () => _Generator(area(id)).build());
+  static OverworldMapData mapOf(String id) => _cache.putIfAbsent(
+        id,
+        () => CaveDef.byId(id)?.build() ?? _Generator(area(id)).build(),
+      );
 }
 
 /// 地図を作る（場所の ID から決まる種で、毎回同じ形）
@@ -890,6 +895,19 @@ class _Generator {
       }
     }
     _clearingKinds = clearings;
+    // 洞くつの入口：本道に面した森のふち（入口の下が地面）
+    if (CaveDef.inParent(area.id) != null) {
+      for (var tries = 0; tries < 200; tries++) {
+        final (px, py) = path[_r(path.length)];
+        final y = py - 1 - _r(3);
+        if (y < 3 || y > h - 4 || px < 3 || px > w - 4) continue;
+        if (g[y][px] != 'T' || g[y + 1][px] != '.') continue;
+        if (g[y][px - 1] != 'T' || g[y][px + 1] != 'T') continue;
+        if (_nearExit(px, y, 6)) continue;
+        g[y][px] = 'C';
+        break;
+      }
+    }
     // 道の目印（大きな木・地面に合う目印）
     final kinds = switch (area.terrain) {
       Terrain.forest => ['ancientTree'],
@@ -1082,7 +1100,7 @@ class _Generator {
       for (final e in exits) _exitCell(e),
       for (var y = 0; y < h; y++)
         for (var x = 0; x < w; x++)
-          if (const {'I', 'O', 'S', 'N', 'M'}.contains(g[y][x])) (x, y),
+          if (const {'I', 'O', 'S', 'N', 'M', 'C'}.contains(g[y][x])) (x, y),
       // 寄り道の先の落とし物にも行けるように
       ...items,
     ];
@@ -1126,7 +1144,7 @@ class _Generator {
   /// [a] から [b]（建物・住人ならそのとなり）まで道を掘る。
   /// 木は切り、水には橋をかける。建物・住人は回りこむ。少しだけゆらぎを入れて、まっすぐすぎない道にする
   void _dig((int, int) a, (int, int) b) {
-    const blocked = {'L', 'I', 'O', 'S', 'N', 'M'};
+    const blocked = {'L', 'I', 'O', 'S', 'N', 'M', 'C'};
     final goalIsThing = blocked.contains(g[b.$2][b.$1]);
     bool isGoal((int, int) p) =>
         goalIsThing ? (p.$1 - b.$1).abs() + (p.$2 - b.$2).abs() == 1 : p == b;
