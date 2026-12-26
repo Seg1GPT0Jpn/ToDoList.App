@@ -110,6 +110,7 @@ export 'src/vocab/vocab_vault.dart';
 export 'src/vocab/similar_choices.dart';
 export 'src/vocab/vocab_quiz.dart';
 export 'src/vocab/word_battle.dart';
+export 'src/vocab/word_dict.dart';
 export 'src/classroom/classroom.dart';
 export 'src/learning/gentle_streak.dart';
 export 'src/vocab/weak_cards.dart';

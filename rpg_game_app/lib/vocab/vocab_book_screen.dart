@@ -11,6 +11,7 @@ import 'vocab_import_screen.dart';
 import 'resume_card.dart';
 import 'vocab_session_screen.dart';
 import 'vocab_store.dart';
+import 'word_detail_screen.dart';
 import 'status_dots.dart';
 import '../meta/streak_store.dart';
 
@@ -643,37 +644,45 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
 
   Future<void> _detail(VocabCard c) async {
     if (book.isTerms) return _termDetail(c);
-    final pron = TextEditingController(text: c.pron);
-    final ex = TextEditingController(text: c.example);
-    final exJa = TextEditingController(text: c.exampleJa);
+    await Navigator.of(context)
+        .push(MaterialPageRoute<void>(builder: (_) => _wordPage(c)));
+    if (mounted) setState(() {});
+  }
+
+  /// 1語のくわしい意味のページ（関連する語から、次の語のページへも進める）
+  Widget _wordPage(VocabCard c) => WordDetailScreen(
+    card: c,
+    meaning: book.meaningOf(c),
+    related: WordDetailScreen.relatedIn(book.cards, c),
+    // Light は音声を使わない
+    speak: lightEdition
+        ? null
+        : (t) {
+            final (lang, rate) = store.voice;
+            speaker.speak(t, lang: lang, rate: rate);
+          },
+    onEdit: () => _edit(c),
+    onOpenRelated: (r) =>
+        Navigator.of(context)
+            .push(MaterialPageRoute<void>(builder: (_) => _wordPage(r))),
+  );
+
+  /// 発音記号・例文を書きかえる（保存したら新しいカードを返す）
+  Future<VocabCard?> _edit(VocabCard c) async {
+    final i = book.cards.indexWhere((x) => x.id == c.id);
+    if (i < 0) return null;
+    final cur = book.cards[i];
+    final pron = TextEditingController(text: cur.pron);
+    final ex = TextEditingController(text: cur.example);
+    final exJa = TextEditingController(text: cur.exampleJa);
     final saved = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
-        title: Row(
-          children: [
-            Expanded(child: Text(c.term)),
-            // Light は音声を使わない
-            if (!lightEdition)
-              IconButton(
-                onPressed: () {
-                  final (lang, rate) = store.voice;
-                  speaker.speak(c.term, lang: lang, rate: rate);
-                },
-                icon: const Icon(Icons.volume_up),
-              ),
-          ],
-        ),
+        title: Text(cur.term),
         content: SingleChildScrollView(
           child: Column(
             mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(c.meaning),
-              if (c.note.isNotEmpty) ...[
-                const SizedBox(height: 6),
-                Text('💡 ${c.note}', style: const TextStyle(fontSize: 12)),
-              ],
-              const SizedBox(height: 8),
               TextField(
                 controller: pron,
                 decoration: const InputDecoration(labelText: '発音記号（/…/）'),
@@ -694,7 +703,7 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(ctx, false),
-            child: const Text('とじる'),
+            child: const Text('やめる'),
           ),
           TextButton(
             onPressed: () => Navigator.pop(ctx, true),
@@ -703,19 +712,20 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
         ],
       ),
     );
+    VocabCard? out;
     if (saved == true) {
-      final i = book.cards.indexOf(c);
-      book.cards[i] = c.copyWith(
+      out = cur.copyWith(
         pron: pron.text.trim(),
         example: ex.text.trim(),
         exampleJa: exJa.text.trim(),
       );
+      book.cards[i] = out;
       await store.saveBooks();
-      if (mounted) setState(() {});
     }
     pron.dispose();
     ex.dispose();
     exJa.dispose();
+    return out;
   }
 
   /// 暗記カードの用語（見るだけ）

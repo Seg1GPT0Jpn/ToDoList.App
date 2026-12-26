@@ -13,6 +13,7 @@ import '../meta/streak_store.dart';
 import 'quick_battle.dart';
 import 'speech.dart';
 import 'vocab_store.dart';
+import 'word_detail_screen.dart';
 import 'weak_cards_screen.dart';
 import 'status_dots.dart';
 
@@ -811,6 +812,28 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
               ],
             ),
             Text(c.meaning, style: const TextStyle(height: 1.5)),
+            if (!_terms)
+              Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton.icon(
+                  key: const ValueKey('vocab-word-detail'),
+                  onPressed: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => WordDetailScreen(
+                        card: c,
+                        meaning: widget.book.meaningOf(c),
+                        related: WordDetailScreen.relatedIn(
+                          widget.book.cards,
+                          c,
+                        ),
+                        speak: lightEdition ? null : _say,
+                      ),
+                    ),
+                  ),
+                  icon: const Icon(Icons.menu_book, size: 18),
+                  label: const Text('くわしい意味'),
+                ),
+              ),
             if (c.example.isNotEmpty) ...[
               const SizedBox(height: 6),
               Row(
