@@ -229,7 +229,22 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
                           : () => _setNew(progress.newPerDay - 5),
                       icon: const Icon(Icons.remove, size: 18),
                     ),
-                    Text('${progress.newPerDay}${book.unit}'),
+                    InkWell(
+                      key: const ValueKey('vocab-new-per-day'),
+                      onTap: _askNewPerDay,
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 6,
+                          vertical: 4,
+                        ),
+                        child: Text(
+                          '${progress.newPerDay}${book.unit}',
+                          style: const TextStyle(
+                            decoration: TextDecoration.underline,
+                          ),
+                        ),
+                      ),
+                    ),
                     IconButton(
                       onPressed: () => _setNew(progress.newPerDay + 5),
                       icon: const Icon(Icons.add, size: 18),
@@ -400,16 +415,66 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
   }
 
   Future<void> _setNew(int n) async {
-    progress.newPerDay = n.clamp(0, 100);
+    progress.newPerDay = n.clamp(0, _maxNewPerDay);
     await store.saveProgress(book.id);
     setState(() {});
   }
 
-  /// 形式を選んで練習するときの問題数（null なら全部）と順番
-  int? _drillCount = 20;
+  static const _maxNewPerDay = 500;
 
-  /// 1回に出せる最大の問題数（EEVI は100問まで）
-  int? get _limit => book.id == 'eevi' ? 100 : null;
+  /// 数を入れてもらう（やめたら null）
+  Future<int?> _askNumber({
+    required String title,
+    required String hint,
+    required int initial,
+    required int min,
+    required int max,
+  }) => showDialog<int>(
+    context: context,
+    builder: (_) => _NumberDialog(
+      title: title,
+      hint: hint,
+      initial: initial,
+      min: min,
+      max: max,
+    ),
+  );
+
+  Future<void> _askNewPerDay() async {
+    final n = await _askNumber(
+      title: '1日の新しい${book.noun}',
+      hint: '0〜$_maxNewPerDay${book.unit}',
+      initial: progress.newPerDay,
+      min: 0,
+      max: _maxNewPerDay,
+    );
+    if (n != null) await _setNew(n);
+  }
+
+  /// 形式を選んで練習するときの問題数（null なら全部）と順番。単語帳ごとに覚えておく
+  late int? _drillCount = switch (store.drillCountOf(book.id)) {
+    null => 20,
+    0 => null,
+    final n => n,
+  };
+
+  static const _presetCounts = <int?>[20, 50, 100, null];
+
+  Future<void> _setDrillCount(int? n) async {
+    setState(() => _drillCount = n);
+    await store.setDrillCount(book.id, n);
+  }
+
+  Future<void> _askDrillCount() async {
+    final n = await _askNumber(
+      title: '1回の問題数',
+      hint: '1〜${book.cards.length}問（${book.noun}の数まで）',
+      initial: _drillCount ?? book.cards.length,
+      min: 1,
+      max: max(1, book.cards.length),
+    );
+    if (n != null) await _setDrillCount(n);
+  }
 
   /// コースの1 Week の語数（EEVI は毎週のテストに合わせて50語）
   int get _weekSize => book.id == 'eevi' ? 50 : 100;
@@ -424,17 +489,26 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
         crossAxisAlignment: WrapCrossAlignment.center,
         children: [
           const Text('問題数', style: TextStyle(fontSize: 12)),
-          for (final n
-              in _limit == null
-                  ? const <int?>[20, 50, 100, null]
-                  : const <int?>[20, 50, 100])
+          for (final n in _presetCounts)
             ChoiceChip(
               key: ValueKey('drill-count-${n ?? 'all'}'),
-              label: Text(n == null ? '全部' : '$n問'),
+              label: Text(n == null ? '全部（${book.cards.length}問）' : '$n問'),
               selected: _drillCount == n,
               visualDensity: VisualDensity.compact,
-              onSelected: (_) => setState(() => _drillCount = n),
+              onSelected: (_) => _setDrillCount(n),
             ),
+          ChoiceChip(
+            key: const ValueKey('drill-count-custom'),
+            avatar: const Icon(Icons.edit, size: 16),
+            label: Text(
+              _presetCounts.contains(_drillCount)
+                  ? '数を入れる'
+                  : '$_drillCount問（変える）',
+            ),
+            selected: !_presetCounts.contains(_drillCount),
+            visualDensity: VisualDensity.compact,
+            onSelected: (_) => _askDrillCount(),
+          ),
         ],
       ),
       Wrap(
@@ -476,9 +550,7 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
               final tasks = VocabPlanner.drill(
                 cards,
                 m,
-                count: _limit == null
-                    ? _drillCount
-                    : min(_drillCount ?? _limit!, _limit!),
+                count: _drillCount,
                 shuffle: _shuffle,
               );
               _start(
@@ -1375,3 +1447,67 @@ Future<String?> askText(
 
 /// 単語一覧の並べ方
 enum _WordOrder { number, abc, week }
+
+/// 数を1つ入れてもらうダイアログ（[min]〜[max] の外はことわる）
+class _NumberDialog extends StatefulWidget {
+  const _NumberDialog({
+    required this.title,
+    required this.hint,
+    required this.initial,
+    required this.min,
+    required this.max,
+  });
+
+  final String title;
+  final String hint;
+  final int initial;
+  final int min;
+  final int max;
+
+  @override
+  State<_NumberDialog> createState() => _NumberDialogState();
+}
+
+class _NumberDialogState extends State<_NumberDialog> {
+  late final _ctrl = TextEditingController(text: '${widget.initial}');
+  String? _error;
+
+  @override
+  void dispose() {
+    _ctrl.dispose();
+    super.dispose();
+  }
+
+  void _ok() {
+    final n = int.tryParse(_ctrl.text.trim());
+    if (n == null || n < widget.min || n > widget.max) {
+      setState(() => _error = '${widget.min}〜${widget.max} の数を入れてください');
+      return;
+    }
+    Navigator.pop(context, n);
+  }
+
+  @override
+  Widget build(BuildContext context) => AlertDialog(
+    title: Text(widget.title),
+    content: TextField(
+      key: const ValueKey('number-input'),
+      controller: _ctrl,
+      autofocus: true,
+      keyboardType: TextInputType.number,
+      decoration: InputDecoration(helperText: widget.hint, errorText: _error),
+      onSubmitted: (_) => _ok(),
+    ),
+    actions: [
+      TextButton(
+        onPressed: () => Navigator.pop(context),
+        child: const Text('やめる'),
+      ),
+      TextButton(
+        key: const ValueKey('number-ok'),
+        onPressed: _ok,
+        child: const Text('決める'),
+      ),
+    ],
+  );
+}

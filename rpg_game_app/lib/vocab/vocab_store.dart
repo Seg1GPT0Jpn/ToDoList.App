@@ -416,6 +416,12 @@ class VocabStore {
   Future<void> setRange(String bookId, int from, int to) =>
       _prefs.setString('vocab_range_$bookId', '$from-$to');
 
+  /// 単語帳ごとに、最後に選んだ「形式を選んで練習」の問題数（0 は全部、null は未設定）
+  int? drillCountOf(String bookId) => _prefs.getInt('vocab_drill_$bookId');
+
+  Future<void> setDrillCount(String bookId, int? n) =>
+      _prefs.setInt('vocab_drill_$bookId', n ?? 0);
+
   /// 発音の設定（'en-US' / 'en-GB'、速さ 0.3〜1.0）
   (String, double) get voice {
     final v = _prefs.getString(_voiceKey)?.split('|');

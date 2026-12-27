@@ -224,7 +224,7 @@ void main() {
     expect(t.takeException(), isNull);
   });
 
-  testWidgets('EEVI は1回に100問まで選べ、コースは50語ずつの Week', (t) async {
+  testWidgets('EEVI も全部の単語を一度に練習でき、問題数を自分で入れられる。コースは50語ずつの Week', (t) async {
     await openScreen(t, const SizedBox());
     final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);
     final book = VocabBook(
@@ -249,7 +249,35 @@ void main() {
       const Offset(0, -200),
     );
     expect(find.byKey(const ValueKey('drill-count-100')), findsOneWidget);
-    expect(find.byKey(const ValueKey('drill-count-all')), findsNothing);
+    // 全部（200問）も選べる
+    expect(find.text('全部（200問）'), findsOneWidget);
+    await t.tap(find.byKey(const ValueKey('drill-count-all')));
+    await t.pumpAndSettle();
+    expect(store.drillCountOf('eevi'), 0);
+    // 自分で数を入れる（範囲の外はことわる）
+    await t.tap(find.byKey(const ValueKey('drill-count-custom')));
+    await t.pumpAndSettle();
+    await t.enterText(find.byKey(const ValueKey('number-input')), '0');
+    await t.tap(find.byKey(const ValueKey('number-ok')));
+    await t.pumpAndSettle();
+    expect(find.text('1〜200 の数を入れてください'), findsOneWidget);
+    await t.enterText(find.byKey(const ValueKey('number-input')), '37');
+    await t.tap(find.byKey(const ValueKey('number-ok')));
+    await t.pumpAndSettle();
+    expect(find.text('37問（変える）'), findsOneWidget);
+    expect(store.drillCountOf('eevi'), 37);
+    // 1日の新しい単語も数を入れて決められる
+    await t.dragUntilVisible(
+      find.byKey(const ValueKey('vocab-new-per-day')),
+      find.byType(ListView).first,
+      const Offset(0, 200),
+    );
+    await t.tap(find.byKey(const ValueKey('vocab-new-per-day')));
+    await t.pumpAndSettle();
+    await t.enterText(find.byKey(const ValueKey('number-input')), '33');
+    await t.tap(find.byKey(const ValueKey('number-ok')));
+    await t.pumpAndSettle();
+    expect(store.progress('eevi').newPerDay, 33);
     await t.dragUntilVisible(
       find.textContaining('その50語を'),
       find.byType(ListView).first,
