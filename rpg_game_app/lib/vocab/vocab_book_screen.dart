@@ -256,6 +256,23 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
         const SizedBox(height: 16),
         _rangeCard(now),
         const SizedBox(height: 16),
+        if (_favCards.isNotEmpty) ...[
+          Text('お気に入り', style: serif(15)),
+          Text(
+            '★をつけた${book.noun}だけを練習できます（単語一覧や答え合わせの★で登録・解除）',
+            style: TextStyle(fontSize: 11, color: TsuzuriColors.inkSoft),
+          ),
+          const SizedBox(height: 6),
+          KeyedSubtree(
+            key: const ValueKey('vocab-fav-tile'),
+            child: _weekTile(
+              'お気に入り（${_favCards.length}${book.unit}）',
+              _favCards,
+              now,
+            ),
+          ),
+          const SizedBox(height: 10),
+        ],
         if (VocabCourse.testRangesFor(book).isNotEmpty) ...[
           Text('テスト範囲', style: serif(15)),
           const SizedBox(height: 6),
@@ -512,6 +529,24 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
 
   String _query = '';
 
+  /// お気に入りだけを見るか
+  bool _favOnly = false;
+
+  /// お気に入りの単語（登録した順）
+  List<VocabCard> get _favCards {
+    final byId = {for (final c in book.cards) c.id: c};
+    return [
+      for (final id in progress.favoriteIds)
+        if (byId[id] != null) byId[id]!,
+    ];
+  }
+
+  Future<void> _toggleFav(VocabCard c) async {
+    progress.setFavorite(c.id, !progress.isFavorite(c.id), DateTime.now());
+    await store.saveProgress(book.id);
+    if (mounted) setState(() {});
+  }
+
   /// 単語一覧の並べ方
   _WordOrder _order = _WordOrder.number;
 
@@ -580,9 +615,10 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
     final q = _query.toLowerCase();
     final list = [
       for (final c in book.cards)
-        if (q.isEmpty ||
-            c.term.toLowerCase().contains(q) ||
-            c.meaning.contains(q))
+        if ((q.isEmpty ||
+                c.term.toLowerCase().contains(q) ||
+                c.meaning.contains(q)) &&
+            (!_favOnly || progress.isFavorite(c.id)))
           c,
     ];
     final groups = _groups(list);
@@ -613,22 +649,56 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
         ),
         Padding(
           padding: const EdgeInsets.fromLTRB(40, 4, 16, 0),
-          child: SegmentedButton<_WordOrder>(
-            key: const ValueKey('word-order'),
-            showSelectedIcon: false,
-            segments: [
-              const ButtonSegment(value: _WordOrder.number, label: Text('番号順')),
-              if (!book.isTerms)
-                const ButtonSegment(value: _WordOrder.abc, label: Text('ABC順')),
-              ButtonSegment(value: _WordOrder.week, label: Text(weekLabel)),
+          child: Wrap(
+            spacing: 8,
+            runSpacing: 4,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              SegmentedButton<_WordOrder>(
+                key: const ValueKey('word-order'),
+                showSelectedIcon: false,
+                segments: [
+                  const ButtonSegment(
+                    value: _WordOrder.number,
+                    label: Text('番号順'),
+                  ),
+                  if (!book.isTerms)
+                    const ButtonSegment(
+                      value: _WordOrder.abc,
+                      label: Text('ABC順'),
+                    ),
+                  ButtonSegment(value: _WordOrder.week, label: Text(weekLabel)),
+                ],
+                selected: {_order},
+                onSelectionChanged: (s) => setState(() {
+                  _order = s.first;
+                  _part = null;
+                }),
+              ),
+              FilterChip(
+                key: const ValueKey('word-fav-only'),
+                avatar: Icon(
+                  _favOnly ? Icons.star : Icons.star_border,
+                  size: 18,
+                  color: _favColor,
+                ),
+                label: Text('お気に入り ${progress.favoriteIds.length}'),
+                selected: _favOnly,
+                showCheckmark: false,
+                onSelected: (v) => setState(() => _favOnly = v),
+              ),
             ],
-            selected: {_order},
-            onSelectionChanged: (s) => setState(() {
-              _order = s.first;
-              _part = null;
-            }),
           ),
         ),
+        if (_favOnly && list.isEmpty)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(40, 12, 16, 0),
+            child: Text(
+              'まだお気に入りはありません。${book.noun}の右の☆をタップすると登録できます。',
+              key: const ValueKey('word-fav-empty'),
+              style: TextStyle(fontSize: 12, color: TsuzuriColors.inkSoft),
+            ),
+          ),
         if (_order != _WordOrder.number && groups.length > 1)
           SizedBox(
             height: 44,
@@ -740,6 +810,7 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
                   '${p?.overall(now, hasExample: c.hasExample, listening: !book.isTerms && VocabPlanner.listeningAvailable) ?? 0}%',
                   style: const TextStyle(fontWeight: FontWeight.w700),
                 ),
+                _favButton(c),
               ],
             ),
             if (p != null) ...[
@@ -756,6 +827,23 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
             ],
           ],
         ),
+      ),
+    );
+  }
+
+  static const _favColor = Color(0xFFE0A93B);
+
+  Widget _favButton(VocabCard c) {
+    final on = progress.isFavorite(c.id);
+    return IconButton(
+      key: ValueKey('word-fav-${c.id}'),
+      tooltip: on ? 'お気に入りから外す' : 'お気に入りに登録',
+      visualDensity: VisualDensity.compact,
+      iconSize: 22,
+      onPressed: () => _toggleFav(c),
+      icon: Icon(
+        on ? Icons.star : Icons.star_border,
+        color: on ? _favColor : TsuzuriColors.inkSoft,
       ),
     );
   }
@@ -803,6 +891,8 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
             speaker.speak(t, lang: lang, rate: rate);
           },
     onEdit: () => _edit(c),
+    isFavorite: () => progress.isFavorite(c.id),
+    onToggleFavorite: () => _toggleFav(c),
     onOpenRelated: (r) =>
         Navigator.of(context)
             .push(MaterialPageRoute<void>(builder: (_) => _wordPage(r))),

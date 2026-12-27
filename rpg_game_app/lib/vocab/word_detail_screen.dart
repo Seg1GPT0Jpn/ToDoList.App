@@ -19,7 +19,13 @@ class WordDetailScreen extends StatefulWidget {
     this.speak,
     this.onEdit,
     this.onOpenRelated,
+    this.isFavorite,
+    this.onToggleFavorite,
   });
+
+  /// お気に入りか（null ならお気に入りのボタンを出さない）
+  final bool Function()? isFavorite;
+  final Future<void> Function()? onToggleFavorite;
 
   final VocabCard card;
 
@@ -154,6 +160,19 @@ class _WordDetailScreenState extends State<WordDetailScreen> {
       appBar: AppBar(
         title: Text(c.term, style: serif(18)),
         actions: [
+          if (widget.isFavorite != null && widget.onToggleFavorite != null)
+            IconButton(
+              key: const ValueKey('word-detail-fav'),
+              tooltip: widget.isFavorite!() ? 'お気に入りから外す' : 'お気に入りに登録',
+              icon: Icon(
+                widget.isFavorite!() ? Icons.star : Icons.star_border,
+                color: widget.isFavorite!() ? const Color(0xFFE0A93B) : null,
+              ),
+              onPressed: () async {
+                await widget.onToggleFavorite!();
+                if (mounted) setState(() {});
+              },
+            ),
           if (widget.onEdit != null)
             IconButton(
               key: const ValueKey('word-edit'),

@@ -620,4 +620,53 @@ void main() {
     expect(find.text('Week 2（101〜150）'), findsWidgets);
     expect(tester.takeException(), isNull);
   });
+
+  testWidgets('単語に★をつけてお気に入りにし、お気に入りだけを見たり練習したりできる', (tester) async {
+    await openScreen(tester, const SizedBox(), size: const Size(420, 1400));
+    final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);
+    final book = await store.createBook('自作');
+    book.merge(VocabParser.parse(_words));
+    final nav = tester.state<NavigatorState>(find.byType(Navigator));
+    nav.push(
+      MaterialPageRoute<void>(
+        builder: (_) => VocabBookScreen(store: store, book: book),
+      ),
+    );
+    await tester.pumpAndSettle();
+    // はじめはお気に入りの練習はない
+    expect(find.byKey(const ValueKey('vocab-fav-tile')), findsNothing);
+    await tester.tap(find.text(book.noun).first);
+    await tester.pumpAndSettle();
+    final oppose = book.cards.firstWhere((c) => c.term == 'oppose');
+    final tip = book.cards.firstWhere((c) => c.term == 'tip');
+    await tester.tap(find.byKey(ValueKey('word-fav-${oppose.id}')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(ValueKey('word-fav-${tip.id}')));
+    await tester.pumpAndSettle();
+    expect(store.progress(book.id).favoriteIds, [oppose.id, tip.id]);
+    // お気に入りだけ
+    await tester.tap(find.byKey(const ValueKey('word-fav-only')));
+    await tester.pumpAndSettle();
+    expect(find.text('oppose'), findsOneWidget);
+    expect(find.text('agree'), findsNothing);
+    // ★をもう一度押すと外れる
+    await tester.tap(find.byKey(ValueKey('word-fav-${tip.id}')));
+    await tester.pumpAndSettle();
+    expect(find.text('tip'), findsNothing);
+    expect(store.progress(book.id).favoriteIds, [oppose.id]);
+    // 学習タブにお気に入りの練習が出る
+    await tester.tap(find.text('学習'));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.byKey(const ValueKey('vocab-fav-tile')));
+    await tester.pumpAndSettle();
+    expect(find.text('お気に入り（1${book.unit}）'), findsOneWidget);
+    // 保存されていて、読みなおしても残る
+    expect(
+      VocabStore.of(RpgServicesHolder.last!.personalBooks)
+          .progress(book.id)
+          .isFavorite(oppose.id),
+      isTrue,
+    );
+    expect(tester.takeException(), isNull);
+  });
 }

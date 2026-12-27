@@ -106,6 +106,9 @@ class VocabCloudSync {
     out[docId(bookId, 0)]!['days'] = {
       for (final e in p.days.entries) e.key: e.value.toJson(),
     };
+    if (p.favorites.isNotEmpty) {
+      out[docId(bookId, 0)]!['fav'] = Map.of(p.favorites);
+    }
     return out;
   }
 
@@ -113,13 +116,15 @@ class VocabCloudSync {
   static BookProgress decode(Iterable<Map<String, dynamic>> docs) {
     final cards = <String, dynamic>{};
     final days = <String, dynamic>{};
+    final fav = <String, dynamic>{};
     for (final d in docs) {
       // 端末によって入れ子の Map の型がちがうので、JSON を通してそろえる
       final j = jsonDecode(jsonEncode(d)) as Map<String, dynamic>;
       cards.addAll(j['cards'] as Map<String, dynamic>? ?? {});
       days.addAll(j['days'] as Map<String, dynamic>? ?? {});
+      fav.addAll(j['fav'] as Map<String, dynamic>? ?? {});
     }
-    return BookProgress.fromJson({'cards': cards, 'days': days});
+    return BookProgress.fromJson({'cards': cards, 'days': days, 'fav': fav});
   }
 
   /// 学習記録を保存したとき（まとめて、あとで送る）

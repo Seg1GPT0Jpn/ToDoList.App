@@ -55,6 +55,18 @@ void main() {
     expect(p.days[BookProgress.dayKey(now)]!.answered, 2);
   });
 
+  test('お気に入りもクラウドに置いて、もどせる', () {
+    final p = BookProgress()
+      ..setFavorite('12', true, DateTime(2026, 12, 27))
+      ..setFavorite('5', false, DateTime(2026, 12, 27, 1));
+    final docs = VocabCloudSync.encode('leap', p);
+    final back = VocabCloudSync.decode(
+      docs.values.map((d) => jsonDecode(jsonEncode(d)) as Map<String, dynamic>),
+    );
+    expect(back.favoriteIds, ['12']);
+    expect(back.favorites['5'], lessThan(0));
+  });
+
   test('変わっていない文書は送りなおさない', () async {
     final writes = <String>[];
     final store = await _store();

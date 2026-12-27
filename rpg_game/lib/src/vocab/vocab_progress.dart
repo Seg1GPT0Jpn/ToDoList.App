@@ -391,6 +391,29 @@ class BookProgress {
   final Map<String, CardProgress> cards = {};
   final Map<String, DayStat> days = {};
 
+  /// お気に入り（単語の ID → 登録・解除した時刻のミリ秒。解除はマイナス）。
+  /// 解除も時刻つきで残すので、ほかの端末とまぜても新しいほうが勝つ
+  final Map<String, int> favorites = {};
+
+  bool isFavorite(String cardId) => (favorites[cardId] ?? 0) > 0;
+
+  /// お気に入りの単語の ID（登録した順）
+  List<String> get favoriteIds {
+    final on = [
+      for (final e in favorites.entries)
+        if (e.value > 0) e,
+    ]..sort((a, b) => a.value.compareTo(b.value));
+    return [for (final e in on) e.key];
+  }
+
+  void setFavorite(String cardId, bool on, DateTime now) {
+    var ms = now.millisecondsSinceEpoch;
+    // 同じミリ秒に切りかえても、あとの操作が勝つように
+    final old = (favorites[cardId] ?? 0).abs();
+    if (ms <= old) ms = old + 1;
+    favorites[cardId] = on ? ms : -ms;
+  }
+
   /// 1日に新しく覚える単語の数
   int newPerDay;
 
@@ -498,6 +521,17 @@ class BookProgress {
       } else if (!mine.confusedWith.containsAll(theirs.confusedWith)) {
         mine.confusedWith.addAll(theirs.confusedWith);
         changed = true;
+      }
+    }
+    for (final e in other.favorites.entries) {
+      final mine = favorites[e.key];
+      if (mine == null ||
+          e.value.abs() > mine.abs() ||
+          (e.value.abs() == mine.abs() && e.value > mine)) {
+        if (mine != e.value) {
+          favorites[e.key] = e.value;
+          changed = true;
+        }
       }
     }
     for (final e in other.days.entries) {
@@ -621,6 +655,7 @@ class BookProgress {
         'npd': newPerDay,
         'cards': {for (final e in cards.entries) e.key: e.value.toJson()},
         'days': {for (final e in days.entries) e.key: e.value.toJson()},
+        if (favorites.isNotEmpty) 'fav': Map.of(favorites),
       };
 
   factory BookProgress.fromJson(Map<String, dynamic> j) {
@@ -632,6 +667,10 @@ class BookProgress {
     for (final e in (j['days'] as Map? ?? {}).entries) {
       b.days[e.key as String] =
           DayStat.fromJson(e.value as Map<String, dynamic>);
+    }
+    for (final e in (j['fav'] as Map? ?? {}).entries) {
+      final v = e.value;
+      if (v is num) b.favorites[e.key as String] = v.toInt();
     }
     return b;
   }

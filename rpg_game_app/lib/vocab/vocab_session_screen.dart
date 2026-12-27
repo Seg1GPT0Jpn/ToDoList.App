@@ -91,6 +91,13 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
 
   BookProgress get _progress => widget.store.progress(widget.book.id);
 
+  /// お気に入りの登録・解除（まちがえた単語などを、あとで練習できるように）
+  Future<void> _toggleFav(VocabCard c) async {
+    _progress.setFavorite(c.id, !_progress.isFavorite(c.id), DateTime.now());
+    await widget.store.saveProgress(widget.book.id);
+    if (mounted) setState(() {});
+  }
+
   /// 日本語の用語の暗記カード
   bool get _terms => widget.book.isTerms;
   VocabTask get _task => _queue[_index];
@@ -812,28 +819,44 @@ class _VocabSessionScreenState extends State<VocabSessionScreen> {
               ],
             ),
             Text(c.meaning, style: const TextStyle(height: 1.5)),
-            if (!_terms)
-              Align(
-                alignment: Alignment.centerLeft,
-                child: TextButton.icon(
-                  key: const ValueKey('vocab-word-detail'),
-                  onPressed: () => Navigator.of(context).push(
-                    MaterialPageRoute<void>(
-                      builder: (_) => WordDetailScreen(
-                        card: c,
-                        meaning: widget.book.meaningOf(c),
-                        related: WordDetailScreen.relatedIn(
-                          widget.book.cards,
-                          c,
+            Wrap(
+              spacing: 4,
+              children: [
+                TextButton.icon(
+                  key: const ValueKey('vocab-fav'),
+                  onPressed: () => _toggleFav(c),
+                  icon: Icon(
+                    _progress.isFavorite(c.id) ? Icons.star : Icons.star_border,
+                    size: 18,
+                    color: const Color(0xFFE0A93B),
+                  ),
+                  label: Text(
+                    _progress.isFavorite(c.id) ? 'お気に入りに登録ずみ' : 'お気に入りに登録',
+                  ),
+                ),
+                if (!_terms)
+                  TextButton.icon(
+                    key: const ValueKey('vocab-word-detail'),
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => WordDetailScreen(
+                          card: c,
+                          meaning: widget.book.meaningOf(c),
+                          related: WordDetailScreen.relatedIn(
+                            widget.book.cards,
+                            c,
+                          ),
+                          speak: lightEdition ? null : _say,
+                          isFavorite: () => _progress.isFavorite(c.id),
+                          onToggleFavorite: () => _toggleFav(c),
                         ),
-                        speak: lightEdition ? null : _say,
                       ),
                     ),
+                    icon: const Icon(Icons.menu_book, size: 18),
+                    label: const Text('くわしい意味'),
                   ),
-                  icon: const Icon(Icons.menu_book, size: 18),
-                  label: const Text('くわしい意味'),
-                ),
-              ),
+              ],
+            ),
             if (c.example.isNotEmpty) ...[
               const SizedBox(height: 6),
               Row(
