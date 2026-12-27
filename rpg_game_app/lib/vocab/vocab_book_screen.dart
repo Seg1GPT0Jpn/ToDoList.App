@@ -512,6 +512,69 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
 
   String _query = '';
 
+  /// 単語一覧の並べ方
+  _WordOrder _order = _WordOrder.number;
+
+  /// ABC順・Weekごとで選んでいるもの（null はすべて）
+  String? _part;
+
+  /// ABC順の頭文字（a〜z 以外は「#」）
+  static String _initial(VocabCard c) {
+    final t = c.term.trim().toLowerCase().replaceFirst(RegExp(r'^[^a-z]+'), '');
+    return t.isEmpty ? '#' : t[0].toUpperCase();
+  }
+
+  /// 並べ方に合わせた、見出しつきのまとまり
+  List<(String, List<VocabCard>)> _groups(List<VocabCard> cards) {
+    switch (_order) {
+      case _WordOrder.number:
+        return [('', cards)];
+      case _WordOrder.abc:
+        final sorted = [...cards]
+          ..sort((a, b) {
+            final x = a.term.toLowerCase().replaceFirst(
+              RegExp(r'^[^a-z]+'),
+              '',
+            );
+            final y = b.term.toLowerCase().replaceFirst(
+              RegExp(r'^[^a-z]+'),
+              '',
+            );
+            final c = x.compareTo(y);
+            return c != 0 ? c : a.term.compareTo(b.term);
+          });
+        final map = <String, List<VocabCard>>{};
+        for (final c in sorted) {
+          (map[_initial(c)] ??= []).add(c);
+        }
+        final keys = map.keys.toList()
+          ..sort(
+            (a, b) => a == '#'
+                ? 1
+                : b == '#'
+                ? -1
+                : a.compareTo(b),
+          );
+        return [for (final k in keys) (k, map[k]!)];
+      case _WordOrder.week:
+        final ids = {for (final c in cards) c.id};
+        final parts = book.isTerms
+            ? VocabCourse.sections(book)
+            : VocabCourse.weeks(book, size: _weekSize);
+        return [
+          for (final (name, part) in parts)
+            if (part.any((c) => ids.contains(c.id)))
+              (
+                name,
+                [
+                  for (final c in part)
+                    if (ids.contains(c.id)) c,
+                ],
+              ),
+        ];
+    }
+  }
+
   Widget _words() {
     final now = DateTime.now();
     final q = _query.toLowerCase();
@@ -522,6 +585,19 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
             c.meaning.contains(q))
           c,
     ];
+    final groups = _groups(list);
+    if (_part != null && !groups.any((g) => g.$1 == _part)) _part = null;
+    final shown = [
+      for (final g in groups)
+        if (_part == null || g.$1 == _part) g,
+    ];
+    final rows = <Object>[
+      for (final (name, cards) in shown) ...[
+        if (name.isNotEmpty) name,
+        ...cards,
+      ],
+    ];
+    final weekLabel = book.isTerms ? '章ごと' : 'Weekごと';
     return Column(
       children: [
         Padding(
@@ -536,6 +612,42 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
           ),
         ),
         Padding(
+          padding: const EdgeInsets.fromLTRB(40, 4, 16, 0),
+          child: SegmentedButton<_WordOrder>(
+            key: const ValueKey('word-order'),
+            showSelectedIcon: false,
+            segments: [
+              const ButtonSegment(value: _WordOrder.number, label: Text('番号順')),
+              if (!book.isTerms)
+                const ButtonSegment(value: _WordOrder.abc, label: Text('ABC順')),
+              ButtonSegment(value: _WordOrder.week, label: Text(weekLabel)),
+            ],
+            selected: {_order},
+            onSelectionChanged: (s) => setState(() {
+              _order = s.first;
+              _part = null;
+            }),
+          ),
+        ),
+        if (_order != _WordOrder.number && groups.length > 1)
+          SizedBox(
+            height: 44,
+            child: ListView(
+              key: const ValueKey('word-parts'),
+              scrollDirection: Axis.horizontal,
+              padding: const EdgeInsets.fromLTRB(40, 6, 16, 4),
+              children: [
+                _partChip('すべて', null),
+                for (final (name, cards) in groups)
+                  _partChip(
+                    _order == _WordOrder.week ? name.split('（').first : name,
+                    name,
+                    count: cards.length,
+                  ),
+              ],
+            ),
+          ),
+        Padding(
           padding: const EdgeInsets.fromLTRB(40, 4, 16, 4),
           child: Text(
             '熟練度：${[for (final k in VocabSkill.of(book)) '${k.labelOf(book.isTerms)}（${k.subOf(book.isTerms)}）'].join('・')}',
@@ -543,15 +655,44 @@ class _VocabBookScreenState extends State<VocabBookScreen> {
           ),
         ),
         Expanded(
+          key: const ValueKey('word-detail-rows'),
+          // 並べ方・選んだものが変わったら、いちばん上から
           child: ListView.builder(
+            key: ValueKey('word-list-${_order.name}-$_part'),
             padding: const EdgeInsets.fromLTRB(36, 0, 12, 24),
-            itemCount: list.length,
-            itemBuilder: (_, i) => _wordRow(list[i], now),
+            itemCount: rows.length,
+            itemBuilder: (_, i) {
+              final r = rows[i];
+              return r is VocabCard
+                  ? _wordRow(r, now)
+                  : _partHeader(r as String);
+            },
           ),
         ),
       ],
     );
   }
+
+  Widget _partChip(String label, String? value, {int? count}) => Padding(
+    padding: const EdgeInsets.only(right: 6),
+    child: ChoiceChip(
+      key: ValueKey('word-part-${value ?? 'all'}'),
+      label: Text(count == null ? label : '$label $count'),
+      selected: _part == value,
+      onSelected: (_) => setState(() => _part = value),
+      visualDensity: VisualDensity.compact,
+    ),
+  );
+
+  Widget _partHeader(String name) => Container(
+    margin: const EdgeInsets.only(top: 10, bottom: 2),
+    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+    decoration: BoxDecoration(
+      color: TsuzuriColors.accent.withValues(alpha: 0.14),
+      borderRadius: BorderRadius.circular(4),
+    ),
+    child: Text(name, style: const TextStyle(fontWeight: FontWeight.w800)),
+  );
 
   Widget _wordRow(VocabCard c, DateTime now) {
     final p = progress.cards[c.id];
@@ -1141,3 +1282,6 @@ Future<String?> askText(
   String title, [
   String initial = '',
 ]) => _ask(context, title, initial);
+
+/// 単語一覧の並べ方
+enum _WordOrder { number, abc, week }

@@ -564,4 +564,60 @@ void main() {
     expect(find.text('agree'), findsNothing);
     expect(tester.takeException(), isNull);
   });
+
+  testWidgets('単語一覧を番号順・ABC順・Weekごとに見られる', (tester) async {
+    await openScreen(tester, const SizedBox(), size: const Size(420, 1400));
+    final store = VocabStore.of(RpgServicesHolder.last!.personalBooks);
+    final book = await store.createBook('自作');
+    // 150語：Week 1 が 1〜100、Week 2 が 101〜150
+    book.merge(
+      VocabParser.parse(
+        [
+          for (var i = 1; i <= 150; i++)
+            '$i\t${String.fromCharCode(122 - i % 26)}word$i\t意味$i',
+        ].join('\n'),
+      ),
+    );
+    final nav = tester.state<NavigatorState>(find.byType(Navigator));
+    nav.push(
+      MaterialPageRoute<void>(
+        builder: (_) => VocabBookScreen(store: store, book: book),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(book.noun).first);
+    await tester.pumpAndSettle();
+    List<String> terms() => [
+      for (final w in tester.widgetList<Text>(
+        find.descendant(
+          of: find.byKey(const ValueKey('word-detail-rows')),
+          matching: find.byType(Text),
+        ),
+      ))
+        if ((w.data ?? '').contains('word')) w.data!,
+    ];
+    // 番号順
+    expect(terms().first, 'yword1');
+    // ABC順：頭文字の見出しと、その文字だけを選ぶチップ
+    await tester.tap(find.text('ABC順'));
+    await tester.pumpAndSettle();
+    expect(terms().first, startsWith('a'));
+    await tester.dragUntilVisible(
+      find.byKey(const ValueKey('word-part-Y')),
+      find.byKey(const ValueKey('word-parts')),
+      const Offset(-200, 0),
+    );
+    await tester.tap(find.byKey(const ValueKey('word-part-Y')));
+    await tester.pumpAndSettle();
+    expect(terms(), isNotEmpty);
+    expect(terms().every((t) => t.startsWith('y')), isTrue);
+    // Weekごと：Week 2 だけ
+    await tester.tap(find.text('Weekごと'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('word-part-Week 2（101〜150）')));
+    await tester.pumpAndSettle();
+    expect(terms().first, endsWith('word101'));
+    expect(find.text('Week 2（101〜150）'), findsWidgets);
+    expect(tester.takeException(), isNull);
+  });
 }
