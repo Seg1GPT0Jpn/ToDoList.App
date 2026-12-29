@@ -214,35 +214,41 @@ void main() {
     expect(find.byKey(const ValueKey('weather-error')), findsOneWidget);
   });
 
-  testWidgets('地図：場所を探して、保存できる', (t) async {
-    final search = MapSearch(
-      client: MockClient((r) async {
-        if (r.url.host == 'msearch.gsi.go.jp') {
-          return _json([
-            {
-              'geometry': {
-                'coordinates': [139.7671, 35.6812],
-              },
-              'properties': {'title': '東京都千代田区丸の内一丁目'},
-            },
-          ]);
-        }
-        return http.Response('[]', 200);
+  testWidgets('天気：ネットがないときは、前に取った予報を出す', (t) async {
+    var online = true;
+    final api = WeatherApi(
+      client: MockClient((_) async {
+        if (!online) throw Exception('offline');
+        return _json(forecastJson);
       }),
     );
-    await t.binding.setSurfaceSize(const Size(420, 900));
-    await t.pumpWidget(_app(MapToolPage(search: search, showTiles: false)));
+    await t.pumpWidget(_app(WeatherToolPage(api: api)));
     await t.pumpAndSettle();
-    await t.enterText(find.byKey(const ValueKey('map-search')), '丸の内');
-    await t.testTextInput.receiveAction(TextInputAction.search);
+    expect(find.byKey(const ValueKey('weather-offline')), findsNothing);
+    online = false;
+    await t.tap(find.byTooltip('新しくする'));
     await t.pumpAndSettle();
-    expect(find.text('東京都千代田区丸の内一丁目'), findsWidgets);
-    await t.tap(find.byKey(const ValueKey('map-save')));
+    expect(find.byKey(const ValueKey('weather-offline')), findsOneWidget);
+    expect(find.text('晴れ時々くもり'), findsOneWidget);
+  });
+
+  testWidgets('翻訳：ネットがないときは、端末の辞書で訳す', (t) async {
+    final engine = MyMemoryEngine(
+      client: MockClient((_) async => throw Exception('offline')),
+    );
+    await t.pumpWidget(
+      _app(
+        TranslatorPage(
+          engine: engine,
+          offline: (text, from, to) async => text == 'apple' ? 'りんご' : null,
+        ),
+      ),
+    );
     await t.pumpAndSettle();
-    await t.enterText(find.byKey(const ValueKey('map-pin-name')), '東京駅');
-    await t.tap(find.byKey(const ValueKey('map-pin-save')));
+    await t.enterText(find.byKey(const ValueKey('trans-input')), 'apple');
+    await t.tap(find.byKey(const ValueKey('trans-quick-ja')));
     await t.pumpAndSettle();
-    final p = await SharedPreferences.getInstance();
-    expect(p.getStringList('tools_map_pins')!.single, startsWith('東京駅'));
+    expect(find.text('りんご'), findsOneWidget);
+    expect(find.textContaining('端末の辞書'), findsOneWidget);
   });
 }

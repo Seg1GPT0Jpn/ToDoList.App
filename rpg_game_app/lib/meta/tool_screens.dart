@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:rpg_game/rpg_game.dart' show SearchLang;
+
+import '../search/offline_pack.dart';
 
 // 便利ツールは開いたときにはじめて読みこむ（はじめの読みこみを軽くする）
 import 'package:tsuzuri_tools/tsuzuri_tools.dart' deferred as tools;
@@ -68,11 +71,25 @@ class _ToolScreenState extends State<ToolScreen> {
         ToolKind.weather => tools.WeatherToolPage(),
         ToolKind.map => tools.MapToolPage(),
         ToolKind.calculator => tools.CalculatorPage(),
-        ToolKind.translator => tools.TranslatorPage(),
+        ToolKind.translator => tools.TranslatorPage(offline: offlineTranslate),
         ToolKind.doc => tools.OfficeListPage(kind: tools.OfficeKind.doc),
         ToolKind.sheet => tools.OfficeListPage(kind: tools.OfficeKind.sheet),
         ToolKind.slides => tools.OfficeListPage(kind: tools.OfficeKind.slides),
       };
     },
   );
+}
+
+/// ネットがないとき：オフライン検索のデータ（辞書・英和辞典・言語間リンク）で単語を訳す。
+/// データを入れていない・見つからないときは null
+Future<String?> offlineTranslate(String text, String from, String to) async {
+  final target = SearchLang.byCode(to.startsWith('zh') ? 'zh' : to);
+  if (target == null) return null;
+  final index = await OfflinePack().load();
+  if (index == null) return null;
+  final hits = <String>{
+    for (final t in await index.translate(text.trim()))
+      if (t.lang == target) t.text,
+  };
+  return hits.isEmpty ? null : hits.take(5).join(' ／ ');
 }

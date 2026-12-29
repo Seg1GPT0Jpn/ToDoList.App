@@ -206,6 +206,18 @@ class _WeatherToolPageState extends State<WeatherToolPage> {
                     ),
                   )
                 else if (_f != null) ...[
+                  if (_f!.cachedAt != null)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 8),
+                      child: Chip(
+                        key: const ValueKey('weather-offline'),
+                        avatar: const Icon(Icons.cloud_off, size: 18),
+                        label: Text(
+                          'オフライン：${_f!.cachedAt!.month}/${_f!.cachedAt!.day} '
+                          '${_f!.cachedAt!.hour}:${_f!.cachedAt!.minute.toString().padLeft(2, '0')} に取った予報です',
+                        ),
+                      ),
+                    ),
                   _now(_f!),
                   const SizedBox(height: 12),
                   _hourly(_f!),

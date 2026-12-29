@@ -5,6 +5,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
+import 'package:shared_preferences/shared_preferences.dart';
 
 /// 地名と位置
 class Place {
@@ -115,7 +116,7 @@ class DayWeather {
 }
 
 class Forecast {
-  const Forecast({
+  Forecast({
     required this.temp,
     required this.feels,
     required this.humidity,
@@ -142,6 +143,9 @@ class Forecast {
   final List<HourWeather> hours;
   final List<DayWeather> days;
   final DateTime time;
+
+  /// ネットがなく、前に取った予報を出しているとき、その取った時刻
+  DateTime? cachedAt;
 
   static Forecast parse(Map<String, dynamic> j) {
     final c = j['current'] as Map<String, dynamic>;
@@ -275,15 +279,40 @@ class WeatherApi {
       'forecast_days': '7',
       'wind_speed_unit': 'ms',
     });
-    final res = await _client.get(uri).timeout(const Duration(seconds: 15));
-    if (res.statusCode != 200) {
-      throw Exception('weather ${res.statusCode}');
+    final key =
+        'tools_weather_last_${p.lat.toStringAsFixed(2)}_${p.lon.toStringAsFixed(2)}';
+    try {
+      final res = await _client.get(uri).timeout(const Duration(seconds: 15));
+      if (res.statusCode != 200) throw Exception('weather ${res.statusCode}');
+      final body = utf8.decode(res.bodyBytes);
+      final f = Forecast.parse(jsonDecode(body) as Map<String, dynamic>);
+      _cache[p] = (DateTime.now(), f);
+      // ネットがないときのために、最後に取った予報を残す
+      try {
+        final prefs = await SharedPreferences.getInstance();
+        await prefs.setString(
+          key,
+          '${DateTime.now().millisecondsSinceEpoch}\n$body',
+        );
+      } catch (_) {}
+      return f;
+    } catch (e) {
+      try {
+        final prefs = await SharedPreferences.getInstance();
+        final saved = prefs.getString(key);
+        if (saved != null) {
+          final i = saved.indexOf('\n');
+          final f = Forecast.parse(
+            jsonDecode(saved.substring(i + 1)) as Map<String, dynamic>,
+          );
+          f.cachedAt = DateTime.fromMillisecondsSinceEpoch(
+            int.parse(saved.substring(0, i)),
+          );
+          return f;
+        }
+      } catch (_) {}
+      rethrow;
     }
-    final f = Forecast.parse(
-      jsonDecode(utf8.decode(res.bodyBytes)) as Map<String, dynamic>,
-    );
-    _cache[p] = (DateTime.now(), f);
-    return f;
   }
 
   /// 地名を探す（日本語の名前で返す）

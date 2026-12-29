@@ -8,10 +8,13 @@ import 'translate.dart';
 
 /// 文章の翻訳（日本語・英語・中国語・韓国語・フランス語・イタリア語・ポルトガル語・スペイン語 ほか）
 class TranslatorPage extends StatefulWidget {
-  const TranslatorPage({super.key, this.engine});
+  const TranslatorPage({super.key, this.engine, this.offline});
 
   /// 翻訳のエンジン（省略すると MyMemory）
   final TranslateEngine? engine;
+
+  /// ネットがないときの訳し方（端末の辞書で単語を訳すなど）。訳せなければ null
+  final Future<String?> Function(String text, String from, String to)? offline;
 
   @override
   State<TranslatorPage> createState() => _TranslatorPageState();
@@ -30,6 +33,9 @@ class _TranslatorPageState extends State<TranslatorPage> {
   String? _error;
   bool _busy = false;
   String? _detected;
+
+  /// 端末の辞書で訳したか
+  bool _offline = false;
   List<(String, String, String, String)> _history = [];
   int _request = 0;
 
@@ -90,6 +96,7 @@ class _TranslatorPageState extends State<TranslatorPage> {
       _busy = true;
       _error = null;
       _detected = _from == TransLang.auto ? from : null;
+      _offline = false;
     });
     // 自動判定で入力と同じ言語になったら、日本語⇔英語に切りかえる
     var to = _to.code;
@@ -107,9 +114,27 @@ class _TranslatorPageState extends State<TranslatorPage> {
       });
       _save();
     } on TranslateError catch (e) {
+      // ネットがなければ、端末の辞書で訳す
+      String? off;
+      if (widget.offline != null) {
+        try {
+          off = await widget.offline!(text, from, to);
+        } catch (_) {}
+      }
       if (id != _request || !mounted) return;
+      if (off != null) {
+        setState(() {
+          _result = off!;
+          _offline = true;
+          _busy = false;
+          if (to != _to.code) _to = TransLang.of(to);
+        });
+        return;
+      }
       setState(() {
-        _error = e.message;
+        _error = widget.offline == null
+            ? e.message
+            : '${e.message}\nネットがないときは、オフライン検索のデータで単語だけを訳せます（日本語・英語・中国語・韓国語・フランス語・イタリア語）。';
         _busy = false;
       });
     } catch (_) {
@@ -354,7 +379,9 @@ class _TranslatorPageState extends State<TranslatorPage> {
                           Row(
                             children: [
                               Text(
-                                '翻訳：${_engine.name}',
+                                _offline
+                                    ? '翻訳：端末の辞書（オフライン・単語だけ）'
+                                    : '翻訳：${_engine.name}',
                                 style: TextStyle(
                                   fontSize: 11,
                                   color: cs.onSecondaryContainer,
