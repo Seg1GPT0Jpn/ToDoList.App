@@ -9,6 +9,7 @@ import '../app/settings.dart';
 import '../app/theme.dart';
 import '../art/paper.dart';
 import 'design.dart';
+import 'offline_all.dart';
 import 'reminder.dart';
 import 'reset_data_screen.dart';
 import '../notice/feedback_screen.dart';
@@ -287,6 +288,7 @@ class SettingsScreen extends StatelessWidget {
                 ),
               ],
               const SectionTitle('データ'),
+              const OfflineAllTile(),
               ListTile(
                 key: const ValueKey('settings-offline-search'),
                 leading: const Icon(Icons.travel_explore),

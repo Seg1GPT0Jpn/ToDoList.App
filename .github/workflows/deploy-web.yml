@@ -51,6 +51,10 @@ jobs:
           E=$(cd build/web && find ./canvaskit -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)
           sed -i "s/__TSUZURI_VERSION__/$V/; s/__TSUZURI_ENGINE__/$E/" build/web/sw.js
           grep -q "$V" build/web/sw.js && grep -q "$E" build/web/sw.js
+          # あとから読みこむ部分（便利グッズなど）もふくめ、プログラムのファイル（wasm 版）を入れるときに全部読んでおく（ネットなしで全部の画面を開ける）。古いブラウザ用の JS 版は使ったときだけ入れる
+          P=$(cd build/web && find . -maxdepth 1 -type f \( -name '*.js' -o -name '*.mjs' -o -name '*.wasm' \) ! -name sw.js ! -name flutter_service_worker.js ! -name 'main.dart.js' ! -name '*.part.js' -printf '"%P",' | sort)
+          sed -i "s#/\*__TSUZURI_PROGRAM__\*/#$P#" build/web/sw.js
+          grep -q 'main.dart.wasm' build/web/sw.js
       # つづりクエストLight は同じサイトの /light/ に置く（同じ保存場所・同じログインを使う）
       - name: Light版をビルド
         if: env.HAS_KEY == 'true'
@@ -137,6 +141,10 @@ jobs:
           E=$(cd build/web && find ./canvaskit -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)
           sed -i "s/__TSUZURI_VERSION__/$V/; s/__TSUZURI_ENGINE__/$E/" build/web/sw.js
           grep -q "$V" build/web/sw.js && grep -q "$E" build/web/sw.js
+          # あとから読みこむ部分（便利グッズなど）もふくめ、プログラムのファイル（wasm 版）を入れるときに全部読んでおく（ネットなしで全部の画面を開ける）。古いブラウザ用の JS 版は使ったときだけ入れる
+          P=$(cd build/web && find . -maxdepth 1 -type f \( -name '*.js' -o -name '*.mjs' -o -name '*.wasm' \) ! -name sw.js ! -name flutter_service_worker.js ! -name 'main.dart.js' ! -name '*.part.js' -printf '"%P",' | sort)
+          sed -i "s#/\*__TSUZURI_PROGRAM__\*/#$P#" build/web/sw.js
+          grep -q 'main.dart.wasm' build/web/sw.js
       # Firestore のルールも高校生版と同じものを反映する（鍵に権限がなければ失敗するが、公開は続ける）
       - name: Firestore のルールを反映
         if: env.HAS_KEY == 'true'

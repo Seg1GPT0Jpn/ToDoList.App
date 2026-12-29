@@ -38,9 +38,15 @@ const CORE = [
   'assets/fonts/MaterialIcons-Regular.otf',
 ];
 
+// プログラムのファイル（あとから読みこむ部分もふくむ）。公開するときに deploy-web.yml が書きこむ
+const PROGRAM = [/*__TSUZURI_PROGRAM__*/];
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(SHELL).then((c) => c.addAll(CORE.map((p) => SCOPE + p))).catch(() => {}).then(() => {
+    caches.open(SHELL).then((c) => Promise.all(
+      // 1つ読めなくても、ほかは入れる
+      [...CORE, ...PROGRAM].map((p) => c.add(SCOPE + p).catch(() => {})),
+    )).catch(() => {}).then(() => {
       if (!self.registration.active) return self.skipWaiting();
     }),
   );
