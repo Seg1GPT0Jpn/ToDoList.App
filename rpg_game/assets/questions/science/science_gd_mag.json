@@ -1,0 +1,50 @@
+{
+  "setId": "science_gd_mag",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "15 等級の差は、明るさで何倍の差になるか。",
+      "numeric": {
+        "value": 1000000.0,
+        "tolerance": 10000.000000001,
+        "unit": "倍"
+      },
+      "explanation": "5 等級で 100 倍。15 等級なら 100^3 = 1000000 倍。",
+      "id": "science_gd_mag_001",
+      "unit": "science.earth.space.star.brightness",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5 等級の差は、明るさで何倍の差になるか。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "倍"
+      },
+      "explanation": "5 等級で 100 倍。5 等級なら 100^1 = 100 倍。",
+      "id": "science_gd_mag_002",
+      "unit": "science.earth.space.star.brightness",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "10 等級の差は、明るさで何倍の差になるか。",
+      "numeric": {
+        "value": 10000.0,
+        "tolerance": 100.000000001,
+        "unit": "倍"
+      },
+      "explanation": "5 等級で 100 倍。10 等級なら 100^2 = 10000 倍。",
+      "id": "science_gd_mag_003",
+      "unit": "science.earth.space.star.brightness",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

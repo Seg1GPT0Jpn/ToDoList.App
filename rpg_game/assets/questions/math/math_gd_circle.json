@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_circle",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "円 x² + y² − 4x + 4y − 1 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (2, -2)、半径 9",
+        "中心 (2, -2)、半径 3",
+        "中心 (-2, 2)、半径 3",
+        "中心 (2, -2)、半径 3（2）"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x − 2)² + (y + 2)² = 9 と変形する。",
+      "id": "math_gd_circle_001",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 2x + 0 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (1, 0)、半径 1",
+        "中心 (-1, 0)、半径 1",
+        "中心 (-1, 0)、半径 1（2）",
+        "中心 (0, -1)、半径 1"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 1)² + (y + 0)² = 1 と変形する。",
+      "id": "math_gd_circle_002",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 8x + 10y + 25 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-4, -5)、半径 4",
+        "中心 (-5, -4)、半径 4",
+        "中心 (4, 5)、半径 4",
+        "中心 (-4, -5)、半径 16"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 4)² + (y + 5)² = 16 と変形する。",
+      "id": "math_gd_circle_003",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 2x − 8y + 13 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-1, 4)、半径 2",
+        "中心 (-1, 4)、半径 4",
+        "中心 (1, -4)、半径 2",
+        "中心 (4, -1)、半径 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 1)² + (y − 4)² = 4 と変形する。",
+      "id": "math_gd_circle_004",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 4x − 6y + 12 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (3, 2)、半径 1",
+        "中心 (2, 3)、半径 1（2）",
+        "中心 (-2, -3)、半径 1",
+        "中心 (2, 3)、半径 1"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x − 2)² + (y − 3)² = 1 と変形する。",
+      "id": "math_gd_circle_005",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 8x + 8y − 4 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-4, -4)、半径 36",
+        "中心 (4, 4)、半径 6",
+        "中心 (-4, -4)、半径 6（2）",
+        "中心 (-4, -4)、半径 6"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 4)² + (y + 4)² = 36 と変形する。",
+      "id": "math_gd_circle_006",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 10x + 2y + 10 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (5, -1)、半径 16",
+        "中心 (-1, 5)、半径 4",
+        "中心 (5, -1)、半径 4",
+        "中心 (-5, 1)、半径 4"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x − 5)² + (y + 1)² = 16 と変形する。",
+      "id": "math_gd_circle_007",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 6x + 2y − 26 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-1, -3)、半径 6",
+        "中心 (-3, -1)、半径 6",
+        "中心 (3, 1)、半径 6",
+        "中心 (-3, -1)、半径 36"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 3)² + (y + 1)² = 36 と変形する。",
+      "id": "math_gd_circle_008",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 4x + 4y − 28 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (2, -2)、半径 36",
+        "中心 (2, -2)、半径 6（2）",
+        "中心 (-2, 2)、半径 6",
+        "中心 (2, -2)、半径 6"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x − 2)² + (y + 2)² = 36 と変形する。",
+      "id": "math_gd_circle_009",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 4x + 8y + 4 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-2, -4)、半径 4",
+        "中心 (2, 4)、半径 4",
+        "中心 (-2, -4)、半径 16",
+        "中心 (-4, -2)、半径 4"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 2)² + (y + 4)² = 16 と変形する。",
+      "id": "math_gd_circle_010",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 2x + 10y + 10 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (1, -5)、半径 16",
+        "中心 (1, -5)、半径 4",
+        "中心 (-5, 1)、半径 4",
+        "中心 (-1, 5)、半径 4"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x − 1)² + (y + 5)² = 16 と変形する。",
+      "id": "math_gd_circle_011",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 2x − 10y + 22 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (1, 5)、半径 2",
+        "中心 (1, 5)、半径 4",
+        "中心 (5, 1)、半径 2",
+        "中心 (-1, -5)、半径 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x − 1)² + (y − 5)² = 4 と変形する。",
+      "id": "math_gd_circle_012",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 8x − 4y + 16 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (4, 2)、半径 2",
+        "中心 (-4, -2)、半径 2",
+        "中心 (2, 4)、半径 2",
+        "中心 (4, 2)、半径 4"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x − 4)² + (y − 2)² = 4 と変形する。",
+      "id": "math_gd_circle_013",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 2x − 10y + 25 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (1, -5)、半径 1",
+        "中心 (-1, 5)、半径 1（2）",
+        "中心 (-1, 5)、半径 1",
+        "中心 (5, -1)、半径 1"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 1)² + (y − 5)² = 1 と変形する。",
+      "id": "math_gd_circle_014",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 8x − 6y + 24 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-4, 3)、半径 1",
+        "中心 (-4, 3)、半径 1（2）",
+        "中心 (3, -4)、半径 1",
+        "中心 (4, -3)、半径 1"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 4)² + (y − 3)² = 1 と変形する。",
+      "id": "math_gd_circle_015",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 4x + 6y − 3 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-2, 3)、半径 4",
+        "中心 (-3, 2)、半径 4",
+        "中心 (2, -3)、半径 4",
+        "中心 (2, -3)、半径 16"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x − 2)² + (y + 3)² = 16 と変形する。",
+      "id": "math_gd_circle_016",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 4y − 5 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (0, -2)、半径 9",
+        "中心 (0, -2)、半径 3",
+        "中心 (0, 2)、半径 3",
+        "中心 (-2, 0)、半径 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 0)² + (y + 2)² = 9 と変形する。",
+      "id": "math_gd_circle_017",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 8x − 8y − 4 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (4, 4)、半径 6",
+        "中心 (4, 4)、半径 36",
+        "中心 (-4, -4)、半径 6",
+        "中心 (4, 4)、半径 6（2）"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x − 4)² + (y − 4)² = 36 と変形する。",
+      "id": "math_gd_circle_018",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 6x + 10y + 25 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-5, -3)、半径 3",
+        "中心 (-3, -5)、半径 3",
+        "中心 (3, 5)、半径 3",
+        "中心 (-3, -5)、半径 9"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 3)² + (y + 5)² = 9 と変形する。",
+      "id": "math_gd_circle_019",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 4x − 6y − 12 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (2, 3)、半径 5",
+        "中心 (2, 3)、半径 25",
+        "中心 (3, 2)、半径 5",
+        "中心 (-2, -3)、半径 5"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x − 2)² + (y − 3)² = 25 と変形する。",
+      "id": "math_gd_circle_020",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 10x + 10y + 14 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-5, 5)、半径 6",
+        "中心 (5, -5)、半径 6（2）",
+        "中心 (5, -5)、半径 36",
+        "中心 (5, -5)、半径 6"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x − 5)² + (y + 5)² = 36 と変形する。",
+      "id": "math_gd_circle_021",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² + 6x − 6y + 17 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (-3, 3)、半径 1",
+        "中心 (-3, 3)、半径 1（2）",
+        "中心 (-3, 3)、半径 1（3）",
+        "中心 (3, -3)、半径 1"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 3)² + (y − 3)² = 1 と変形する。",
+      "id": "math_gd_circle_022",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 4x − 21 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (2, 0)、半径 25",
+        "中心 (0, 2)、半径 5",
+        "中心 (2, 0)、半径 5",
+        "中心 (-2, 0)、半径 5"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x − 2)² + (y + 0)² = 25 と変形する。",
+      "id": "math_gd_circle_023",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "円 x² + y² − 6x + 6y − 7 = 0 の中心と半径は？",
+      "choices": [
+        "中心 (3, -3)、半径 5",
+        "中心 (3, -3)、半径 25",
+        "中心 (-3, 3)、半径 5",
+        "中心 (3, -3)、半径 5（2）"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x − 3)² + (y + 3)² = 25 と変形する。",
+      "id": "math_gd_circle_024",
+      "unit": "math.m2.coord.circles.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

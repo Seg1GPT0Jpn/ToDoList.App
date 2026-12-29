@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_accel",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "速さ 5 m/s の物体が加速度 4 m/s² で 4 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 21.0,
+        "tolerance": 0.210000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 5 + 4×4 = 21。",
+      "id": "science_gd_accel_001",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "速さ 8 m/s の物体が加速度 2 m/s² で 4 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 8 + 2×4 = 16。",
+      "id": "science_gd_accel_002",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "速さ 9 m/s の物体が加速度 1 m/s² で 3 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 12.0,
+        "tolerance": 0.120000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 9 + 1×3 = 12。",
+      "id": "science_gd_accel_003",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "速さ 7 m/s の物体が加速度 1 m/s² で 7 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 14.0,
+        "tolerance": 0.140000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 7 + 1×7 = 14。",
+      "id": "science_gd_accel_004",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 2 m/s² で 8 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 64.0,
+        "tolerance": 0.640000001,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×2×8² = 64。",
+      "id": "science_gd_accel_005",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "速さ 2 m/s の物体が加速度 2 m/s² で 2 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 2 + 2×2 = 6。",
+      "id": "science_gd_accel_006",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "速さ 6 m/s の物体が加速度 5 m/s² で 5 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 31.0,
+        "tolerance": 0.310000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 6 + 5×5 = 31。",
+      "id": "science_gd_accel_007",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "速さ 1 m/s の物体が加速度 5 m/s² で 4 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 21.0,
+        "tolerance": 0.210000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 1 + 5×4 = 21。",
+      "id": "science_gd_accel_008",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "速さ 10 m/s の物体が加速度 4 m/s² で 7 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 38.0,
+        "tolerance": 0.38000000100000003,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 10 + 4×7 = 38。",
+      "id": "science_gd_accel_009",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "速さ 7 m/s の物体が加速度 5 m/s² で 6 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 37.0,
+        "tolerance": 0.370000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 7 + 5×6 = 37。",
+      "id": "science_gd_accel_010",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 5 m/s² で 8 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 160.0,
+        "tolerance": 1.6000000010000002,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×5×8² = 160。",
+      "id": "science_gd_accel_011",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 5 m/s² で 6 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 90.0,
+        "tolerance": 0.900000001,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×5×6² = 90。",
+      "id": "science_gd_accel_012",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 3 m/s² で 3 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 13.5,
+        "tolerance": 0.135000001,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×3×3² = 13.5。",
+      "id": "science_gd_accel_013",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "速さ 3 m/s の物体が加速度 4 m/s² で 5 s 進んだ。そのときの速さは何 m/s か。",
+      "numeric": {
+        "value": 23.0,
+        "tolerance": 0.230000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = v₀ + at = 3 + 4×5 = 23。",
+      "id": "science_gd_accel_014",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 3 m/s² で 4 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 24.0,
+        "tolerance": 0.240000001,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×3×4² = 24。",
+      "id": "science_gd_accel_015",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 4 m/s² で 4 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 32.0,
+        "tolerance": 0.32000000100000003,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×4×4² = 32。",
+      "id": "science_gd_accel_016",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 3 m/s² で 6 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 54.0,
+        "tolerance": 0.540000001,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×3×6² = 54。",
+      "id": "science_gd_accel_017",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 4 m/s² で 6 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 72.0,
+        "tolerance": 0.720000001,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×4×6² = 72。",
+      "id": "science_gd_accel_018",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 4 m/s² で 5 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 50.0,
+        "tolerance": 0.500000001,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×4×5² = 50。",
+      "id": "science_gd_accel_019",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "静止していた物体が加速度 1 m/s² で 4 s 動いた。進んだ距離は何 m か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "m"
+      },
+      "explanation": "x = ½at² = ½×1×4² = 8。",
+      "id": "science_gd_accel_020",
+      "unit": "science.physics.mechanics.kinematics.accel",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

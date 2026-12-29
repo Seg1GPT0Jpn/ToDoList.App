@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_quadineq",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "不等式 x² + 3x − 18 > 0 を解け。",
+      "choices": [
+        "x ≦ -6, 3 ≦ x",
+        "x < -3, 6 < x",
+        "x < -6, 3 < x",
+        "-6 < x < 3"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 6)(x − 3) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_001",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + x − 30 < 0 を解け。",
+      "choices": [
+        "-6 ≦ x ≦ 5",
+        "-5 < x < 6",
+        "x < -6, 5 < x",
+        "-6 < x < 5"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 6)(x − 5) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_002",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + 4x + 3 < 0 を解け。",
+      "choices": [
+        "-3 ≦ x ≦ -1",
+        "1 < x < 3",
+        "x < -3, -1 < x",
+        "-3 < x < -1"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 3)(x + 1) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_003",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + 4x − 12 < 0 を解け。",
+      "choices": [
+        "-2 < x < 6",
+        "-6 < x < 2",
+        "x < -6, 2 < x",
+        "-6 ≦ x ≦ 2"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 6)(x − 2) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_004",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + 3x + 2 < 0 を解け。",
+      "choices": [
+        "x < -2, -1 < x",
+        "-2 < x < -1",
+        "-2 ≦ x ≦ -1",
+        "1 < x < 2"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 2)(x + 1) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_005",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 8x + 12 < 0 を解け。",
+      "choices": [
+        "2 < x < 6",
+        "2 ≦ x ≦ 6",
+        "-6 < x < -2",
+        "x < 2, 6 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x − 2)(x − 6) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_006",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 2x − 8 < 0 を解け。",
+      "choices": [
+        "-2 < x < 4",
+        "-4 < x < 2",
+        "-2 ≦ x ≦ 4",
+        "x < -2, 4 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 2)(x − 4) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_007",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 2x − 8 > 0 を解け。",
+      "choices": [
+        "x < -2, 4 < x",
+        "x ≦ -2, 4 ≦ x",
+        "-2 < x < 4",
+        "x < -4, 2 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 2)(x − 4) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_008",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + 4x > 0 を解け。",
+      "choices": [
+        "x < -4, 0 < x",
+        "-4 < x < 0",
+        "x ≦ -4, 0 ≦ x",
+        "x < 0, 4 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 4)(x + 0) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_009",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + 8x + 12 > 0 を解け。",
+      "choices": [
+        "x < 2, 6 < x",
+        "x < -6, -2 < x",
+        "x ≦ -6, -2 ≦ x",
+        "-6 < x < -2"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 6)(x + 2) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_010",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + x − 30 > 0 を解け。",
+      "choices": [
+        "x < -6, 5 < x",
+        "x < -5, 6 < x",
+        "-6 < x < 5",
+        "x ≦ -6, 5 ≦ x"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 6)(x − 5) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_011",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 8x + 15 < 0 を解け。",
+      "choices": [
+        "x < 3, 5 < x",
+        "3 < x < 5",
+        "3 ≦ x ≦ 5",
+        "-5 < x < -3"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x − 3)(x − 5) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_012",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 5x − 6 > 0 を解け。",
+      "choices": [
+        "-1 < x < 6",
+        "x < -1, 6 < x",
+        "x ≦ -1, 6 ≦ x",
+        "x < -6, 1 < x"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 1)(x − 6) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_013",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 3x − 18 > 0 を解け。",
+      "choices": [
+        "x < -6, 3 < x",
+        "-3 < x < 6",
+        "x ≦ -3, 6 ≦ x",
+        "x < -3, 6 < x"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 3)(x − 6) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_014",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 2x − 15 < 0 を解け。",
+      "choices": [
+        "-3 < x < 5",
+        "-3 ≦ x ≦ 5",
+        "-5 < x < 3",
+        "x < -3, 5 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 3)(x − 5) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_015",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − x − 30 < 0 を解け。",
+      "choices": [
+        "-5 ≦ x ≦ 6",
+        "x < -5, 6 < x",
+        "-5 < x < 6",
+        "-6 < x < 5"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 5)(x − 6) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_016",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + 8x + 15 < 0 を解け。",
+      "choices": [
+        "3 < x < 5",
+        "-5 ≦ x ≦ -3",
+        "x < -5, -3 < x",
+        "-5 < x < -3"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 5)(x + 3) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_017",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 10x + 24 < 0 を解け。",
+      "choices": [
+        "4 < x < 6",
+        "x < 4, 6 < x",
+        "-6 < x < -4",
+        "4 ≦ x ≦ 6"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x − 4)(x − 6) < 0 なので、2つの解のあいだ。",
+      "id": "math_gd_quadineq_018",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + 9x + 18 > 0 を解け。",
+      "choices": [
+        "x < -6, -3 < x",
+        "-6 < x < -3",
+        "x < 3, 6 < x",
+        "x ≦ -6, -3 ≦ x"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 6)(x + 3) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_019",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 16 > 0 を解け。",
+      "choices": [
+        "x < -4, 4 < x",
+        "x < -4, 4 < x（2）",
+        "x ≦ -4, 4 ≦ x",
+        "-4 < x < 4"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 4)(x − 4) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_020",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 4x > 0 を解け。",
+      "choices": [
+        "x < 0, 4 < x",
+        "0 < x < 4",
+        "x ≦ 0, 4 ≦ x",
+        "x < -4, 0 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 0)(x − 4) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_021",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − x − 6 > 0 を解け。",
+      "choices": [
+        "x < -3, 2 < x",
+        "-2 < x < 3",
+        "x < -2, 3 < x",
+        "x ≦ -2, 3 ≦ x"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 2)(x − 3) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_022",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² − 5x + 6 > 0 を解け。",
+      "choices": [
+        "x < -3, -2 < x",
+        "x < 2, 3 < x",
+        "x ≦ 2, 3 ≦ x",
+        "2 < x < 3"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x − 2)(x − 3) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_023",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 x² + 7x + 12 > 0 を解け。",
+      "choices": [
+        "x < -4, -3 < x",
+        "-4 < x < -3",
+        "x < 3, 4 < x",
+        "x ≦ -4, -3 ≦ x"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 4)(x + 3) > 0 なので、2つの解の外側。",
+      "id": "math_gd_quadineq_024",
+      "unit": "math.m1.quad.eqineq.inequality",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

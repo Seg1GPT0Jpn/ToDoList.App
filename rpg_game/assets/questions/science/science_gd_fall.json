@@ -1,0 +1,148 @@
+{
+  "setId": "science_gd_fall",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。3 s 後の速さは何 m/s か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 29.4,
+        "tolerance": 0.294000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = gt = 9.8×3 = 29.4。",
+      "id": "science_gd_fall_001",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。2 s 後の速さは何 m/s か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 19.6,
+        "tolerance": 0.196000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = gt = 9.8×2 = 19.6。",
+      "id": "science_gd_fall_002",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。5 s 後の速さは何 m/s か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 49.0,
+        "tolerance": 0.490000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = gt = 9.8×5 = 49。",
+      "id": "science_gd_fall_003",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。1 s 後の速さは何 m/s か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 9.8,
+        "tolerance": 0.098000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = gt = 9.8×1 = 9.8。",
+      "id": "science_gd_fall_004",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。5 s 間に落ちる距離は何 m か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 122.5,
+        "tolerance": 1.2250000010000002,
+        "unit": "m"
+      },
+      "explanation": "y = ½gt² = 4.9×5² = 122.5。",
+      "id": "science_gd_fall_005",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。1 s 間に落ちる距離は何 m か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 4.9,
+        "tolerance": 0.049000001,
+        "unit": "m"
+      },
+      "explanation": "y = ½gt² = 4.9×1² = 4.9。",
+      "id": "science_gd_fall_006",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。2 s 間に落ちる距離は何 m か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 19.6,
+        "tolerance": 0.196000001,
+        "unit": "m"
+      },
+      "explanation": "y = ½gt² = 4.9×2² = 19.6。",
+      "id": "science_gd_fall_007",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。3 s 間に落ちる距離は何 m か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 44.1,
+        "tolerance": 0.44100000100000003,
+        "unit": "m"
+      },
+      "explanation": "y = ½gt² = 4.9×3² = 44.1。",
+      "id": "science_gd_fall_008",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。4 s 間に落ちる距離は何 m か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 78.4,
+        "tolerance": 0.784000001,
+        "unit": "m"
+      },
+      "explanation": "y = ½gt² = 4.9×4² = 78.4。",
+      "id": "science_gd_fall_009",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "物体を静かに落とした。4 s 後の速さは何 m/s か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 39.2,
+        "tolerance": 0.39200000100000004,
+        "unit": "m/s"
+      },
+      "explanation": "v = gt = 9.8×4 = 39.2。",
+      "id": "science_gd_fall_010",
+      "unit": "science.physics.mechanics.kinematics.fall",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

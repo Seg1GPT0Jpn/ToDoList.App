@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_coulomb",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "3×10⁻⁶ C と 5×10⁻⁶ C の点電荷が 1 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.135,
+        "tolerance": 0.001350001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×3×10⁻⁶×5×10⁻⁶/1² = 0.135。",
+      "id": "science_gd_coulomb_001",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5×10⁻⁶ C と 3×10⁻⁶ C の点電荷が 2 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.0337,
+        "tolerance": 0.000337001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×5×10⁻⁶×3×10⁻⁶/2² = 0.03375。",
+      "id": "science_gd_coulomb_002",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "4×10⁻⁶ C と 1×10⁻⁶ C の点電荷が 3 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.004,
+        "tolerance": 4.0001000000000005e-05,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×4×10⁻⁶×1×10⁻⁶/3² = 0.004。",
+      "id": "science_gd_coulomb_003",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5×10⁻⁶ C と 2×10⁻⁶ C の点電荷が 3 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.01,
+        "tolerance": 0.00010000100000000001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×5×10⁻⁶×2×10⁻⁶/3² = 0.01。",
+      "id": "science_gd_coulomb_004",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1×10⁻⁶ C と 4×10⁻⁶ C の点電荷が 2 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.009,
+        "tolerance": 9.0001e-05,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×1×10⁻⁶×4×10⁻⁶/2² = 0.009。",
+      "id": "science_gd_coulomb_005",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3×10⁻⁶ C と 5×10⁻⁶ C の点電荷が 3 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.015,
+        "tolerance": 0.00015000099999999998,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×3×10⁻⁶×5×10⁻⁶/3² = 0.015。",
+      "id": "science_gd_coulomb_006",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2×10⁻⁶ C と 1×10⁻⁶ C の点電荷が 1 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.018,
+        "tolerance": 0.00018000099999999997,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×2×10⁻⁶×1×10⁻⁶/1² = 0.018。",
+      "id": "science_gd_coulomb_007",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2×10⁻⁶ C と 5×10⁻⁶ C の点電荷が 3 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.01,
+        "tolerance": 0.00010000100000000001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×2×10⁻⁶×5×10⁻⁶/3² = 0.01。",
+      "id": "science_gd_coulomb_008",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3×10⁻⁶ C と 4×10⁻⁶ C の点電荷が 1 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.108,
+        "tolerance": 0.001080001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×3×10⁻⁶×4×10⁻⁶/1² = 0.108。",
+      "id": "science_gd_coulomb_009",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "4×10⁻⁶ C と 4×10⁻⁶ C の点電荷が 2 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.036,
+        "tolerance": 0.000360001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×4×10⁻⁶×4×10⁻⁶/2² = 0.036。",
+      "id": "science_gd_coulomb_010",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1×10⁻⁶ C と 3×10⁻⁶ C の点電荷が 1 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.027,
+        "tolerance": 0.000270001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×1×10⁻⁶×3×10⁻⁶/1² = 0.027。",
+      "id": "science_gd_coulomb_011",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2×10⁻⁶ C と 2×10⁻⁶ C の点電荷が 3 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.004,
+        "tolerance": 4.0001000000000005e-05,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×2×10⁻⁶×2×10⁻⁶/3² = 0.004。",
+      "id": "science_gd_coulomb_012",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "4×10⁻⁶ C と 1×10⁻⁶ C の点電荷が 1 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.036,
+        "tolerance": 0.000360001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×4×10⁻⁶×1×10⁻⁶/1² = 0.036。",
+      "id": "science_gd_coulomb_013",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1×10⁻⁶ C と 5×10⁻⁶ C の点電荷が 1 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.045,
+        "tolerance": 0.000450001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×1×10⁻⁶×5×10⁻⁶/1² = 0.045。",
+      "id": "science_gd_coulomb_014",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "4×10⁻⁶ C と 1×10⁻⁶ C の点電荷が 2 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.009,
+        "tolerance": 9.0001e-05,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×4×10⁻⁶×1×10⁻⁶/2² = 0.009。",
+      "id": "science_gd_coulomb_015",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "4×10⁻⁶ C と 3×10⁻⁶ C の点電荷が 2 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.027,
+        "tolerance": 0.000270001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×4×10⁻⁶×3×10⁻⁶/2² = 0.027。",
+      "id": "science_gd_coulomb_016",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5×10⁻⁶ C と 4×10⁻⁶ C の点電荷が 2 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.045,
+        "tolerance": 0.000450001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×5×10⁻⁶×4×10⁻⁶/2² = 0.045。",
+      "id": "science_gd_coulomb_017",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2×10⁻⁶ C と 1×10⁻⁶ C の点電荷が 3 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.002,
+        "tolerance": 2.0001e-05,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×2×10⁻⁶×1×10⁻⁶/3² = 0.002。",
+      "id": "science_gd_coulomb_018",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1×10⁻⁶ C と 4×10⁻⁶ C の点電荷が 1 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.036,
+        "tolerance": 0.000360001,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×1×10⁻⁶×4×10⁻⁶/1² = 0.036。",
+      "id": "science_gd_coulomb_019",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2×10⁻⁶ C と 2×10⁻⁶ C の点電荷が 2 m 離れている。静電気力の大きさは何 N か（k = 9.0×10⁹ N·m²/C²）。",
+      "numeric": {
+        "value": 0.009,
+        "tolerance": 9.0001e-05,
+        "unit": "N"
+      },
+      "explanation": "F = kq₁q₂/r² = 9.0×10⁹×2×10⁻⁶×2×10⁻⁶/2² = 0.009。",
+      "id": "science_gd_coulomb_020",
+      "unit": "science.physics.em.field.coulomb",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

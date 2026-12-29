@@ -1,0 +1,3643 @@
+{
+  "setId": "english_gd_comp",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My sister is as (   ) as me.",
+      "choices": [
+        "older",
+        "old"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_001",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My sister is as (   ) as me.",
+      "choices": [
+        "old",
+        "more old",
+        "older",
+        "oldest"
+      ],
+      "answerIndex": 0,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_002",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（old）",
+      "cloze": {
+        "text": "My sister is as [1] as me.",
+        "blanks": [
+          [
+            "old",
+            "Old"
+          ]
+        ]
+      },
+      "explanation": "答え：old。as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_003",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：姉は私と同じくらい年上だ。",
+      "order": {
+        "items": [
+          "My sister",
+          "is",
+          "as old",
+          "as",
+          "me"
+        ]
+      },
+      "explanation": "My sister is as old as me.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_004",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "姉は私と同じくらい年上だ。",
+      "choices": [
+        "My sister is as older as me.",
+        "My sister is as more old as me.",
+        "My sister is as oldest as me.",
+        "My sister is as old as me."
+      ],
+      "answerIndex": 3,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_005",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "English is as (   ) as math.",
+      "choices": [
+        "easier",
+        "easy"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_006",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "English is as (   ) as math.",
+      "choices": [
+        "easy",
+        "easiest",
+        "more easy",
+        "easier"
+      ],
+      "answerIndex": 0,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_007",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（easy）",
+      "cloze": {
+        "text": "English is as [1] as math.",
+        "blanks": [
+          [
+            "easy",
+            "Easy"
+          ]
+        ]
+      },
+      "explanation": "答え：easy。as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_008",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：英語は数学と同じくらいやさしい。",
+      "order": {
+        "items": [
+          "English",
+          "is",
+          "as easy",
+          "as",
+          "math"
+        ]
+      },
+      "explanation": "English is as easy as math.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_009",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "英語は数学と同じくらいやさしい。",
+      "choices": [
+        "English is as easiest as math.",
+        "English is as more easy as math.",
+        "English is as easy as math.",
+        "English is as easier as math."
+      ],
+      "answerIndex": 2,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_010",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "August is as (   ) as July.",
+      "choices": [
+        "hotter",
+        "hot"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_011",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "August is as (   ) as July.",
+      "choices": [
+        "hottest",
+        "hot",
+        "more hot",
+        "hotter"
+      ],
+      "answerIndex": 1,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_012",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（hot）",
+      "cloze": {
+        "text": "August is as [1] as July.",
+        "blanks": [
+          [
+            "hot",
+            "Hot"
+          ]
+        ]
+      },
+      "explanation": "答え：hot。as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_013",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：8月は7月と同じくらい暑い。",
+      "order": {
+        "items": [
+          "August",
+          "is",
+          "as hot",
+          "as",
+          "July"
+        ]
+      },
+      "explanation": "August is as hot as July.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_014",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "8月は7月と同じくらい暑い。",
+      "choices": [
+        "August is as hot as July.",
+        "August is as hottest as July.",
+        "August is as hotter as July.",
+        "August is as more hot as July."
+      ],
+      "answerIndex": 0,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_015",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom is the (   ) in our class.",
+      "choices": [
+        "young",
+        "youngest"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。young の最上級は youngest。",
+      "id": "english_gd_comp_016",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom is the (   ) in our class.",
+      "choices": [
+        "most young",
+        "younger",
+        "youngest",
+        "young"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いちばん〜」は the + 最上級。young の最上級は youngest。",
+      "id": "english_gd_comp_017",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（young）",
+      "cloze": {
+        "text": "Tom is the [1] in our class.",
+        "blanks": [
+          [
+            "youngest",
+            "Youngest"
+          ]
+        ]
+      },
+      "explanation": "答え：youngest。「いちばん〜」は the + 最上級。young の最上級は youngest。",
+      "id": "english_gd_comp_018",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムはクラスの中でいちばん若い。",
+      "order": {
+        "items": [
+          "Tom",
+          "is",
+          "the youngest",
+          "in",
+          "our class"
+        ]
+      },
+      "explanation": "Tom is the youngest in our class.　「いちばん〜」は the + 最上級。young の最上級は youngest。",
+      "id": "english_gd_comp_019",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムはクラスの中でいちばん若い。",
+      "choices": [
+        "Tom is the young in our class.",
+        "Tom is the youngest in our class.",
+        "Tom is the younger in our class.",
+        "Tom is the most young in our class."
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。young の最上級は youngest。",
+      "id": "english_gd_comp_020",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "History is the (   ) of all.",
+      "choices": [
+        "most interesting",
+        "interesting"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。interesting の最上級は most interesting。",
+      "id": "english_gd_comp_021",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "History is the (   ) of all.",
+      "choices": [
+        "interesting",
+        "most interesting",
+        "more interesting",
+        "interestingest"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。interesting の最上級は most interesting。",
+      "id": "english_gd_comp_022",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（interesting）",
+      "cloze": {
+        "text": "History is the [1] of all.",
+        "blanks": [
+          [
+            "most interesting",
+            "Most interesting"
+          ]
+        ]
+      },
+      "explanation": "答え：most interesting。「いちばん〜」は the + 最上級。interesting の最上級は most interesting。",
+      "id": "english_gd_comp_023",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：歴史はすべての中でいちばんおもしろい。",
+      "order": {
+        "items": [
+          "History",
+          "is",
+          "the most",
+          "interesting",
+          "of",
+          "all"
+        ]
+      },
+      "explanation": "History is the most interesting of all.　「いちばん〜」は the + 最上級。interesting の最上級は most interesting。",
+      "id": "english_gd_comp_024",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "歴史はすべての中でいちばんおもしろい。",
+      "choices": [
+        "History is the more interesting of all.",
+        "History is the interestingest of all.",
+        "History is the interesting of all.",
+        "History is the most interesting of all."
+      ],
+      "answerIndex": 3,
+      "explanation": "「いちばん〜」は the + 最上級。interesting の最上級は most interesting。",
+      "id": "english_gd_comp_025",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "English is (   ) than math.",
+      "choices": [
+        "easier",
+        "easy"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。easy の比較級は easier。",
+      "id": "english_gd_comp_026",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "English is (   ) than math.",
+      "choices": [
+        "easiest",
+        "easier",
+        "easy",
+        "more easy"
+      ],
+      "answerIndex": 1,
+      "explanation": "than があるので比較級。easy の比較級は easier。",
+      "id": "english_gd_comp_027",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：英語は数学よりやさしい。",
+      "order": {
+        "items": [
+          "English",
+          "is",
+          "easier",
+          "than",
+          "math"
+        ]
+      },
+      "explanation": "English is easier than math.　than があるので比較級。easy の比較級は easier。",
+      "id": "english_gd_comp_029",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "英語は数学よりやさしい。",
+      "choices": [
+        "English is easiest than math.",
+        "English is more easy than math.",
+        "English is easier than math.",
+        "English is easy than math."
+      ],
+      "answerIndex": 2,
+      "explanation": "than があるので比較級。easy の比較級は easier。",
+      "id": "english_gd_comp_030",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This pencil is the (   ) of the three.",
+      "choices": [
+        "long",
+        "longest"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。long の最上級は longest。",
+      "id": "english_gd_comp_031",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This pencil is the (   ) of the three.",
+      "choices": [
+        "long",
+        "longest",
+        "most long",
+        "longer"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。long の最上級は longest。",
+      "id": "english_gd_comp_032",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（long）",
+      "cloze": {
+        "text": "This pencil is the [1] of the three.",
+        "blanks": [
+          [
+            "longest",
+            "Longest"
+          ]
+        ]
+      },
+      "explanation": "答え：longest。「いちばん〜」は the + 最上級。long の最上級は longest。",
+      "id": "english_gd_comp_033",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この鉛筆は3つ（3人）の中でいちばん長い。",
+      "order": {
+        "items": [
+          "This pencil",
+          "is",
+          "the longest",
+          "of",
+          "the three"
+        ]
+      },
+      "explanation": "This pencil is the longest of the three.　「いちばん〜」は the + 最上級。long の最上級は longest。",
+      "id": "english_gd_comp_034",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この鉛筆は3つ（3人）の中でいちばん長い。",
+      "choices": [
+        "This pencil is the long of the three.",
+        "This pencil is the longest of the three.",
+        "This pencil is the longer of the three.",
+        "This pencil is the most long of the three."
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。long の最上級は longest。",
+      "id": "english_gd_comp_035",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My mother is the (   ) in our class.",
+      "choices": [
+        "youngest",
+        "young"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。young の最上級は youngest。",
+      "id": "english_gd_comp_036",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My mother is the (   ) in our class.",
+      "choices": [
+        "young",
+        "most young",
+        "younger",
+        "youngest"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いちばん〜」は the + 最上級。young の最上級は youngest。",
+      "id": "english_gd_comp_037",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：母はクラスの中でいちばん若い。",
+      "order": {
+        "items": [
+          "My mother",
+          "is",
+          "the youngest",
+          "in",
+          "our class"
+        ]
+      },
+      "explanation": "My mother is the youngest in our class.　「いちばん〜」は the + 最上級。young の最上級は youngest。",
+      "id": "english_gd_comp_039",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "母はクラスの中でいちばん若い。",
+      "choices": [
+        "My mother is the most young in our class.",
+        "My mother is the young in our class.",
+        "My mother is the younger in our class.",
+        "My mother is the youngest in our class."
+      ],
+      "answerIndex": 3,
+      "explanation": "「いちばん〜」は the + 最上級。young の最上級は youngest。",
+      "id": "english_gd_comp_040",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My father is (   ) than my brother.",
+      "choices": [
+        "taller",
+        "tall"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。tall の比較級は taller。",
+      "id": "english_gd_comp_041",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My father is (   ) than my brother.",
+      "choices": [
+        "tallest",
+        "more tall",
+        "taller",
+        "tall"
+      ],
+      "answerIndex": 2,
+      "explanation": "than があるので比較級。tall の比較級は taller。",
+      "id": "english_gd_comp_042",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（tall）",
+      "cloze": {
+        "text": "My father is [1] than my brother.",
+        "blanks": [
+          [
+            "taller",
+            "Taller"
+          ]
+        ]
+      },
+      "explanation": "答え：taller。than があるので比較級。tall の比較級は taller。",
+      "id": "english_gd_comp_043",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：父は兄より背が高い。",
+      "order": {
+        "items": [
+          "My father",
+          "is",
+          "taller",
+          "than",
+          "my brother"
+        ]
+      },
+      "explanation": "My father is taller than my brother.　than があるので比較級。tall の比較級は taller。",
+      "id": "english_gd_comp_044",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "父は兄より背が高い。",
+      "choices": [
+        "My father is more tall than my brother.",
+        "My father is taller than my brother.",
+        "My father is tallest than my brother.",
+        "My father is tall than my brother."
+      ],
+      "answerIndex": 1,
+      "explanation": "than があるので比較級。tall の比較級は taller。",
+      "id": "english_gd_comp_045",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Time is the (   ) of all.",
+      "choices": [
+        "most important",
+        "important"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。important の最上級は most important。",
+      "id": "english_gd_comp_046",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Time is the (   ) of all.",
+      "choices": [
+        "important",
+        "more important",
+        "importantest",
+        "most important"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いちばん〜」は the + 最上級。important の最上級は most important。",
+      "id": "english_gd_comp_047",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（important）",
+      "cloze": {
+        "text": "Time is the [1] of all.",
+        "blanks": [
+          [
+            "most important",
+            "Most important"
+          ]
+        ]
+      },
+      "explanation": "答え：most important。「いちばん〜」は the + 最上級。important の最上級は most important。",
+      "id": "english_gd_comp_048",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：時間はすべての中でいちばん大切だ。",
+      "order": {
+        "items": [
+          "Time",
+          "is",
+          "the most",
+          "important",
+          "of",
+          "all"
+        ]
+      },
+      "explanation": "Time is the most important of all.　「いちばん〜」は the + 最上級。important の最上級は most important。",
+      "id": "english_gd_comp_049",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "時間はすべての中でいちばん大切だ。",
+      "choices": [
+        "Time is the most important of all.",
+        "Time is the important of all.",
+        "Time is the importantest of all.",
+        "Time is the more important of all."
+      ],
+      "answerIndex": 0,
+      "explanation": "「いちばん〜」は the + 最上級。important の最上級は most important。",
+      "id": "english_gd_comp_050",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken is as (   ) as Tom.",
+      "choices": [
+        "fast",
+        "faster"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_051",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken is as (   ) as Tom.",
+      "choices": [
+        "more fast",
+        "faster",
+        "fastest",
+        "fast"
+      ],
+      "answerIndex": 3,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_052",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（fast）",
+      "cloze": {
+        "text": "Ken is as [1] as Tom.",
+        "blanks": [
+          [
+            "fast",
+            "Fast"
+          ]
+        ]
+      },
+      "explanation": "答え：fast。as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_053",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはトムと同じくらい速い。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "as fast",
+          "as",
+          "Tom"
+        ]
+      },
+      "explanation": "Ken is as fast as Tom.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_054",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはトムと同じくらい速い。",
+      "choices": [
+        "Ken is as faster as Tom.",
+        "Ken is as fast as Tom.",
+        "Ken is as more fast as Tom.",
+        "Ken is as fastest as Tom."
+      ],
+      "answerIndex": 1,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_055",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Health is (   ) than money.",
+      "choices": [
+        "more important",
+        "important"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。important の比較級は more important。",
+      "id": "english_gd_comp_056",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Health is (   ) than money.",
+      "choices": [
+        "importanter",
+        "most important",
+        "important",
+        "more important"
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。important の比較級は more important。",
+      "id": "english_gd_comp_057",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：健康はお金より大切だ。",
+      "order": {
+        "items": [
+          "Health",
+          "is",
+          "more",
+          "important",
+          "than",
+          "money"
+        ]
+      },
+      "explanation": "Health is more important than money.　than があるので比較級。important の比較級は more important。",
+      "id": "english_gd_comp_059",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "健康はお金より大切だ。",
+      "choices": [
+        "Health is important than money.",
+        "Health is importanter than money.",
+        "Health is more important than money.",
+        "Health is most important than money."
+      ],
+      "answerIndex": 2,
+      "explanation": "than があるので比較級。important の比較級は more important。",
+      "id": "english_gd_comp_060",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This question is (   ) than that one.",
+      "choices": [
+        "easy",
+        "easier"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。easy の比較級は easier。",
+      "id": "english_gd_comp_061",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This question is (   ) than that one.",
+      "choices": [
+        "easier",
+        "more easy",
+        "easy",
+        "easiest"
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。easy の比較級は easier。",
+      "id": "english_gd_comp_062",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この問題はあの問題よりやさしい。",
+      "order": {
+        "items": [
+          "This question",
+          "is",
+          "easier",
+          "than",
+          "that one"
+        ]
+      },
+      "explanation": "This question is easier than that one.　than があるので比較級。easy の比較級は easier。",
+      "id": "english_gd_comp_064",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この問題はあの問題よりやさしい。",
+      "choices": [
+        "This question is more easy than that one.",
+        "This question is easy than that one.",
+        "This question is easiest than that one.",
+        "This question is easier than that one."
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。easy の比較級は easier。",
+      "id": "english_gd_comp_065",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Soccer is as (   ) as baseball.",
+      "choices": [
+        "more popular",
+        "popular"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_066",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Soccer is as (   ) as baseball.",
+      "choices": [
+        "popularer",
+        "more popular",
+        "popular",
+        "most popular"
+      ],
+      "answerIndex": 2,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_067",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（popular）",
+      "cloze": {
+        "text": "Soccer is as [1] as baseball.",
+        "blanks": [
+          [
+            "popular",
+            "Popular"
+          ]
+        ]
+      },
+      "explanation": "答え：popular。as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_068",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：サッカーは野球と同じくらい人気がある。",
+      "order": {
+        "items": [
+          "Soccer",
+          "is",
+          "as popular",
+          "as",
+          "baseball"
+        ]
+      },
+      "explanation": "Soccer is as popular as baseball.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_069",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "サッカーは野球と同じくらい人気がある。",
+      "choices": [
+        "Soccer is as popularer as baseball.",
+        "Soccer is as more popular as baseball.",
+        "Soccer is as most popular as baseball.",
+        "Soccer is as popular as baseball."
+      ],
+      "answerIndex": 3,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_070",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Today is as (   ) as yesterday.",
+      "choices": [
+        "hotter",
+        "hot"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_071",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Today is as (   ) as yesterday.",
+      "choices": [
+        "hottest",
+        "hot",
+        "hotter",
+        "more hot"
+      ],
+      "answerIndex": 1,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_072",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：今日は昨日と同じくらい暑い。",
+      "order": {
+        "items": [
+          "Today",
+          "is",
+          "as hot",
+          "as",
+          "yesterday"
+        ]
+      },
+      "explanation": "Today is as hot as yesterday.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_074",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "今日は昨日と同じくらい暑い。",
+      "choices": [
+        "Today is as more hot as yesterday.",
+        "Today is as hot as yesterday.",
+        "Today is as hotter as yesterday.",
+        "Today is as hottest as yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_075",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This question is as (   ) as that one.",
+      "choices": [
+        "easier",
+        "easy"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_076",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This question is as (   ) as that one.",
+      "choices": [
+        "easier",
+        "easy",
+        "easiest",
+        "more easy"
+      ],
+      "answerIndex": 1,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_077",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この問題はあの問題と同じくらいやさしい。",
+      "order": {
+        "items": [
+          "This question",
+          "is",
+          "as easy",
+          "as",
+          "that one"
+        ]
+      },
+      "explanation": "This question is as easy as that one.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_079",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この問題はあの問題と同じくらいやさしい。",
+      "choices": [
+        "This question is as easier as that one.",
+        "This question is as easy as that one.",
+        "This question is as more easy as that one.",
+        "This question is as easiest as that one."
+      ],
+      "answerIndex": 1,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_080",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My mother is (   ) than my father.",
+      "choices": [
+        "young",
+        "younger"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。young の比較級は younger。",
+      "id": "english_gd_comp_081",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My mother is (   ) than my father.",
+      "choices": [
+        "younger",
+        "youngest",
+        "young",
+        "more young"
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。young の比較級は younger。",
+      "id": "english_gd_comp_082",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：母は父より若い。",
+      "order": {
+        "items": [
+          "My mother",
+          "is",
+          "younger",
+          "than",
+          "my father"
+        ]
+      },
+      "explanation": "My mother is younger than my father.　than があるので比較級。young の比較級は younger。",
+      "id": "english_gd_comp_084",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "母は父より若い。",
+      "choices": [
+        "My mother is young than my father.",
+        "My mother is more young than my father.",
+        "My mother is youngest than my father.",
+        "My mother is younger than my father."
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。young の比較級は younger。",
+      "id": "english_gd_comp_085",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This test is (   ) than the last one.",
+      "choices": [
+        "more difficult",
+        "difficult"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。difficult の比較級は more difficult。",
+      "id": "english_gd_comp_086",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This test is (   ) than the last one.",
+      "choices": [
+        "most difficult",
+        "difficulter",
+        "difficult",
+        "more difficult"
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。difficult の比較級は more difficult。",
+      "id": "english_gd_comp_087",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（difficult）",
+      "cloze": {
+        "text": "This test is [1] than the last one.",
+        "blanks": [
+          [
+            "more difficult",
+            "More difficult"
+          ]
+        ]
+      },
+      "explanation": "答え：more difficult。than があるので比較級。difficult の比較級は more difficult。",
+      "id": "english_gd_comp_088",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：このテストは前のテストより難しい。",
+      "order": {
+        "items": [
+          "This test",
+          "is",
+          "more",
+          "difficult",
+          "than",
+          "the last",
+          "one"
+        ]
+      },
+      "explanation": "This test is more difficult than the last one.　than があるので比較級。difficult の比較級は more difficult。",
+      "id": "english_gd_comp_089",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "このテストは前のテストより難しい。",
+      "choices": [
+        "This test is difficult than the last one.",
+        "This test is more difficult than the last one.",
+        "This test is difficulter than the last one.",
+        "This test is most difficult than the last one."
+      ],
+      "answerIndex": 1,
+      "explanation": "than があるので比較級。difficult の比較級は more difficult。",
+      "id": "english_gd_comp_090",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This question is the (   ) of the three.",
+      "choices": [
+        "easy",
+        "easiest"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。easy の最上級は easiest。",
+      "id": "english_gd_comp_091",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This question is the (   ) of the three.",
+      "choices": [
+        "easiest",
+        "easier",
+        "easy",
+        "most easy"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いちばん〜」は the + 最上級。easy の最上級は easiest。",
+      "id": "english_gd_comp_092",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この問題は3つ（3人）の中でいちばんやさしい。",
+      "order": {
+        "items": [
+          "This question",
+          "is",
+          "the easiest",
+          "of",
+          "the three"
+        ]
+      },
+      "explanation": "This question is the easiest of the three.　「いちばん〜」は the + 最上級。easy の最上級は easiest。",
+      "id": "english_gd_comp_094",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この問題は3つ（3人）の中でいちばんやさしい。",
+      "choices": [
+        "This question is the easier of the three.",
+        "This question is the easiest of the three.",
+        "This question is the most easy of the three.",
+        "This question is the easy of the three."
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。easy の最上級は easiest。",
+      "id": "english_gd_comp_095",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This singer is as (   ) as that one.",
+      "choices": [
+        "more famous",
+        "famous"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_096",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This singer is as (   ) as that one.",
+      "choices": [
+        "famous",
+        "famouser",
+        "most famous",
+        "more famous"
+      ],
+      "answerIndex": 0,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_097",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（famous）",
+      "cloze": {
+        "text": "This singer is as [1] as that one.",
+        "blanks": [
+          [
+            "famous",
+            "Famous"
+          ]
+        ]
+      },
+      "explanation": "答え：famous。as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_098",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この歌手はあの歌手と同じくらい有名だ。",
+      "order": {
+        "items": [
+          "This singer",
+          "is",
+          "as famous",
+          "as",
+          "that one"
+        ]
+      },
+      "explanation": "This singer is as famous as that one.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_099",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この歌手はあの歌手と同じくらい有名だ。",
+      "choices": [
+        "This singer is as more famous as that one.",
+        "This singer is as most famous as that one.",
+        "This singer is as famous as that one.",
+        "This singer is as famouser as that one."
+      ],
+      "answerIndex": 2,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_100",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This river is the (   ) of the three.",
+      "choices": [
+        "long",
+        "longest"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。long の最上級は longest。",
+      "id": "english_gd_comp_101",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This river is the (   ) of the three.",
+      "choices": [
+        "most long",
+        "longest",
+        "long",
+        "longer"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。long の最上級は longest。",
+      "id": "english_gd_comp_102",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この川は3つ（3人）の中でいちばん長い。",
+      "order": {
+        "items": [
+          "This river",
+          "is",
+          "the longest",
+          "of",
+          "the three"
+        ]
+      },
+      "explanation": "This river is the longest of the three.　「いちばん〜」は the + 最上級。long の最上級は longest。",
+      "id": "english_gd_comp_104",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この川は3つ（3人）の中でいちばん長い。",
+      "choices": [
+        "This river is the most long of the three.",
+        "This river is the longest of the three.",
+        "This river is the long of the three.",
+        "This river is the longer of the three."
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。long の最上級は longest。",
+      "id": "english_gd_comp_105",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This train is as (   ) as that bus.",
+      "choices": [
+        "faster",
+        "fast"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_106",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This train is as (   ) as that bus.",
+      "choices": [
+        "more fast",
+        "faster",
+        "fast",
+        "fastest"
+      ],
+      "answerIndex": 2,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_107",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この電車はあのバスと同じくらい速い。",
+      "order": {
+        "items": [
+          "This train",
+          "is",
+          "as fast",
+          "as",
+          "that bus"
+        ]
+      },
+      "explanation": "This train is as fast as that bus.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_109",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この電車はあのバスと同じくらい速い。",
+      "choices": [
+        "This train is as fast as that bus.",
+        "This train is as fastest as that bus.",
+        "This train is as more fast as that bus.",
+        "This train is as faster as that bus."
+      ],
+      "answerIndex": 0,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_110",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Math is as (   ) as English.",
+      "choices": [
+        "difficult",
+        "more difficult"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_111",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Math is as (   ) as English.",
+      "choices": [
+        "difficulter",
+        "difficult",
+        "more difficult",
+        "most difficult"
+      ],
+      "answerIndex": 1,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_112",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：数学は英語と同じくらい難しい。",
+      "order": {
+        "items": [
+          "Math",
+          "is",
+          "as difficult",
+          "as",
+          "English"
+        ]
+      },
+      "explanation": "Math is as difficult as English.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_114",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "数学は英語と同じくらい難しい。",
+      "choices": [
+        "Math is as more difficult as English.",
+        "Math is as difficult as English.",
+        "Math is as most difficult as English.",
+        "Math is as difficulter as English."
+      ],
+      "answerIndex": 1,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_115",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken is the (   ) in our class.",
+      "choices": [
+        "tallest",
+        "tall"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。tall の最上級は tallest。",
+      "id": "english_gd_comp_116",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken is the (   ) in our class.",
+      "choices": [
+        "most tall",
+        "tallest",
+        "tall",
+        "taller"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。tall の最上級は tallest。",
+      "id": "english_gd_comp_117",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはクラスの中でいちばん背が高い。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "the tallest",
+          "in",
+          "our class"
+        ]
+      },
+      "explanation": "Ken is the tallest in our class.　「いちばん〜」は the + 最上級。tall の最上級は tallest。",
+      "id": "english_gd_comp_119",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはクラスの中でいちばん背が高い。",
+      "choices": [
+        "Ken is the most tall in our class.",
+        "Ken is the tallest in our class.",
+        "Ken is the taller in our class.",
+        "Ken is the tall in our class."
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。tall の最上級は tallest。",
+      "id": "english_gd_comp_120",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "English is the (   ) of all.",
+      "choices": [
+        "easy",
+        "easiest"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。easy の最上級は easiest。",
+      "id": "english_gd_comp_121",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "English is the (   ) of all.",
+      "choices": [
+        "easiest",
+        "easy",
+        "most easy",
+        "easier"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いちばん〜」は the + 最上級。easy の最上級は easiest。",
+      "id": "english_gd_comp_122",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：英語はすべての中でいちばんやさしい。",
+      "order": {
+        "items": [
+          "English",
+          "is",
+          "the easiest",
+          "of",
+          "all"
+        ]
+      },
+      "explanation": "English is the easiest of all.　「いちばん〜」は the + 最上級。easy の最上級は easiest。",
+      "id": "english_gd_comp_124",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "英語はすべての中でいちばんやさしい。",
+      "choices": [
+        "English is the easy of all.",
+        "English is the most easy of all.",
+        "English is the easiest of all.",
+        "English is the easier of all."
+      ],
+      "answerIndex": 2,
+      "explanation": "「いちばん〜」は the + 最上級。easy の最上級は easiest。",
+      "id": "english_gd_comp_125",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This pencil is as (   ) as that one.",
+      "choices": [
+        "long",
+        "longer"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_126",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This pencil is as (   ) as that one.",
+      "choices": [
+        "longest",
+        "more long",
+        "longer",
+        "long"
+      ],
+      "answerIndex": 3,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_127",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この鉛筆はあの鉛筆と同じくらい長い。",
+      "order": {
+        "items": [
+          "This pencil",
+          "is",
+          "as long",
+          "as",
+          "that one"
+        ]
+      },
+      "explanation": "This pencil is as long as that one.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_129",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この鉛筆はあの鉛筆と同じくらい長い。",
+      "choices": [
+        "This pencil is as long as that one.",
+        "This pencil is as more long as that one.",
+        "This pencil is as longest as that one.",
+        "This pencil is as longer as that one."
+      ],
+      "answerIndex": 0,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_130",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken is (   ) than Tom.",
+      "choices": [
+        "tall",
+        "taller"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。tall の比較級は taller。",
+      "id": "english_gd_comp_131",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken is (   ) than Tom.",
+      "choices": [
+        "taller",
+        "tallest",
+        "tall",
+        "more tall"
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。tall の比較級は taller。",
+      "id": "english_gd_comp_132",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはトムより背が高い。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "taller",
+          "than",
+          "Tom"
+        ]
+      },
+      "explanation": "Ken is taller than Tom.　than があるので比較級。tall の比較級は taller。",
+      "id": "english_gd_comp_134",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはトムより背が高い。",
+      "choices": [
+        "Ken is tallest than Tom.",
+        "Ken is tall than Tom.",
+        "Ken is more tall than Tom.",
+        "Ken is taller than Tom."
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。tall の比較級は taller。",
+      "id": "english_gd_comp_135",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This train is (   ) than that bus.",
+      "choices": [
+        "fast",
+        "faster"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。fast の比較級は faster。",
+      "id": "english_gd_comp_136",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This train is (   ) than that bus.",
+      "choices": [
+        "more fast",
+        "fastest",
+        "fast",
+        "faster"
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。fast の比較級は faster。",
+      "id": "english_gd_comp_137",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この電車はあのバスより速い。",
+      "order": {
+        "items": [
+          "This train",
+          "is",
+          "faster",
+          "than",
+          "that bus"
+        ]
+      },
+      "explanation": "This train is faster than that bus.　than があるので比較級。fast の比較級は faster。",
+      "id": "english_gd_comp_139",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この電車はあのバスより速い。",
+      "choices": [
+        "This train is more fast than that bus.",
+        "This train is fastest than that bus.",
+        "This train is fast than that bus.",
+        "This train is faster than that bus."
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。fast の比較級は faster。",
+      "id": "english_gd_comp_140",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "History is (   ) than science.",
+      "choices": [
+        "interesting",
+        "more interesting"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。interesting の比較級は more interesting。",
+      "id": "english_gd_comp_141",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "History is (   ) than science.",
+      "choices": [
+        "more interesting",
+        "interesting",
+        "interestinger",
+        "most interesting"
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。interesting の比較級は more interesting。",
+      "id": "english_gd_comp_142",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：歴史は理科よりおもしろい。",
+      "order": {
+        "items": [
+          "History",
+          "is",
+          "more",
+          "interesting",
+          "than",
+          "science"
+        ]
+      },
+      "explanation": "History is more interesting than science.　than があるので比較級。interesting の比較級は more interesting。",
+      "id": "english_gd_comp_144",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "歴史は理科よりおもしろい。",
+      "choices": [
+        "History is more interesting than science.",
+        "History is interesting than science.",
+        "History is interestinger than science.",
+        "History is most interesting than science."
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。interesting の比較級は more interesting。",
+      "id": "english_gd_comp_145",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Today is (   ) than yesterday.",
+      "choices": [
+        "hotter",
+        "hot"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。hot の比較級は hotter。",
+      "id": "english_gd_comp_146",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Today is (   ) than yesterday.",
+      "choices": [
+        "hottest",
+        "more hot",
+        "hotter",
+        "hot"
+      ],
+      "answerIndex": 2,
+      "explanation": "than があるので比較級。hot の比較級は hotter。",
+      "id": "english_gd_comp_147",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：今日は昨日より暑い。",
+      "order": {
+        "items": [
+          "Today",
+          "is",
+          "hotter",
+          "than",
+          "yesterday"
+        ]
+      },
+      "explanation": "Today is hotter than yesterday.　than があるので比較級。hot の比較級は hotter。",
+      "id": "english_gd_comp_149",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "今日は昨日より暑い。",
+      "choices": [
+        "Today is more hot than yesterday.",
+        "Today is hot than yesterday.",
+        "Today is hotter than yesterday.",
+        "Today is hottest than yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "than があるので比較級。hot の比較級は hotter。",
+      "id": "english_gd_comp_150",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Soccer is the (   ) of all.",
+      "choices": [
+        "most popular",
+        "popular"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。popular の最上級は most popular。",
+      "id": "english_gd_comp_151",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Soccer is the (   ) of all.",
+      "choices": [
+        "more popular",
+        "most popular",
+        "popular",
+        "popularest"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いちばん〜」は the + 最上級。popular の最上級は most popular。",
+      "id": "english_gd_comp_152",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：サッカーはすべての中でいちばん人気がある。",
+      "order": {
+        "items": [
+          "Soccer",
+          "is",
+          "the most",
+          "popular",
+          "of",
+          "all"
+        ]
+      },
+      "explanation": "Soccer is the most popular of all.　「いちばん〜」は the + 最上級。popular の最上級は most popular。",
+      "id": "english_gd_comp_154",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "サッカーはすべての中でいちばん人気がある。",
+      "choices": [
+        "Soccer is the most popular of all.",
+        "Soccer is the popularest of all.",
+        "Soccer is the more popular of all.",
+        "Soccer is the popular of all."
+      ],
+      "answerIndex": 0,
+      "explanation": "「いちばん〜」は the + 最上級。popular の最上級は most popular。",
+      "id": "english_gd_comp_155",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My father is the (   ) in our class.",
+      "choices": [
+        "tallest",
+        "tall"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。tall の最上級は tallest。",
+      "id": "english_gd_comp_156",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My father is the (   ) in our class.",
+      "choices": [
+        "tallest",
+        "most tall",
+        "taller",
+        "tall"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いちばん〜」は the + 最上級。tall の最上級は tallest。",
+      "id": "english_gd_comp_157",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：父はクラスの中でいちばん背が高い。",
+      "order": {
+        "items": [
+          "My father",
+          "is",
+          "the tallest",
+          "in",
+          "our class"
+        ]
+      },
+      "explanation": "My father is the tallest in our class.　「いちばん〜」は the + 最上級。tall の最上級は tallest。",
+      "id": "english_gd_comp_159",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "父はクラスの中でいちばん背が高い。",
+      "choices": [
+        "My father is the most tall in our class.",
+        "My father is the taller in our class.",
+        "My father is the tall in our class.",
+        "My father is the tallest in our class."
+      ],
+      "answerIndex": 3,
+      "explanation": "「いちばん〜」は the + 最上級。tall の最上級は tallest。",
+      "id": "english_gd_comp_160",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This test is the (   ) of the three.",
+      "choices": [
+        "difficult",
+        "most difficult"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。difficult の最上級は most difficult。",
+      "id": "english_gd_comp_161",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This test is the (   ) of the three.",
+      "choices": [
+        "most difficult",
+        "more difficult",
+        "difficult",
+        "difficultest"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いちばん〜」は the + 最上級。difficult の最上級は most difficult。",
+      "id": "english_gd_comp_162",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：このテストは3つ（3人）の中でいちばん難しい。",
+      "order": {
+        "items": [
+          "This test",
+          "is",
+          "the most",
+          "difficult",
+          "of",
+          "the three"
+        ]
+      },
+      "explanation": "This test is the most difficult of the three.　「いちばん〜」は the + 最上級。difficult の最上級は most difficult。",
+      "id": "english_gd_comp_164",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "このテストは3つ（3人）の中でいちばん難しい。",
+      "choices": [
+        "This test is the most difficult of the three.",
+        "This test is the difficult of the three.",
+        "This test is the more difficult of the three.",
+        "This test is the difficultest of the three."
+      ],
+      "answerIndex": 0,
+      "explanation": "「いちばん〜」は the + 最上級。difficult の最上級は most difficult。",
+      "id": "english_gd_comp_165",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Mt. Fuji is the (   ) of all.",
+      "choices": [
+        "most famous",
+        "famous"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。famous の最上級は most famous。",
+      "id": "english_gd_comp_166",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Mt. Fuji is the (   ) of all.",
+      "choices": [
+        "famous",
+        "more famous",
+        "famousest",
+        "most famous"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いちばん〜」は the + 最上級。famous の最上級は most famous。",
+      "id": "english_gd_comp_167",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：富士山はすべての中でいちばん有名だ。",
+      "order": {
+        "items": [
+          "Mt.",
+          "Fuji",
+          "is",
+          "the most",
+          "famous",
+          "of",
+          "all"
+        ]
+      },
+      "explanation": "Mt. Fuji is the most famous of all.　「いちばん〜」は the + 最上級。famous の最上級は most famous。",
+      "id": "english_gd_comp_169",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "富士山はすべての中でいちばん有名だ。",
+      "choices": [
+        "Mt. Fuji is the most famous of all.",
+        "Mt. Fuji is the famous of all.",
+        "Mt. Fuji is the more famous of all.",
+        "Mt. Fuji is the famousest of all."
+      ],
+      "answerIndex": 0,
+      "explanation": "「いちばん〜」は the + 最上級。famous の最上級は most famous。",
+      "id": "english_gd_comp_170",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom is (   ) than Ken.",
+      "choices": [
+        "younger",
+        "young"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。young の比較級は younger。",
+      "id": "english_gd_comp_171",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom is (   ) than Ken.",
+      "choices": [
+        "younger",
+        "young",
+        "youngest",
+        "more young"
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。young の比較級は younger。",
+      "id": "english_gd_comp_172",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムはケンより若い。",
+      "order": {
+        "items": [
+          "Tom",
+          "is",
+          "younger",
+          "than",
+          "Ken"
+        ]
+      },
+      "explanation": "Tom is younger than Ken.　than があるので比較級。young の比較級は younger。",
+      "id": "english_gd_comp_174",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムはケンより若い。",
+      "choices": [
+        "Tom is young than Ken.",
+        "Tom is younger than Ken.",
+        "Tom is more young than Ken.",
+        "Tom is youngest than Ken."
+      ],
+      "answerIndex": 1,
+      "explanation": "than があるので比較級。young の比較級は younger。",
+      "id": "english_gd_comp_175",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Soccer is (   ) than baseball.",
+      "choices": [
+        "popular",
+        "more popular"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。popular の比較級は more popular。",
+      "id": "english_gd_comp_176",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Soccer is (   ) than baseball.",
+      "choices": [
+        "popularer",
+        "most popular",
+        "popular",
+        "more popular"
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。popular の比較級は more popular。",
+      "id": "english_gd_comp_177",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：サッカーは野球より人気がある。",
+      "order": {
+        "items": [
+          "Soccer",
+          "is",
+          "more",
+          "popular",
+          "than",
+          "baseball"
+        ]
+      },
+      "explanation": "Soccer is more popular than baseball.　than があるので比較級。popular の比較級は more popular。",
+      "id": "english_gd_comp_179",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "サッカーは野球より人気がある。",
+      "choices": [
+        "Soccer is popularer than baseball.",
+        "Soccer is more popular than baseball.",
+        "Soccer is popular than baseball.",
+        "Soccer is most popular than baseball."
+      ],
+      "answerIndex": 1,
+      "explanation": "than があるので比較級。popular の比較級は more popular。",
+      "id": "english_gd_comp_180",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This pencil is (   ) than that one.",
+      "choices": [
+        "long",
+        "longer"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。long の比較級は longer。",
+      "id": "english_gd_comp_181",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This pencil is (   ) than that one.",
+      "choices": [
+        "longer",
+        "long",
+        "more long",
+        "longest"
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。long の比較級は longer。",
+      "id": "english_gd_comp_182",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この鉛筆はあの鉛筆より長い。",
+      "order": {
+        "items": [
+          "This pencil",
+          "is",
+          "longer",
+          "than",
+          "that one"
+        ]
+      },
+      "explanation": "This pencil is longer than that one.　than があるので比較級。long の比較級は longer。",
+      "id": "english_gd_comp_184",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この鉛筆はあの鉛筆より長い。",
+      "choices": [
+        "This pencil is more long than that one.",
+        "This pencil is long than that one.",
+        "This pencil is longer than that one.",
+        "This pencil is longest than that one."
+      ],
+      "answerIndex": 2,
+      "explanation": "than があるので比較級。long の比較級は longer。",
+      "id": "english_gd_comp_185",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki is (   ) than Emi.",
+      "choices": [
+        "old",
+        "older"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。old の比較級は older。",
+      "id": "english_gd_comp_186",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki is (   ) than Emi.",
+      "choices": [
+        "old",
+        "oldest",
+        "older",
+        "more old"
+      ],
+      "answerIndex": 2,
+      "explanation": "than があるので比較級。old の比較級は older。",
+      "id": "english_gd_comp_187",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはエミより年上だ。",
+      "order": {
+        "items": [
+          "Yuki",
+          "is",
+          "older",
+          "than",
+          "Emi"
+        ]
+      },
+      "explanation": "Yuki is older than Emi.　than があるので比較級。old の比較級は older。",
+      "id": "english_gd_comp_189",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはエミより年上だ。",
+      "choices": [
+        "Yuki is more old than Emi.",
+        "Yuki is oldest than Emi.",
+        "Yuki is old than Emi.",
+        "Yuki is older than Emi."
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。old の比較級は older。",
+      "id": "english_gd_comp_190",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My room is (   ) than your room.",
+      "choices": [
+        "small",
+        "smaller"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。small の比較級は smaller。",
+      "id": "english_gd_comp_191",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My room is (   ) than your room.",
+      "choices": [
+        "smaller",
+        "small",
+        "more small",
+        "smallest"
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。small の比較級は smaller。",
+      "id": "english_gd_comp_192",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（small）",
+      "cloze": {
+        "text": "My room is [1] than your room.",
+        "blanks": [
+          [
+            "smaller",
+            "Smaller"
+          ]
+        ]
+      },
+      "explanation": "答え：smaller。than があるので比較級。small の比較級は smaller。",
+      "id": "english_gd_comp_193",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の部屋はあなたの部屋より小さい。",
+      "order": {
+        "items": [
+          "My room",
+          "is",
+          "smaller",
+          "than",
+          "your room"
+        ]
+      },
+      "explanation": "My room is smaller than your room.　than があるので比較級。small の比較級は smaller。",
+      "id": "english_gd_comp_194",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の部屋はあなたの部屋より小さい。",
+      "choices": [
+        "My room is smaller than your room.",
+        "My room is smallest than your room.",
+        "My room is small than your room.",
+        "My room is more small than your room."
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。small の比較級は smaller。",
+      "id": "english_gd_comp_195",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This dog is (   ) than that dog.",
+      "choices": [
+        "big",
+        "bigger"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。big の比較級は bigger。",
+      "id": "english_gd_comp_196",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This dog is (   ) than that dog.",
+      "choices": [
+        "more big",
+        "big",
+        "bigger",
+        "biggest"
+      ],
+      "answerIndex": 2,
+      "explanation": "than があるので比較級。big の比較級は bigger。",
+      "id": "english_gd_comp_197",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（big）",
+      "cloze": {
+        "text": "This dog is [1] than that dog.",
+        "blanks": [
+          [
+            "bigger",
+            "Bigger"
+          ]
+        ]
+      },
+      "explanation": "答え：bigger。than があるので比較級。big の比較級は bigger。",
+      "id": "english_gd_comp_198",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この犬はあの犬より大きい。",
+      "order": {
+        "items": [
+          "This dog",
+          "is",
+          "bigger",
+          "than",
+          "that dog"
+        ]
+      },
+      "explanation": "This dog is bigger than that dog.　than があるので比較級。big の比較級は bigger。",
+      "id": "english_gd_comp_199",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この犬はあの犬より大きい。",
+      "choices": [
+        "This dog is more big than that dog.",
+        "This dog is big than that dog.",
+        "This dog is biggest than that dog.",
+        "This dog is bigger than that dog."
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。big の比較級は bigger。",
+      "id": "english_gd_comp_200",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This train is the (   ) of the three.",
+      "choices": [
+        "fastest",
+        "fast"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。fast の最上級は fastest。",
+      "id": "english_gd_comp_201",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This train is the (   ) of the three.",
+      "choices": [
+        "faster",
+        "fast",
+        "fastest",
+        "most fast"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いちばん〜」は the + 最上級。fast の最上級は fastest。",
+      "id": "english_gd_comp_202",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この電車は3つ（3人）の中でいちばん速い。",
+      "order": {
+        "items": [
+          "This train",
+          "is",
+          "the fastest",
+          "of",
+          "the three"
+        ]
+      },
+      "explanation": "This train is the fastest of the three.　「いちばん〜」は the + 最上級。fast の最上級は fastest。",
+      "id": "english_gd_comp_204",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この電車は3つ（3人）の中でいちばん速い。",
+      "choices": [
+        "This train is the faster of the three.",
+        "This train is the most fast of the three.",
+        "This train is the fast of the three.",
+        "This train is the fastest of the three."
+      ],
+      "answerIndex": 3,
+      "explanation": "「いちばん〜」は the + 最上級。fast の最上級は fastest。",
+      "id": "english_gd_comp_205",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Time is (   ) than money.",
+      "choices": [
+        "more important",
+        "important"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。important の比較級は more important。",
+      "id": "english_gd_comp_206",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Time is (   ) than money.",
+      "choices": [
+        "important",
+        "more important",
+        "most important",
+        "importanter"
+      ],
+      "answerIndex": 1,
+      "explanation": "than があるので比較級。important の比較級は more important。",
+      "id": "english_gd_comp_207",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：時間はお金より大切だ。",
+      "order": {
+        "items": [
+          "Time",
+          "is",
+          "more",
+          "important",
+          "than",
+          "money"
+        ]
+      },
+      "explanation": "Time is more important than money.　than があるので比較級。important の比較級は more important。",
+      "id": "english_gd_comp_209",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "時間はお金より大切だ。",
+      "choices": [
+        "Time is important than money.",
+        "Time is importanter than money.",
+        "Time is more important than money.",
+        "Time is most important than money."
+      ],
+      "answerIndex": 2,
+      "explanation": "than があるので比較級。important の比較級は more important。",
+      "id": "english_gd_comp_210",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My sister is (   ) than me.",
+      "choices": [
+        "old",
+        "older"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。old の比較級は older。",
+      "id": "english_gd_comp_211",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My sister is (   ) than me.",
+      "choices": [
+        "older",
+        "oldest",
+        "old",
+        "more old"
+      ],
+      "answerIndex": 0,
+      "explanation": "than があるので比較級。old の比較級は older。",
+      "id": "english_gd_comp_212",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：姉は私より年上だ。",
+      "order": {
+        "items": [
+          "My sister",
+          "is",
+          "older",
+          "than",
+          "me"
+        ]
+      },
+      "explanation": "My sister is older than me.　than があるので比較級。old の比較級は older。",
+      "id": "english_gd_comp_214",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "姉は私より年上だ。",
+      "choices": [
+        "My sister is old than me.",
+        "My sister is oldest than me.",
+        "My sister is more old than me.",
+        "My sister is older than me."
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。old の比較級は older。",
+      "id": "english_gd_comp_215",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This book is as (   ) as that one.",
+      "choices": [
+        "interesting",
+        "more interesting"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_216",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This book is as (   ) as that one.",
+      "choices": [
+        "most interesting",
+        "interesting",
+        "interestinger",
+        "more interesting"
+      ],
+      "answerIndex": 1,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_217",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この本はあの本と同じくらいおもしろい。",
+      "order": {
+        "items": [
+          "This book",
+          "is",
+          "as interesting",
+          "as",
+          "that one"
+        ]
+      },
+      "explanation": "This book is as interesting as that one.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_219",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この本はあの本と同じくらいおもしろい。",
+      "choices": [
+        "This book is as interesting as that one.",
+        "This book is as most interesting as that one.",
+        "This book is as interestinger as that one.",
+        "This book is as more interesting as that one."
+      ],
+      "answerIndex": 0,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_220",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "History is as (   ) as science.",
+      "choices": [
+        "interesting",
+        "more interesting"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_221",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "History is as (   ) as science.",
+      "choices": [
+        "more interesting",
+        "most interesting",
+        "interesting",
+        "interestinger"
+      ],
+      "answerIndex": 2,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_222",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：歴史は理科と同じくらいおもしろい。",
+      "order": {
+        "items": [
+          "History",
+          "is",
+          "as interesting",
+          "as",
+          "science"
+        ]
+      },
+      "explanation": "History is as interesting as science.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_224",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "歴史は理科と同じくらいおもしろい。",
+      "choices": [
+        "History is as more interesting as science.",
+        "History is as interestinger as science.",
+        "History is as interesting as science.",
+        "History is as most interesting as science."
+      ],
+      "answerIndex": 2,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_225",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Math is the (   ) of all.",
+      "choices": [
+        "difficult",
+        "most difficult"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。difficult の最上級は most difficult。",
+      "id": "english_gd_comp_226",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Math is the (   ) of all.",
+      "choices": [
+        "difficult",
+        "more difficult",
+        "difficultest",
+        "most difficult"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いちばん〜」は the + 最上級。difficult の最上級は most difficult。",
+      "id": "english_gd_comp_227",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：数学はすべての中でいちばん難しい。",
+      "order": {
+        "items": [
+          "Math",
+          "is",
+          "the most",
+          "difficult",
+          "of",
+          "all"
+        ]
+      },
+      "explanation": "Math is the most difficult of all.　「いちばん〜」は the + 最上級。difficult の最上級は most difficult。",
+      "id": "english_gd_comp_229",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "数学はすべての中でいちばん難しい。",
+      "choices": [
+        "Math is the difficult of all.",
+        "Math is the difficultest of all.",
+        "Math is the more difficult of all.",
+        "Math is the most difficult of all."
+      ],
+      "answerIndex": 3,
+      "explanation": "「いちばん〜」は the + 最上級。difficult の最上級は most difficult。",
+      "id": "english_gd_comp_230",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This box is (   ) than that box.",
+      "choices": [
+        "small",
+        "smaller"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "than があるので比較級。small の比較級は smaller。",
+      "id": "english_gd_comp_231",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This box is (   ) than that box.",
+      "choices": [
+        "more small",
+        "smaller",
+        "smallest",
+        "small"
+      ],
+      "answerIndex": 1,
+      "explanation": "than があるので比較級。small の比較級は smaller。",
+      "id": "english_gd_comp_232",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この箱はあの箱より小さい。",
+      "order": {
+        "items": [
+          "This box",
+          "is",
+          "smaller",
+          "than",
+          "that box"
+        ]
+      },
+      "explanation": "This box is smaller than that box.　than があるので比較級。small の比較級は smaller。",
+      "id": "english_gd_comp_234",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この箱はあの箱より小さい。",
+      "choices": [
+        "This box is smallest than that box.",
+        "This box is small than that box.",
+        "This box is more small than that box.",
+        "This box is smaller than that box."
+      ],
+      "answerIndex": 3,
+      "explanation": "than があるので比較級。small の比較級は smaller。",
+      "id": "english_gd_comp_235",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This flower is as (   ) as that one.",
+      "choices": [
+        "beautiful",
+        "more beautiful"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_236",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This flower is as (   ) as that one.",
+      "choices": [
+        "more beautiful",
+        "beautifuler",
+        "beautiful",
+        "most beautiful"
+      ],
+      "answerIndex": 2,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_237",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（beautiful）",
+      "cloze": {
+        "text": "This flower is as [1] as that one.",
+        "blanks": [
+          [
+            "beautiful",
+            "Beautiful"
+          ]
+        ]
+      },
+      "explanation": "答え：beautiful。as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_238",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この花はあの花と同じくらい美しい。",
+      "order": {
+        "items": [
+          "This flower",
+          "is",
+          "as beautiful",
+          "as",
+          "that one"
+        ]
+      },
+      "explanation": "This flower is as beautiful as that one.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_239",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この花はあの花と同じくらい美しい。",
+      "choices": [
+        "This flower is as more beautiful as that one.",
+        "This flower is as beautifuler as that one.",
+        "This flower is as most beautiful as that one.",
+        "This flower is as beautiful as that one."
+      ],
+      "answerIndex": 3,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_240",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This test is as (   ) as the last one.",
+      "choices": [
+        "difficult",
+        "more difficult"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_241",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This test is as (   ) as the last one.",
+      "choices": [
+        "difficult",
+        "more difficult",
+        "most difficult",
+        "difficulter"
+      ],
+      "answerIndex": 0,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_242",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：このテストは前のテストと同じくらい難しい。",
+      "order": {
+        "items": [
+          "This test",
+          "is",
+          "as difficult",
+          "as",
+          "the last",
+          "one"
+        ]
+      },
+      "explanation": "This test is as difficult as the last one.　as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_244",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "このテストは前のテストと同じくらい難しい。",
+      "choices": [
+        "This test is as difficult as the last one.",
+        "This test is as most difficult as the last one.",
+        "This test is as more difficult as the last one.",
+        "This test is as difficulter as the last one."
+      ],
+      "answerIndex": 0,
+      "explanation": "as 〜 as の間は、形を変えない（原級）。",
+      "id": "english_gd_comp_245",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This song is the (   ) of the three.",
+      "choices": [
+        "popular",
+        "most popular"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いちばん〜」は the + 最上級。popular の最上級は most popular。",
+      "id": "english_gd_comp_246",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This song is the (   ) of the three.",
+      "choices": [
+        "popular",
+        "popularest",
+        "most popular",
+        "more popular"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いちばん〜」は the + 最上級。popular の最上級は most popular。",
+      "id": "english_gd_comp_247",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この歌は3つ（3人）の中でいちばん人気がある。",
+      "order": {
+        "items": [
+          "This song",
+          "is",
+          "the most",
+          "popular",
+          "of",
+          "the three"
+        ]
+      },
+      "explanation": "This song is the most popular of the three.　「いちばん〜」は the + 最上級。popular の最上級は most popular。",
+      "id": "english_gd_comp_249",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この歌は3つ（3人）の中でいちばん人気がある。",
+      "choices": [
+        "This song is the popular of the three.",
+        "This song is the popularest of the three.",
+        "This song is the most popular of the three.",
+        "This song is the more popular of the three."
+      ],
+      "answerIndex": 2,
+      "explanation": "「いちばん〜」は the + 最上級。popular の最上級は most popular。",
+      "id": "english_gd_comp_250",
+      "unit": "english.eng.grammar.comparison.basic",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

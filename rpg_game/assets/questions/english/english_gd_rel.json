@@ -1,0 +1,4340 @@
+{
+  "setId": "english_gd_rel",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a cousin (   ) makes a cake well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_001",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a cousin (   ) makes a cake well.",
+      "choices": [
+        "who",
+        "whose",
+        "which",
+        "what"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_002",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手にケーキを作るいとこがいる。",
+      "cloze": {
+        "text": "I have a cousin [1] makes a cake well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_003",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手にケーキを作るいとこがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a cousin",
+          "who",
+          "makes",
+          "a cake",
+          "well"
+        ]
+      },
+      "explanation": "I have a cousin who makes a cake well.　先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_004",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手にケーキを作るいとこがいる。",
+      "choices": [
+        "I have a cousin who makes a cake well.",
+        "I have a cousin what makes a cake well.",
+        "I have a cousin whose makes a cake well.",
+        "I have a cousin which makes a cake well."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_005",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the bag (   ) he bought yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。He bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_006",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the bag (   ) he bought yesterday.",
+      "choices": [
+        "who",
+        "which",
+        "where",
+        "what"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。He bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_007",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼が昨日買ったかばんだ。",
+      "cloze": {
+        "text": "This is the bag [1] he bought yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the bag）なので which（that も使える）。He bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_008",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼が昨日買ったかばんだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the bag",
+          "which",
+          "he",
+          "bought",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the bag which he bought yesterday.　先行詞が物（the bag）なので which（that も使える）。He bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_009",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼が昨日買ったかばんだ。",
+      "choices": [
+        "This is the bag where he bought yesterday.",
+        "This is the bag who he bought yesterday.",
+        "This is the bag what he bought yesterday.",
+        "This is the bag which he bought yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。He bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_010",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the movie (   ) they saw yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。They saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_011",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the movie (   ) they saw yesterday.",
+      "choices": [
+        "what",
+        "who",
+        "which",
+        "where"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。They saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_012",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼らが昨日見た映画だ。",
+      "cloze": {
+        "text": "This is the movie [1] they saw yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the movie）なので which（that も使える）。They saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_013",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼らが昨日見た映画だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the movie",
+          "which",
+          "they",
+          "saw",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the movie which they saw yesterday.　先行詞が物（the movie）なので which（that も使える）。They saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_014",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼らが昨日見た映画だ。",
+      "choices": [
+        "This is the movie where they saw yesterday.",
+        "This is the movie which they saw yesterday.",
+        "This is the movie who they saw yesterday.",
+        "This is the movie what they saw yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。They saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_015",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the letter (   ) Ken wrote yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。Ken wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_016",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the letter (   ) Ken wrote yesterday.",
+      "choices": [
+        "who",
+        "what",
+        "which",
+        "where"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。Ken wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_017",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはケンが昨日書いた手紙だ。",
+      "cloze": {
+        "text": "This is the letter [1] Ken wrote yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the letter）なので which（that も使える）。Ken wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_018",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはケンが昨日書いた手紙だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the letter",
+          "which",
+          "Ken",
+          "wrote",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the letter which Ken wrote yesterday.　先行詞が物（the letter）なので which（that も使える）。Ken wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_019",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはケンが昨日書いた手紙だ。",
+      "choices": [
+        "This is the letter what Ken wrote yesterday.",
+        "This is the letter who Ken wrote yesterday.",
+        "This is the letter which Ken wrote yesterday.",
+        "This is the letter where Ken wrote yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。Ken wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_020",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a classmate (   ) cooks dinner well.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_021",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a classmate (   ) cooks dinner well.",
+      "choices": [
+        "which",
+        "whose",
+        "what",
+        "who"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_022",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に夕食を作るクラスメートがいる。",
+      "cloze": {
+        "text": "I have a classmate [1] cooks dinner well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_023",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に夕食を作るクラスメートがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a classmate",
+          "who",
+          "cooks",
+          "dinner",
+          "well"
+        ]
+      },
+      "explanation": "I have a classmate who cooks dinner well.　先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_024",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に夕食を作るクラスメートがいる。",
+      "choices": [
+        "I have a classmate which cooks dinner well.",
+        "I have a classmate who cooks dinner well.",
+        "I have a classmate whose cooks dinner well.",
+        "I have a classmate what cooks dinner well."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_025",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the book (   ) she read yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the book）なので which（that も使える）。She read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_026",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the book (   ) she read yesterday.",
+      "choices": [
+        "what",
+        "who",
+        "where",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the book）なので which（that も使える）。She read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_027",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼女が昨日読んだ本だ。",
+      "cloze": {
+        "text": "This is the book [1] she read yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the book）なので which（that も使える）。She read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_028",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼女が昨日読んだ本だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the book",
+          "which",
+          "she",
+          "read",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the book which she read yesterday.　先行詞が物（the book）なので which（that も使える）。She read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_029",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼女が昨日読んだ本だ。",
+      "choices": [
+        "This is the book which she read yesterday.",
+        "This is the book where she read yesterday.",
+        "This is the book what she read yesterday.",
+        "This is the book who she read yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the book）なので which（that も使える）。She read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_030",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a teacher (   ) runs in the park well.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_031",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a teacher (   ) runs in the park well.",
+      "choices": [
+        "who",
+        "whose",
+        "what",
+        "which"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_032",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に公園で走る先生がいる。",
+      "cloze": {
+        "text": "I have a teacher [1] runs in the park well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_033",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に公園で走る先生がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a teacher",
+          "who",
+          "runs",
+          "in",
+          "the park",
+          "well"
+        ]
+      },
+      "explanation": "I have a teacher who runs in the park well.　先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_034",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に公園で走る先生がいる。",
+      "choices": [
+        "I have a teacher whose runs in the park well.",
+        "I have a teacher what runs in the park well.",
+        "I have a teacher which runs in the park well.",
+        "I have a teacher who runs in the park well."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_035",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the cake (   ) you made yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the cake）なので which（that も使える）。You made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_036",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the cake (   ) you made yesterday.",
+      "choices": [
+        "what",
+        "which",
+        "who",
+        "where"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the cake）なので which（that も使える）。You made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_037",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはあなたが昨日作ったケーキだ。",
+      "cloze": {
+        "text": "This is the cake [1] you made yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the cake）なので which（that も使える）。You made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_038",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはあなたが昨日作ったケーキだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the cake",
+          "which",
+          "you",
+          "made",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the cake which you made yesterday.　先行詞が物（the cake）なので which（that も使える）。You made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_039",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはあなたが昨日作ったケーキだ。",
+      "choices": [
+        "This is the cake where you made yesterday.",
+        "This is the cake which you made yesterday.",
+        "This is the cake who you made yesterday.",
+        "This is the cake what you made yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the cake）なので which（that も使える）。You made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_040",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a teacher (   ) sings a song well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_041",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a teacher (   ) sings a song well.",
+      "choices": [
+        "what",
+        "who",
+        "whose",
+        "which"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_042",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に歌を歌う先生がいる。",
+      "cloze": {
+        "text": "I have a teacher [1] sings a song well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_043",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に歌を歌う先生がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a teacher",
+          "who",
+          "sings",
+          "a song",
+          "well"
+        ]
+      },
+      "explanation": "I have a teacher who sings a song well.　先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_044",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に歌を歌う先生がいる。",
+      "choices": [
+        "I have a teacher what sings a song well.",
+        "I have a teacher whose sings a song well.",
+        "I have a teacher who sings a song well.",
+        "I have a teacher which sings a song well."
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_045",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a classmate (   ) makes a cake well.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_046",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a classmate (   ) makes a cake well.",
+      "choices": [
+        "whose",
+        "which",
+        "who",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_047",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手にケーキを作るクラスメートがいる。",
+      "cloze": {
+        "text": "I have a classmate [1] makes a cake well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_048",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手にケーキを作るクラスメートがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a classmate",
+          "who",
+          "makes",
+          "a cake",
+          "well"
+        ]
+      },
+      "explanation": "I have a classmate who makes a cake well.　先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_049",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手にケーキを作るクラスメートがいる。",
+      "choices": [
+        "I have a classmate whose makes a cake well.",
+        "I have a classmate what makes a cake well.",
+        "I have a classmate which makes a cake well.",
+        "I have a classmate who makes a cake well."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_050",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the cake (   ) we made yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the cake）なので which（that も使える）。We made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_051",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the cake (   ) we made yesterday.",
+      "choices": [
+        "who",
+        "what",
+        "where",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the cake）なので which（that も使える）。We made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_052",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは私たちが昨日作ったケーキだ。",
+      "cloze": {
+        "text": "This is the cake [1] we made yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the cake）なので which（that も使える）。We made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_053",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは私たちが昨日作ったケーキだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the cake",
+          "which",
+          "we",
+          "made",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the cake which we made yesterday.　先行詞が物（the cake）なので which（that も使える）。We made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_054",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは私たちが昨日作ったケーキだ。",
+      "choices": [
+        "This is the cake where we made yesterday.",
+        "This is the cake which we made yesterday.",
+        "This is the cake who we made yesterday.",
+        "This is the cake what we made yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the cake）なので which（that も使える）。We made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_055",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a friend (   ) makes a cake well.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_056",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a friend (   ) makes a cake well.",
+      "choices": [
+        "who",
+        "whose",
+        "which",
+        "what"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_057",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手にケーキを作る友達がいる。",
+      "cloze": {
+        "text": "I have a friend [1] makes a cake well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_058",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手にケーキを作る友達がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a friend",
+          "who",
+          "makes",
+          "a cake",
+          "well"
+        ]
+      },
+      "explanation": "I have a friend who makes a cake well.　先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_059",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手にケーキを作る友達がいる。",
+      "choices": [
+        "I have a friend what makes a cake well.",
+        "I have a friend which makes a cake well.",
+        "I have a friend who makes a cake well.",
+        "I have a friend whose makes a cake well."
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_060",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a cousin (   ) practices the piano well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_061",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a cousin (   ) practices the piano well.",
+      "choices": [
+        "who",
+        "which",
+        "whose",
+        "what"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_062",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手にピアノを練習するいとこがいる。",
+      "cloze": {
+        "text": "I have a cousin [1] practices the piano well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_063",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手にピアノを練習するいとこがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a cousin",
+          "who",
+          "practices",
+          "the piano",
+          "well"
+        ]
+      },
+      "explanation": "I have a cousin who practices the piano well.　先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_064",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手にピアノを練習するいとこがいる。",
+      "choices": [
+        "I have a cousin whose practices the piano well.",
+        "I have a cousin which practices the piano well.",
+        "I have a cousin what practices the piano well.",
+        "I have a cousin who practices the piano well."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_065",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a cousin (   ) plays tennis well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_066",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a cousin (   ) plays tennis well.",
+      "choices": [
+        "which",
+        "whose",
+        "who",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_067",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手にテニスをするいとこがいる。",
+      "cloze": {
+        "text": "I have a cousin [1] plays tennis well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_068",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手にテニスをするいとこがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a cousin",
+          "who",
+          "plays",
+          "tennis",
+          "well"
+        ]
+      },
+      "explanation": "I have a cousin who plays tennis well.　先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_069",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手にテニスをするいとこがいる。",
+      "choices": [
+        "I have a cousin who plays tennis well.",
+        "I have a cousin which plays tennis well.",
+        "I have a cousin whose plays tennis well.",
+        "I have a cousin what plays tennis well."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_070",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the song (   ) we sang yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the song）なので which（that も使える）。We sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_071",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the song (   ) we sang yesterday.",
+      "choices": [
+        "what",
+        "where",
+        "which",
+        "who"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the song）なので which（that も使える）。We sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_072",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは私たちが昨日歌った歌だ。",
+      "cloze": {
+        "text": "This is the song [1] we sang yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the song）なので which（that も使える）。We sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_073",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは私たちが昨日歌った歌だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the song",
+          "which",
+          "we",
+          "sang",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the song which we sang yesterday.　先行詞が物（the song）なので which（that も使える）。We sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_074",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは私たちが昨日歌った歌だ。",
+      "choices": [
+        "This is the song which we sang yesterday.",
+        "This is the song where we sang yesterday.",
+        "This is the song who we sang yesterday.",
+        "This is the song what we sang yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the song）なので which（that も使える）。We sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_075",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the picture (   ) you drew yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the picture）なので which（that も使える）。You drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_076",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the picture (   ) you drew yesterday.",
+      "choices": [
+        "where",
+        "which",
+        "what",
+        "who"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the picture）なので which（that も使える）。You drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_077",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはあなたが昨日かいた絵だ。",
+      "cloze": {
+        "text": "This is the picture [1] you drew yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the picture）なので which（that も使える）。You drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_078",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはあなたが昨日かいた絵だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the picture",
+          "which",
+          "you",
+          "drew",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the picture which you drew yesterday.　先行詞が物（the picture）なので which（that も使える）。You drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_079",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはあなたが昨日かいた絵だ。",
+      "choices": [
+        "This is the picture where you drew yesterday.",
+        "This is the picture which you drew yesterday.",
+        "This is the picture what you drew yesterday.",
+        "This is the picture who you drew yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the picture）なので which（that も使える）。You drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_080",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the letter (   ) she wrote yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。She wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_081",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the letter (   ) she wrote yesterday.",
+      "choices": [
+        "which",
+        "who",
+        "what",
+        "where"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。She wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_082",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼女が昨日書いた手紙だ。",
+      "cloze": {
+        "text": "This is the letter [1] she wrote yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the letter）なので which（that も使える）。She wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_083",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼女が昨日書いた手紙だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the letter",
+          "which",
+          "she",
+          "wrote",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the letter which she wrote yesterday.　先行詞が物（the letter）なので which（that も使える）。She wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_084",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼女が昨日書いた手紙だ。",
+      "choices": [
+        "This is the letter what she wrote yesterday.",
+        "This is the letter who she wrote yesterday.",
+        "This is the letter where she wrote yesterday.",
+        "This is the letter which she wrote yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。She wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_085",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the movie (   ) Ken saw yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。Ken saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_086",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the movie (   ) Ken saw yesterday.",
+      "choices": [
+        "where",
+        "which",
+        "who",
+        "what"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。Ken saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_087",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはケンが昨日見た映画だ。",
+      "cloze": {
+        "text": "This is the movie [1] Ken saw yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the movie）なので which（that も使える）。Ken saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_088",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはケンが昨日見た映画だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the movie",
+          "which",
+          "Ken",
+          "saw",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the movie which Ken saw yesterday.　先行詞が物（the movie）なので which（that も使える）。Ken saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_089",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはケンが昨日見た映画だ。",
+      "choices": [
+        "This is the movie what Ken saw yesterday.",
+        "This is the movie which Ken saw yesterday.",
+        "This is the movie where Ken saw yesterday.",
+        "This is the movie who Ken saw yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。Ken saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_090",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have an uncle (   ) speaks English well.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_091",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have an uncle (   ) speaks English well.",
+      "choices": [
+        "which",
+        "whose",
+        "what",
+        "who"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_092",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に英語を話すおじがいる。",
+      "cloze": {
+        "text": "I have an uncle [1] speaks English well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_093",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に英語を話すおじがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "an uncle",
+          "who",
+          "speaks",
+          "English",
+          "well"
+        ]
+      },
+      "explanation": "I have an uncle who speaks English well.　先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_094",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に英語を話すおじがいる。",
+      "choices": [
+        "I have an uncle who speaks English well.",
+        "I have an uncle which speaks English well.",
+        "I have an uncle what speaks English well.",
+        "I have an uncle whose speaks English well."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_095",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the bag (   ) Tom and Ken bought yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。Tom and Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_096",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the bag (   ) Tom and Ken bought yesterday.",
+      "choices": [
+        "where",
+        "which",
+        "what",
+        "who"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。Tom and Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_097",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはトムとケンが昨日買ったかばんだ。",
+      "cloze": {
+        "text": "This is the bag [1] Tom and Ken bought yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the bag）なので which（that も使える）。Tom and Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_098",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはトムとケンが昨日買ったかばんだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the bag",
+          "which",
+          "Tom",
+          "and",
+          "Ken",
+          "bought",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the bag which Tom and Ken bought yesterday.　先行詞が物（the bag）なので which（that も使える）。Tom and Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_099",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはトムとケンが昨日買ったかばんだ。",
+      "choices": [
+        "This is the bag where Tom and Ken bought yesterday.",
+        "This is the bag who Tom and Ken bought yesterday.",
+        "This is the bag what Tom and Ken bought yesterday.",
+        "This is the bag which Tom and Ken bought yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。Tom and Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_100",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the bag (   ) Ken bought yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_101",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the bag (   ) Ken bought yesterday.",
+      "choices": [
+        "which",
+        "who",
+        "what",
+        "where"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_102",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはケンが昨日買ったかばんだ。",
+      "cloze": {
+        "text": "This is the bag [1] Ken bought yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the bag）なので which（that も使える）。Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_103",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはケンが昨日買ったかばんだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the bag",
+          "which",
+          "Ken",
+          "bought",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the bag which Ken bought yesterday.　先行詞が物（the bag）なので which（that も使える）。Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_104",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはケンが昨日買ったかばんだ。",
+      "choices": [
+        "This is the bag where Ken bought yesterday.",
+        "This is the bag who Ken bought yesterday.",
+        "This is the bag what Ken bought yesterday.",
+        "This is the bag which Ken bought yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。Ken bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_105",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the cake (   ) she made yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the cake）なので which（that も使える）。She made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_106",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the cake (   ) she made yesterday.",
+      "choices": [
+        "what",
+        "who",
+        "which",
+        "where"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the cake）なので which（that も使える）。She made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_107",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼女が昨日作ったケーキだ。",
+      "cloze": {
+        "text": "This is the cake [1] she made yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the cake）なので which（that も使える）。She made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_108",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼女が昨日作ったケーキだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the cake",
+          "which",
+          "she",
+          "made",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the cake which she made yesterday.　先行詞が物（the cake）なので which（that も使える）。She made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_109",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼女が昨日作ったケーキだ。",
+      "choices": [
+        "This is the cake which she made yesterday.",
+        "This is the cake what she made yesterday.",
+        "This is the cake where she made yesterday.",
+        "This is the cake who she made yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the cake）なので which（that も使える）。She made の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_110",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the movie (   ) my brother saw yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。My brother saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_111",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the movie (   ) my brother saw yesterday.",
+      "choices": [
+        "what",
+        "who",
+        "where",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。My brother saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_112",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは私の兄が昨日見た映画だ。",
+      "cloze": {
+        "text": "This is the movie [1] my brother saw yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the movie）なので which（that も使える）。My brother saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_113",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは私の兄が昨日見た映画だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the movie",
+          "which",
+          "my brother",
+          "saw",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the movie which my brother saw yesterday.　先行詞が物（the movie）なので which（that も使える）。My brother saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_114",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは私の兄が昨日見た映画だ。",
+      "choices": [
+        "This is the movie where my brother saw yesterday.",
+        "This is the movie which my brother saw yesterday.",
+        "This is the movie who my brother saw yesterday.",
+        "This is the movie what my brother saw yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。My brother saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_115",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the letter (   ) you wrote yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。You wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_116",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the letter (   ) you wrote yesterday.",
+      "choices": [
+        "where",
+        "who",
+        "which",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。You wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_117",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはあなたが昨日書いた手紙だ。",
+      "cloze": {
+        "text": "This is the letter [1] you wrote yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the letter）なので which（that も使える）。You wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_118",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはあなたが昨日書いた手紙だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the letter",
+          "which",
+          "you",
+          "wrote",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the letter which you wrote yesterday.　先行詞が物（the letter）なので which（that も使える）。You wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_119",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはあなたが昨日書いた手紙だ。",
+      "choices": [
+        "This is the letter which you wrote yesterday.",
+        "This is the letter what you wrote yesterday.",
+        "This is the letter where you wrote yesterday.",
+        "This is the letter who you wrote yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。You wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_120",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a teacher (   ) plays tennis well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_121",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a teacher (   ) plays tennis well.",
+      "choices": [
+        "what",
+        "whose",
+        "which",
+        "who"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_122",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手にテニスをする先生がいる。",
+      "cloze": {
+        "text": "I have a teacher [1] plays tennis well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_123",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手にテニスをする先生がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a teacher",
+          "who",
+          "plays",
+          "tennis",
+          "well"
+        ]
+      },
+      "explanation": "I have a teacher who plays tennis well.　先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_124",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手にテニスをする先生がいる。",
+      "choices": [
+        "I have a teacher whose plays tennis well.",
+        "I have a teacher which plays tennis well.",
+        "I have a teacher who plays tennis well.",
+        "I have a teacher what plays tennis well."
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_125",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a friend (   ) speaks English well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_126",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a friend (   ) speaks English well.",
+      "choices": [
+        "which",
+        "whose",
+        "who",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_127",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に英語を話す友達がいる。",
+      "cloze": {
+        "text": "I have a friend [1] speaks English well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_128",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に英語を話す友達がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a friend",
+          "who",
+          "speaks",
+          "English",
+          "well"
+        ]
+      },
+      "explanation": "I have a friend who speaks English well.　先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_129",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に英語を話す友達がいる。",
+      "choices": [
+        "I have a friend who speaks English well.",
+        "I have a friend what speaks English well.",
+        "I have a friend whose speaks English well.",
+        "I have a friend which speaks English well."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_130",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a teacher (   ) speaks English well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_131",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a teacher (   ) speaks English well.",
+      "choices": [
+        "which",
+        "who",
+        "whose",
+        "what"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_132",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に英語を話す先生がいる。",
+      "cloze": {
+        "text": "I have a teacher [1] speaks English well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_133",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に英語を話す先生がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a teacher",
+          "who",
+          "speaks",
+          "English",
+          "well"
+        ]
+      },
+      "explanation": "I have a teacher who speaks English well.　先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_134",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に英語を話す先生がいる。",
+      "choices": [
+        "I have a teacher who speaks English well.",
+        "I have a teacher whose speaks English well.",
+        "I have a teacher what speaks English well.",
+        "I have a teacher which speaks English well."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_135",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have an uncle (   ) sings a song well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_136",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have an uncle (   ) sings a song well.",
+      "choices": [
+        "who",
+        "whose",
+        "what",
+        "which"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_137",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に歌を歌うおじがいる。",
+      "cloze": {
+        "text": "I have an uncle [1] sings a song well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_138",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に歌を歌うおじがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "an uncle",
+          "who",
+          "sings",
+          "a song",
+          "well"
+        ]
+      },
+      "explanation": "I have an uncle who sings a song well.　先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_139",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に歌を歌うおじがいる。",
+      "choices": [
+        "I have an uncle whose sings a song well.",
+        "I have an uncle what sings a song well.",
+        "I have an uncle which sings a song well.",
+        "I have an uncle who sings a song well."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_140",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a friend (   ) practices the piano well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_141",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a friend (   ) practices the piano well.",
+      "choices": [
+        "whose",
+        "which",
+        "what",
+        "who"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_142",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手にピアノを練習する友達がいる。",
+      "cloze": {
+        "text": "I have a friend [1] practices the piano well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_143",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手にピアノを練習する友達がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a friend",
+          "who",
+          "practices",
+          "the piano",
+          "well"
+        ]
+      },
+      "explanation": "I have a friend who practices the piano well.　先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_144",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手にピアノを練習する友達がいる。",
+      "choices": [
+        "I have a friend which practices the piano well.",
+        "I have a friend what practices the piano well.",
+        "I have a friend whose practices the piano well.",
+        "I have a friend who practices the piano well."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_145",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a friend (   ) cooks dinner well.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_146",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a friend (   ) cooks dinner well.",
+      "choices": [
+        "whose",
+        "which",
+        "who",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_147",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に夕食を作る友達がいる。",
+      "cloze": {
+        "text": "I have a friend [1] cooks dinner well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_148",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に夕食を作る友達がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a friend",
+          "who",
+          "cooks",
+          "dinner",
+          "well"
+        ]
+      },
+      "explanation": "I have a friend who cooks dinner well.　先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_149",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に夕食を作る友達がいる。",
+      "choices": [
+        "I have a friend who cooks dinner well.",
+        "I have a friend whose cooks dinner well.",
+        "I have a friend which cooks dinner well.",
+        "I have a friend what cooks dinner well."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_150",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the letter (   ) we wrote yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。We wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_151",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the letter (   ) we wrote yesterday.",
+      "choices": [
+        "where",
+        "what",
+        "who",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。We wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_152",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは私たちが昨日書いた手紙だ。",
+      "cloze": {
+        "text": "This is the letter [1] we wrote yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the letter）なので which（that も使える）。We wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_153",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは私たちが昨日書いた手紙だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the letter",
+          "which",
+          "we",
+          "wrote",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the letter which we wrote yesterday.　先行詞が物（the letter）なので which（that も使える）。We wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_154",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは私たちが昨日書いた手紙だ。",
+      "choices": [
+        "This is the letter which we wrote yesterday.",
+        "This is the letter who we wrote yesterday.",
+        "This is the letter where we wrote yesterday.",
+        "This is the letter what we wrote yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。We wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_155",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a friend (   ) swims in the river well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_156",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a friend (   ) swims in the river well.",
+      "choices": [
+        "who",
+        "whose",
+        "which",
+        "what"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_157",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に川で泳ぐ友達がいる。",
+      "cloze": {
+        "text": "I have a friend [1] swims in the river well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_158",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に川で泳ぐ友達がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a friend",
+          "who",
+          "swims",
+          "in",
+          "the river",
+          "well"
+        ]
+      },
+      "explanation": "I have a friend who swims in the river well.　先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_159",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に川で泳ぐ友達がいる。",
+      "choices": [
+        "I have a friend which swims in the river well.",
+        "I have a friend whose swims in the river well.",
+        "I have a friend what swims in the river well.",
+        "I have a friend who swims in the river well."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（a friend）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_160",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the computer (   ) Yuki used yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the computer）なので which（that も使える）。Yuki used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_161",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the computer (   ) Yuki used yesterday.",
+      "choices": [
+        "which",
+        "where",
+        "who",
+        "what"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the computer）なので which（that も使える）。Yuki used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_162",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはユキが昨日使ったコンピューターだ。",
+      "cloze": {
+        "text": "This is the computer [1] Yuki used yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the computer）なので which（that も使える）。Yuki used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_163",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはユキが昨日使ったコンピューターだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the computer",
+          "which",
+          "Yuki",
+          "used",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the computer which Yuki used yesterday.　先行詞が物（the computer）なので which（that も使える）。Yuki used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_164",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはユキが昨日使ったコンピューターだ。",
+      "choices": [
+        "This is the computer which Yuki used yesterday.",
+        "This is the computer what Yuki used yesterday.",
+        "This is the computer who Yuki used yesterday.",
+        "This is the computer where Yuki used yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the computer）なので which（that も使える）。Yuki used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_165",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have an uncle (   ) makes a cake well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_166",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have an uncle (   ) makes a cake well.",
+      "choices": [
+        "which",
+        "who",
+        "what",
+        "whose"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_167",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手にケーキを作るおじがいる。",
+      "cloze": {
+        "text": "I have an uncle [1] makes a cake well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_168",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手にケーキを作るおじがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "an uncle",
+          "who",
+          "makes",
+          "a cake",
+          "well"
+        ]
+      },
+      "explanation": "I have an uncle who makes a cake well.　先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_169",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手にケーキを作るおじがいる。",
+      "choices": [
+        "I have an uncle which makes a cake well.",
+        "I have an uncle who makes a cake well.",
+        "I have an uncle what makes a cake well.",
+        "I have an uncle whose makes a cake well."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_170",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the song (   ) my brother sang yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the song）なので which（that も使える）。My brother sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_171",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the song (   ) my brother sang yesterday.",
+      "choices": [
+        "who",
+        "where",
+        "which",
+        "what"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the song）なので which（that も使える）。My brother sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_172",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは私の兄が昨日歌った歌だ。",
+      "cloze": {
+        "text": "This is the song [1] my brother sang yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the song）なので which（that も使える）。My brother sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_173",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは私の兄が昨日歌った歌だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the song",
+          "which",
+          "my brother",
+          "sang",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the song which my brother sang yesterday.　先行詞が物（the song）なので which（that も使える）。My brother sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_174",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは私の兄が昨日歌った歌だ。",
+      "choices": [
+        "This is the song what my brother sang yesterday.",
+        "This is the song who my brother sang yesterday.",
+        "This is the song which my brother sang yesterday.",
+        "This is the song where my brother sang yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the song）なので which（that も使える）。My brother sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_175",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the movie (   ) he saw yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。He saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_176",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the movie (   ) he saw yesterday.",
+      "choices": [
+        "what",
+        "where",
+        "who",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。He saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_177",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼が昨日見た映画だ。",
+      "cloze": {
+        "text": "This is the movie [1] he saw yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the movie）なので which（that も使える）。He saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_178",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼が昨日見た映画だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the movie",
+          "which",
+          "he",
+          "saw",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the movie which he saw yesterday.　先行詞が物（the movie）なので which（that も使える）。He saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_179",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼が昨日見た映画だ。",
+      "choices": [
+        "This is the movie who he saw yesterday.",
+        "This is the movie which he saw yesterday.",
+        "This is the movie what he saw yesterday.",
+        "This is the movie where he saw yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。He saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_180",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a cousin (   ) sings a song well.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_181",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a cousin (   ) sings a song well.",
+      "choices": [
+        "who",
+        "what",
+        "which",
+        "whose"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_182",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に歌を歌ういとこがいる。",
+      "cloze": {
+        "text": "I have a cousin [1] sings a song well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_183",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に歌を歌ういとこがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a cousin",
+          "who",
+          "sings",
+          "a song",
+          "well"
+        ]
+      },
+      "explanation": "I have a cousin who sings a song well.　先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_184",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に歌を歌ういとこがいる。",
+      "choices": [
+        "I have a cousin whose sings a song well.",
+        "I have a cousin who sings a song well.",
+        "I have a cousin what sings a song well.",
+        "I have a cousin which sings a song well."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（a cousin）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_185",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a teacher (   ) swims in the river well.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_186",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a teacher (   ) swims in the river well.",
+      "choices": [
+        "whose",
+        "what",
+        "who",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_187",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に川で泳ぐ先生がいる。",
+      "cloze": {
+        "text": "I have a teacher [1] swims in the river well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_188",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に川で泳ぐ先生がいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a teacher",
+          "who",
+          "swims",
+          "in",
+          "the river",
+          "well"
+        ]
+      },
+      "explanation": "I have a teacher who swims in the river well.　先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_189",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に川で泳ぐ先生がいる。",
+      "choices": [
+        "I have a teacher what swims in the river well.",
+        "I have a teacher who swims in the river well.",
+        "I have a teacher which swims in the river well.",
+        "I have a teacher whose swims in the river well."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（a teacher）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_190",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have a classmate (   ) swims in the river well.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_191",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have a classmate (   ) swims in the river well.",
+      "choices": [
+        "what",
+        "whose",
+        "who",
+        "which"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_192",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に川で泳ぐクラスメートがいる。",
+      "cloze": {
+        "text": "I have a classmate [1] swims in the river well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_193",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に川で泳ぐクラスメートがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "a classmate",
+          "who",
+          "swims",
+          "in",
+          "the river",
+          "well"
+        ]
+      },
+      "explanation": "I have a classmate who swims in the river well.　先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_194",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に川で泳ぐクラスメートがいる。",
+      "choices": [
+        "I have a classmate which swims in the river well.",
+        "I have a classmate who swims in the river well.",
+        "I have a classmate whose swims in the river well.",
+        "I have a classmate what swims in the river well."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（a classmate）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_195",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have an uncle (   ) runs in the park well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_196",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have an uncle (   ) runs in the park well.",
+      "choices": [
+        "which",
+        "who",
+        "what",
+        "whose"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_197",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に公園で走るおじがいる。",
+      "cloze": {
+        "text": "I have an uncle [1] runs in the park well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_198",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に公園で走るおじがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "an uncle",
+          "who",
+          "runs",
+          "in",
+          "the park",
+          "well"
+        ]
+      },
+      "explanation": "I have an uncle who runs in the park well.　先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_199",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に公園で走るおじがいる。",
+      "choices": [
+        "I have an uncle what runs in the park well.",
+        "I have an uncle whose runs in the park well.",
+        "I have an uncle which runs in the park well.",
+        "I have an uncle who runs in the park well."
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_200",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the book (   ) he read yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the book）なので which（that も使える）。He read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_201",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the book (   ) he read yesterday.",
+      "choices": [
+        "what",
+        "which",
+        "who",
+        "where"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the book）なので which（that も使える）。He read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_202",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼が昨日読んだ本だ。",
+      "cloze": {
+        "text": "This is the book [1] he read yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the book）なので which（that も使える）。He read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_203",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼が昨日読んだ本だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the book",
+          "which",
+          "he",
+          "read",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the book which he read yesterday.　先行詞が物（the book）なので which（that も使える）。He read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_204",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼が昨日読んだ本だ。",
+      "choices": [
+        "This is the book which he read yesterday.",
+        "This is the book who he read yesterday.",
+        "This is the book what he read yesterday.",
+        "This is the book where he read yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the book）なので which（that も使える）。He read の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_205",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the letter (   ) he wrote yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。He wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_206",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the letter (   ) he wrote yesterday.",
+      "choices": [
+        "what",
+        "where",
+        "which",
+        "who"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。He wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_207",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼が昨日書いた手紙だ。",
+      "cloze": {
+        "text": "This is the letter [1] he wrote yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the letter）なので which（that も使える）。He wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_208",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼が昨日書いた手紙だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the letter",
+          "which",
+          "he",
+          "wrote",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the letter which he wrote yesterday.　先行詞が物（the letter）なので which（that も使える）。He wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_209",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼が昨日書いた手紙だ。",
+      "choices": [
+        "This is the letter which he wrote yesterday.",
+        "This is the letter who he wrote yesterday.",
+        "This is the letter what he wrote yesterday.",
+        "This is the letter where he wrote yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the letter）なので which（that も使える）。He wrote の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_210",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the picture (   ) she drew yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the picture）なので which（that も使える）。She drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_211",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the picture (   ) she drew yesterday.",
+      "choices": [
+        "where",
+        "who",
+        "what",
+        "which"
+      ],
+      "answerIndex": 3,
+      "explanation": "先行詞が物（the picture）なので which（that も使える）。She drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_212",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼女が昨日かいた絵だ。",
+      "cloze": {
+        "text": "This is the picture [1] she drew yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the picture）なので which（that も使える）。She drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_213",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼女が昨日かいた絵だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the picture",
+          "which",
+          "she",
+          "drew",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the picture which she drew yesterday.　先行詞が物（the picture）なので which（that も使える）。She drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_214",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼女が昨日かいた絵だ。",
+      "choices": [
+        "This is the picture which she drew yesterday.",
+        "This is the picture where she drew yesterday.",
+        "This is the picture what she drew yesterday.",
+        "This is the picture who she drew yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the picture）なので which（that も使える）。She drew の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_215",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the song (   ) Tom and Ken sang yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the song）なので which（that も使える）。Tom and Ken sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_216",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the song (   ) Tom and Ken sang yesterday.",
+      "choices": [
+        "who",
+        "which",
+        "what",
+        "where"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the song）なので which（that も使える）。Tom and Ken sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_217",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはトムとケンが昨日歌った歌だ。",
+      "cloze": {
+        "text": "This is the song [1] Tom and Ken sang yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the song）なので which（that も使える）。Tom and Ken sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_218",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはトムとケンが昨日歌った歌だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the song",
+          "which",
+          "Tom",
+          "and",
+          "Ken",
+          "sang",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the song which Tom and Ken sang yesterday.　先行詞が物（the song）なので which（that も使える）。Tom and Ken sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_219",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはトムとケンが昨日歌った歌だ。",
+      "choices": [
+        "This is the song where Tom and Ken sang yesterday.",
+        "This is the song which Tom and Ken sang yesterday.",
+        "This is the song what Tom and Ken sang yesterday.",
+        "This is the song who Tom and Ken sang yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the song）なので which（that も使える）。Tom and Ken sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_220",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the computer (   ) Ken used yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the computer）なので which（that も使える）。Ken used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_221",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the computer (   ) Ken used yesterday.",
+      "choices": [
+        "what",
+        "who",
+        "which",
+        "where"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the computer）なので which（that も使える）。Ken used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_222",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはケンが昨日使ったコンピューターだ。",
+      "cloze": {
+        "text": "This is the computer [1] Ken used yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the computer）なので which（that も使える）。Ken used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_223",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはケンが昨日使ったコンピューターだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the computer",
+          "which",
+          "Ken",
+          "used",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the computer which Ken used yesterday.　先行詞が物（the computer）なので which（that も使える）。Ken used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_224",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはケンが昨日使ったコンピューターだ。",
+      "choices": [
+        "This is the computer who Ken used yesterday.",
+        "This is the computer where Ken used yesterday.",
+        "This is the computer which Ken used yesterday.",
+        "This is the computer what Ken used yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the computer）なので which（that も使える）。Ken used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_225",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the bag (   ) they bought yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。They bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_226",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the bag (   ) they bought yesterday.",
+      "choices": [
+        "which",
+        "what",
+        "who",
+        "where"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。They bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_227",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼らが昨日買ったかばんだ。",
+      "cloze": {
+        "text": "This is the bag [1] they bought yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the bag）なので which（that も使える）。They bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_228",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼らが昨日買ったかばんだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the bag",
+          "which",
+          "they",
+          "bought",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the bag which they bought yesterday.　先行詞が物（the bag）なので which（that も使える）。They bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_229",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼らが昨日買ったかばんだ。",
+      "choices": [
+        "This is the bag who they bought yesterday.",
+        "This is the bag where they bought yesterday.",
+        "This is the bag which they bought yesterday.",
+        "This is the bag what they bought yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the bag）なので which（that も使える）。They bought の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_230",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the movie (   ) Yuki saw yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。Yuki saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_231",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the movie (   ) Yuki saw yesterday.",
+      "choices": [
+        "which",
+        "what",
+        "who",
+        "where"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。Yuki saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_232",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これはユキが昨日見た映画だ。",
+      "cloze": {
+        "text": "This is the movie [1] Yuki saw yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the movie）なので which（that も使える）。Yuki saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_233",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これはユキが昨日見た映画だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the movie",
+          "which",
+          "Yuki",
+          "saw",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the movie which Yuki saw yesterday.　先行詞が物（the movie）なので which（that も使える）。Yuki saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_234",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これはユキが昨日見た映画だ。",
+      "choices": [
+        "This is the movie which Yuki saw yesterday.",
+        "This is the movie what Yuki saw yesterday.",
+        "This is the movie where Yuki saw yesterday.",
+        "This is the movie who Yuki saw yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the movie）なので which（that も使える）。Yuki saw の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_235",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the computer (   ) they used yesterday.",
+      "choices": [
+        "who",
+        "which"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the computer）なので which（that も使える）。They used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_236",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the computer (   ) they used yesterday.",
+      "choices": [
+        "what",
+        "where",
+        "which",
+        "who"
+      ],
+      "answerIndex": 2,
+      "explanation": "先行詞が物（the computer）なので which（that も使える）。They used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_237",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼らが昨日使ったコンピューターだ。",
+      "cloze": {
+        "text": "This is the computer [1] they used yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the computer）なので which（that も使える）。They used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_238",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼らが昨日使ったコンピューターだ。",
+      "order": {
+        "items": [
+          "This is",
+          "the computer",
+          "which",
+          "they",
+          "used",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the computer which they used yesterday.　先行詞が物（the computer）なので which（that も使える）。They used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_239",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼らが昨日使ったコンピューターだ。",
+      "choices": [
+        "This is the computer which they used yesterday.",
+        "This is the computer where they used yesterday.",
+        "This is the computer who they used yesterday.",
+        "This is the computer what they used yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the computer）なので which（that も使える）。They used の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_240",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is the song (   ) they sang yesterday.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が物（the song）なので which（that も使える）。They sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_241",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is the song (   ) they sang yesterday.",
+      "choices": [
+        "what",
+        "which",
+        "where",
+        "who"
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が物（the song）なので which（that も使える）。They sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_242",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これは彼らが昨日歌った歌だ。",
+      "cloze": {
+        "text": "This is the song [1] they sang yesterday.",
+        "blanks": [
+          [
+            "which",
+            "Which"
+          ]
+        ]
+      },
+      "explanation": "答え：which。先行詞が物（the song）なので which（that も使える）。They sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_243",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは彼らが昨日歌った歌だ。",
+      "order": {
+        "items": [
+          "This is",
+          "the song",
+          "which",
+          "they",
+          "sang",
+          "yesterday"
+        ]
+      },
+      "explanation": "This is the song which they sang yesterday.　先行詞が物（the song）なので which（that も使える）。They sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_244",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは彼らが昨日歌った歌だ。",
+      "choices": [
+        "This is the song which they sang yesterday.",
+        "This is the song who they sang yesterday.",
+        "This is the song what they sang yesterday.",
+        "This is the song where they sang yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が物（the song）なので which（that も使える）。They sang の目的語にあたる（目的格）。",
+      "id": "english_gd_rel_245",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have an uncle (   ) swims in the river well.",
+      "choices": [
+        "which",
+        "who"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_246",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have an uncle (   ) swims in the river well.",
+      "choices": [
+        "who",
+        "whose",
+        "what",
+        "which"
+      ],
+      "answerIndex": 0,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_247",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私には上手に川で泳ぐおじがいる。",
+      "cloze": {
+        "text": "I have an uncle [1] swims in the river well.",
+        "blanks": [
+          [
+            "who",
+            "Who"
+          ]
+        ]
+      },
+      "explanation": "答え：who。先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_248",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私には上手に川で泳ぐおじがいる。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "an uncle",
+          "who",
+          "swims",
+          "in",
+          "the river",
+          "well"
+        ]
+      },
+      "explanation": "I have an uncle who swims in the river well.　先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_249",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私には上手に川で泳ぐおじがいる。",
+      "choices": [
+        "I have an uncle which swims in the river well.",
+        "I have an uncle who swims in the river well.",
+        "I have an uncle what swims in the river well.",
+        "I have an uncle whose swims in the river well."
+      ],
+      "answerIndex": 1,
+      "explanation": "先行詞が人（an uncle）で、あとに動詞が続く（主格）ので who。",
+      "id": "english_gd_rel_250",
+      "unit": "english.eng.grammar.relative.pronoun",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

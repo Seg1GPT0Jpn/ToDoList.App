@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_humidity",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "気温 30℃（飽和水蒸気量 30.4 g/m³）の空気 1 m³ に 18.2 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 59.8684,
+        "tolerance": 0.598684001,
+        "unit": "%"
+      },
+      "explanation": "18.2 ÷ 30.4 × 100 ≒ 59.9。",
+      "id": "science_gd_humidity_001",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 30℃（飽和水蒸気量 30.4 g/m³）の空気 1 m³ に 12.2 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 40.1316,
+        "tolerance": 0.40131600100000003,
+        "unit": "%"
+      },
+      "explanation": "12.2 ÷ 30.4 × 100 ≒ 40.1。",
+      "id": "science_gd_humidity_002",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 15℃（飽和水蒸気量 12.8 g/m³）の空気 1 m³ に 5.1 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 39.8437,
+        "tolerance": 0.398437001,
+        "unit": "%"
+      },
+      "explanation": "5.1 ÷ 12.8 × 100 ≒ 39.8。",
+      "id": "science_gd_humidity_003",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 25℃（飽和水蒸気量 23.1 g/m³）の空気 1 m³ に 11.6 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 50.2165,
+        "tolerance": 0.502165001,
+        "unit": "%"
+      },
+      "explanation": "11.6 ÷ 23.1 × 100 ≒ 50.2。",
+      "id": "science_gd_humidity_004",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 20℃（飽和水蒸気量 17.3 g/m³）の空気 1 m³ に 12.1 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 69.9422,
+        "tolerance": 0.699422001,
+        "unit": "%"
+      },
+      "explanation": "12.1 ÷ 17.3 × 100 ≒ 69.9。",
+      "id": "science_gd_humidity_005",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 10℃（飽和水蒸気量 9.4 g/m³）の空気 1 m³ に 5.6 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 59.5745,
+        "tolerance": 0.5957450009999999,
+        "unit": "%"
+      },
+      "explanation": "5.6 ÷ 9.4 × 100 ≒ 59.6。",
+      "id": "science_gd_humidity_006",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 30℃（飽和水蒸気量 30.4 g/m³）の空気 1 m³ に 24.3 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 79.9342,
+        "tolerance": 0.7993420010000001,
+        "unit": "%"
+      },
+      "explanation": "24.3 ÷ 30.4 × 100 ≒ 79.9。",
+      "id": "science_gd_humidity_007",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 25℃（飽和水蒸気量 23.1 g/m³）の空気 1 m³ に 18.5 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 80.0866,
+        "tolerance": 0.800866001,
+        "unit": "%"
+      },
+      "explanation": "18.5 ÷ 23.1 × 100 ≒ 80.1。",
+      "id": "science_gd_humidity_008",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 20℃（飽和水蒸気量 17.3 g/m³）の空気 1 m³ に 8.7 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 50.289,
+        "tolerance": 0.502890001,
+        "unit": "%"
+      },
+      "explanation": "8.7 ÷ 17.3 × 100 ≒ 50.3。",
+      "id": "science_gd_humidity_009",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 20℃（飽和水蒸気量 17.3 g/m³）の空気 1 m³ に 6.9 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 39.8844,
+        "tolerance": 0.398844001,
+        "unit": "%"
+      },
+      "explanation": "6.9 ÷ 17.3 × 100 ≒ 39.9。",
+      "id": "science_gd_humidity_010",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 25℃（飽和水蒸気量 23.1 g/m³）の空気 1 m³ に 9.2 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 39.8268,
+        "tolerance": 0.39826800100000004,
+        "unit": "%"
+      },
+      "explanation": "9.2 ÷ 23.1 × 100 ≒ 39.8。",
+      "id": "science_gd_humidity_011",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 10℃（飽和水蒸気量 9.4 g/m³）の空気 1 m³ に 4.7 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 50.0,
+        "tolerance": 0.500000001,
+        "unit": "%"
+      },
+      "explanation": "4.7 ÷ 9.4 × 100 ≒ 50.0。",
+      "id": "science_gd_humidity_012",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 20℃（飽和水蒸気量 17.3 g/m³）の空気 1 m³ に 10.4 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 60.1156,
+        "tolerance": 0.601156001,
+        "unit": "%"
+      },
+      "explanation": "10.4 ÷ 17.3 × 100 ≒ 60.1。",
+      "id": "science_gd_humidity_013",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 15℃（飽和水蒸気量 12.8 g/m³）の空気 1 m³ に 7.7 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 60.1562,
+        "tolerance": 0.601562001,
+        "unit": "%"
+      },
+      "explanation": "7.7 ÷ 12.8 × 100 ≒ 60.2。",
+      "id": "science_gd_humidity_014",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 15℃（飽和水蒸気量 12.8 g/m³）の空気 1 m³ に 10.2 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 79.6875,
+        "tolerance": 0.796875001,
+        "unit": "%"
+      },
+      "explanation": "10.2 ÷ 12.8 × 100 ≒ 79.7。",
+      "id": "science_gd_humidity_015",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 10℃（飽和水蒸気量 9.4 g/m³）の空気 1 m³ に 7.5 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 79.7872,
+        "tolerance": 0.797872001,
+        "unit": "%"
+      },
+      "explanation": "7.5 ÷ 9.4 × 100 ≒ 79.8。",
+      "id": "science_gd_humidity_016",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 10℃（飽和水蒸気量 9.4 g/m³）の空気 1 m³ に 3.8 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 40.4255,
+        "tolerance": 0.40425500100000006,
+        "unit": "%"
+      },
+      "explanation": "3.8 ÷ 9.4 × 100 ≒ 40.4。",
+      "id": "science_gd_humidity_017",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 15℃（飽和水蒸気量 12.8 g/m³）の空気 1 m³ に 9.0 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 70.3125,
+        "tolerance": 0.703125001,
+        "unit": "%"
+      },
+      "explanation": "9.0 ÷ 12.8 × 100 ≒ 70.3。",
+      "id": "science_gd_humidity_018",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 25℃（飽和水蒸気量 23.1 g/m³）の空気 1 m³ に 16.2 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 70.1299,
+        "tolerance": 0.7012990010000001,
+        "unit": "%"
+      },
+      "explanation": "16.2 ÷ 23.1 × 100 ≒ 70.1。",
+      "id": "science_gd_humidity_019",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "気温 10℃（飽和水蒸気量 9.4 g/m³）の空気 1 m³ に 6.6 g の水蒸気が含まれている。湿度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 70.2128,
+        "tolerance": 0.702128001,
+        "unit": "%"
+      },
+      "explanation": "6.6 ÷ 9.4 × 100 ≒ 70.2。",
+      "id": "science_gd_humidity_020",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

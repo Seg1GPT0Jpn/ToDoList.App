@@ -1,0 +1,2458 @@
+{
+  "setId": "science_gd_phys_term",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "力がはたらかなければ、物体は静止または等速直線運動を続けるという法則",
+      "choices": [
+        "ケプラーの第3法則",
+        "核分裂",
+        "慣性の法則",
+        "右ねじの法則"
+      ],
+      "answerIndex": 2,
+      "explanation": "慣性の法則：力がはたらかなければ、物体は静止または等速直線運動を続けるという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_001",
+      "unit": "science.physics.mechanics.newton.laws",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「慣性の法則」の説明として正しいものは？",
+      "choices": [
+        "気体が得た熱量は、内部エネルギーの増加と外部にした仕事の和に等しいという法則",
+        "コイルを貫く磁束が変化すると、コイルに起電力が生じる現象",
+        "物体の各部分にはたらく重力の合力の作用点",
+        "力がはたらかなければ、物体は静止または等速直線運動を続けるという法則"
+      ],
+      "answerIndex": 3,
+      "explanation": "慣性の法則：力がはたらかなければ、物体は静止または等速直線運動を続けるという法則。 ほかの選択肢は 熱力学第一法則、重心、電磁誘導 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_002",
+      "unit": "science.physics.mechanics.newton.laws",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "力がはたらかなければ、物体は静止または等速直線運動を続けるという法則",
+      "written": {
+        "modelAnswer": "慣性の法則",
+        "rubric": [
+          {
+            "point": "「慣性の法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "慣性の法則：力がはたらかなければ、物体は静止または等速直線運動を続けるという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_003",
+      "unit": "science.physics.mechanics.newton.laws",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "物体Aが物体Bに力を加えると、BもAに同じ大きさで逆向きの力を加えるという法則",
+      "choices": [
+        "重心",
+        "作用・反作用の法則",
+        "ローレンツ力",
+        "回折"
+      ],
+      "answerIndex": 1,
+      "explanation": "作用・反作用の法則：物体Aが物体Bに力を加えると、BもAに同じ大きさで逆向きの力を加えるという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_004",
+      "unit": "science.physics.mechanics.newton.laws",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「作用・反作用の法則」の説明として正しいものは？",
+      "choices": [
+        "光電効果が起こる最小の光の振動数",
+        "電流の向きと、そのまわりにできる磁場の向きの関係を表す法則",
+        "物体Aが物体Bに力を加えると、BもAに同じ大きさで逆向きの力を加えるという法則",
+        "電子などの粒子が示す波動性を表す波（ド・ブロイ波）"
+      ],
+      "answerIndex": 2,
+      "explanation": "作用・反作用の法則：物体Aが物体Bに力を加えると、BもAに同じ大きさで逆向きの力を加えるという法則。 ほかの選択肢は 物質波、限界振動数、右ねじの法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_005",
+      "unit": "science.physics.mechanics.newton.laws",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "物体Aが物体Bに力を加えると、BもAに同じ大きさで逆向きの力を加えるという法則",
+      "written": {
+        "modelAnswer": "作用・反作用の法則",
+        "rubric": [
+          {
+            "point": "「作用・反作用の法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "作用・反作用の法則：物体Aが物体Bに力を加えると、BもAに同じ大きさで逆向きの力を加えるという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_006",
+      "unit": "science.physics.mechanics.newton.laws",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "空気抵抗と重力がつり合い、一定になった落下の速さ",
+      "choices": [
+        "ローレンツ力",
+        "γ線",
+        "全反射",
+        "終端速度"
+      ],
+      "answerIndex": 3,
+      "explanation": "終端速度：空気抵抗と重力がつり合い、一定になった落下の速さ。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_007",
+      "unit": "science.physics.mechanics.newton.resistance",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「終端速度」の説明として正しいものは？",
+      "choices": [
+        "原子核の質量が、構成する核子の質量の和より小さいこと",
+        "回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則",
+        "媒質の振動方向が波の進行方向と平行な波（疎密波）",
+        "空気抵抗と重力がつり合い、一定になった落下の速さ"
+      ],
+      "answerIndex": 3,
+      "explanation": "終端速度：空気抵抗と重力がつり合い、一定になった落下の速さ。 ほかの選択肢は 縦波、キルヒホッフの法則、質量欠損 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_008",
+      "unit": "science.physics.mechanics.newton.resistance",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "空気抵抗と重力がつり合い、一定になった落下の速さ",
+      "written": {
+        "modelAnswer": "終端速度",
+        "rubric": [
+          {
+            "point": "「終端速度」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "終端速度：空気抵抗と重力がつり合い、一定になった落下の速さ。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_009",
+      "unit": "science.physics.mechanics.newton.resistance",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "物体の各部分にはたらく重力の合力の作用点",
+      "choices": [
+        "β線",
+        "単振動",
+        "重心",
+        "重ね合わせの原理"
+      ],
+      "answerIndex": 2,
+      "explanation": "重心：物体の各部分にはたらく重力の合力の作用点。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_010",
+      "unit": "science.physics.mechanics.rigid.center",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「重心」の説明として正しいものは？",
+      "choices": [
+        "外部と熱のやりとりをせずに起こる気体の状態変化",
+        "物体の各部分にはたらく重力の合力の作用点",
+        "媒質の振動方向が波の進行方向と平行な波（疎密波）",
+        "状態変化のために使われ、温度変化を起こさない熱"
+      ],
+      "answerIndex": 1,
+      "explanation": "重心：物体の各部分にはたらく重力の合力の作用点。 ほかの選択肢は 断熱変化、潜熱、縦波 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_011",
+      "unit": "science.physics.mechanics.rigid.center",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "物体の各部分にはたらく重力の合力の作用点",
+      "written": {
+        "modelAnswer": "重心",
+        "rubric": [
+          {
+            "point": "「重心」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "重心：物体の各部分にはたらく重力の合力の作用点。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_012",
+      "unit": "science.physics.mechanics.rigid.center",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "衝突前後の相対速度の大きさの比",
+      "choices": [
+        "反発係数",
+        "焦点",
+        "縦波",
+        "ブラッグ反射"
+      ],
+      "answerIndex": 0,
+      "explanation": "反発係数：衝突前後の相対速度の大きさの比。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_013",
+      "unit": "science.physics.mechanics.momentum.collision",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「反発係数」の説明として正しいものは？",
+      "choices": [
+        "−273℃を0とする温度目盛り（単位 K）",
+        "物体の各部分にはたらく重力の合力の作用点",
+        "逆向きに進む同じ波が重なってできる、進まない波",
+        "衝突前後の相対速度の大きさの比"
+      ],
+      "answerIndex": 3,
+      "explanation": "反発係数：衝突前後の相対速度の大きさの比。 ほかの選択肢は 重心、絶対温度、定常波 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_014",
+      "unit": "science.physics.mechanics.momentum.collision",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "衝突前後の相対速度の大きさの比",
+      "written": {
+        "modelAnswer": "反発係数",
+        "rubric": [
+          {
+            "point": "「反発係数」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "反発係数：衝突前後の相対速度の大きさの比。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_015",
+      "unit": "science.physics.mechanics.momentum.collision",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "加速度運動する観測者から見たときに現れる見かけの力",
+      "choices": [
+        "定常波",
+        "分散",
+        "キルヒホッフの法則",
+        "慣性力"
+      ],
+      "answerIndex": 3,
+      "explanation": "慣性力：加速度運動する観測者から見たときに現れる見かけの力。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_016",
+      "unit": "science.physics.mechanics.circular.inertial",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「慣性力」の説明として正しいものは？",
+      "choices": [
+        "加速度運動する観測者から見たときに現れる見かけの力",
+        "状態変化のために使われ、温度変化を起こさない熱",
+        "電流の向きと、そのまわりにできる磁場の向きの関係を表す法則",
+        "結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象"
+      ],
+      "answerIndex": 0,
+      "explanation": "慣性力：加速度運動する観測者から見たときに現れる見かけの力。 ほかの選択肢は 潜熱、ブラッグ反射、右ねじの法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_017",
+      "unit": "science.physics.mechanics.circular.inertial",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "加速度運動する観測者から見たときに現れる見かけの力",
+      "written": {
+        "modelAnswer": "慣性力",
+        "rubric": [
+          {
+            "point": "「慣性力」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "慣性力：加速度運動する観測者から見たときに現れる見かけの力。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_018",
+      "unit": "science.physics.mechanics.circular.inertial",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "等速円運動の正射影として表される往復運動",
+      "choices": [
+        "ドップラー効果",
+        "重心",
+        "単振動",
+        "ジュール熱"
+      ],
+      "answerIndex": 2,
+      "explanation": "単振動：等速円運動の正射影として表される往復運動。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_019",
+      "unit": "science.physics.mechanics.circular.shm",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「単振動」の説明として正しいものは？",
+      "choices": [
+        "交流の電圧や電流を、同じ電力を生じる直流の値で表したもの",
+        "陽子や中性子を構成する素粒子",
+        "電磁誘導を利用して交流の電圧を変える装置",
+        "等速円運動の正射影として表される往復運動"
+      ],
+      "answerIndex": 3,
+      "explanation": "単振動：等速円運動の正射影として表される往復運動。 ほかの選択肢は 変圧器、実効値、クォーク の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_020",
+      "unit": "science.physics.mechanics.circular.shm",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "等速円運動の正射影として表される往復運動",
+      "written": {
+        "modelAnswer": "単振動",
+        "rubric": [
+          {
+            "point": "「単振動」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "単振動：等速円運動の正射影として表される往復運動。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_021",
+      "unit": "science.physics.mechanics.circular.shm",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "質量をもつすべての物体の間にはたらく引力",
+      "choices": [
+        "ローレンツ力",
+        "慣性の法則",
+        "熱効率",
+        "万有引力"
+      ],
+      "answerIndex": 3,
+      "explanation": "万有引力：質量をもつすべての物体の間にはたらく引力。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_022",
+      "unit": "science.physics.mechanics.circular.gravity",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「万有引力」の説明として正しいものは？",
+      "choices": [
+        "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+        "質量をもつすべての物体の間にはたらく引力",
+        "誘導電流は、磁束の変化をさまたげる向きに流れるという法則",
+        "回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則"
+      ],
+      "answerIndex": 1,
+      "explanation": "万有引力：質量をもつすべての物体の間にはたらく引力。 ほかの選択肢は レンツの法則、電気量保存の法則、キルヒホッフの法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_023",
+      "unit": "science.physics.mechanics.circular.gravity",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "質量をもつすべての物体の間にはたらく引力",
+      "written": {
+        "modelAnswer": "万有引力",
+        "rubric": [
+          {
+            "point": "「万有引力」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "万有引力：質量をもつすべての物体の間にはたらく引力。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_024",
+      "unit": "science.physics.mechanics.circular.gravity",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "惑星の公転周期の2乗が、軌道の長半径の3乗に比例するという法則",
+      "choices": [
+        "ケプラーの第3法則",
+        "重心",
+        "光電効果",
+        "エネルギー準位"
+      ],
+      "answerIndex": 0,
+      "explanation": "ケプラーの第3法則：惑星の公転周期の2乗が、軌道の長半径の3乗に比例するという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_025",
+      "unit": "science.physics.mechanics.circular.gravity",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ケプラーの第3法則」の説明として正しいものは？",
+      "choices": [
+        "加速度運動する観測者から見たときに現れる見かけの力",
+        "電子の電気量の大きさを質量で割った値",
+        "惑星の公転周期の2乗が、軌道の長半径の3乗に比例するという法則",
+        "気体が得た熱量は、内部エネルギーの増加と外部にした仕事の和に等しいという法則"
+      ],
+      "answerIndex": 2,
+      "explanation": "ケプラーの第3法則：惑星の公転周期の2乗が、軌道の長半径の3乗に比例するという法則。 ほかの選択肢は 慣性力、電子の比電荷、熱力学第一法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_026",
+      "unit": "science.physics.mechanics.circular.gravity",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "惑星の公転周期の2乗が、軌道の長半径の3乗に比例するという法則",
+      "written": {
+        "modelAnswer": "ケプラーの第3法則",
+        "rubric": [
+          {
+            "point": "「ケプラーの第3法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ケプラーの第3法則：惑星の公転周期の2乗が、軌道の長半径の3乗に比例するという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_027",
+      "unit": "science.physics.mechanics.circular.gravity",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "−273℃を0とする温度目盛り（単位 K）",
+      "choices": [
+        "変圧器",
+        "絶対温度",
+        "全反射",
+        "光電効果"
+      ],
+      "answerIndex": 1,
+      "explanation": "絶対温度：−273℃を0とする温度目盛り（単位 K）。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_028",
+      "unit": "science.physics.thermo.heat.temperature",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「絶対温度」の説明として正しいものは？",
+      "choices": [
+        "−273℃を0とする温度目盛り（単位 K）",
+        "外部と熱のやりとりをせずに起こる気体の状態変化",
+        "重い原子核が分裂して、より軽い原子核になる反応",
+        "コイルを貫く磁束が変化すると、コイルに起電力が生じる現象"
+      ],
+      "answerIndex": 0,
+      "explanation": "絶対温度：−273℃を0とする温度目盛り（単位 K）。 ほかの選択肢は 断熱変化、電磁誘導、核分裂 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_029",
+      "unit": "science.physics.thermo.heat.temperature",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "−273℃を0とする温度目盛り（単位 K）",
+      "written": {
+        "modelAnswer": "絶対温度",
+        "rubric": [
+          {
+            "point": "「絶対温度」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "絶対温度：−273℃を0とする温度目盛り（単位 K）。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_030",
+      "unit": "science.physics.thermo.heat.temperature",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "状態変化のために使われ、温度変化を起こさない熱",
+      "choices": [
+        "反発係数",
+        "クォーク",
+        "万有引力",
+        "潜熱"
+      ],
+      "answerIndex": 3,
+      "explanation": "潜熱：状態変化のために使われ、温度変化を起こさない熱。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_031",
+      "unit": "science.physics.thermo.heat.state",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「潜熱」の説明として正しいものは？",
+      "choices": [
+        "質量をもつすべての物体の間にはたらく引力",
+        "結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象",
+        "状態変化のために使われ、温度変化を起こさない熱",
+        "2つの波が出会うと、変位がたし合わされるという原理"
+      ],
+      "answerIndex": 2,
+      "explanation": "潜熱：状態変化のために使われ、温度変化を起こさない熱。 ほかの選択肢は 重ね合わせの原理、万有引力、ブラッグ反射 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_032",
+      "unit": "science.physics.thermo.heat.state",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "状態変化のために使われ、温度変化を起こさない熱",
+      "written": {
+        "modelAnswer": "潜熱",
+        "rubric": [
+          {
+            "point": "「潜熱」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "潜熱：状態変化のために使われ、温度変化を起こさない熱。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_033",
+      "unit": "science.physics.thermo.heat.state",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "気体が得た熱量は、内部エネルギーの増加と外部にした仕事の和に等しいという法則",
+      "choices": [
+        "回折",
+        "単振動",
+        "終端速度",
+        "熱力学第一法則"
+      ],
+      "answerIndex": 3,
+      "explanation": "熱力学第一法則：気体が得た熱量は、内部エネルギーの増加と外部にした仕事の和に等しいという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_034",
+      "unit": "science.physics.thermo.gas.first",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「熱力学第一法則」の説明として正しいものは？",
+      "choices": [
+        "気体が得た熱量は、内部エネルギーの増加と外部にした仕事の和に等しいという法則",
+        "抵抗に電流を流したときに発生する熱",
+        "熱機関が得た熱量のうち、仕事に変わった割合",
+        "加速度運動する観測者から見たときに現れる見かけの力"
+      ],
+      "answerIndex": 0,
+      "explanation": "熱力学第一法則：気体が得た熱量は、内部エネルギーの増加と外部にした仕事の和に等しいという法則。 ほかの選択肢は ジュール熱、慣性力、熱効率 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_035",
+      "unit": "science.physics.thermo.gas.first",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "気体が得た熱量は、内部エネルギーの増加と外部にした仕事の和に等しいという法則",
+      "written": {
+        "modelAnswer": "熱力学第一法則",
+        "rubric": [
+          {
+            "point": "「熱力学第一法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "熱力学第一法則：気体が得た熱量は、内部エネルギーの増加と外部にした仕事の和に等しいという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_036",
+      "unit": "science.physics.thermo.gas.first",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "外部と熱のやりとりをせずに起こる気体の状態変化",
+      "choices": [
+        "質量欠損",
+        "ドップラー効果",
+        "慣性の法則",
+        "断熱変化"
+      ],
+      "answerIndex": 3,
+      "explanation": "断熱変化：外部と熱のやりとりをせずに起こる気体の状態変化。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_037",
+      "unit": "science.physics.thermo.gas.first",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「断熱変化」の説明として正しいものは？",
+      "choices": [
+        "レンズの光軸に平行な光線が屈折後に集まる点",
+        "媒質の振動方向が波の進行方向と平行な波（疎密波）",
+        "状態変化のために使われ、温度変化を起こさない熱",
+        "外部と熱のやりとりをせずに起こる気体の状態変化"
+      ],
+      "answerIndex": 3,
+      "explanation": "断熱変化：外部と熱のやりとりをせずに起こる気体の状態変化。 ほかの選択肢は 潜熱、縦波、焦点 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_038",
+      "unit": "science.physics.thermo.gas.first",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "外部と熱のやりとりをせずに起こる気体の状態変化",
+      "written": {
+        "modelAnswer": "断熱変化",
+        "rubric": [
+          {
+            "point": "「断熱変化」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "断熱変化：外部と熱のやりとりをせずに起こる気体の状態変化。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_039",
+      "unit": "science.physics.thermo.gas.first",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "熱機関が得た熱量のうち、仕事に変わった割合",
+      "choices": [
+        "熱効率",
+        "横波",
+        "焦点",
+        "慣性力"
+      ],
+      "answerIndex": 0,
+      "explanation": "熱効率：熱機関が得た熱量のうち、仕事に変わった割合。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_040",
+      "unit": "science.physics.thermo.gas.cycle",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「熱効率」の説明として正しいものは？",
+      "choices": [
+        "熱機関が得た熱量のうち、仕事に変わった割合",
+        "電磁誘導を利用して交流の電圧を変える装置",
+        "重い原子核が分裂して、より軽い原子核になる反応",
+        "物体の各部分にはたらく重力の合力の作用点"
+      ],
+      "answerIndex": 0,
+      "explanation": "熱効率：熱機関が得た熱量のうち、仕事に変わった割合。 ほかの選択肢は 重心、核分裂、変圧器 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_041",
+      "unit": "science.physics.thermo.gas.cycle",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "熱機関が得た熱量のうち、仕事に変わった割合",
+      "written": {
+        "modelAnswer": "熱効率",
+        "rubric": [
+          {
+            "point": "「熱効率」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "熱効率：熱機関が得た熱量のうち、仕事に変わった割合。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_042",
+      "unit": "science.physics.thermo.gas.cycle",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "媒質の振動方向が波の進行方向と垂直な波",
+      "choices": [
+        "横波",
+        "熱効率",
+        "等電位面",
+        "α線"
+      ],
+      "answerIndex": 0,
+      "explanation": "横波：媒質の振動方向が波の進行方向と垂直な波。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_043",
+      "unit": "science.physics.waves.basic.kinds",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「横波」の説明として正しいものは？",
+      "choices": [
+        "ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線",
+        "重い原子核が分裂して、より軽い原子核になる反応",
+        "媒質の振動方向が波の進行方向と垂直な波",
+        "外部と熱のやりとりをせずに起こる気体の状態変化"
+      ],
+      "answerIndex": 2,
+      "explanation": "横波：媒質の振動方向が波の進行方向と垂直な波。 ほかの選択肢は α線、断熱変化、核分裂 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_044",
+      "unit": "science.physics.waves.basic.kinds",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "媒質の振動方向が波の進行方向と垂直な波",
+      "written": {
+        "modelAnswer": "横波",
+        "rubric": [
+          {
+            "point": "「横波」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "横波：媒質の振動方向が波の進行方向と垂直な波。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_045",
+      "unit": "science.physics.waves.basic.kinds",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "媒質の振動方向が波の進行方向と平行な波（疎密波）",
+      "choices": [
+        "重ね合わせの原理",
+        "縦波",
+        "ブラッグ反射",
+        "ローレンツ力"
+      ],
+      "answerIndex": 1,
+      "explanation": "縦波：媒質の振動方向が波の進行方向と平行な波（疎密波）。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_046",
+      "unit": "science.physics.waves.basic.kinds",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「縦波」の説明として正しいものは？",
+      "choices": [
+        "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+        "光電効果が起こる最小の光の振動数",
+        "惑星の公転周期の2乗が、軌道の長半径の3乗に比例するという法則",
+        "媒質の振動方向が波の進行方向と平行な波（疎密波）"
+      ],
+      "answerIndex": 3,
+      "explanation": "縦波：媒質の振動方向が波の進行方向と平行な波（疎密波）。 ほかの選択肢は 電気量保存の法則、限界振動数、ケプラーの第3法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_047",
+      "unit": "science.physics.waves.basic.kinds",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "媒質の振動方向が波の進行方向と平行な波（疎密波）",
+      "written": {
+        "modelAnswer": "縦波",
+        "rubric": [
+          {
+            "point": "「縦波」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "縦波：媒質の振動方向が波の進行方向と平行な波（疎密波）。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_048",
+      "unit": "science.physics.waves.basic.kinds",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "2つの波が出会うと、変位がたし合わされるという原理",
+      "choices": [
+        "等電位面",
+        "変圧器",
+        "重ね合わせの原理",
+        "横波"
+      ],
+      "answerIndex": 2,
+      "explanation": "重ね合わせの原理：2つの波が出会うと、変位がたし合わされるという原理。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_049",
+      "unit": "science.physics.waves.basic.superposition",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「重ね合わせの原理」の説明として正しいものは？",
+      "choices": [
+        "波長が非常に短い電磁波で、透過力が強い放射線",
+        "波が異なる媒質に進むとき、進む向きが変わる現象",
+        "コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象",
+        "2つの波が出会うと、変位がたし合わされるという原理"
+      ],
+      "answerIndex": 3,
+      "explanation": "重ね合わせの原理：2つの波が出会うと、変位がたし合わされるという原理。 ほかの選択肢は 自己誘導、屈折、γ線 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_050",
+      "unit": "science.physics.waves.basic.superposition",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "2つの波が出会うと、変位がたし合わされるという原理",
+      "written": {
+        "modelAnswer": "重ね合わせの原理",
+        "rubric": [
+          {
+            "point": "「重ね合わせの原理」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "重ね合わせの原理：2つの波が出会うと、変位がたし合わされるという原理。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_051",
+      "unit": "science.physics.waves.basic.superposition",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "逆向きに進む同じ波が重なってできる、進まない波",
+      "choices": [
+        "重心",
+        "定常波",
+        "重ね合わせの原理",
+        "電気量保存の法則"
+      ],
+      "answerIndex": 1,
+      "explanation": "定常波：逆向きに進む同じ波が重なってできる、進まない波。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_052",
+      "unit": "science.physics.waves.basic.superposition",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「定常波」の説明として正しいものは？",
+      "choices": [
+        "コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象",
+        "逆向きに進む同じ波が重なってできる、進まない波",
+        "加速度運動する観測者から見たときに現れる見かけの力",
+        "レンズの光軸に平行な光線が屈折後に集まる点"
+      ],
+      "answerIndex": 1,
+      "explanation": "定常波：逆向きに進む同じ波が重なってできる、進まない波。 ほかの選択肢は 焦点、慣性力、自己誘導 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_053",
+      "unit": "science.physics.waves.basic.superposition",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "逆向きに進む同じ波が重なってできる、進まない波",
+      "written": {
+        "modelAnswer": "定常波",
+        "rubric": [
+          {
+            "point": "「定常波」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "定常波：逆向きに進む同じ波が重なってできる、進まない波。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_054",
+      "unit": "science.physics.waves.basic.superposition",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "波が障害物の裏側にも回り込む現象",
+      "choices": [
+        "物質波",
+        "α線",
+        "回折",
+        "重ね合わせの原理"
+      ],
+      "answerIndex": 2,
+      "explanation": "回折：波が障害物の裏側にも回り込む現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_055",
+      "unit": "science.physics.waves.basic.reflection",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「回折」の説明として正しいものは？",
+      "choices": [
+        "等速円運動の正射影として表される往復運動",
+        "波が障害物の裏側にも回り込む現象",
+        "力がはたらかなければ、物体は静止または等速直線運動を続けるという法則",
+        "交流の電圧や電流を、同じ電力を生じる直流の値で表したもの"
+      ],
+      "answerIndex": 1,
+      "explanation": "回折：波が障害物の裏側にも回り込む現象。 ほかの選択肢は 実効値、慣性の法則、単振動 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_056",
+      "unit": "science.physics.waves.basic.reflection",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "波が障害物の裏側にも回り込む現象",
+      "written": {
+        "modelAnswer": "回折",
+        "rubric": [
+          {
+            "point": "「回折」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "回折：波が障害物の裏側にも回り込む現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_057",
+      "unit": "science.physics.waves.basic.reflection",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "波が異なる媒質に進むとき、進む向きが変わる現象",
+      "choices": [
+        "屈折",
+        "焦点",
+        "ブラッグ反射",
+        "縦波"
+      ],
+      "answerIndex": 0,
+      "explanation": "屈折：波が異なる媒質に進むとき、進む向きが変わる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_058",
+      "unit": "science.physics.waves.basic.reflection",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「屈折」の説明として正しいものは？",
+      "choices": [
+        "磁場中を運動する荷電粒子が受ける力",
+        "媒質の振動方向が波の進行方向と垂直な波",
+        "波が異なる媒質に進むとき、進む向きが変わる現象",
+        "物体Aが物体Bに力を加えると、BもAに同じ大きさで逆向きの力を加えるという法則"
+      ],
+      "answerIndex": 2,
+      "explanation": "屈折：波が異なる媒質に進むとき、進む向きが変わる現象。 ほかの選択肢は 作用・反作用の法則、ローレンツ力、横波 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_059",
+      "unit": "science.physics.waves.basic.reflection",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "波が異なる媒質に進むとき、進む向きが変わる現象",
+      "written": {
+        "modelAnswer": "屈折",
+        "rubric": [
+          {
+            "point": "「屈折」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "屈折：波が異なる媒質に進むとき、進む向きが変わる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_060",
+      "unit": "science.physics.waves.basic.reflection",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "物体が固有振動数と等しい振動数の外力で大きく振動する現象",
+      "choices": [
+        "干渉",
+        "重ね合わせの原理",
+        "レンツの法則",
+        "共鳴"
+      ],
+      "answerIndex": 3,
+      "explanation": "共鳴：物体が固有振動数と等しい振動数の外力で大きく振動する現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_061",
+      "unit": "science.physics.waves.sound.column",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「共鳴」の説明として正しいものは？",
+      "choices": [
+        "衝突前後の相対速度の大きさの比",
+        "物体が固有振動数と等しい振動数の外力で大きく振動する現象",
+        "原子内の電子がとりうるとびとびのエネルギーの値",
+        "熱機関が得た熱量のうち、仕事に変わった割合"
+      ],
+      "answerIndex": 1,
+      "explanation": "共鳴：物体が固有振動数と等しい振動数の外力で大きく振動する現象。 ほかの選択肢は エネルギー準位、反発係数、熱効率 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_062",
+      "unit": "science.physics.waves.sound.column",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "物体が固有振動数と等しい振動数の外力で大きく振動する現象",
+      "written": {
+        "modelAnswer": "共鳴",
+        "rubric": [
+          {
+            "point": "「共鳴」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "共鳴：物体が固有振動数と等しい振動数の外力で大きく振動する現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_063",
+      "unit": "science.physics.waves.sound.column",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "音源や観測者が動くことで、聞こえる音の振動数が変わる現象",
+      "choices": [
+        "限界振動数",
+        "ドップラー効果",
+        "万有引力",
+        "全反射"
+      ],
+      "answerIndex": 1,
+      "explanation": "ドップラー効果：音源や観測者が動くことで、聞こえる音の振動数が変わる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_064",
+      "unit": "science.physics.waves.sound.doppler",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ドップラー効果」の説明として正しいものは？",
+      "choices": [
+        "音源や観測者が動くことで、聞こえる音の振動数が変わる現象",
+        "電位が等しい点を連ねた面",
+        "電子の電気量の大きさを質量で割った値",
+        "物体の各部分にはたらく重力の合力の作用点"
+      ],
+      "answerIndex": 0,
+      "explanation": "ドップラー効果：音源や観測者が動くことで、聞こえる音の振動数が変わる現象。 ほかの選択肢は 等電位面、電子の比電荷、重心 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_065",
+      "unit": "science.physics.waves.sound.doppler",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "音源や観測者が動くことで、聞こえる音の振動数が変わる現象",
+      "written": {
+        "modelAnswer": "ドップラー効果",
+        "rubric": [
+          {
+            "point": "「ドップラー効果」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ドップラー効果：音源や観測者が動くことで、聞こえる音の振動数が変わる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_066",
+      "unit": "science.physics.waves.sound.doppler",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "屈折率の大きい媒質から小さい媒質へ進む光が、境界ですべて反射される現象",
+      "choices": [
+        "γ線",
+        "全反射",
+        "自己誘導",
+        "電子の比電荷"
+      ],
+      "answerIndex": 1,
+      "explanation": "全反射：屈折率の大きい媒質から小さい媒質へ進む光が、境界ですべて反射される現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_067",
+      "unit": "science.physics.waves.light.nature",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「全反射」の説明として正しいものは？",
+      "choices": [
+        "波長が非常に短い電磁波で、透過力が強い放射線",
+        "原子核の質量が、構成する核子の質量の和より小さいこと",
+        "陽子や中性子を構成する素粒子",
+        "屈折率の大きい媒質から小さい媒質へ進む光が、境界ですべて反射される現象"
+      ],
+      "answerIndex": 3,
+      "explanation": "全反射：屈折率の大きい媒質から小さい媒質へ進む光が、境界ですべて反射される現象。 ほかの選択肢は クォーク、γ線、質量欠損 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_068",
+      "unit": "science.physics.waves.light.nature",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "屈折率の大きい媒質から小さい媒質へ進む光が、境界ですべて反射される現象",
+      "written": {
+        "modelAnswer": "全反射",
+        "rubric": [
+          {
+            "point": "「全反射」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "全反射：屈折率の大きい媒質から小さい媒質へ進む光が、境界ですべて反射される現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_069",
+      "unit": "science.physics.waves.light.nature",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "光が屈折するとき、波長によって屈折率が異なり色に分かれる現象",
+      "choices": [
+        "物質波",
+        "分散",
+        "レンツの法則",
+        "反発係数"
+      ],
+      "answerIndex": 1,
+      "explanation": "分散：光が屈折するとき、波長によって屈折率が異なり色に分かれる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_070",
+      "unit": "science.physics.waves.light.nature",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「分散」の説明として正しいものは？",
+      "choices": [
+        "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+        "電磁誘導を利用して交流の電圧を変える装置",
+        "光が屈折するとき、波長によって屈折率が異なり色に分かれる現象",
+        "電子の電気量の大きさを質量で割った値"
+      ],
+      "answerIndex": 2,
+      "explanation": "分散：光が屈折するとき、波長によって屈折率が異なり色に分かれる現象。 ほかの選択肢は 変圧器、電気量保存の法則、電子の比電荷 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_071",
+      "unit": "science.physics.waves.light.nature",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "光が屈折するとき、波長によって屈折率が異なり色に分かれる現象",
+      "written": {
+        "modelAnswer": "分散",
+        "rubric": [
+          {
+            "point": "「分散」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "分散：光が屈折するとき、波長によって屈折率が異なり色に分かれる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_072",
+      "unit": "science.physics.waves.light.nature",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "レンズの光軸に平行な光線が屈折後に集まる点",
+      "choices": [
+        "焦点",
+        "定常波",
+        "レンツの法則",
+        "ブラッグ反射"
+      ],
+      "answerIndex": 0,
+      "explanation": "焦点：レンズの光軸に平行な光線が屈折後に集まる点。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_073",
+      "unit": "science.physics.waves.light.lens",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「焦点」の説明として正しいものは？",
+      "choices": [
+        "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+        "2つ以上の波が重なり合って強め合ったり弱め合ったりする現象",
+        "重い原子核が分裂して、より軽い原子核になる反応",
+        "レンズの光軸に平行な光線が屈折後に集まる点"
+      ],
+      "answerIndex": 3,
+      "explanation": "焦点：レンズの光軸に平行な光線が屈折後に集まる点。 ほかの選択肢は 電気量保存の法則、核分裂、干渉 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_074",
+      "unit": "science.physics.waves.light.lens",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "レンズの光軸に平行な光線が屈折後に集まる点",
+      "written": {
+        "modelAnswer": "焦点",
+        "rubric": [
+          {
+            "point": "「焦点」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "焦点：レンズの光軸に平行な光線が屈折後に集まる点。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_075",
+      "unit": "science.physics.waves.light.lens",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "2つ以上の波が重なり合って強め合ったり弱め合ったりする現象",
+      "choices": [
+        "干渉",
+        "ドップラー効果",
+        "ブラッグ反射",
+        "重ね合わせの原理"
+      ],
+      "answerIndex": 0,
+      "explanation": "干渉：2つ以上の波が重なり合って強め合ったり弱め合ったりする現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_076",
+      "unit": "science.physics.waves.light.interference",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「干渉」の説明として正しいものは？",
+      "choices": [
+        "電流の向きと、そのまわりにできる磁場の向きの関係を表す法則",
+        "空気抵抗と重力がつり合い、一定になった落下の速さ",
+        "物体の各部分にはたらく重力の合力の作用点",
+        "2つ以上の波が重なり合って強め合ったり弱め合ったりする現象"
+      ],
+      "answerIndex": 3,
+      "explanation": "干渉：2つ以上の波が重なり合って強め合ったり弱め合ったりする現象。 ほかの選択肢は 終端速度、右ねじの法則、重心 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_077",
+      "unit": "science.physics.waves.light.interference",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "2つ以上の波が重なり合って強め合ったり弱め合ったりする現象",
+      "written": {
+        "modelAnswer": "干渉",
+        "rubric": [
+          {
+            "point": "「干渉」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "干渉：2つ以上の波が重なり合って強め合ったり弱め合ったりする現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_078",
+      "unit": "science.physics.waves.light.interference",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+      "choices": [
+        "回折",
+        "終端速度",
+        "電気量保存の法則",
+        "反発係数"
+      ],
+      "answerIndex": 2,
+      "explanation": "電気量保存の法則：電荷のやりとりの前後で電気量の総和は変わらないという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_079",
+      "unit": "science.physics.em.current.charge",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「電気量保存の法則」の説明として正しいものは？",
+      "choices": [
+        "電流の向きと、そのまわりにできる磁場の向きの関係を表す法則",
+        "惑星の公転周期の2乗が、軌道の長半径の3乗に比例するという法則",
+        "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+        "2つ以上の波が重なり合って強め合ったり弱め合ったりする現象"
+      ],
+      "answerIndex": 2,
+      "explanation": "電気量保存の法則：電荷のやりとりの前後で電気量の総和は変わらないという法則。 ほかの選択肢は 右ねじの法則、ケプラーの第3法則、干渉 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_080",
+      "unit": "science.physics.em.current.charge",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+      "written": {
+        "modelAnswer": "電気量保存の法則",
+        "rubric": [
+          {
+            "point": "「電気量保存の法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "電気量保存の法則：電荷のやりとりの前後で電気量の総和は変わらないという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_081",
+      "unit": "science.physics.em.current.charge",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "抵抗に電流を流したときに発生する熱",
+      "choices": [
+        "ジュール熱",
+        "重心",
+        "電磁誘導",
+        "キルヒホッフの法則"
+      ],
+      "answerIndex": 0,
+      "explanation": "ジュール熱：抵抗に電流を流したときに発生する熱。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_082",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ジュール熱」の説明として正しいものは？",
+      "choices": [
+        "逆向きに進む同じ波が重なってできる、進まない波",
+        "交流の電圧や電流を、同じ電力を生じる直流の値で表したもの",
+        "結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象",
+        "抵抗に電流を流したときに発生する熱"
+      ],
+      "answerIndex": 3,
+      "explanation": "ジュール熱：抵抗に電流を流したときに発生する熱。 ほかの選択肢は 定常波、実効値、ブラッグ反射 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_083",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "抵抗に電流を流したときに発生する熱",
+      "written": {
+        "modelAnswer": "ジュール熱",
+        "rubric": [
+          {
+            "point": "「ジュール熱」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ジュール熱：抵抗に電流を流したときに発生する熱。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_084",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "交流の電圧や電流を、同じ電力を生じる直流の値で表したもの",
+      "choices": [
+        "万有引力",
+        "実効値",
+        "電子の比電荷",
+        "電気量保存の法則"
+      ],
+      "answerIndex": 1,
+      "explanation": "実効値：交流の電圧や電流を、同じ電力を生じる直流の値で表したもの。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_085",
+      "unit": "science.physics.em.current.ac",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「実効値」の説明として正しいものは？",
+      "choices": [
+        "交流の電圧や電流を、同じ電力を生じる直流の値で表したもの",
+        "物体が固有振動数と等しい振動数の外力で大きく振動する現象",
+        "光電効果が起こる最小の光の振動数",
+        "衝突前後の相対速度の大きさの比"
+      ],
+      "answerIndex": 0,
+      "explanation": "実効値：交流の電圧や電流を、同じ電力を生じる直流の値で表したもの。 ほかの選択肢は 反発係数、限界振動数、共鳴 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_086",
+      "unit": "science.physics.em.current.ac",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "交流の電圧や電流を、同じ電力を生じる直流の値で表したもの",
+      "written": {
+        "modelAnswer": "実効値",
+        "rubric": [
+          {
+            "point": "「実効値」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "実効値：交流の電圧や電流を、同じ電力を生じる直流の値で表したもの。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_087",
+      "unit": "science.physics.em.current.ac",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "電位が等しい点を連ねた面",
+      "choices": [
+        "レンツの法則",
+        "等電位面",
+        "自己誘導",
+        "電気量保存の法則"
+      ],
+      "answerIndex": 1,
+      "explanation": "等電位面：電位が等しい点を連ねた面。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_088",
+      "unit": "science.physics.em.field.potential",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「等電位面」の説明として正しいものは？",
+      "choices": [
+        "電位が等しい点を連ねた面",
+        "コイルを貫く磁束が変化すると、コイルに起電力が生じる現象",
+        "ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線",
+        "抵抗に電流を流したときに発生する熱"
+      ],
+      "answerIndex": 0,
+      "explanation": "等電位面：電位が等しい点を連ねた面。 ほかの選択肢は α線、ジュール熱、電磁誘導 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_089",
+      "unit": "science.physics.em.field.potential",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "電位が等しい点を連ねた面",
+      "written": {
+        "modelAnswer": "等電位面",
+        "rubric": [
+          {
+            "point": "「等電位面」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "等電位面：電位が等しい点を連ねた面。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_090",
+      "unit": "science.physics.em.field.potential",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則",
+      "choices": [
+        "熱効率",
+        "熱力学第一法則",
+        "キルヒホッフの法則",
+        "重ね合わせの原理"
+      ],
+      "answerIndex": 2,
+      "explanation": "キルヒホッフの法則：回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_091",
+      "unit": "science.physics.em.field.circuit",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「キルヒホッフの法則」の説明として正しいものは？",
+      "choices": [
+        "逆向きに進む同じ波が重なってできる、進まない波",
+        "コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象",
+        "回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則",
+        "電子などの粒子が示す波動性を表す波（ド・ブロイ波）"
+      ],
+      "answerIndex": 2,
+      "explanation": "キルヒホッフの法則：回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則。 ほかの選択肢は 自己誘導、物質波、定常波 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_092",
+      "unit": "science.physics.em.field.circuit",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則",
+      "written": {
+        "modelAnswer": "キルヒホッフの法則",
+        "rubric": [
+          {
+            "point": "「キルヒホッフの法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "キルヒホッフの法則：回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_093",
+      "unit": "science.physics.em.field.circuit",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "電流の向きと、そのまわりにできる磁場の向きの関係を表す法則",
+      "choices": [
+        "右ねじの法則",
+        "電気量保存の法則",
+        "キルヒホッフの法則",
+        "潜熱"
+      ],
+      "answerIndex": 0,
+      "explanation": "右ねじの法則：電流の向きと、そのまわりにできる磁場の向きの関係を表す法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_094",
+      "unit": "science.physics.em.magnetism.field",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「右ねじの法則」の説明として正しいものは？",
+      "choices": [
+        "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+        "電流の向きと、そのまわりにできる磁場の向きの関係を表す法則",
+        "衝突前後の相対速度の大きさの比",
+        "金属に光を当てると電子が飛び出す現象"
+      ],
+      "answerIndex": 1,
+      "explanation": "右ねじの法則：電流の向きと、そのまわりにできる磁場の向きの関係を表す法則。 ほかの選択肢は 反発係数、電気量保存の法則、光電効果 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_095",
+      "unit": "science.physics.em.magnetism.field",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "電流の向きと、そのまわりにできる磁場の向きの関係を表す法則",
+      "written": {
+        "modelAnswer": "右ねじの法則",
+        "rubric": [
+          {
+            "point": "「右ねじの法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "右ねじの法則：電流の向きと、そのまわりにできる磁場の向きの関係を表す法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_096",
+      "unit": "science.physics.em.magnetism.field",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "磁場中を運動する荷電粒子が受ける力",
+      "choices": [
+        "干渉",
+        "ローレンツ力",
+        "屈折",
+        "電磁誘導"
+      ],
+      "answerIndex": 1,
+      "explanation": "ローレンツ力：磁場中を運動する荷電粒子が受ける力。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_097",
+      "unit": "science.physics.em.magnetism.force",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ローレンツ力」の説明として正しいものは？",
+      "choices": [
+        "屈折率の大きい媒質から小さい媒質へ進む光が、境界ですべて反射される現象",
+        "音源や観測者が動くことで、聞こえる音の振動数が変わる現象",
+        "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+        "磁場中を運動する荷電粒子が受ける力"
+      ],
+      "answerIndex": 3,
+      "explanation": "ローレンツ力：磁場中を運動する荷電粒子が受ける力。 ほかの選択肢は ドップラー効果、電気量保存の法則、全反射 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_098",
+      "unit": "science.physics.em.magnetism.force",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "磁場中を運動する荷電粒子が受ける力",
+      "written": {
+        "modelAnswer": "ローレンツ力",
+        "rubric": [
+          {
+            "point": "「ローレンツ力」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ローレンツ力：磁場中を運動する荷電粒子が受ける力。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_099",
+      "unit": "science.physics.em.magnetism.force",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "コイルを貫く磁束が変化すると、コイルに起電力が生じる現象",
+      "choices": [
+        "電磁誘導",
+        "ケプラーの第3法則",
+        "右ねじの法則",
+        "横波"
+      ],
+      "answerIndex": 0,
+      "explanation": "電磁誘導：コイルを貫く磁束が変化すると、コイルに起電力が生じる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_100",
+      "unit": "science.physics.em.magnetism.induction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「電磁誘導」の説明として正しいものは？",
+      "choices": [
+        "抵抗に電流を流したときに発生する熱",
+        "金属に光を当てると電子が飛び出す現象",
+        "ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線",
+        "コイルを貫く磁束が変化すると、コイルに起電力が生じる現象"
+      ],
+      "answerIndex": 3,
+      "explanation": "電磁誘導：コイルを貫く磁束が変化すると、コイルに起電力が生じる現象。 ほかの選択肢は α線、ジュール熱、光電効果 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_101",
+      "unit": "science.physics.em.magnetism.induction",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "コイルを貫く磁束が変化すると、コイルに起電力が生じる現象",
+      "written": {
+        "modelAnswer": "電磁誘導",
+        "rubric": [
+          {
+            "point": "「電磁誘導」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "電磁誘導：コイルを貫く磁束が変化すると、コイルに起電力が生じる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_102",
+      "unit": "science.physics.em.magnetism.induction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "誘導電流は、磁束の変化をさまたげる向きに流れるという法則",
+      "choices": [
+        "重ね合わせの原理",
+        "レンツの法則",
+        "熱力学第一法則",
+        "作用・反作用の法則"
+      ],
+      "answerIndex": 1,
+      "explanation": "レンツの法則：誘導電流は、磁束の変化をさまたげる向きに流れるという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_103",
+      "unit": "science.physics.em.magnetism.induction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「レンツの法則」の説明として正しいものは？",
+      "choices": [
+        "原子核から放出される電子の流れ",
+        "逆向きに進む同じ波が重なってできる、進まない波",
+        "誘導電流は、磁束の変化をさまたげる向きに流れるという法則",
+        "熱機関が得た熱量のうち、仕事に変わった割合"
+      ],
+      "answerIndex": 2,
+      "explanation": "レンツの法則：誘導電流は、磁束の変化をさまたげる向きに流れるという法則。 ほかの選択肢は 熱効率、定常波、β線 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_104",
+      "unit": "science.physics.em.magnetism.induction",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "誘導電流は、磁束の変化をさまたげる向きに流れるという法則",
+      "written": {
+        "modelAnswer": "レンツの法則",
+        "rubric": [
+          {
+            "point": "「レンツの法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "レンツの法則：誘導電流は、磁束の変化をさまたげる向きに流れるという法則。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_105",
+      "unit": "science.physics.em.magnetism.induction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象",
+      "choices": [
+        "反発係数",
+        "熱力学第一法則",
+        "自己誘導",
+        "右ねじの法則"
+      ],
+      "answerIndex": 2,
+      "explanation": "自己誘導：コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_106",
+      "unit": "science.physics.em.magnetism.inductance",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「自己誘導」の説明として正しいものは？",
+      "choices": [
+        "コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象",
+        "空気抵抗と重力がつり合い、一定になった落下の速さ",
+        "回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則",
+        "電位が等しい点を連ねた面"
+      ],
+      "answerIndex": 0,
+      "explanation": "自己誘導：コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象。 ほかの選択肢は キルヒホッフの法則、終端速度、等電位面 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_107",
+      "unit": "science.physics.em.magnetism.inductance",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象",
+      "written": {
+        "modelAnswer": "自己誘導",
+        "rubric": [
+          {
+            "point": "「自己誘導」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "自己誘導：コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_108",
+      "unit": "science.physics.em.magnetism.inductance",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "電磁誘導を利用して交流の電圧を変える装置",
+      "choices": [
+        "変圧器",
+        "単振動",
+        "横波",
+        "エネルギー準位"
+      ],
+      "answerIndex": 0,
+      "explanation": "変圧器：電磁誘導を利用して交流の電圧を変える装置。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_109",
+      "unit": "science.physics.em.magnetism.ac",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「変圧器」の説明として正しいものは？",
+      "choices": [
+        "回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則",
+        "電子などの粒子が示す波動性を表す波（ド・ブロイ波）",
+        "2つの波が出会うと、変位がたし合わされるという原理",
+        "電磁誘導を利用して交流の電圧を変える装置"
+      ],
+      "answerIndex": 3,
+      "explanation": "変圧器：電磁誘導を利用して交流の電圧を変える装置。 ほかの選択肢は 重ね合わせの原理、キルヒホッフの法則、物質波 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_110",
+      "unit": "science.physics.em.magnetism.ac",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "電磁誘導を利用して交流の電圧を変える装置",
+      "written": {
+        "modelAnswer": "変圧器",
+        "rubric": [
+          {
+            "point": "「変圧器」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "変圧器：電磁誘導を利用して交流の電圧を変える装置。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_111",
+      "unit": "science.physics.em.magnetism.ac",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "電子の電気量の大きさを質量で割った値",
+      "choices": [
+        "電子の比電荷",
+        "変圧器",
+        "ドップラー効果",
+        "横波"
+      ],
+      "answerIndex": 0,
+      "explanation": "電子の比電荷：電子の電気量の大きさを質量で割った値。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_112",
+      "unit": "science.physics.atom.quantum.electron",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「電子の比電荷」の説明として正しいものは？",
+      "choices": [
+        "媒質の振動方向が波の進行方向と平行な波（疎密波）",
+        "電子の電気量の大きさを質量で割った値",
+        "物体Aが物体Bに力を加えると、BもAに同じ大きさで逆向きの力を加えるという法則",
+        "空気抵抗と重力がつり合い、一定になった落下の速さ"
+      ],
+      "answerIndex": 1,
+      "explanation": "電子の比電荷：電子の電気量の大きさを質量で割った値。 ほかの選択肢は 終端速度、縦波、作用・反作用の法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_113",
+      "unit": "science.physics.atom.quantum.electron",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "電子の電気量の大きさを質量で割った値",
+      "written": {
+        "modelAnswer": "電子の比電荷",
+        "rubric": [
+          {
+            "point": "「電子の比電荷」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "電子の比電荷：電子の電気量の大きさを質量で割った値。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_114",
+      "unit": "science.physics.atom.quantum.electron",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "金属に光を当てると電子が飛び出す現象",
+      "choices": [
+        "断熱変化",
+        "干渉",
+        "光電効果",
+        "実効値"
+      ],
+      "answerIndex": 2,
+      "explanation": "光電効果：金属に光を当てると電子が飛び出す現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_115",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「光電効果」の説明として正しいものは？",
+      "choices": [
+        "原子核の質量が、構成する核子の質量の和より小さいこと",
+        "コイル自身を流れる電流の変化によって、そのコイルに起電力が生じる現象",
+        "金属に光を当てると電子が飛び出す現象",
+        "陽子や中性子を構成する素粒子"
+      ],
+      "answerIndex": 2,
+      "explanation": "光電効果：金属に光を当てると電子が飛び出す現象。 ほかの選択肢は 質量欠損、クォーク、自己誘導 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_116",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "金属に光を当てると電子が飛び出す現象",
+      "written": {
+        "modelAnswer": "光電効果",
+        "rubric": [
+          {
+            "point": "「光電効果」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "光電効果：金属に光を当てると電子が飛び出す現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_117",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "光電効果が起こる最小の光の振動数",
+      "choices": [
+        "光電効果",
+        "限界振動数",
+        "α線",
+        "熱効率"
+      ],
+      "answerIndex": 1,
+      "explanation": "限界振動数：光電効果が起こる最小の光の振動数。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_118",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「限界振動数」の説明として正しいものは？",
+      "choices": [
+        "力がはたらかなければ、物体は静止または等速直線運動を続けるという法則",
+        "ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線",
+        "磁場中を運動する荷電粒子が受ける力",
+        "光電効果が起こる最小の光の振動数"
+      ],
+      "answerIndex": 3,
+      "explanation": "限界振動数：光電効果が起こる最小の光の振動数。 ほかの選択肢は ローレンツ力、α線、慣性の法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_119",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "光電効果が起こる最小の光の振動数",
+      "written": {
+        "modelAnswer": "限界振動数",
+        "rubric": [
+          {
+            "point": "「限界振動数」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "限界振動数：光電効果が起こる最小の光の振動数。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_120",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象",
+      "choices": [
+        "干渉",
+        "ブラッグ反射",
+        "単振動",
+        "自己誘導"
+      ],
+      "answerIndex": 1,
+      "explanation": "ブラッグ反射：結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_121",
+      "unit": "science.physics.atom.quantum.xray",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ブラッグ反射」の説明として正しいものは？",
+      "choices": [
+        "結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象",
+        "レンズの光軸に平行な光線が屈折後に集まる点",
+        "回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則",
+        "等速円運動の正射影として表される往復運動"
+      ],
+      "answerIndex": 0,
+      "explanation": "ブラッグ反射：結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象。 ほかの選択肢は キルヒホッフの法則、焦点、単振動 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_122",
+      "unit": "science.physics.atom.quantum.xray",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象",
+      "written": {
+        "modelAnswer": "ブラッグ反射",
+        "rubric": [
+          {
+            "point": "「ブラッグ反射」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ブラッグ反射：結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_123",
+      "unit": "science.physics.atom.quantum.xray",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "電子などの粒子が示す波動性を表す波（ド・ブロイ波）",
+      "choices": [
+        "終端速度",
+        "質量欠損",
+        "自己誘導",
+        "物質波"
+      ],
+      "answerIndex": 3,
+      "explanation": "物質波：電子などの粒子が示す波動性を表す波（ド・ブロイ波）。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_124",
+      "unit": "science.physics.atom.quantum.wave",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「物質波」の説明として正しいものは？",
+      "choices": [
+        "熱機関が得た熱量のうち、仕事に変わった割合",
+        "波長が非常に短い電磁波で、透過力が強い放射線",
+        "電子などの粒子が示す波動性を表す波（ド・ブロイ波）",
+        "衝突前後の相対速度の大きさの比"
+      ],
+      "answerIndex": 2,
+      "explanation": "物質波：電子などの粒子が示す波動性を表す波（ド・ブロイ波）。 ほかの選択肢は 熱効率、γ線、反発係数 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_125",
+      "unit": "science.physics.atom.quantum.wave",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "電子などの粒子が示す波動性を表す波（ド・ブロイ波）",
+      "written": {
+        "modelAnswer": "物質波",
+        "rubric": [
+          {
+            "point": "「物質波」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "物質波：電子などの粒子が示す波動性を表す波（ド・ブロイ波）。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_126",
+      "unit": "science.physics.atom.quantum.wave",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "原子内の電子がとりうるとびとびのエネルギーの値",
+      "choices": [
+        "単振動",
+        "エネルギー準位",
+        "定常波",
+        "ブラッグ反射"
+      ],
+      "answerIndex": 1,
+      "explanation": "エネルギー準位：原子内の電子がとりうるとびとびのエネルギーの値。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_127",
+      "unit": "science.physics.atom.nucleus.bohr",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「エネルギー準位」の説明として正しいものは？",
+      "choices": [
+        "質量をもつすべての物体の間にはたらく引力",
+        "レンズの光軸に平行な光線が屈折後に集まる点",
+        "空気抵抗と重力がつり合い、一定になった落下の速さ",
+        "原子内の電子がとりうるとびとびのエネルギーの値"
+      ],
+      "answerIndex": 3,
+      "explanation": "エネルギー準位：原子内の電子がとりうるとびとびのエネルギーの値。 ほかの選択肢は 焦点、終端速度、万有引力 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_128",
+      "unit": "science.physics.atom.nucleus.bohr",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "原子内の電子がとりうるとびとびのエネルギーの値",
+      "written": {
+        "modelAnswer": "エネルギー準位",
+        "rubric": [
+          {
+            "point": "「エネルギー準位」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "エネルギー準位：原子内の電子がとりうるとびとびのエネルギーの値。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_129",
+      "unit": "science.physics.atom.nucleus.bohr",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線",
+      "choices": [
+        "α線",
+        "共鳴",
+        "重心",
+        "万有引力"
+      ],
+      "answerIndex": 0,
+      "explanation": "α線：ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_130",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「α線」の説明として正しいものは？",
+      "choices": [
+        "物体の各部分にはたらく重力の合力の作用点",
+        "惑星の公転周期の2乗が、軌道の長半径の3乗に比例するという法則",
+        "逆向きに進む同じ波が重なってできる、進まない波",
+        "ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線"
+      ],
+      "answerIndex": 3,
+      "explanation": "α線：ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線。 ほかの選択肢は ケプラーの第3法則、重心、定常波 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_131",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線",
+      "written": {
+        "modelAnswer": "α線",
+        "rubric": [
+          {
+            "point": "「α線」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "α線：ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_132",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "原子核から放出される電子の流れ",
+      "choices": [
+        "核分裂",
+        "自己誘導",
+        "β線",
+        "慣性力"
+      ],
+      "answerIndex": 2,
+      "explanation": "β線：原子核から放出される電子の流れ。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_133",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「β線」の説明として正しいものは？",
+      "choices": [
+        "電子の電気量の大きさを質量で割った値",
+        "原子核から放出される電子の流れ",
+        "等速円運動の正射影として表される往復運動",
+        "原子核の質量が、構成する核子の質量の和より小さいこと"
+      ],
+      "answerIndex": 1,
+      "explanation": "β線：原子核から放出される電子の流れ。 ほかの選択肢は 電子の比電荷、単振動、質量欠損 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_134",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "原子核から放出される電子の流れ",
+      "written": {
+        "modelAnswer": "β線",
+        "rubric": [
+          {
+            "point": "「β線」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "β線：原子核から放出される電子の流れ。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_135",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "波長が非常に短い電磁波で、透過力が強い放射線",
+      "choices": [
+        "γ線",
+        "焦点",
+        "全反射",
+        "絶対温度"
+      ],
+      "answerIndex": 0,
+      "explanation": "γ線：波長が非常に短い電磁波で、透過力が強い放射線。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_136",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「γ線」の説明として正しいものは？",
+      "choices": [
+        "原子核から放出される電子の流れ",
+        "波長が非常に短い電磁波で、透過力が強い放射線",
+        "回路の分岐点での電流の和と、閉回路での電圧の関係を表す法則",
+        "電位が等しい点を連ねた面"
+      ],
+      "answerIndex": 1,
+      "explanation": "γ線：波長が非常に短い電磁波で、透過力が強い放射線。 ほかの選択肢は 等電位面、キルヒホッフの法則、β線 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_137",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "波長が非常に短い電磁波で、透過力が強い放射線",
+      "written": {
+        "modelAnswer": "γ線",
+        "rubric": [
+          {
+            "point": "「γ線」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "γ線：波長が非常に短い電磁波で、透過力が強い放射線。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_138",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "重い原子核が分裂して、より軽い原子核になる反応",
+      "choices": [
+        "核分裂",
+        "電子の比電荷",
+        "断熱変化",
+        "電気量保存の法則"
+      ],
+      "answerIndex": 0,
+      "explanation": "核分裂：重い原子核が分裂して、より軽い原子核になる反応。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_139",
+      "unit": "science.physics.atom.nucleus.reaction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「核分裂」の説明として正しいものは？",
+      "choices": [
+        "光が屈折するとき、波長によって屈折率が異なり色に分かれる現象",
+        "重い原子核が分裂して、より軽い原子核になる反応",
+        "物体Aが物体Bに力を加えると、BもAに同じ大きさで逆向きの力を加えるという法則",
+        "磁場中を運動する荷電粒子が受ける力"
+      ],
+      "answerIndex": 1,
+      "explanation": "核分裂：重い原子核が分裂して、より軽い原子核になる反応。 ほかの選択肢は ローレンツ力、分散、作用・反作用の法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_140",
+      "unit": "science.physics.atom.nucleus.reaction",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "重い原子核が分裂して、より軽い原子核になる反応",
+      "written": {
+        "modelAnswer": "核分裂",
+        "rubric": [
+          {
+            "point": "「核分裂」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "核分裂：重い原子核が分裂して、より軽い原子核になる反応。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_141",
+      "unit": "science.physics.atom.nucleus.reaction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "原子核の質量が、構成する核子の質量の和より小さいこと",
+      "choices": [
+        "熱力学第一法則",
+        "質量欠損",
+        "慣性力",
+        "単振動"
+      ],
+      "answerIndex": 1,
+      "explanation": "質量欠損：原子核の質量が、構成する核子の質量の和より小さいこと。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_142",
+      "unit": "science.physics.atom.nucleus.reaction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「質量欠損」の説明として正しいものは？",
+      "choices": [
+        "ヘリウム原子核の流れで、電離作用が強く透過力が弱い放射線",
+        "結晶にX線を当てたとき、特定の条件で反射X線が強め合う現象",
+        "原子核の質量が、構成する核子の質量の和より小さいこと",
+        "電磁誘導を利用して交流の電圧を変える装置"
+      ],
+      "answerIndex": 2,
+      "explanation": "質量欠損：原子核の質量が、構成する核子の質量の和より小さいこと。 ほかの選択肢は ブラッグ反射、変圧器、α線 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_143",
+      "unit": "science.physics.atom.nucleus.reaction",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "原子核の質量が、構成する核子の質量の和より小さいこと",
+      "written": {
+        "modelAnswer": "質量欠損",
+        "rubric": [
+          {
+            "point": "「質量欠損」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "質量欠損：原子核の質量が、構成する核子の質量の和より小さいこと。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_144",
+      "unit": "science.physics.atom.nucleus.reaction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "陽子や中性子を構成する素粒子",
+      "choices": [
+        "クォーク",
+        "熱力学第一法則",
+        "ジュール熱",
+        "万有引力"
+      ],
+      "answerIndex": 0,
+      "explanation": "クォーク：陽子や中性子を構成する素粒子。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_145",
+      "unit": "science.physics.atom.nucleus.particle",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「クォーク」の説明として正しいものは？",
+      "choices": [
+        "状態変化のために使われ、温度変化を起こさない熱",
+        "電荷のやりとりの前後で電気量の総和は変わらないという法則",
+        "陽子や中性子を構成する素粒子",
+        "コイルを貫く磁束が変化すると、コイルに起電力が生じる現象"
+      ],
+      "answerIndex": 2,
+      "explanation": "クォーク：陽子や中性子を構成する素粒子。 ほかの選択肢は 電磁誘導、電気量保存の法則、潜熱 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_146",
+      "unit": "science.physics.atom.nucleus.particle",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "陽子や中性子を構成する素粒子",
+      "written": {
+        "modelAnswer": "クォーク",
+        "rubric": [
+          {
+            "point": "「クォーク」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "クォーク：陽子や中性子を構成する素粒子。",
+      "category": "knowledge",
+      "id": "science_gd_phys_term_147",
+      "unit": "science.physics.atom.nucleus.particle",
+      "unitLocked": true
+    }
+  ]
+}

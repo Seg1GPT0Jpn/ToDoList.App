@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_work",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "41 N の力で物体を力の向きに 10 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 410.0,
+        "tolerance": 4.100000001,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 41×10 = 410。",
+      "id": "science_gd_work_001",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "264 J の仕事を 10 s でした。仕事率は何 W か。",
+      "numeric": {
+        "value": 26.4,
+        "tolerance": 0.26400000100000004,
+        "unit": "W"
+      },
+      "explanation": "P = W/t = 264/10 = 26.4。",
+      "id": "science_gd_work_002",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "38 N の力で物体を力の向きに 17 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 646.0,
+        "tolerance": 6.460000001,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 38×17 = 646。",
+      "id": "science_gd_work_003",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "50 J の仕事を 5 s でした。仕事率は何 W か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "W"
+      },
+      "explanation": "P = W/t = 50/5 = 10。",
+      "id": "science_gd_work_004",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "25 N の力で物体を力の向きに 16 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 400.0,
+        "tolerance": 4.000000001,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 25×16 = 400。",
+      "id": "science_gd_work_005",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "39 N の力で物体を力の向きに 7 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 273.0,
+        "tolerance": 2.730000001,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 39×7 = 273。",
+      "id": "science_gd_work_006",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "520 J の仕事を 4 s でした。仕事率は何 W か。",
+      "numeric": {
+        "value": 130.0,
+        "tolerance": 1.3000000010000001,
+        "unit": "W"
+      },
+      "explanation": "P = W/t = 520/4 = 130。",
+      "id": "science_gd_work_007",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "66 J の仕事を 2 s でした。仕事率は何 W か。",
+      "numeric": {
+        "value": 33.0,
+        "tolerance": 0.33000000100000004,
+        "unit": "W"
+      },
+      "explanation": "P = W/t = 66/2 = 33。",
+      "id": "science_gd_work_008",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5 N の力で物体を力の向きに 3 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 15.0,
+        "tolerance": 0.150000001,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 5×3 = 15。",
+      "id": "science_gd_work_009",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "450 J の仕事を 10 s でした。仕事率は何 W か。",
+      "numeric": {
+        "value": 45.0,
+        "tolerance": 0.45000000100000004,
+        "unit": "W"
+      },
+      "explanation": "P = W/t = 450/10 = 45。",
+      "id": "science_gd_work_010",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "13 N の力で物体を力の向きに 3 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 39.0,
+        "tolerance": 0.39000000100000004,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 13×3 = 39。",
+      "id": "science_gd_work_011",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "32 N の力で物体を力の向きに 11 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 352.0,
+        "tolerance": 3.520000001,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 32×11 = 352。",
+      "id": "science_gd_work_012",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "740 J の仕事を 5 s でした。仕事率は何 W か。",
+      "numeric": {
+        "value": 148.0,
+        "tolerance": 1.480000001,
+        "unit": "W"
+      },
+      "explanation": "P = W/t = 740/5 = 148。",
+      "id": "science_gd_work_013",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "24 J の仕事を 5 s でした。仕事率は何 W か。",
+      "numeric": {
+        "value": 4.8,
+        "tolerance": 0.048000001,
+        "unit": "W"
+      },
+      "explanation": "P = W/t = 24/5 = 4.8。",
+      "id": "science_gd_work_014",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "16 N の力で物体を力の向きに 18 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 288.0,
+        "tolerance": 2.880000001,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 16×18 = 288。",
+      "id": "science_gd_work_015",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "49 N の力で物体を力の向きに 16 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 784.0,
+        "tolerance": 7.840000001,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 49×16 = 784。",
+      "id": "science_gd_work_016",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "46 N の力で物体を力の向きに 4 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 184.0,
+        "tolerance": 1.8400000010000002,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 46×4 = 184。",
+      "id": "science_gd_work_017",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "39 N の力で物体を力の向きに 3 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 117.0,
+        "tolerance": 1.170000001,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 39×3 = 117。",
+      "id": "science_gd_work_018",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "31 N の力で物体を力の向きに 17 m 動かした。仕事は何 J か。",
+      "numeric": {
+        "value": 527.0,
+        "tolerance": 5.2700000010000005,
+        "unit": "J"
+      },
+      "explanation": "W = Fx = 31×17 = 527。",
+      "id": "science_gd_work_019",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "672 J の仕事を 10 s でした。仕事率は何 W か。",
+      "numeric": {
+        "value": 67.2,
+        "tolerance": 0.672000001,
+        "unit": "W"
+      },
+      "explanation": "P = W/t = 672/10 = 67.2。",
+      "id": "science_gd_work_020",
+      "unit": "science.physics.mechanics.energy.work",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

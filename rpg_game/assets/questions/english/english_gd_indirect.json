@@ -1,0 +1,4254 @@
+{
+  "setId": "english_gd_indirect",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where he (   ) the piano?",
+      "choices": [
+        "practices",
+        "does practice"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_001",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where he (   ) the piano?",
+      "choices": [
+        "does practice",
+        "practiced",
+        "practicing",
+        "practices"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_002",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼がどこでピアノを練習するか知っていますか。",
+      "cloze": {
+        "text": "Do you know where he [1] the piano?",
+        "blanks": [
+          [
+            "practices",
+            "Practices"
+          ]
+        ]
+      },
+      "explanation": "答え：practices。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_003",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼がどこでピアノを練習するか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "he",
+          "practices",
+          "the piano"
+        ]
+      },
+      "explanation": "Do you know where he practices the piano?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_004",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼がどこでピアノを練習するか知っていますか。",
+      "choices": [
+        "Do you know where he does practice the piano?",
+        "Do you know where he practices the piano?",
+        "Do you know where he practiced the piano?",
+        "Do you know where he practicing the piano?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_005",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Ken (   ) the room?",
+      "choices": [
+        "does clean",
+        "cleans"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_006",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Ken (   ) the room?",
+      "choices": [
+        "cleaning",
+        "does clean",
+        "cleans",
+        "cleaned"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_007",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンがどこで部屋をそうじするか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Ken [1] the room?",
+        "blanks": [
+          [
+            "cleans",
+            "Cleans"
+          ]
+        ]
+      },
+      "explanation": "答え：cleans。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_008",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンがどこで部屋をそうじするか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Ken",
+          "cleans",
+          "the room"
+        ]
+      },
+      "explanation": "Do you know where Ken cleans the room?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_009",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンがどこで部屋をそうじするか知っていますか。",
+      "choices": [
+        "Do you know where Ken cleaning the room?",
+        "Do you know where Ken cleans the room?",
+        "Do you know where Ken cleaned the room?",
+        "Do you know where Ken does clean the room?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_010",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where they (   ) a letter?",
+      "choices": [
+        "write",
+        "do write"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_011",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where they (   ) a letter?",
+      "choices": [
+        "write",
+        "writing",
+        "wrote",
+        "do write"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_012",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らがどこで手紙を書くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where they [1] a letter?",
+        "blanks": [
+          [
+            "write",
+            "Write"
+          ]
+        ]
+      },
+      "explanation": "答え：write。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_013",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らがどこで手紙を書くか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "they",
+          "write",
+          "a letter"
+        ]
+      },
+      "explanation": "Do you know where they write a letter?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_014",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らがどこで手紙を書くか知っていますか。",
+      "choices": [
+        "Do you know where they wrote a letter?",
+        "Do you know where they write a letter?",
+        "Do you know where they writing a letter?",
+        "Do you know where they do write a letter?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_015",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where she (   ) in the park?",
+      "choices": [
+        "does run",
+        "runs"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_016",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where she (   ) in the park?",
+      "choices": [
+        "does run",
+        "runs",
+        "running",
+        "ran"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_017",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女がどこで公園で走るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where she [1] in the park?",
+        "blanks": [
+          [
+            "runs",
+            "Runs"
+          ]
+        ]
+      },
+      "explanation": "答え：runs。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_018",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女がどこで公園で走るか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "she",
+          "runs",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "Do you know where she runs in the park?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_019",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女がどこで公園で走るか知っていますか。",
+      "choices": [
+        "Do you know where she runs in the park?",
+        "Do you know where she running in the park?",
+        "Do you know where she does run in the park?",
+        "Do you know where she ran in the park?"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_020",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Tom and Ken (   ) pictures?",
+      "choices": [
+        "do take",
+        "take"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_021",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Tom and Ken (   ) pictures?",
+      "choices": [
+        "do take",
+        "took",
+        "taking",
+        "take"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_022",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンがどこで写真をとるか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Tom and Ken [1] pictures?",
+        "blanks": [
+          [
+            "take",
+            "Take"
+          ]
+        ]
+      },
+      "explanation": "答え：take。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_023",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンがどこで写真をとるか知っていますか。",
+      "order": {
+        "items": [
+          "Do you",
+          "know",
+          "where",
+          "Tom",
+          "and",
+          "Ken",
+          "take",
+          "pictures"
+        ]
+      },
+      "explanation": "Do you know where Tom and Ken take pictures?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_024",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンがどこで写真をとるか知っていますか。",
+      "choices": [
+        "Do you know where Tom and Ken do take pictures?",
+        "Do you know where Tom and Ken took pictures?",
+        "Do you know where Tom and Ken take pictures?",
+        "Do you know where Tom and Ken taking pictures?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_025",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Tom and Ken (   ) English?",
+      "choices": [
+        "study",
+        "do study"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_026",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Tom and Ken (   ) English?",
+      "choices": [
+        "studied",
+        "studying",
+        "study",
+        "do study"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_027",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンがどこで英語を勉強するか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Tom and Ken [1] English?",
+        "blanks": [
+          [
+            "study",
+            "Study"
+          ]
+        ]
+      },
+      "explanation": "答え：study。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_028",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンがどこで英語を勉強するか知っていますか。",
+      "order": {
+        "items": [
+          "Do you",
+          "know",
+          "where",
+          "Tom",
+          "and",
+          "Ken",
+          "study",
+          "English"
+        ]
+      },
+      "explanation": "Do you know where Tom and Ken study English?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_029",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンがどこで英語を勉強するか知っていますか。",
+      "choices": [
+        "Do you know where Tom and Ken studied English?",
+        "Do you know where Tom and Ken study English?",
+        "Do you know where Tom and Ken studying English?",
+        "Do you know where Tom and Ken do study English?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_030",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where they (   ) milk?",
+      "choices": [
+        "do drink",
+        "drink"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_031",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where they (   ) milk?",
+      "choices": [
+        "drank",
+        "do drink",
+        "drink",
+        "drinking"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_032",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らがどこで牛乳を飲むか知っていますか。",
+      "cloze": {
+        "text": "Do you know where they [1] milk?",
+        "blanks": [
+          [
+            "drink",
+            "Drink"
+          ]
+        ]
+      },
+      "explanation": "答え：drink。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_033",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らがどこで牛乳を飲むか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "they",
+          "drink",
+          "milk"
+        ]
+      },
+      "explanation": "Do you know where they drink milk?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_034",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らがどこで牛乳を飲むか知っていますか。",
+      "choices": [
+        "Do you know where they drink milk?",
+        "Do you know where they drank milk?",
+        "Do you know where they do drink milk?",
+        "Do you know where they drinking milk?"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_035",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where she (   ) a movie?",
+      "choices": [
+        "does see",
+        "sees"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_036",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where she (   ) a movie?",
+      "choices": [
+        "seeing",
+        "saw",
+        "sees",
+        "does see"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_037",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女がどこで映画を見るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where she [1] a movie?",
+        "blanks": [
+          [
+            "sees",
+            "Sees"
+          ]
+        ]
+      },
+      "explanation": "答え：sees。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_038",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女がどこで映画を見るか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "she",
+          "sees",
+          "a movie"
+        ]
+      },
+      "explanation": "Do you know where she sees a movie?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_039",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女がどこで映画を見るか知っていますか。",
+      "choices": [
+        "Do you know where she saw a movie?",
+        "Do you know where she seeing a movie?",
+        "Do you know where she does see a movie?",
+        "Do you know where she sees a movie?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_040",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Yuki (   ) the piano?",
+      "choices": [
+        "practices",
+        "does practice"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_041",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Yuki (   ) the piano?",
+      "choices": [
+        "does practice",
+        "practiced",
+        "practicing",
+        "practices"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_042",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキがどこでピアノを練習するか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Yuki [1] the piano?",
+        "blanks": [
+          [
+            "practices",
+            "Practices"
+          ]
+        ]
+      },
+      "explanation": "答え：practices。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_043",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキがどこでピアノを練習するか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Yuki",
+          "practices",
+          "the piano"
+        ]
+      },
+      "explanation": "Do you know where Yuki practices the piano?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_044",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキがどこでピアノを練習するか知っていますか。",
+      "choices": [
+        "Do you know where Yuki practicing the piano?",
+        "Do you know where Yuki does practice the piano?",
+        "Do you know where Yuki practices the piano?",
+        "Do you know where Yuki practiced the piano?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_045",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where she (   ) a letter?",
+      "choices": [
+        "does write",
+        "writes"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_046",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where she (   ) a letter?",
+      "choices": [
+        "writes",
+        "wrote",
+        "writing",
+        "does write"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_047",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女がどこで手紙を書くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where she [1] a letter?",
+        "blanks": [
+          [
+            "writes",
+            "Writes"
+          ]
+        ]
+      },
+      "explanation": "答え：writes。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_048",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女がどこで手紙を書くか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "she",
+          "writes",
+          "a letter"
+        ]
+      },
+      "explanation": "Do you know where she writes a letter?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_049",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女がどこで手紙を書くか知っていますか。",
+      "choices": [
+        "Do you know where she does write a letter?",
+        "Do you know where she writing a letter?",
+        "Do you know where she writes a letter?",
+        "Do you know where she wrote a letter?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_050",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Yuki (   ) a picture?",
+      "choices": [
+        "does draw",
+        "draws"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_051",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Yuki (   ) a picture?",
+      "choices": [
+        "drawing",
+        "does draw",
+        "draws",
+        "drew"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_052",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキがどこで絵をかくか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Yuki [1] a picture?",
+        "blanks": [
+          [
+            "draws",
+            "Draws"
+          ]
+        ]
+      },
+      "explanation": "答え：draws。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_053",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキがどこで絵をかくか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Yuki",
+          "draws",
+          "a picture"
+        ]
+      },
+      "explanation": "Do you know where Yuki draws a picture?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_054",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキがどこで絵をかくか知っていますか。",
+      "choices": [
+        "Do you know where Yuki drew a picture?",
+        "Do you know where Yuki draws a picture?",
+        "Do you know where Yuki drawing a picture?",
+        "Do you know where Yuki does draw a picture?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_055",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where she (   ) to the library?",
+      "choices": [
+        "does go",
+        "goes"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_056",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where she (   ) to the library?",
+      "choices": [
+        "goes",
+        "going",
+        "does go",
+        "went"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_057",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女がどこで図書館に行くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where she [1] to the library?",
+        "blanks": [
+          [
+            "goes",
+            "Goes"
+          ]
+        ]
+      },
+      "explanation": "答え：goes。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_058",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女がどこで図書館に行くか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "she",
+          "goes",
+          "to the",
+          "library"
+        ]
+      },
+      "explanation": "Do you know where she goes to the library?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_059",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女がどこで図書館に行くか知っていますか。",
+      "choices": [
+        "Do you know where she going to the library?",
+        "Do you know where she goes to the library?",
+        "Do you know where she does go to the library?",
+        "Do you know where she went to the library?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_060",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Ken (   ) Kyoto?",
+      "choices": [
+        "visits",
+        "does visit"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_061",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Ken (   ) Kyoto?",
+      "choices": [
+        "visited",
+        "visits",
+        "does visit",
+        "visiting"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_062",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンがどこで京都を訪れるか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Ken [1] Kyoto?",
+        "blanks": [
+          [
+            "visits",
+            "Visits"
+          ]
+        ]
+      },
+      "explanation": "答え：visits。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_063",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンがどこで京都を訪れるか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Ken",
+          "visits",
+          "Kyoto"
+        ]
+      },
+      "explanation": "Do you know where Ken visits Kyoto?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_064",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンがどこで京都を訪れるか知っていますか。",
+      "choices": [
+        "Do you know where Ken visits Kyoto?",
+        "Do you know where Ken visited Kyoto?",
+        "Do you know where Ken does visit Kyoto?",
+        "Do you know where Ken visiting Kyoto?"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_065",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where we (   ) pictures?",
+      "choices": [
+        "do take",
+        "take"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_066",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where we (   ) pictures?",
+      "choices": [
+        "take",
+        "took",
+        "do take",
+        "taking"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_067",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちがどこで写真をとるか知っていますか。",
+      "cloze": {
+        "text": "Do you know where we [1] pictures?",
+        "blanks": [
+          [
+            "take",
+            "Take"
+          ]
+        ]
+      },
+      "explanation": "答え：take。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_068",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちがどこで写真をとるか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "we",
+          "take",
+          "pictures"
+        ]
+      },
+      "explanation": "Do you know where we take pictures?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_069",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちがどこで写真をとるか知っていますか。",
+      "choices": [
+        "Do you know where we took pictures?",
+        "Do you know where we taking pictures?",
+        "Do you know where we do take pictures?",
+        "Do you know where we take pictures?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_070",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where my brother (   ) the teacher?",
+      "choices": [
+        "does help",
+        "helps"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_071",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where my brother (   ) the teacher?",
+      "choices": [
+        "helped",
+        "helping",
+        "does help",
+        "helps"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_072",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄がどこで先生を手伝うか知っていますか。",
+      "cloze": {
+        "text": "Do you know where my brother [1] the teacher?",
+        "blanks": [
+          [
+            "helps",
+            "Helps"
+          ]
+        ]
+      },
+      "explanation": "答え：helps。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_073",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄がどこで先生を手伝うか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "my brother",
+          "helps",
+          "the teacher"
+        ]
+      },
+      "explanation": "Do you know where my brother helps the teacher?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_074",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄がどこで先生を手伝うか知っていますか。",
+      "choices": [
+        "Do you know where my brother helping the teacher?",
+        "Do you know where my brother does help the teacher?",
+        "Do you know where my brother helps the teacher?",
+        "Do you know where my brother helped the teacher?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_075",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where they (   ) the piano?",
+      "choices": [
+        "do practice",
+        "practice"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_076",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where they (   ) the piano?",
+      "choices": [
+        "practicing",
+        "do practice",
+        "practice",
+        "practiced"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_077",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らがどこでピアノを練習するか知っていますか。",
+      "cloze": {
+        "text": "Do you know where they [1] the piano?",
+        "blanks": [
+          [
+            "practice",
+            "Practice"
+          ]
+        ]
+      },
+      "explanation": "答え：practice。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_078",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らがどこでピアノを練習するか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "they",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "Do you know where they practice the piano?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_079",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らがどこでピアノを練習するか知っていますか。",
+      "choices": [
+        "Do you know where they practicing the piano?",
+        "Do you know where they do practice the piano?",
+        "Do you know where they practiced the piano?",
+        "Do you know where they practice the piano?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_080",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where she (   ) in the river?",
+      "choices": [
+        "swims",
+        "does swim"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_081",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where she (   ) in the river?",
+      "choices": [
+        "swimming",
+        "swam",
+        "does swim",
+        "swims"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_082",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女がどこで川で泳ぐか知っていますか。",
+      "cloze": {
+        "text": "Do you know where she [1] in the river?",
+        "blanks": [
+          [
+            "swims",
+            "Swims"
+          ]
+        ]
+      },
+      "explanation": "答え：swims。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_083",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女がどこで川で泳ぐか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "she",
+          "swims",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "Do you know where she swims in the river?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_084",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女がどこで川で泳ぐか知っていますか。",
+      "choices": [
+        "Do you know where she swam in the river?",
+        "Do you know where she swimming in the river?",
+        "Do you know where she does swim in the river?",
+        "Do you know where she swims in the river?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_085",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where he (   ) a song?",
+      "choices": [
+        "sings",
+        "does sing"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_086",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where he (   ) a song?",
+      "choices": [
+        "sings",
+        "sang",
+        "singing",
+        "does sing"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_087",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼がどこで歌を歌うか知っていますか。",
+      "cloze": {
+        "text": "Do you know where he [1] a song?",
+        "blanks": [
+          [
+            "sings",
+            "Sings"
+          ]
+        ]
+      },
+      "explanation": "答え：sings。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_088",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼がどこで歌を歌うか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "he",
+          "sings",
+          "a song"
+        ]
+      },
+      "explanation": "Do you know where he sings a song?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_089",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼がどこで歌を歌うか知っていますか。",
+      "choices": [
+        "Do you know where he does sing a song?",
+        "Do you know where he sang a song?",
+        "Do you know where he singing a song?",
+        "Do you know where he sings a song?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_090",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where my brother (   ) dinner?",
+      "choices": [
+        "does cook",
+        "cooks"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_091",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where my brother (   ) dinner?",
+      "choices": [
+        "cooking",
+        "cooked",
+        "cooks",
+        "does cook"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_092",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄がどこで夕食を作るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where my brother [1] dinner?",
+        "blanks": [
+          [
+            "cooks",
+            "Cooks"
+          ]
+        ]
+      },
+      "explanation": "答え：cooks。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_093",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄がどこで夕食を作るか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "my brother",
+          "cooks",
+          "dinner"
+        ]
+      },
+      "explanation": "Do you know where my brother cooks dinner?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_094",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄がどこで夕食を作るか知っていますか。",
+      "choices": [
+        "Do you know where my brother cooks dinner?",
+        "Do you know where my brother does cook dinner?",
+        "Do you know where my brother cooking dinner?",
+        "Do you know where my brother cooked dinner?"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_095",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Tom and Ken (   ) to the library?",
+      "choices": [
+        "go",
+        "do go"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_096",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Tom and Ken (   ) to the library?",
+      "choices": [
+        "going",
+        "do go",
+        "go",
+        "went"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_097",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンがどこで図書館に行くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Tom and Ken [1] to the library?",
+        "blanks": [
+          [
+            "go",
+            "Go"
+          ]
+        ]
+      },
+      "explanation": "答え：go。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_098",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンがどこで図書館に行くか知っていますか。",
+      "order": {
+        "items": [
+          "Do you",
+          "know",
+          "where",
+          "Tom",
+          "and",
+          "Ken go",
+          "to the",
+          "library"
+        ]
+      },
+      "explanation": "Do you know where Tom and Ken go to the library?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_099",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンがどこで図書館に行くか知っていますか。",
+      "choices": [
+        "Do you know where Tom and Ken do go to the library?",
+        "Do you know where Tom and Ken went to the library?",
+        "Do you know where Tom and Ken going to the library?",
+        "Do you know where Tom and Ken go to the library?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_100",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where he (   ) to the library?",
+      "choices": [
+        "goes",
+        "does go"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_101",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where he (   ) to the library?",
+      "choices": [
+        "going",
+        "goes",
+        "went",
+        "does go"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_102",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼がどこで図書館に行くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where he [1] to the library?",
+        "blanks": [
+          [
+            "goes",
+            "Goes"
+          ]
+        ]
+      },
+      "explanation": "答え：goes。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_103",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼がどこで図書館に行くか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "he",
+          "goes",
+          "to the",
+          "library"
+        ]
+      },
+      "explanation": "Do you know where he goes to the library?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_104",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼がどこで図書館に行くか知っていますか。",
+      "choices": [
+        "Do you know where he goes to the library?",
+        "Do you know where he does go to the library?",
+        "Do you know where he going to the library?",
+        "Do you know where he went to the library?"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_105",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Ken (   ) in the river?",
+      "choices": [
+        "does swim",
+        "swims"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_106",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Ken (   ) in the river?",
+      "choices": [
+        "swims",
+        "does swim",
+        "swam",
+        "swimming"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_107",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンがどこで川で泳ぐか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Ken [1] in the river?",
+        "blanks": [
+          [
+            "swims",
+            "Swims"
+          ]
+        ]
+      },
+      "explanation": "答え：swims。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_108",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンがどこで川で泳ぐか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Ken",
+          "swims",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "Do you know where Ken swims in the river?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_109",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンがどこで川で泳ぐか知っていますか。",
+      "choices": [
+        "Do you know where Ken swims in the river?",
+        "Do you know where Ken does swim in the river?",
+        "Do you know where Ken swimming in the river?",
+        "Do you know where Ken swam in the river?"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_110",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Ken (   ) a picture?",
+      "choices": [
+        "draws",
+        "does draw"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_111",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Ken (   ) a picture?",
+      "choices": [
+        "drew",
+        "draws",
+        "does draw",
+        "drawing"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_112",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンがどこで絵をかくか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Ken [1] a picture?",
+        "blanks": [
+          [
+            "draws",
+            "Draws"
+          ]
+        ]
+      },
+      "explanation": "答え：draws。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_113",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンがどこで絵をかくか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Ken",
+          "draws",
+          "a picture"
+        ]
+      },
+      "explanation": "Do you know where Ken draws a picture?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_114",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンがどこで絵をかくか知っていますか。",
+      "choices": [
+        "Do you know where Ken draws a picture?",
+        "Do you know where Ken drew a picture?",
+        "Do you know where Ken drawing a picture?",
+        "Do you know where Ken does draw a picture?"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_115",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where we (   ) to music?",
+      "choices": [
+        "listen",
+        "do listen"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_116",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where we (   ) to music?",
+      "choices": [
+        "listened",
+        "do listen",
+        "listen",
+        "listening"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_117",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちがどこで音楽を聞くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where we [1] to music?",
+        "blanks": [
+          [
+            "listen",
+            "Listen"
+          ]
+        ]
+      },
+      "explanation": "答え：listen。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_118",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちがどこで音楽を聞くか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "we",
+          "listen",
+          "to music"
+        ]
+      },
+      "explanation": "Do you know where we listen to music?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_119",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちがどこで音楽を聞くか知っていますか。",
+      "choices": [
+        "Do you know where we do listen to music?",
+        "Do you know where we listen to music?",
+        "Do you know where we listening to music?",
+        "Do you know where we listened to music?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_120",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where he (   ) a computer?",
+      "choices": [
+        "uses",
+        "does use"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_121",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where he (   ) a computer?",
+      "choices": [
+        "does use",
+        "used",
+        "using",
+        "uses"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_122",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼がどこでコンピューターを使うか知っていますか。",
+      "cloze": {
+        "text": "Do you know where he [1] a computer?",
+        "blanks": [
+          [
+            "uses",
+            "Uses"
+          ]
+        ]
+      },
+      "explanation": "答え：uses。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_123",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼がどこでコンピューターを使うか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "he",
+          "uses",
+          "a computer"
+        ]
+      },
+      "explanation": "Do you know where he uses a computer?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_124",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼がどこでコンピューターを使うか知っていますか。",
+      "choices": [
+        "Do you know where he does use a computer?",
+        "Do you know where he uses a computer?",
+        "Do you know where he using a computer?",
+        "Do you know where he used a computer?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_125",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where he (   ) TV?",
+      "choices": [
+        "does watch",
+        "watches"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_126",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where he (   ) TV?",
+      "choices": [
+        "watches",
+        "does watch",
+        "watched",
+        "watching"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_127",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼がどこでテレビを見るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where he [1] TV?",
+        "blanks": [
+          [
+            "watches",
+            "Watches"
+          ]
+        ]
+      },
+      "explanation": "答え：watches。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_128",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼がどこでテレビを見るか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "he",
+          "watches",
+          "TV"
+        ]
+      },
+      "explanation": "Do you know where he watches TV?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_129",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼がどこでテレビを見るか知っていますか。",
+      "choices": [
+        "Do you know where he watching TV?",
+        "Do you know where he does watch TV?",
+        "Do you know where he watched TV?",
+        "Do you know where he watches TV?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_130",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Tom and Ken (   ) a movie?",
+      "choices": [
+        "see",
+        "do see"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_131",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Tom and Ken (   ) a movie?",
+      "choices": [
+        "do see",
+        "saw",
+        "seeing",
+        "see"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_132",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンがどこで映画を見るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Tom and Ken [1] a movie?",
+        "blanks": [
+          [
+            "see",
+            "See"
+          ]
+        ]
+      },
+      "explanation": "答え：see。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_133",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンがどこで映画を見るか知っていますか。",
+      "order": {
+        "items": [
+          "Do you",
+          "know",
+          "where",
+          "Tom",
+          "and",
+          "Ken",
+          "see",
+          "a movie"
+        ]
+      },
+      "explanation": "Do you know where Tom and Ken see a movie?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_134",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンがどこで映画を見るか知っていますか。",
+      "choices": [
+        "Do you know where Tom and Ken saw a movie?",
+        "Do you know where Tom and Ken seeing a movie?",
+        "Do you know where Tom and Ken see a movie?",
+        "Do you know where Tom and Ken do see a movie?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_135",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where he (   ) tennis?",
+      "choices": [
+        "plays",
+        "does play"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_136",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where he (   ) tennis?",
+      "choices": [
+        "played",
+        "plays",
+        "playing",
+        "does play"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_137",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼がどこでテニスをするか知っていますか。",
+      "cloze": {
+        "text": "Do you know where he [1] tennis?",
+        "blanks": [
+          [
+            "plays",
+            "Plays"
+          ]
+        ]
+      },
+      "explanation": "答え：plays。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_138",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼がどこでテニスをするか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "he",
+          "plays",
+          "tennis"
+        ]
+      },
+      "explanation": "Do you know where he plays tennis?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_139",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼がどこでテニスをするか知っていますか。",
+      "choices": [
+        "Do you know where he playing tennis?",
+        "Do you know where he plays tennis?",
+        "Do you know where he does play tennis?",
+        "Do you know where he played tennis?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_140",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where my brother (   ) tennis?",
+      "choices": [
+        "plays",
+        "does play"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_141",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where my brother (   ) tennis?",
+      "choices": [
+        "does play",
+        "plays",
+        "played",
+        "playing"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_142",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄がどこでテニスをするか知っていますか。",
+      "cloze": {
+        "text": "Do you know where my brother [1] tennis?",
+        "blanks": [
+          [
+            "plays",
+            "Plays"
+          ]
+        ]
+      },
+      "explanation": "答え：plays。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_143",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄がどこでテニスをするか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "my brother",
+          "plays",
+          "tennis"
+        ]
+      },
+      "explanation": "Do you know where my brother plays tennis?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_144",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄がどこでテニスをするか知っていますか。",
+      "choices": [
+        "Do you know where my brother does play tennis?",
+        "Do you know where my brother plays tennis?",
+        "Do you know where my brother playing tennis?",
+        "Do you know where my brother played tennis?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_145",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Yuki (   ) to music?",
+      "choices": [
+        "does listen",
+        "listens"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_146",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Yuki (   ) to music?",
+      "choices": [
+        "listened",
+        "listens",
+        "does listen",
+        "listening"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_147",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキがどこで音楽を聞くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Yuki [1] to music?",
+        "blanks": [
+          [
+            "listens",
+            "Listens"
+          ]
+        ]
+      },
+      "explanation": "答え：listens。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_148",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキがどこで音楽を聞くか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Yuki",
+          "listens",
+          "to music"
+        ]
+      },
+      "explanation": "Do you know where Yuki listens to music?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_149",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキがどこで音楽を聞くか知っていますか。",
+      "choices": [
+        "Do you know where Yuki listening to music?",
+        "Do you know where Yuki listened to music?",
+        "Do you know where Yuki does listen to music?",
+        "Do you know where Yuki listens to music?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_150",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where we (   ) English?",
+      "choices": [
+        "study",
+        "do study"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_151",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where we (   ) English?",
+      "choices": [
+        "study",
+        "studying",
+        "do study",
+        "studied"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_152",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちがどこで英語を勉強するか知っていますか。",
+      "cloze": {
+        "text": "Do you know where we [1] English?",
+        "blanks": [
+          [
+            "study",
+            "Study"
+          ]
+        ]
+      },
+      "explanation": "答え：study。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_153",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちがどこで英語を勉強するか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "we",
+          "study",
+          "English"
+        ]
+      },
+      "explanation": "Do you know where we study English?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_154",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちがどこで英語を勉強するか知っていますか。",
+      "choices": [
+        "Do you know where we studying English?",
+        "Do you know where we do study English?",
+        "Do you know where we study English?",
+        "Do you know where we studied English?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_155",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where she (   ) tennis?",
+      "choices": [
+        "does play",
+        "plays"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_156",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where she (   ) tennis?",
+      "choices": [
+        "playing",
+        "does play",
+        "plays",
+        "played"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_157",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女がどこでテニスをするか知っていますか。",
+      "cloze": {
+        "text": "Do you know where she [1] tennis?",
+        "blanks": [
+          [
+            "plays",
+            "Plays"
+          ]
+        ]
+      },
+      "explanation": "答え：plays。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_158",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女がどこでテニスをするか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "she",
+          "plays",
+          "tennis"
+        ]
+      },
+      "explanation": "Do you know where she plays tennis?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_159",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女がどこでテニスをするか知っていますか。",
+      "choices": [
+        "Do you know where she plays tennis?",
+        "Do you know where she played tennis?",
+        "Do you know where she does play tennis?",
+        "Do you know where she playing tennis?"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_160",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where they (   ) to music?",
+      "choices": [
+        "listen",
+        "do listen"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_161",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where they (   ) to music?",
+      "choices": [
+        "do listen",
+        "listening",
+        "listen",
+        "listened"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_162",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らがどこで音楽を聞くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where they [1] to music?",
+        "blanks": [
+          [
+            "listen",
+            "Listen"
+          ]
+        ]
+      },
+      "explanation": "答え：listen。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_163",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らがどこで音楽を聞くか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "they",
+          "listen",
+          "to music"
+        ]
+      },
+      "explanation": "Do you know where they listen to music?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_164",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らがどこで音楽を聞くか知っていますか。",
+      "choices": [
+        "Do you know where they do listen to music?",
+        "Do you know where they listening to music?",
+        "Do you know where they listen to music?",
+        "Do you know where they listened to music?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_165",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where they (   ) the dishes?",
+      "choices": [
+        "do wash",
+        "wash"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_166",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where they (   ) the dishes?",
+      "choices": [
+        "washing",
+        "do wash",
+        "wash",
+        "washed"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_167",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らがどこで皿を洗うか知っていますか。",
+      "cloze": {
+        "text": "Do you know where they [1] the dishes?",
+        "blanks": [
+          [
+            "wash",
+            "Wash"
+          ]
+        ]
+      },
+      "explanation": "答え：wash。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_168",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らがどこで皿を洗うか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "they",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "Do you know where they wash the dishes?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_169",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らがどこで皿を洗うか知っていますか。",
+      "choices": [
+        "Do you know where they do wash the dishes?",
+        "Do you know where they washing the dishes?",
+        "Do you know where they washed the dishes?",
+        "Do you know where they wash the dishes?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_170",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Yuki (   ) a cake?",
+      "choices": [
+        "makes",
+        "does make"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_171",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Yuki (   ) a cake?",
+      "choices": [
+        "does make",
+        "made",
+        "makes",
+        "making"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_172",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキがどこでケーキを作るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Yuki [1] a cake?",
+        "blanks": [
+          [
+            "makes",
+            "Makes"
+          ]
+        ]
+      },
+      "explanation": "答え：makes。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_173",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキがどこでケーキを作るか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Yuki",
+          "makes",
+          "a cake"
+        ]
+      },
+      "explanation": "Do you know where Yuki makes a cake?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_174",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキがどこでケーキを作るか知っていますか。",
+      "choices": [
+        "Do you know where Yuki making a cake?",
+        "Do you know where Yuki does make a cake?",
+        "Do you know where Yuki made a cake?",
+        "Do you know where Yuki makes a cake?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_175",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Tom and Ken (   ) a computer?",
+      "choices": [
+        "use",
+        "do use"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_176",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Tom and Ken (   ) a computer?",
+      "choices": [
+        "do use",
+        "use",
+        "using",
+        "used"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_177",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンがどこでコンピューターを使うか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Tom and Ken [1] a computer?",
+        "blanks": [
+          [
+            "use",
+            "Use"
+          ]
+        ]
+      },
+      "explanation": "答え：use。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_178",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンがどこでコンピューターを使うか知っていますか。",
+      "order": {
+        "items": [
+          "Do you",
+          "know",
+          "where",
+          "Tom",
+          "and",
+          "Ken",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "Do you know where Tom and Ken use a computer?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_179",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンがどこでコンピューターを使うか知っていますか。",
+      "choices": [
+        "Do you know where Tom and Ken used a computer?",
+        "Do you know where Tom and Ken using a computer?",
+        "Do you know where Tom and Ken do use a computer?",
+        "Do you know where Tom and Ken use a computer?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_180",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちがどこで英語を話すか知っていますか。",
+      "cloze": {
+        "text": "Do you know where we [1] English?",
+        "blanks": [
+          [
+            "speak",
+            "Speak"
+          ]
+        ]
+      },
+      "explanation": "答え：speak。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_183",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちがどこで英語を話すか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "we",
+          "speak",
+          "English"
+        ]
+      },
+      "explanation": "Do you know where we speak English?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_184",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちがどこで英語を話すか知っていますか。",
+      "choices": [
+        "Do you know where we spoke English?",
+        "Do you know where we speaking English?",
+        "Do you know where we do speak English?",
+        "Do you know where we speak English?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_185",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where he (   ) English?",
+      "choices": [
+        "studies",
+        "does study"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_186",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where he (   ) English?",
+      "choices": [
+        "studying",
+        "does study",
+        "studied",
+        "studies"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_187",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼がどこで英語を勉強するか知っていますか。",
+      "cloze": {
+        "text": "Do you know where he [1] English?",
+        "blanks": [
+          [
+            "studies",
+            "Studies"
+          ]
+        ]
+      },
+      "explanation": "答え：studies。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_188",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼がどこで英語を勉強するか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "he",
+          "studies",
+          "English"
+        ]
+      },
+      "explanation": "Do you know where he studies English?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_189",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼がどこで英語を勉強するか知っていますか。",
+      "choices": [
+        "Do you know where he studying English?",
+        "Do you know where he does study English?",
+        "Do you know where he studied English?",
+        "Do you know where he studies English?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_190",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Tom and Ken (   ) a bag?",
+      "choices": [
+        "do buy",
+        "buy"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_191",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Tom and Ken (   ) a bag?",
+      "choices": [
+        "buying",
+        "do buy",
+        "bought",
+        "buy"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_192",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンがどこでかばんを買うか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Tom and Ken [1] a bag?",
+        "blanks": [
+          [
+            "buy",
+            "Buy"
+          ]
+        ]
+      },
+      "explanation": "答え：buy。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_193",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンがどこでかばんを買うか知っていますか。",
+      "order": {
+        "items": [
+          "Do you",
+          "know",
+          "where",
+          "Tom",
+          "and",
+          "Ken",
+          "buy",
+          "a bag"
+        ]
+      },
+      "explanation": "Do you know where Tom and Ken buy a bag?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_194",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンがどこでかばんを買うか知っていますか。",
+      "choices": [
+        "Do you know where Tom and Ken do buy a bag?",
+        "Do you know where Tom and Ken bought a bag?",
+        "Do you know where Tom and Ken buying a bag?",
+        "Do you know where Tom and Ken buy a bag?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_195",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where she (   ) Kyoto?",
+      "choices": [
+        "visits",
+        "does visit"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_196",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where she (   ) Kyoto?",
+      "choices": [
+        "does visit",
+        "visited",
+        "visits",
+        "visiting"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_197",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女がどこで京都を訪れるか知っていますか。",
+      "cloze": {
+        "text": "Do you know where she [1] Kyoto?",
+        "blanks": [
+          [
+            "visits",
+            "Visits"
+          ]
+        ]
+      },
+      "explanation": "答え：visits。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_198",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女がどこで京都を訪れるか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "she",
+          "visits",
+          "Kyoto"
+        ]
+      },
+      "explanation": "Do you know where she visits Kyoto?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_199",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女がどこで京都を訪れるか知っていますか。",
+      "choices": [
+        "Do you know where she does visit Kyoto?",
+        "Do you know where she visiting Kyoto?",
+        "Do you know where she visits Kyoto?",
+        "Do you know where she visited Kyoto?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_200",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Tom and Ken (   ) in the park?",
+      "choices": [
+        "do run",
+        "run"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_201",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Tom and Ken (   ) in the park?",
+      "choices": [
+        "running",
+        "do run",
+        "ran",
+        "run"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_202",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンがどこで公園で走るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Tom and Ken [1] in the park?",
+        "blanks": [
+          [
+            "run",
+            "Run"
+          ]
+        ]
+      },
+      "explanation": "答え：run。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_203",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンがどこで公園で走るか知っていますか。",
+      "order": {
+        "items": [
+          "Do you",
+          "know",
+          "where",
+          "Tom",
+          "and",
+          "Ken",
+          "run in",
+          "the park"
+        ]
+      },
+      "explanation": "Do you know where Tom and Ken run in the park?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_204",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンがどこで公園で走るか知っていますか。",
+      "choices": [
+        "Do you know where Tom and Ken running in the park?",
+        "Do you know where Tom and Ken do run in the park?",
+        "Do you know where Tom and Ken ran in the park?",
+        "Do you know where Tom and Ken run in the park?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_205",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Ken (   ) TV?",
+      "choices": [
+        "watches",
+        "does watch"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_206",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Ken (   ) TV?",
+      "choices": [
+        "watching",
+        "watches",
+        "watched",
+        "does watch"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_207",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンがどこでテレビを見るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Ken [1] TV?",
+        "blanks": [
+          [
+            "watches",
+            "Watches"
+          ]
+        ]
+      },
+      "explanation": "答え：watches。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_208",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンがどこでテレビを見るか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Ken",
+          "watches",
+          "TV"
+        ]
+      },
+      "explanation": "Do you know where Ken watches TV?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_209",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンがどこでテレビを見るか知っていますか。",
+      "choices": [
+        "Do you know where Ken does watch TV?",
+        "Do you know where Ken watches TV?",
+        "Do you know where Ken watched TV?",
+        "Do you know where Ken watching TV?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_210",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Yuki (   ) to the library?",
+      "choices": [
+        "goes",
+        "does go"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_211",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Yuki (   ) to the library?",
+      "choices": [
+        "does go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_212",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキがどこで図書館に行くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Yuki [1] to the library?",
+        "blanks": [
+          [
+            "goes",
+            "Goes"
+          ]
+        ]
+      },
+      "explanation": "答え：goes。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_213",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキがどこで図書館に行くか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Yuki",
+          "goes",
+          "to the",
+          "library"
+        ]
+      },
+      "explanation": "Do you know where Yuki goes to the library?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_214",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキがどこで図書館に行くか知っていますか。",
+      "choices": [
+        "Do you know where Yuki went to the library?",
+        "Do you know where Yuki does go to the library?",
+        "Do you know where Yuki going to the library?",
+        "Do you know where Yuki goes to the library?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_215",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Ken (   ) a cake?",
+      "choices": [
+        "makes",
+        "does make"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_216",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Ken (   ) a cake?",
+      "choices": [
+        "making",
+        "does make",
+        "made",
+        "makes"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_217",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンがどこでケーキを作るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Ken [1] a cake?",
+        "blanks": [
+          [
+            "makes",
+            "Makes"
+          ]
+        ]
+      },
+      "explanation": "答え：makes。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_218",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンがどこでケーキを作るか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Ken",
+          "makes",
+          "a cake"
+        ]
+      },
+      "explanation": "Do you know where Ken makes a cake?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_219",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンがどこでケーキを作るか知っていますか。",
+      "choices": [
+        "Do you know where Ken making a cake?",
+        "Do you know where Ken made a cake?",
+        "Do you know where Ken makes a cake?",
+        "Do you know where Ken does make a cake?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_220",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where we (   ) a bag?",
+      "choices": [
+        "do buy",
+        "buy"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_221",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where we (   ) a bag?",
+      "choices": [
+        "buying",
+        "do buy",
+        "buy",
+        "bought"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_222",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちがどこでかばんを買うか知っていますか。",
+      "cloze": {
+        "text": "Do you know where we [1] a bag?",
+        "blanks": [
+          [
+            "buy",
+            "Buy"
+          ]
+        ]
+      },
+      "explanation": "答え：buy。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_223",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちがどこでかばんを買うか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "we",
+          "buy",
+          "a bag"
+        ]
+      },
+      "explanation": "Do you know where we buy a bag?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_224",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちがどこでかばんを買うか知っていますか。",
+      "choices": [
+        "Do you know where we buy a bag?",
+        "Do you know where we bought a bag?",
+        "Do you know where we buying a bag?",
+        "Do you know where we do buy a bag?"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_225",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Yuki (   ) a computer?",
+      "choices": [
+        "does use",
+        "uses"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_226",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Yuki (   ) a computer?",
+      "choices": [
+        "uses",
+        "using",
+        "used",
+        "does use"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_227",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキがどこでコンピューターを使うか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Yuki [1] a computer?",
+        "blanks": [
+          [
+            "uses",
+            "Uses"
+          ]
+        ]
+      },
+      "explanation": "答え：uses。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_228",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキがどこでコンピューターを使うか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "Yuki",
+          "uses",
+          "a computer"
+        ]
+      },
+      "explanation": "Do you know where Yuki uses a computer?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_229",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキがどこでコンピューターを使うか知っていますか。",
+      "choices": [
+        "Do you know where Yuki using a computer?",
+        "Do you know where Yuki uses a computer?",
+        "Do you know where Yuki used a computer?",
+        "Do you know where Yuki does use a computer?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_230",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where Tom and Ken (   ) the dishes?",
+      "choices": [
+        "wash",
+        "do wash"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_231",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where Tom and Ken (   ) the dishes?",
+      "choices": [
+        "wash",
+        "do wash",
+        "washing",
+        "washed"
+      ],
+      "answerIndex": 0,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_232",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンがどこで皿を洗うか知っていますか。",
+      "cloze": {
+        "text": "Do you know where Tom and Ken [1] the dishes?",
+        "blanks": [
+          [
+            "wash",
+            "Wash"
+          ]
+        ]
+      },
+      "explanation": "答え：wash。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_233",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンがどこで皿を洗うか知っていますか。",
+      "order": {
+        "items": [
+          "Do you",
+          "know",
+          "where",
+          "Tom",
+          "and",
+          "Ken",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "Do you know where Tom and Ken wash the dishes?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_234",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンがどこで皿を洗うか知っていますか。",
+      "choices": [
+        "Do you know where Tom and Ken washing the dishes?",
+        "Do you know where Tom and Ken wash the dishes?",
+        "Do you know where Tom and Ken washed the dishes?",
+        "Do you know where Tom and Ken do wash the dishes?"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_235",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where they (   ) in the park?",
+      "choices": [
+        "run",
+        "do run"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_236",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where they (   ) in the park?",
+      "choices": [
+        "ran",
+        "do run",
+        "running",
+        "run"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_237",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らがどこで公園で走るか知っていますか。",
+      "cloze": {
+        "text": "Do you know where they [1] in the park?",
+        "blanks": [
+          [
+            "run",
+            "Run"
+          ]
+        ]
+      },
+      "explanation": "答え：run。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_238",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らがどこで公園で走るか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "they",
+          "run",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "Do you know where they run in the park?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_239",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らがどこで公園で走るか知っていますか。",
+      "choices": [
+        "Do you know where they ran in the park?",
+        "Do you know where they do run in the park?",
+        "Do you know where they run in the park?",
+        "Do you know where they running in the park?"
+      ],
+      "answerIndex": 2,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_240",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Do you know where they (   ) to the library?",
+      "choices": [
+        "do go",
+        "go"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_241",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Do you know where they (   ) to the library?",
+      "choices": [
+        "do go",
+        "go",
+        "went",
+        "going"
+      ],
+      "answerIndex": 1,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_242",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らがどこで図書館に行くか知っていますか。",
+      "cloze": {
+        "text": "Do you know where they [1] to the library?",
+        "blanks": [
+          [
+            "go",
+            "Go"
+          ]
+        ]
+      },
+      "explanation": "答え：go。間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_243",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らがどこで図書館に行くか知っていますか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "know",
+          "where",
+          "they",
+          "go",
+          "to the",
+          "library"
+        ]
+      },
+      "explanation": "Do you know where they go to the library?　間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_244",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らがどこで図書館に行くか知っていますか。",
+      "choices": [
+        "Do you know where they going to the library?",
+        "Do you know where they do go to the library?",
+        "Do you know where they went to the library?",
+        "Do you know where they go to the library?"
+      ],
+      "answerIndex": 3,
+      "explanation": "間接疑問（文の中の疑問詞）では、疑問詞のあとは「主語 + 動詞」のふつうの語順。",
+      "id": "english_gd_indirect_245",
+      "unit": "english.eng.grammar.conj.noun",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

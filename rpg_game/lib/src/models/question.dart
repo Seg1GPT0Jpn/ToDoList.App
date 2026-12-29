@@ -127,7 +127,9 @@ class QuizQuestion {
     // 予想問題は原本どおりの数の選択肢（2〜10個）
     if (tags.contains(yosouTag)
         ? choices.length < 2 || choices.length > 10
-        : choices.length != 4) {
+        : tags.contains(twoChoiceTag)
+            ? choices.length != 2
+            : choices.length != 4) {
       throw ArgumentError('問題 $id: 選択肢は4つ必要です（${choices.length}個）');
     }
     if (answerIndex < 0 || answerIndex >= choices.length) {
@@ -176,6 +178,9 @@ class QuizQuestion {
 
   /// 学校の定期テストの予想問題につけるタグ（選択肢の数が原本どおりで、4つとは限らない）
   static const yosouTag = 'yosou';
+
+  /// 基礎の2択（文法ドリルなど）。選択肢は2つ
+  static const twoChoiceTag = 'choice2';
 
   final String id;
   final QuestionCategory category;

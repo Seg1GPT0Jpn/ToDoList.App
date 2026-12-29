@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_distance",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "2点 (-3, 4)、(0, 8) の距離を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "√(3² + 4²) = 5。",
+      "id": "math_gd_distance_001",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-2, -2)、(1, 2) の距離を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "√(3² + 4²) = 5。",
+      "id": "math_gd_distance_002",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-3, 0)、(5, 15) の距離を求めよ。",
+      "numeric": {
+        "value": 17.0
+      },
+      "explanation": "√(8² + 15²) = 17。",
+      "id": "math_gd_distance_003",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (5, 4)、(10, 16) の距離を求めよ。",
+      "numeric": {
+        "value": 13.0
+      },
+      "explanation": "√(5² + 12²) = 13。",
+      "id": "math_gd_distance_004",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-3, -4)、(3, 4) の距離を求めよ。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "√(6² + 8²) = 10。",
+      "id": "math_gd_distance_005",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (2, -5)、(10, 10) の距離を求めよ。",
+      "numeric": {
+        "value": 17.0
+      },
+      "explanation": "√(8² + 15²) = 17。",
+      "id": "math_gd_distance_006",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (1, 5)、(9, 20) の距離を求めよ。",
+      "numeric": {
+        "value": 17.0
+      },
+      "explanation": "√(8² + 15²) = 17。",
+      "id": "math_gd_distance_007",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-4, 5)、(5, 17) の距離を求めよ。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "√(9² + 12²) = 15。",
+      "id": "math_gd_distance_008",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-4, 5)、(2, 13) の距離を求めよ。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "√(6² + 8²) = 10。",
+      "id": "math_gd_distance_009",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (1, -4)、(7, 4) の距離を求めよ。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "√(6² + 8²) = 10。",
+      "id": "math_gd_distance_010",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (2, 0)、(10, 15) の距離を求めよ。",
+      "numeric": {
+        "value": 17.0
+      },
+      "explanation": "√(8² + 15²) = 17。",
+      "id": "math_gd_distance_011",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-3, 5)、(6, 17) の距離を求めよ。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "√(9² + 12²) = 15。",
+      "id": "math_gd_distance_012",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (1, 1)、(10, 13) の距離を求めよ。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "√(9² + 12²) = 15。",
+      "id": "math_gd_distance_013",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-3, 0)、(2, 12) の距離を求めよ。",
+      "numeric": {
+        "value": 13.0
+      },
+      "explanation": "√(5² + 12²) = 13。",
+      "id": "math_gd_distance_014",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-3, 0)、(3, 8) の距離を求めよ。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "√(6² + 8²) = 10。",
+      "id": "math_gd_distance_015",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (1, 1)、(7, 9) の距離を求めよ。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "√(6² + 8²) = 10。",
+      "id": "math_gd_distance_016",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-4, 0)、(-1, 4) の距離を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "√(3² + 4²) = 5。",
+      "id": "math_gd_distance_017",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (1, -2)、(10, 10) の距離を求めよ。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "√(9² + 12²) = 15。",
+      "id": "math_gd_distance_018",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-1, 3)、(7, 18) の距離を求めよ。",
+      "numeric": {
+        "value": 17.0
+      },
+      "explanation": "√(8² + 15²) = 17。",
+      "id": "math_gd_distance_019",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (1, -5)、(7, 3) の距離を求めよ。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "√(6² + 8²) = 10。",
+      "id": "math_gd_distance_020",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-5, -3)、(4, 9) の距離を求めよ。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "√(9² + 12²) = 15。",
+      "id": "math_gd_distance_021",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (4, 0)、(13, 12) の距離を求めよ。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "√(9² + 12²) = 15。",
+      "id": "math_gd_distance_022",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (2, 2)、(7, 14) の距離を求めよ。",
+      "numeric": {
+        "value": 13.0
+      },
+      "explanation": "√(5² + 12²) = 13。",
+      "id": "math_gd_distance_023",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2点 (-3, -4)、(6, 8) の距離を求めよ。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "√(9² + 12²) = 15。",
+      "id": "math_gd_distance_024",
+      "unit": "math.m2.coord.lines.distance",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

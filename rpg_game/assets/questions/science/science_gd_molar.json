@@ -1,0 +1,242 @@
+{
+  "setId": "science_gd_molar",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "HCl の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 36.5,
+        "tolerance": 0.365000001
+      },
+      "explanation": "構成する原子の原子量を足す：36.5。",
+      "id": "science_gd_molar_001",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NaOH の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 40.0,
+        "tolerance": 0.40000000100000005
+      },
+      "explanation": "構成する原子の原子量を足す：40。",
+      "id": "science_gd_molar_002",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "H₂SO₄ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 98.0,
+        "tolerance": 0.980000001
+      },
+      "explanation": "構成する原子の原子量を足す：98。",
+      "id": "science_gd_molar_003",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "MgO の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 40.0,
+        "tolerance": 0.40000000100000005
+      },
+      "explanation": "構成する原子の原子量を足す：40。",
+      "id": "science_gd_molar_004",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NaCl の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 58.5,
+        "tolerance": 0.5850000009999999
+      },
+      "explanation": "構成する原子の原子量を足す：58.5。",
+      "id": "science_gd_molar_005",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "O₂ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 32.0,
+        "tolerance": 0.32000000100000003
+      },
+      "explanation": "構成する原子の原子量を足す：32。",
+      "id": "science_gd_molar_006",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "SO₂ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 64.0,
+        "tolerance": 0.640000001
+      },
+      "explanation": "構成する原子の原子量を足す：64。",
+      "id": "science_gd_molar_007",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CO₂ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 44.0,
+        "tolerance": 0.44000000100000003
+      },
+      "explanation": "構成する原子の原子量を足す：44。",
+      "id": "science_gd_molar_008",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CaCO₃ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001
+      },
+      "explanation": "構成する原子の原子量を足す：100。",
+      "id": "science_gd_molar_009",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "H₂ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001
+      },
+      "explanation": "構成する原子の原子量を足す：2。",
+      "id": "science_gd_molar_010",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "C₆H₁₂O₆ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 180.0,
+        "tolerance": 1.8000000010000001
+      },
+      "explanation": "構成する原子の原子量を足す：180。",
+      "id": "science_gd_molar_011",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NH₃ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 17.0,
+        "tolerance": 0.170000001
+      },
+      "explanation": "構成する原子の原子量を足す：17。",
+      "id": "science_gd_molar_012",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "C₂H₅OH の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 46.0,
+        "tolerance": 0.46000000100000005
+      },
+      "explanation": "構成する原子の原子量を足す：46。",
+      "id": "science_gd_molar_013",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CH₃COOH の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 60.0,
+        "tolerance": 0.600000001
+      },
+      "explanation": "構成する原子の原子量を足す：60。",
+      "id": "science_gd_molar_014",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CH₄ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001
+      },
+      "explanation": "構成する原子の原子量を足す：16。",
+      "id": "science_gd_molar_015",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "KCl の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 74.5,
+        "tolerance": 0.745000001
+      },
+      "explanation": "構成する原子の原子量を足す：74.5。",
+      "id": "science_gd_molar_016",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "H₂O の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 18.0,
+        "tolerance": 0.180000001
+      },
+      "explanation": "構成する原子の原子量を足す：18。",
+      "id": "science_gd_molar_017",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "N₂ の分子量（式量）を求めよ。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 28.0,
+        "tolerance": 0.28000000100000005
+      },
+      "explanation": "構成する原子の原子量を足す：28。",
+      "id": "science_gd_molar_018",
+      "unit": "science.chemistry.change.mole.mass",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

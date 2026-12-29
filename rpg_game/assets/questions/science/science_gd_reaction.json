@@ -1,0 +1,218 @@
+{
+  "setId": "science_gd_reaction",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ の反応で、炭酸カルシウム 100 g から発生する二酸化炭素は何 g か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 44.0,
+        "tolerance": 0.44000000100000003,
+        "unit": "g"
+      },
+      "explanation": "CaCO₃ 1 mol から CO₂ 1 mol（44 g/mol）。44 g。",
+      "id": "science_gd_reaction_001",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ の反応で、炭酸カルシウム 200 g から発生する二酸化炭素は何 g か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 88.0,
+        "tolerance": 0.880000001,
+        "unit": "g"
+      },
+      "explanation": "CaCO₃ 2 mol から CO₂ 2 mol（44 g/mol）。88 g。",
+      "id": "science_gd_reaction_002",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ の反応で、炭酸カルシウム 400 g から発生する二酸化炭素は何 g か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 176.0,
+        "tolerance": 1.760000001,
+        "unit": "g"
+      },
+      "explanation": "CaCO₃ 4 mol から CO₂ 4 mol（44 g/mol）。176 g。",
+      "id": "science_gd_reaction_003",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CH₄ + 2O₂ → CO₂ + 2H₂O の反応で、メタン 4 mol が完全燃焼すると水は何 mol できるか。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 CH₄ : H₂O = 1 : 2。8 mol。",
+      "id": "science_gd_reaction_004",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CH₄ + 2O₂ → CO₂ + 2H₂O の反応で、メタン 0.5 mol が完全燃焼すると水は何 mol できるか。",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 CH₄ : H₂O = 1 : 2。1 mol。",
+      "id": "science_gd_reaction_005",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2H₂ + O₂ → 2H₂O の反応で、水素 1 mol を完全に反応させるのに必要な酸素は何 mol か。",
+      "numeric": {
+        "value": 0.5,
+        "tolerance": 0.0050000010000000004,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 H₂ : O₂ = 2 : 1。0.5 mol。",
+      "id": "science_gd_reaction_006",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ の反応で、炭酸カルシウム 300 g から発生する二酸化炭素は何 g か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 132.0,
+        "tolerance": 1.3200000010000001,
+        "unit": "g"
+      },
+      "explanation": "CaCO₃ 3 mol から CO₂ 3 mol（44 g/mol）。132 g。",
+      "id": "science_gd_reaction_007",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2H₂ + O₂ → 2H₂O の反応で、水素 4 mol を完全に反応させるのに必要な酸素は何 mol か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 H₂ : O₂ = 2 : 1。2 mol。",
+      "id": "science_gd_reaction_008",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CH₄ + 2O₂ → CO₂ + 2H₂O の反応で、メタン 1 mol が完全燃焼すると水は何 mol できるか。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 CH₄ : H₂O = 1 : 2。2 mol。",
+      "id": "science_gd_reaction_009",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2H₂ + O₂ → 2H₂O の反応で、水素 0.5 mol を完全に反応させるのに必要な酸素は何 mol か。",
+      "numeric": {
+        "value": 0.25,
+        "tolerance": 0.002500001,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 H₂ : O₂ = 2 : 1。0.25 mol。",
+      "id": "science_gd_reaction_010",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2H₂ + O₂ → 2H₂O の反応で、水素 3 mol を完全に反応させるのに必要な酸素は何 mol か。",
+      "numeric": {
+        "value": 1.5,
+        "tolerance": 0.015000000999999999,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 H₂ : O₂ = 2 : 1。1.5 mol。",
+      "id": "science_gd_reaction_011",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2H₂ + O₂ → 2H₂O の反応で、水素 2 mol を完全に反応させるのに必要な酸素は何 mol か。",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 H₂ : O₂ = 2 : 1。1 mol。",
+      "id": "science_gd_reaction_012",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CH₄ + 2O₂ → CO₂ + 2H₂O の反応で、メタン 3 mol が完全燃焼すると水は何 mol できるか。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 CH₄ : H₂O = 1 : 2。6 mol。",
+      "id": "science_gd_reaction_013",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CH₄ + 2O₂ → CO₂ + 2H₂O の反応で、メタン 2 mol が完全燃焼すると水は何 mol できるか。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "mol"
+      },
+      "explanation": "係数の比 CH₄ : H₂O = 1 : 2。4 mol。",
+      "id": "science_gd_reaction_014",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ の反応で、炭酸カルシウム 50 g から発生する二酸化炭素は何 g か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 22.0,
+        "tolerance": 0.220000001,
+        "unit": "g"
+      },
+      "explanation": "CaCO₃ 0.5 mol から CO₂ 0.5 mol（44 g/mol）。22 g。",
+      "id": "science_gd_reaction_015",
+      "unit": "science.chemistry.change.equation.quantity",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

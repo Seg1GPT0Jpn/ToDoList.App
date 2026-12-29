@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_ineq1",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "不等式 4x + 1 > -19 を解け。",
+      "choices": [
+        "x > 5",
+        "x < -5",
+        "x < 5",
+        "x > -5"
+      ],
+      "answerIndex": 3,
+      "explanation": "4x > -20 の両辺を 4 で割る。",
+      "id": "math_gd_ineq1_001",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 2x + 6 > 4 を解け。",
+      "choices": [
+        "x < -1",
+        "x > 1",
+        "x < 1",
+        "x > -1"
+      ],
+      "answerIndex": 3,
+      "explanation": "2x > -2 の両辺を 2 で割る。",
+      "id": "math_gd_ineq1_002",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 −3x + 5 > -4 を解け。",
+      "choices": [
+        "x < -3",
+        "x > 3",
+        "x > -3",
+        "x < 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "-3x > -9 の両辺を -3 で割る。負の数で割るので不等号の向きが変わる。",
+      "id": "math_gd_ineq1_003",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 −3x > 9 を解け。",
+      "choices": [
+        "x < 3",
+        "x > 3",
+        "x < -3",
+        "x > -3"
+      ],
+      "answerIndex": 2,
+      "explanation": "-3x > 9 の両辺を -3 で割る。負の数で割るので不等号の向きが変わる。",
+      "id": "math_gd_ineq1_004",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 5x − 4 > 16 を解け。",
+      "choices": [
+        "x < -4",
+        "x < 4",
+        "x > 4",
+        "x > -4"
+      ],
+      "answerIndex": 2,
+      "explanation": "5x > 20 の両辺を 5 で割る。",
+      "id": "math_gd_ineq1_005",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 −2x − 7 > -1 を解け。",
+      "choices": [
+        "x < 3",
+        "x > -3",
+        "x > 3",
+        "x < -3"
+      ],
+      "answerIndex": 3,
+      "explanation": "-2x > 6 の両辺を -2 で割る。負の数で割るので不等号の向きが変わる。",
+      "id": "math_gd_ineq1_006",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 3x − 9 > -6 を解け。",
+      "choices": [
+        "x < 1",
+        "x > 1",
+        "x < -1",
+        "x > -1"
+      ],
+      "answerIndex": 1,
+      "explanation": "3x > 3 の両辺を 3 で割る。",
+      "id": "math_gd_ineq1_007",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 −3x + 2 > -1 を解け。",
+      "choices": [
+        "x < -1",
+        "x < 1",
+        "x > 1",
+        "x > -1"
+      ],
+      "answerIndex": 1,
+      "explanation": "-3x > -3 の両辺を -3 で割る。負の数で割るので不等号の向きが変わる。",
+      "id": "math_gd_ineq1_008",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 4x + 3 > 15 を解け。",
+      "choices": [
+        "x < 3",
+        "x > -3",
+        "x < -3",
+        "x > 3"
+      ],
+      "answerIndex": 3,
+      "explanation": "4x > 12 の両辺を 4 で割る。",
+      "id": "math_gd_ineq1_009",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 5x > -5 を解け。",
+      "choices": [
+        "x < 1",
+        "x > -1",
+        "x < -1",
+        "x > 1"
+      ],
+      "answerIndex": 1,
+      "explanation": "5x > -5 の両辺を 5 で割る。",
+      "id": "math_gd_ineq1_010",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 −2x + 6 > 8 を解け。",
+      "choices": [
+        "x > -1",
+        "x < -1",
+        "x < 1",
+        "x > 1"
+      ],
+      "answerIndex": 1,
+      "explanation": "-2x > 2 の両辺を -2 で割る。負の数で割るので不等号の向きが変わる。",
+      "id": "math_gd_ineq1_011",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 −3x − 5 > -8 を解け。",
+      "choices": [
+        "x > -1",
+        "x < 1",
+        "x > 1",
+        "x < -1"
+      ],
+      "answerIndex": 1,
+      "explanation": "-3x > -3 の両辺を -3 で割る。負の数で割るので不等号の向きが変わる。",
+      "id": "math_gd_ineq1_012",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 5x + 2 > -8 を解け。",
+      "choices": [
+        "x > 2",
+        "x > -2",
+        "x < 2",
+        "x < -2"
+      ],
+      "answerIndex": 1,
+      "explanation": "5x > -10 の両辺を 5 で割る。",
+      "id": "math_gd_ineq1_013",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 3x − 7 > -10 を解け。",
+      "choices": [
+        "x > 1",
+        "x < 1",
+        "x > -1",
+        "x < -1"
+      ],
+      "answerIndex": 2,
+      "explanation": "3x > -3 の両辺を 3 で割る。",
+      "id": "math_gd_ineq1_014",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 4x > -8 を解け。",
+      "choices": [
+        "x > -2",
+        "x > 2",
+        "x < 2",
+        "x < -2"
+      ],
+      "answerIndex": 0,
+      "explanation": "4x > -8 の両辺を 4 で割る。",
+      "id": "math_gd_ineq1_015",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 4x − 2 > -14 を解け。",
+      "choices": [
+        "x < 3",
+        "x > -3",
+        "x > 3",
+        "x < -3"
+      ],
+      "answerIndex": 1,
+      "explanation": "4x > -12 の両辺を 4 で割る。",
+      "id": "math_gd_ineq1_016",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 −3x + 7 > 10 を解け。",
+      "choices": [
+        "x < -1",
+        "x < 1",
+        "x > -1",
+        "x > 1"
+      ],
+      "answerIndex": 0,
+      "explanation": "-3x > 3 の両辺を -3 で割る。負の数で割るので不等号の向きが変わる。",
+      "id": "math_gd_ineq1_017",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 4x + 8 > -12 を解け。",
+      "choices": [
+        "x < -5",
+        "x < 5",
+        "x > 5",
+        "x > -5"
+      ],
+      "answerIndex": 3,
+      "explanation": "4x > -20 の両辺を 4 で割る。",
+      "id": "math_gd_ineq1_018",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 −2x + 1 > 1 を解け。",
+      "choices": [
+        "x < 0",
+        "x < 0（3）",
+        "x > 0",
+        "x < 0（2）"
+      ],
+      "answerIndex": 0,
+      "explanation": "-2x > 0 の両辺を -2 で割る。負の数で割るので不等号の向きが変わる。",
+      "id": "math_gd_ineq1_019",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 3x + 1 > -8 を解け。",
+      "choices": [
+        "x > -3",
+        "x < -3",
+        "x > 3",
+        "x < 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "3x > -9 の両辺を 3 で割る。",
+      "id": "math_gd_ineq1_020",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 2x − 1 > -9 を解け。",
+      "choices": [
+        "x < 4",
+        "x < -4",
+        "x > 4",
+        "x > -4"
+      ],
+      "answerIndex": 3,
+      "explanation": "2x > -8 の両辺を 2 で割る。",
+      "id": "math_gd_ineq1_021",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 3x − 9 > -3 を解け。",
+      "choices": [
+        "x < -2",
+        "x > 2",
+        "x < 2",
+        "x > -2"
+      ],
+      "answerIndex": 1,
+      "explanation": "3x > 6 の両辺を 3 で割る。",
+      "id": "math_gd_ineq1_022",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 3x − 1 > -4 を解け。",
+      "choices": [
+        "x > -1",
+        "x < -1",
+        "x < 1",
+        "x > 1"
+      ],
+      "answerIndex": 0,
+      "explanation": "3x > -3 の両辺を 3 で割る。",
+      "id": "math_gd_ineq1_023",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 4x − 5 > -21 を解け。",
+      "choices": [
+        "x > -4",
+        "x < -4",
+        "x < 4",
+        "x > 4"
+      ],
+      "answerIndex": 0,
+      "explanation": "4x > -16 の両辺を 4 で割る。",
+      "id": "math_gd_ineq1_024",
+      "unit": "math.m1.numexpr.ineq1.solve",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

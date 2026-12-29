@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_disc",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "2次方程式 x² + 4x − 4 = 0 の実数解の個数は？",
+      "choices": [
+        "1個",
+        "3個",
+        "0個",
+        "2個"
+      ],
+      "answerIndex": 3,
+      "explanation": "判別式 D = 4² − 4·1·-4 = 32。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_001",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + 3x + 4 = 0 の実数解の個数は？",
+      "choices": [
+        "2個",
+        "1個",
+        "3個",
+        "0個"
+      ],
+      "answerIndex": 3,
+      "explanation": "判別式 D = 3² − 4·2·4 = -23。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_002",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 5x + 1 = 0 の実数解の個数は？",
+      "choices": [
+        "3個",
+        "1個",
+        "0個",
+        "2個"
+      ],
+      "answerIndex": 3,
+      "explanation": "判別式 D = 5² − 4·1·1 = 21。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_003",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² − 3x − 4 = 0 の実数解の個数は？",
+      "choices": [
+        "1個",
+        "0個",
+        "2個",
+        "3個"
+      ],
+      "answerIndex": 2,
+      "explanation": "判別式 D = -3² − 4·2·-4 = 41。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_004",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + 2 = 0 の実数解の個数は？",
+      "choices": [
+        "3個",
+        "2個",
+        "0個",
+        "1個"
+      ],
+      "answerIndex": 2,
+      "explanation": "判別式 D = 0² − 4·2·2 = -16。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_005",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 6x = 0 の実数解の個数は？",
+      "choices": [
+        "3個",
+        "2個",
+        "1個",
+        "0個"
+      ],
+      "answerIndex": 1,
+      "explanation": "判別式 D = -6² − 4·1·0 = 36。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_006",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 5x + 2 = 0 の実数解の個数は？",
+      "choices": [
+        "0個",
+        "2個",
+        "3個",
+        "1個"
+      ],
+      "answerIndex": 1,
+      "explanation": "判別式 D = 5² − 4·1·2 = 17。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_007",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 3x − 1 = 0 の実数解の個数は？",
+      "choices": [
+        "1個",
+        "0個",
+        "3個",
+        "2個"
+      ],
+      "answerIndex": 3,
+      "explanation": "判別式 D = 3² − 4·1·-1 = 13。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_008",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + 4x + 6 = 0 の実数解の個数は？",
+      "choices": [
+        "1個",
+        "3個",
+        "2個",
+        "0個"
+      ],
+      "answerIndex": 3,
+      "explanation": "判別式 D = 4² − 4·2·6 = -32。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_009",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + 6x − 5 = 0 の実数解の個数は？",
+      "choices": [
+        "3個",
+        "1個",
+        "2個",
+        "0個"
+      ],
+      "answerIndex": 2,
+      "explanation": "判別式 D = 6² − 4·2·-5 = 76。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_010",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + 6x + 2 = 0 の実数解の個数は？",
+      "choices": [
+        "3個",
+        "0個",
+        "1個",
+        "2個"
+      ],
+      "answerIndex": 3,
+      "explanation": "判別式 D = 6² − 4·2·2 = 20。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_011",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − x + 3 = 0 の実数解の個数は？",
+      "choices": [
+        "2個",
+        "0個",
+        "1個",
+        "3個"
+      ],
+      "answerIndex": 1,
+      "explanation": "判別式 D = -1² − 4·1·3 = -11。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_012",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² − 2x − 1 = 0 の実数解の個数は？",
+      "choices": [
+        "0個",
+        "3個",
+        "2個",
+        "1個"
+      ],
+      "answerIndex": 2,
+      "explanation": "判別式 D = -2² − 4·2·-1 = 12。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_013",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + x + 2 = 0 の実数解の個数は？",
+      "choices": [
+        "2個",
+        "0個",
+        "1個",
+        "3個"
+      ],
+      "answerIndex": 1,
+      "explanation": "判別式 D = 1² − 4·2·2 = -15。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_014",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + 4x + 5 = 0 の実数解の個数は？",
+      "choices": [
+        "3個",
+        "0個",
+        "2個",
+        "1個"
+      ],
+      "answerIndex": 1,
+      "explanation": "判別式 D = 4² − 4·2·5 = -24。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_015",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² − 6x − 3 = 0 の実数解の個数は？",
+      "choices": [
+        "0個",
+        "1個",
+        "2個",
+        "3個"
+      ],
+      "answerIndex": 2,
+      "explanation": "判別式 D = -6² − 4·2·-3 = 60。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_016",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + 3 = 0 の実数解の個数は？",
+      "choices": [
+        "1個",
+        "0個",
+        "2個",
+        "3個"
+      ],
+      "answerIndex": 1,
+      "explanation": "判別式 D = 0² − 4·2·3 = -24。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_017",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² − 4x + 1 = 0 の実数解の個数は？",
+      "choices": [
+        "0個",
+        "2個",
+        "1個",
+        "3個"
+      ],
+      "answerIndex": 1,
+      "explanation": "判別式 D = -4² − 4·2·1 = 8。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_018",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 2x + 2 = 0 の実数解の個数は？",
+      "choices": [
+        "1個",
+        "2個",
+        "3個",
+        "0個"
+      ],
+      "answerIndex": 3,
+      "explanation": "判別式 D = 2² − 4·1·2 = -4。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_019",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + 6x − 4 = 0 の実数解の個数は？",
+      "choices": [
+        "0個",
+        "2個",
+        "3個",
+        "1個"
+      ],
+      "answerIndex": 1,
+      "explanation": "判別式 D = 6² − 4·2·-4 = 68。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_020",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 4x − 2 = 0 の実数解の個数は？",
+      "choices": [
+        "0個",
+        "1個",
+        "3個",
+        "2個"
+      ],
+      "answerIndex": 3,
+      "explanation": "判別式 D = -4² − 4·1·-2 = 24。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_021",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² + 5x − 4 = 0 の実数解の個数は？",
+      "choices": [
+        "0個",
+        "1個",
+        "2個",
+        "3個"
+      ],
+      "answerIndex": 2,
+      "explanation": "判別式 D = 5² − 4·2·-4 = 57。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_022",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 2x² − 2x + 3 = 0 の実数解の個数は？",
+      "choices": [
+        "0個",
+        "2個",
+        "1個",
+        "3個"
+      ],
+      "answerIndex": 0,
+      "explanation": "判別式 D = -2² − 4·2·3 = -20。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_023",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 3x + 1 = 0 の実数解の個数は？",
+      "choices": [
+        "0個",
+        "2個",
+        "3個",
+        "1個"
+      ],
+      "answerIndex": 1,
+      "explanation": "判別式 D = 3² − 4·1·1 = 5。D > 0 なら2個、D = 0 なら1個、D < 0 なら0個。",
+      "id": "math_gd_disc_024",
+      "unit": "math.m1.quad.eqineq.discriminant",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

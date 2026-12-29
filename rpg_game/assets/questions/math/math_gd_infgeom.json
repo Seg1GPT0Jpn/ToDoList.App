@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_infgeom",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "初項 2、公比 1/4 の無限等比級数の和は？",
+      "choices": [
+        "8/3",
+        "2/3",
+        "8/5",
+        "16/3"
+      ],
+      "answerIndex": 0,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 8/3。",
+      "id": "math_gd_infgeom_001",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 3、公比 2/3 の無限等比級数の和は？",
+      "choices": [
+        "6",
+        "9/5",
+        "9",
+        "18"
+      ],
+      "answerIndex": 2,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 9。",
+      "id": "math_gd_infgeom_002",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 4、公比 -1/2 の無限等比級数の和は？",
+      "choices": [
+        "8",
+        "-4/3",
+        "8/3",
+        "16/3"
+      ],
+      "answerIndex": 2,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 8/3。",
+      "id": "math_gd_infgeom_003",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 2、公比 -1/2 の無限等比級数の和は？",
+      "choices": [
+        "4/3",
+        "4",
+        "8/3",
+        "-2/3"
+      ],
+      "answerIndex": 0,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 4/3。",
+      "id": "math_gd_infgeom_004",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 1、公比 -1/2 の無限等比級数の和は？",
+      "choices": [
+        "4/3",
+        "2",
+        "-1/3",
+        "2/3"
+      ],
+      "answerIndex": 3,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 2/3。",
+      "id": "math_gd_infgeom_005",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 4、公比 1/4 の無限等比級数の和は？",
+      "choices": [
+        "32/3",
+        "16/5",
+        "4/3",
+        "16/3"
+      ],
+      "answerIndex": 3,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 16/3。",
+      "id": "math_gd_infgeom_006",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 5、公比 1/2 の無限等比級数の和は？",
+      "choices": [
+        "10/3",
+        "5",
+        "10",
+        "20"
+      ],
+      "answerIndex": 2,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 10。",
+      "id": "math_gd_infgeom_007",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 5、公比 -1/2 の無限等比級数の和は？",
+      "choices": [
+        "10",
+        "20/3",
+        "10/3",
+        "-5/3"
+      ],
+      "answerIndex": 2,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 10/3。",
+      "id": "math_gd_infgeom_008",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 6、公比 1/3 の無限等比級数の和は？",
+      "choices": [
+        "18",
+        "3",
+        "9/2",
+        "9"
+      ],
+      "answerIndex": 3,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 9。",
+      "id": "math_gd_infgeom_009",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 9、公比 2/3 の無限等比級数の和は？",
+      "choices": [
+        "27/5",
+        "54",
+        "18",
+        "27"
+      ],
+      "answerIndex": 3,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 27。",
+      "id": "math_gd_infgeom_010",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 9、公比 1/4 の無限等比級数の和は？",
+      "choices": [
+        "3",
+        "12",
+        "24",
+        "36/5"
+      ],
+      "answerIndex": 1,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 12。",
+      "id": "math_gd_infgeom_011",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 1、公比 2/3 の無限等比級数の和は？",
+      "choices": [
+        "6",
+        "2",
+        "3",
+        "3/5"
+      ],
+      "answerIndex": 2,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 3。",
+      "id": "math_gd_infgeom_012",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 8、公比 1/3 の無限等比級数の和は？",
+      "choices": [
+        "24",
+        "12",
+        "6",
+        "4"
+      ],
+      "answerIndex": 1,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 12。",
+      "id": "math_gd_infgeom_013",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 8、公比 1/2 の無限等比級数の和は？",
+      "choices": [
+        "16",
+        "8",
+        "16/3",
+        "32"
+      ],
+      "answerIndex": 0,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 16。",
+      "id": "math_gd_infgeom_014",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 3、公比 1/3 の無限等比級数の和は？",
+      "choices": [
+        "9/4",
+        "9",
+        "9/2",
+        "3/2"
+      ],
+      "answerIndex": 2,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 9/2。",
+      "id": "math_gd_infgeom_015",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 2、公比 2/3 の無限等比級数の和は？",
+      "choices": [
+        "4",
+        "6/5",
+        "12",
+        "6"
+      ],
+      "answerIndex": 3,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 6。",
+      "id": "math_gd_infgeom_016",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 7、公比 -1/2 の無限等比級数の和は？",
+      "choices": [
+        "-7/3",
+        "28/3",
+        "14",
+        "14/3"
+      ],
+      "answerIndex": 3,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 14/3。",
+      "id": "math_gd_infgeom_017",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 3、公比 1/2 の無限等比級数の和は？",
+      "choices": [
+        "12",
+        "6",
+        "2",
+        "3"
+      ],
+      "answerIndex": 1,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 6。",
+      "id": "math_gd_infgeom_018",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 8、公比 1/4 の無限等比級数の和は？",
+      "choices": [
+        "64/3",
+        "8/3",
+        "32/5",
+        "32/3"
+      ],
+      "answerIndex": 3,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 32/3。",
+      "id": "math_gd_infgeom_019",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 4、公比 1/3 の無限等比級数の和は？",
+      "choices": [
+        "6",
+        "12",
+        "3",
+        "2"
+      ],
+      "answerIndex": 0,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 6。",
+      "id": "math_gd_infgeom_020",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 4、公比 1/2 の無限等比級数の和は？",
+      "choices": [
+        "16",
+        "4",
+        "8",
+        "8/3"
+      ],
+      "answerIndex": 2,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 8。",
+      "id": "math_gd_infgeom_021",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 6、公比 1/4 の無限等比級数の和は？",
+      "choices": [
+        "2",
+        "16",
+        "24/5",
+        "8"
+      ],
+      "answerIndex": 3,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 8。",
+      "id": "math_gd_infgeom_022",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 5、公比 1/3 の無限等比級数の和は？",
+      "choices": [
+        "15",
+        "15/4",
+        "5/2",
+        "15/2"
+      ],
+      "answerIndex": 3,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 15/2。",
+      "id": "math_gd_infgeom_023",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "初項 1、公比 1/4 の無限等比級数の和は？",
+      "choices": [
+        "4/3",
+        "4/5",
+        "8/3",
+        "1/3"
+      ],
+      "answerIndex": 0,
+      "explanation": "|r| < 1 なので収束し、和は a/(1−r) = 4/3。",
+      "id": "math_gd_infgeom_024",
+      "unit": "math.m3.limit.seq.geometric",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

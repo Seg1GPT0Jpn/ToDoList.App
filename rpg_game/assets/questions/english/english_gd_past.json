@@ -1,0 +1,3544 @@
+{
+  "setId": "english_gd_past",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) the room yesterday.",
+      "choices": [
+        "cleaned",
+        "clean"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。clean の過去形は cleaned。",
+      "id": "english_gd_past_001",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) the room yesterday.",
+      "choices": [
+        "cleaning",
+        "clean",
+        "cleaned",
+        "cleans"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。clean の過去形は cleaned。",
+      "id": "english_gd_past_002",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは昨日部屋をそうじした。",
+      "order": {
+        "items": [
+          "Yuki",
+          "cleaned",
+          "the room",
+          "yesterday"
+        ]
+      },
+      "explanation": "Yuki cleaned the room yesterday.　yesterday（昨日）があるので過去形。clean の過去形は cleaned。",
+      "id": "english_gd_past_004",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは昨日部屋をそうじした。",
+      "choices": [
+        "Yuki cleans the room yesterday.",
+        "Yuki cleaned the room yesterday.",
+        "Yuki clean the room yesterday.",
+        "Yuki cleaning the room yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。clean の過去形は cleaned。",
+      "id": "english_gd_past_005",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki cleaned the room yesterday.",
+      "choices": [
+        "ユキは昨日部屋をそうじした。",
+        "ユキは明日部屋をそうじするだろう。",
+        "ユキは毎日部屋をそうじする。",
+        "ユキは昨日部屋をそうじしていた。"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。clean の過去形は cleaned。",
+      "id": "english_gd_past_006",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken didn't (   ) to the library last Sunday.",
+      "choices": [
+        "went",
+        "go"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_007",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken didn't (   ) to the library last Sunday.",
+      "choices": [
+        "went",
+        "going",
+        "goes",
+        "go"
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_008",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはこの前の日曜日に図書館に行かなかった。",
+      "order": {
+        "items": [
+          "Tom and",
+          "Ken",
+          "didn't",
+          "go",
+          "to the",
+          "library",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "Tom and Ken didn't go to the library last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_010",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはこの前の日曜日に図書館に行かなかった。",
+      "choices": [
+        "Tom and Ken didn't go to the library last Sunday.",
+        "Tom and Ken didn't went to the library last Sunday.",
+        "Tom and Ken didn't going to the library last Sunday.",
+        "Tom and Ken didn't goes to the library last Sunday."
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_011",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He didn't (   ) a movie last Sunday.",
+      "choices": [
+        "see",
+        "saw"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_012",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He didn't (   ) a movie last Sunday.",
+      "choices": [
+        "saw",
+        "see",
+        "seeing",
+        "sees"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_013",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はこの前の日曜日に映画を見なかった。",
+      "order": {
+        "items": [
+          "He",
+          "didn't",
+          "see",
+          "a movie",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "He didn't see a movie last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_015",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はこの前の日曜日に映画を見なかった。",
+      "choices": [
+        "He didn't seeing a movie last Sunday.",
+        "He didn't see a movie last Sunday.",
+        "He didn't sees a movie last Sunday.",
+        "He didn't saw a movie last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_016",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You didn't (   ) in the park last Sunday.",
+      "choices": [
+        "ran",
+        "run"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_017",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You didn't (   ) in the park last Sunday.",
+      "choices": [
+        "running",
+        "runs",
+        "run",
+        "ran"
+      ],
+      "answerIndex": 2,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_018",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはこの前の日曜日に公園で走らなかった。",
+      "order": {
+        "items": [
+          "You",
+          "didn't",
+          "run",
+          "in",
+          "the park",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "You didn't run in the park last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_020",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはこの前の日曜日に公園で走らなかった。",
+      "choices": [
+        "You didn't runs in the park last Sunday.",
+        "You didn't run in the park last Sunday.",
+        "You didn't running in the park last Sunday.",
+        "You didn't ran in the park last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_021",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They didn't (   ) dinner last Sunday.",
+      "choices": [
+        "cook",
+        "cooked"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_022",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They didn't (   ) dinner last Sunday.",
+      "choices": [
+        "cooked",
+        "cook",
+        "cooking",
+        "cooks"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_023",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはこの前の日曜日に夕食を作らなかった。",
+      "order": {
+        "items": [
+          "They",
+          "didn't",
+          "cook",
+          "dinner",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "They didn't cook dinner last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_025",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはこの前の日曜日に夕食を作らなかった。",
+      "choices": [
+        "They didn't cooking dinner last Sunday.",
+        "They didn't cook dinner last Sunday.",
+        "They didn't cooks dinner last Sunday.",
+        "They didn't cooked dinner last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_026",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki didn't (   ) a computer last Sunday.",
+      "choices": [
+        "used",
+        "use"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_027",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki didn't (   ) a computer last Sunday.",
+      "choices": [
+        "used",
+        "use",
+        "using",
+        "uses"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_028",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはこの前の日曜日にコンピューターを使わなかった。",
+      "order": {
+        "items": [
+          "Yuki",
+          "didn't",
+          "use",
+          "a computer",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "Yuki didn't use a computer last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_030",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはこの前の日曜日にコンピューターを使わなかった。",
+      "choices": [
+        "Yuki didn't use a computer last Sunday.",
+        "Yuki didn't used a computer last Sunday.",
+        "Yuki didn't using a computer last Sunday.",
+        "Yuki didn't uses a computer last Sunday."
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_031",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) dinner yesterday.",
+      "choices": [
+        "cooked",
+        "cook"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。cook の過去形は cooked。",
+      "id": "english_gd_past_032",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) dinner yesterday.",
+      "choices": [
+        "cooked",
+        "cooks",
+        "cook",
+        "cooking"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。cook の過去形は cooked。",
+      "id": "english_gd_past_033",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは昨日夕食を作った。",
+      "order": {
+        "items": [
+          "Yuki",
+          "cooked",
+          "dinner",
+          "yesterday"
+        ]
+      },
+      "explanation": "Yuki cooked dinner yesterday.　yesterday（昨日）があるので過去形。cook の過去形は cooked。",
+      "id": "english_gd_past_035",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは昨日夕食を作った。",
+      "choices": [
+        "Yuki cooking dinner yesterday.",
+        "Yuki cook dinner yesterday.",
+        "Yuki cooked dinner yesterday.",
+        "Yuki cooks dinner yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。cook の過去形は cooked。",
+      "id": "english_gd_past_036",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki cooked dinner yesterday.",
+      "choices": [
+        "ユキは毎日夕食を作る。",
+        "ユキは明日夕食を作るだろう。",
+        "ユキは昨日夕食を作った。",
+        "ユキは昨日夕食を作っていた。"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。cook の過去形は cooked。",
+      "id": "english_gd_past_037",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She didn't (   ) pictures last Sunday.",
+      "choices": [
+        "take",
+        "took"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_038",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She didn't (   ) pictures last Sunday.",
+      "choices": [
+        "takes",
+        "take",
+        "took",
+        "taking"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_039",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はこの前の日曜日に写真をとらなかった。",
+      "order": {
+        "items": [
+          "She",
+          "didn't",
+          "take",
+          "pictures",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "She didn't take pictures last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_041",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はこの前の日曜日に写真をとらなかった。",
+      "choices": [
+        "She didn't takes pictures last Sunday.",
+        "She didn't took pictures last Sunday.",
+        "She didn't taking pictures last Sunday.",
+        "She didn't take pictures last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_042",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They didn't (   ) in the park last Sunday.",
+      "choices": [
+        "ran",
+        "run"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_043",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They didn't (   ) in the park last Sunday.",
+      "choices": [
+        "runs",
+        "running",
+        "ran",
+        "run"
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_044",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはこの前の日曜日に公園で走らなかった。",
+      "order": {
+        "items": [
+          "They",
+          "didn't",
+          "run",
+          "in",
+          "the park",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "They didn't run in the park last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_046",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはこの前の日曜日に公園で走らなかった。",
+      "choices": [
+        "They didn't running in the park last Sunday.",
+        "They didn't ran in the park last Sunday.",
+        "They didn't runs in the park last Sunday.",
+        "They didn't run in the park last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_047",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You didn't (   ) to music last Sunday.",
+      "choices": [
+        "listened",
+        "listen"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_048",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You didn't (   ) to music last Sunday.",
+      "choices": [
+        "listens",
+        "listening",
+        "listened",
+        "listen"
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_049",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはこの前の日曜日に音楽を聞かなかった。",
+      "order": {
+        "items": [
+          "You",
+          "didn't",
+          "listen",
+          "to music",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "You didn't listen to music last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_051",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはこの前の日曜日に音楽を聞かなかった。",
+      "choices": [
+        "You didn't listened to music last Sunday.",
+        "You didn't listen to music last Sunday.",
+        "You didn't listening to music last Sunday.",
+        "You didn't listens to music last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_052",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) a movie yesterday.",
+      "choices": [
+        "saw",
+        "see"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。see の過去形は saw。",
+      "id": "english_gd_past_053",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) a movie yesterday.",
+      "choices": [
+        "saw",
+        "sees",
+        "see",
+        "seen"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。see の過去形は saw。",
+      "id": "english_gd_past_054",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は昨日映画を見た。",
+      "order": {
+        "items": [
+          "I",
+          "saw",
+          "a movie",
+          "yesterday"
+        ]
+      },
+      "explanation": "I saw a movie yesterday.　yesterday（昨日）があるので過去形。see の過去形は saw。",
+      "id": "english_gd_past_056",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は昨日映画を見た。",
+      "choices": [
+        "I sees a movie yesterday.",
+        "I seen a movie yesterday.",
+        "I see a movie yesterday.",
+        "I saw a movie yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。see の過去形は saw。",
+      "id": "english_gd_past_057",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I saw a movie yesterday.",
+      "choices": [
+        "私は昨日映画を見た。",
+        "私は毎日映画を見る。",
+        "私は明日映画を見るだろう。",
+        "私は昨日映画を見ていた。"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。see の過去形は saw。",
+      "id": "english_gd_past_058",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I didn't (   ) milk last Sunday.",
+      "choices": [
+        "drank",
+        "drink"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_059",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I didn't (   ) milk last Sunday.",
+      "choices": [
+        "drink",
+        "drank",
+        "drinks",
+        "drinking"
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_060",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私はこの前の日曜日に牛乳を飲まなかった。",
+      "order": {
+        "items": [
+          "I",
+          "didn't",
+          "drink",
+          "milk",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "I didn't drink milk last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_062",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私はこの前の日曜日に牛乳を飲まなかった。",
+      "choices": [
+        "I didn't drinks milk last Sunday.",
+        "I didn't drinking milk last Sunday.",
+        "I didn't drink milk last Sunday.",
+        "I didn't drank milk last Sunday."
+      ],
+      "answerIndex": 2,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_063",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) the teacher yesterday.",
+      "choices": [
+        "help",
+        "helped"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。help の過去形は helped。",
+      "id": "english_gd_past_064",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) the teacher yesterday.",
+      "choices": [
+        "helped",
+        "helping",
+        "helps",
+        "help"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。help の過去形は helped。",
+      "id": "english_gd_past_065",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は昨日先生を手伝った。",
+      "order": {
+        "items": [
+          "He",
+          "helped",
+          "the teacher",
+          "yesterday"
+        ]
+      },
+      "explanation": "He helped the teacher yesterday.　yesterday（昨日）があるので過去形。help の過去形は helped。",
+      "id": "english_gd_past_067",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は昨日先生を手伝った。",
+      "choices": [
+        "He helping the teacher yesterday.",
+        "He helps the teacher yesterday.",
+        "He helped the teacher yesterday.",
+        "He help the teacher yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。help の過去形は helped。",
+      "id": "english_gd_past_068",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He helped the teacher yesterday.",
+      "choices": [
+        "彼は昨日先生を手伝っていた。",
+        "彼は明日先生を手伝うだろう。",
+        "彼は毎日先生を手伝う。",
+        "彼は昨日先生を手伝った。"
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。help の過去形は helped。",
+      "id": "english_gd_past_069",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They didn't (   ) pictures last Sunday.",
+      "choices": [
+        "took",
+        "take"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_070",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They didn't (   ) pictures last Sunday.",
+      "choices": [
+        "taking",
+        "take",
+        "took",
+        "takes"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_071",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはこの前の日曜日に写真をとらなかった。",
+      "order": {
+        "items": [
+          "They",
+          "didn't",
+          "take",
+          "pictures",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "They didn't take pictures last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_073",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはこの前の日曜日に写真をとらなかった。",
+      "choices": [
+        "They didn't taking pictures last Sunday.",
+        "They didn't take pictures last Sunday.",
+        "They didn't takes pictures last Sunday.",
+        "They didn't took pictures last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_074",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We didn't (   ) a bag last Sunday.",
+      "choices": [
+        "bought",
+        "buy"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_075",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We didn't (   ) a bag last Sunday.",
+      "choices": [
+        "bought",
+        "buy",
+        "buying",
+        "buys"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_076",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはこの前の日曜日にかばんを買わなかった。",
+      "order": {
+        "items": [
+          "We",
+          "didn't",
+          "buy",
+          "a bag",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "We didn't buy a bag last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_078",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはこの前の日曜日にかばんを買わなかった。",
+      "choices": [
+        "We didn't buy a bag last Sunday.",
+        "We didn't buying a bag last Sunday.",
+        "We didn't buys a bag last Sunday.",
+        "We didn't bought a bag last Sunday."
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_079",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) the dishes yesterday.",
+      "choices": [
+        "wash",
+        "washed"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_080",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) the dishes yesterday.",
+      "choices": [
+        "wash",
+        "washed",
+        "washing",
+        "washes"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_081",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは昨日皿を洗った。",
+      "order": {
+        "items": [
+          "You",
+          "washed",
+          "the dishes",
+          "yesterday"
+        ]
+      },
+      "explanation": "You washed the dishes yesterday.　yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_083",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは昨日皿を洗った。",
+      "choices": [
+        "You washed the dishes yesterday.",
+        "You washes the dishes yesterday.",
+        "You wash the dishes yesterday.",
+        "You washing the dishes yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_084",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You washed the dishes yesterday.",
+      "choices": [
+        "あなたは昨日皿を洗った。",
+        "あなたは昨日皿を洗っていた。",
+        "あなたは毎日皿を洗う。",
+        "あなたは明日皿を洗うだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_085",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki didn't (   ) a letter last Sunday.",
+      "choices": [
+        "wrote",
+        "write"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_086",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki didn't (   ) a letter last Sunday.",
+      "choices": [
+        "writes",
+        "write",
+        "writing",
+        "wrote"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_087",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはこの前の日曜日に手紙を書かなかった。",
+      "order": {
+        "items": [
+          "Yuki",
+          "didn't",
+          "write",
+          "a letter",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "Yuki didn't write a letter last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_089",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはこの前の日曜日に手紙を書かなかった。",
+      "choices": [
+        "Yuki didn't wrote a letter last Sunday.",
+        "Yuki didn't write a letter last Sunday.",
+        "Yuki didn't writes a letter last Sunday.",
+        "Yuki didn't writing a letter last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_090",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) a computer yesterday.",
+      "choices": [
+        "use",
+        "used"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_091",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) a computer yesterday.",
+      "choices": [
+        "used",
+        "uses",
+        "using",
+        "use"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_092",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは昨日コンピューターを使った。",
+      "order": {
+        "items": [
+          "They",
+          "used",
+          "a computer",
+          "yesterday"
+        ]
+      },
+      "explanation": "They used a computer yesterday.　yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_094",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは昨日コンピューターを使った。",
+      "choices": [
+        "They uses a computer yesterday.",
+        "They using a computer yesterday.",
+        "They use a computer yesterday.",
+        "They used a computer yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_095",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They used a computer yesterday.",
+      "choices": [
+        "彼らは毎日コンピューターを使う。",
+        "彼らは昨日コンピューターを使った。",
+        "彼らは明日コンピューターを使うだろう。",
+        "彼らは昨日コンピューターを使っていた。"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_096",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We didn't (   ) Kyoto last Sunday.",
+      "choices": [
+        "visit",
+        "visited"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_097",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We didn't (   ) Kyoto last Sunday.",
+      "choices": [
+        "visiting",
+        "visits",
+        "visited",
+        "visit"
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_098",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはこの前の日曜日に京都を訪れなかった。",
+      "order": {
+        "items": [
+          "We",
+          "didn't",
+          "visit",
+          "Kyoto",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "We didn't visit Kyoto last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_100",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはこの前の日曜日に京都を訪れなかった。",
+      "choices": [
+        "We didn't visiting Kyoto last Sunday.",
+        "We didn't visited Kyoto last Sunday.",
+        "We didn't visits Kyoto last Sunday.",
+        "We didn't visit Kyoto last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_101",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You didn't (   ) the teacher last Sunday.",
+      "choices": [
+        "helped",
+        "help"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_102",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You didn't (   ) the teacher last Sunday.",
+      "choices": [
+        "help",
+        "helps",
+        "helped",
+        "helping"
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_103",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはこの前の日曜日に先生を手伝わなかった。",
+      "order": {
+        "items": [
+          "You",
+          "didn't",
+          "help",
+          "the teacher",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "You didn't help the teacher last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_105",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはこの前の日曜日に先生を手伝わなかった。",
+      "choices": [
+        "You didn't helps the teacher last Sunday.",
+        "You didn't helped the teacher last Sunday.",
+        "You didn't helping the teacher last Sunday.",
+        "You didn't help the teacher last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_106",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We didn't (   ) in the river last Sunday.",
+      "choices": [
+        "swim",
+        "swam"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_107",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We didn't (   ) in the river last Sunday.",
+      "choices": [
+        "swimming",
+        "swam",
+        "swim",
+        "swims"
+      ],
+      "answerIndex": 2,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_108",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはこの前の日曜日に川で泳がなかった。",
+      "order": {
+        "items": [
+          "We",
+          "didn't",
+          "swim",
+          "in",
+          "the river",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "We didn't swim in the river last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_110",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはこの前の日曜日に川で泳がなかった。",
+      "choices": [
+        "We didn't swimming in the river last Sunday.",
+        "We didn't swims in the river last Sunday.",
+        "We didn't swam in the river last Sunday.",
+        "We didn't swim in the river last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_111",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He didn't (   ) lunch last Sunday.",
+      "choices": [
+        "eat",
+        "ate"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_112",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He didn't (   ) lunch last Sunday.",
+      "choices": [
+        "eats",
+        "eat",
+        "ate",
+        "eating"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_113",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はこの前の日曜日に昼ごはんを食べなかった。",
+      "order": {
+        "items": [
+          "He",
+          "didn't",
+          "eat",
+          "lunch",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "He didn't eat lunch last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_115",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はこの前の日曜日に昼ごはんを食べなかった。",
+      "choices": [
+        "He didn't eat lunch last Sunday.",
+        "He didn't eats lunch last Sunday.",
+        "He didn't ate lunch last Sunday.",
+        "He didn't eating lunch last Sunday."
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_116",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) pictures yesterday.",
+      "choices": [
+        "took",
+        "take"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。take の過去形は took。",
+      "id": "english_gd_past_117",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) pictures yesterday.",
+      "choices": [
+        "taken",
+        "takes",
+        "took",
+        "take"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。take の過去形は took。",
+      "id": "english_gd_past_118",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は昨日写真をとった。",
+      "order": {
+        "items": [
+          "He",
+          "took",
+          "pictures",
+          "yesterday"
+        ]
+      },
+      "explanation": "He took pictures yesterday.　yesterday（昨日）があるので過去形。take の過去形は took。",
+      "id": "english_gd_past_120",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は昨日写真をとった。",
+      "choices": [
+        "He take pictures yesterday.",
+        "He taken pictures yesterday.",
+        "He takes pictures yesterday.",
+        "He took pictures yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。take の過去形は took。",
+      "id": "english_gd_past_121",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He took pictures yesterday.",
+      "choices": [
+        "彼は昨日写真をとっていた。",
+        "彼は明日写真をとるだろう。",
+        "彼は昨日写真をとった。",
+        "彼は毎日写真をとる。"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。take の過去形は took。",
+      "id": "english_gd_past_122",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) milk yesterday.",
+      "choices": [
+        "drink",
+        "drank"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_123",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) milk yesterday.",
+      "choices": [
+        "drink",
+        "drunk",
+        "drinks",
+        "drank"
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_124",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは昨日牛乳を飲んだ。",
+      "order": {
+        "items": [
+          "We",
+          "drank",
+          "milk",
+          "yesterday"
+        ]
+      },
+      "explanation": "We drank milk yesterday.　yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_126",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは昨日牛乳を飲んだ。",
+      "choices": [
+        "We drunk milk yesterday.",
+        "We drink milk yesterday.",
+        "We drank milk yesterday.",
+        "We drinks milk yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_127",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We drank milk yesterday.",
+      "choices": [
+        "私たちは毎日牛乳を飲む。",
+        "私たちは昨日牛乳を飲んだ。",
+        "私たちは明日牛乳を飲むだろう。",
+        "私たちは昨日牛乳を飲んでいた。"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_128",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) milk yesterday.",
+      "choices": [
+        "drank",
+        "drink"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_129",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) milk yesterday.",
+      "choices": [
+        "drank",
+        "drunk",
+        "drinks",
+        "drink"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_130",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは昨日牛乳を飲んだ。",
+      "order": {
+        "items": [
+          "They",
+          "drank",
+          "milk",
+          "yesterday"
+        ]
+      },
+      "explanation": "They drank milk yesterday.　yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_132",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは昨日牛乳を飲んだ。",
+      "choices": [
+        "They drinks milk yesterday.",
+        "They drank milk yesterday.",
+        "They drink milk yesterday.",
+        "They drunk milk yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_133",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They drank milk yesterday.",
+      "choices": [
+        "彼らは昨日牛乳を飲んでいた。",
+        "彼らは毎日牛乳を飲む。",
+        "彼らは明日牛乳を飲むだろう。",
+        "彼らは昨日牛乳を飲んだ。"
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。drink の過去形は drank。",
+      "id": "english_gd_past_134",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken didn't (   ) a bag last Sunday.",
+      "choices": [
+        "bought",
+        "buy"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_135",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken didn't (   ) a bag last Sunday.",
+      "choices": [
+        "buys",
+        "bought",
+        "buying",
+        "buy"
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_136",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはこの前の日曜日にかばんを買わなかった。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "didn't",
+          "buy",
+          "a bag",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "Tom and Ken didn't buy a bag last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_138",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはこの前の日曜日にかばんを買わなかった。",
+      "choices": [
+        "Tom and Ken didn't bought a bag last Sunday.",
+        "Tom and Ken didn't buys a bag last Sunday.",
+        "Tom and Ken didn't buying a bag last Sunday.",
+        "Tom and Ken didn't buy a bag last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_139",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother didn't (   ) in the river last Sunday.",
+      "choices": [
+        "swim",
+        "swam"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_140",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother didn't (   ) in the river last Sunday.",
+      "choices": [
+        "swim",
+        "swimming",
+        "swims",
+        "swam"
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_141",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はこの前の日曜日に川で泳がなかった。",
+      "order": {
+        "items": [
+          "My brother",
+          "didn't",
+          "swim",
+          "in",
+          "the river",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "My brother didn't swim in the river last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_143",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はこの前の日曜日に川で泳がなかった。",
+      "choices": [
+        "My brother didn't swims in the river last Sunday.",
+        "My brother didn't swam in the river last Sunday.",
+        "My brother didn't swimming in the river last Sunday.",
+        "My brother didn't swim in the river last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_144",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken didn't (   ) TV last Sunday.",
+      "choices": [
+        "watch",
+        "watched"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_145",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken didn't (   ) TV last Sunday.",
+      "choices": [
+        "watched",
+        "watch",
+        "watches",
+        "watching"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_146",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはこの前の日曜日にテレビを見なかった。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "didn't",
+          "watch",
+          "TV",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "Tom and Ken didn't watch TV last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_148",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはこの前の日曜日にテレビを見なかった。",
+      "choices": [
+        "Tom and Ken didn't watch TV last Sunday.",
+        "Tom and Ken didn't watches TV last Sunday.",
+        "Tom and Ken didn't watched TV last Sunday.",
+        "Tom and Ken didn't watching TV last Sunday."
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_149",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) the piano yesterday.",
+      "choices": [
+        "practice",
+        "practiced"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。practice の過去形は practiced。",
+      "id": "english_gd_past_150",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) the piano yesterday.",
+      "choices": [
+        "practiced",
+        "practice",
+        "practicing",
+        "practices"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。practice の過去形は practiced。",
+      "id": "english_gd_past_151",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は昨日ピアノを練習した。",
+      "order": {
+        "items": [
+          "My brother",
+          "practiced",
+          "the piano",
+          "yesterday"
+        ]
+      },
+      "explanation": "My brother practiced the piano yesterday.　yesterday（昨日）があるので過去形。practice の過去形は practiced。",
+      "id": "english_gd_past_153",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は昨日ピアノを練習した。",
+      "choices": [
+        "My brother practiced the piano yesterday.",
+        "My brother practicing the piano yesterday.",
+        "My brother practices the piano yesterday.",
+        "My brother practice the piano yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。practice の過去形は practiced。",
+      "id": "english_gd_past_154",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother practiced the piano yesterday.",
+      "choices": [
+        "私の兄は昨日ピアノを練習していた。",
+        "私の兄は明日ピアノを練習するだろう。",
+        "私の兄は昨日ピアノを練習した。",
+        "私の兄は毎日ピアノを練習する。"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。practice の過去形は practiced。",
+      "id": "english_gd_past_155",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He didn't (   ) a bag last Sunday.",
+      "choices": [
+        "bought",
+        "buy"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_156",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He didn't (   ) a bag last Sunday.",
+      "choices": [
+        "buys",
+        "buy",
+        "bought",
+        "buying"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_157",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はこの前の日曜日にかばんを買わなかった。",
+      "order": {
+        "items": [
+          "He",
+          "didn't",
+          "buy",
+          "a bag",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "He didn't buy a bag last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_159",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はこの前の日曜日にかばんを買わなかった。",
+      "choices": [
+        "He didn't buys a bag last Sunday.",
+        "He didn't buy a bag last Sunday.",
+        "He didn't bought a bag last Sunday.",
+        "He didn't buying a bag last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_160",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He didn't (   ) English last Sunday.",
+      "choices": [
+        "spoke",
+        "speak"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_161",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He didn't (   ) English last Sunday.",
+      "choices": [
+        "spoke",
+        "speaking",
+        "speaks",
+        "speak"
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_162",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はこの前の日曜日に英語を話さなかった。",
+      "order": {
+        "items": [
+          "He",
+          "didn't",
+          "speak",
+          "English",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "He didn't speak English last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_164",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はこの前の日曜日に英語を話さなかった。",
+      "choices": [
+        "He didn't speaking English last Sunday.",
+        "He didn't speak English last Sunday.",
+        "He didn't spoke English last Sunday.",
+        "He didn't speaks English last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_165",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) a computer yesterday.",
+      "choices": [
+        "use",
+        "used"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_166",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) a computer yesterday.",
+      "choices": [
+        "use",
+        "used",
+        "using",
+        "uses"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_167",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は昨日コンピューターを使った。",
+      "order": {
+        "items": [
+          "My brother",
+          "used",
+          "a computer",
+          "yesterday"
+        ]
+      },
+      "explanation": "My brother used a computer yesterday.　yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_169",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は昨日コンピューターを使った。",
+      "choices": [
+        "My brother using a computer yesterday.",
+        "My brother used a computer yesterday.",
+        "My brother use a computer yesterday.",
+        "My brother uses a computer yesterday."
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_170",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother used a computer yesterday.",
+      "choices": [
+        "私の兄は毎日コンピューターを使う。",
+        "私の兄は昨日コンピューターを使っていた。",
+        "私の兄は明日コンピューターを使うだろう。",
+        "私の兄は昨日コンピューターを使った。"
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_171",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother didn't (   ) to the library last Sunday.",
+      "choices": [
+        "went",
+        "go"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_172",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother didn't (   ) to the library last Sunday.",
+      "choices": [
+        "went",
+        "goes",
+        "go",
+        "going"
+      ],
+      "answerIndex": 2,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_173",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はこの前の日曜日に図書館に行かなかった。",
+      "order": {
+        "items": [
+          "My brother",
+          "didn't",
+          "go",
+          "to the",
+          "library",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "My brother didn't go to the library last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_175",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はこの前の日曜日に図書館に行かなかった。",
+      "choices": [
+        "My brother didn't went to the library last Sunday.",
+        "My brother didn't going to the library last Sunday.",
+        "My brother didn't goes to the library last Sunday.",
+        "My brother didn't go to the library last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_176",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken didn't (   ) a computer last Sunday.",
+      "choices": [
+        "used",
+        "use"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_177",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken didn't (   ) a computer last Sunday.",
+      "choices": [
+        "using",
+        "use",
+        "used",
+        "uses"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_178",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはこの前の日曜日にコンピューターを使わなかった。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "didn't",
+          "use",
+          "a computer",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "Tom and Ken didn't use a computer last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_180",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはこの前の日曜日にコンピューターを使わなかった。",
+      "choices": [
+        "Tom and Ken didn't uses a computer last Sunday.",
+        "Tom and Ken didn't using a computer last Sunday.",
+        "Tom and Ken didn't used a computer last Sunday.",
+        "Tom and Ken didn't use a computer last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_181",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) a computer yesterday.",
+      "choices": [
+        "used",
+        "use"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_182",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) a computer yesterday.",
+      "choices": [
+        "using",
+        "uses",
+        "used",
+        "use"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_183",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは昨日コンピューターを使った。",
+      "order": {
+        "items": [
+          "Yuki",
+          "used",
+          "a computer",
+          "yesterday"
+        ]
+      },
+      "explanation": "Yuki used a computer yesterday.　yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_185",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは昨日コンピューターを使った。",
+      "choices": [
+        "Yuki use a computer yesterday.",
+        "Yuki uses a computer yesterday.",
+        "Yuki using a computer yesterday.",
+        "Yuki used a computer yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_186",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki used a computer yesterday.",
+      "choices": [
+        "ユキは明日コンピューターを使うだろう。",
+        "ユキは昨日コンピューターを使った。",
+        "ユキは昨日コンピューターを使っていた。",
+        "ユキは毎日コンピューターを使う。"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。use の過去形は used。",
+      "id": "english_gd_past_187",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You didn't (   ) a letter last Sunday.",
+      "choices": [
+        "wrote",
+        "write"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_188",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You didn't (   ) a letter last Sunday.",
+      "choices": [
+        "writes",
+        "wrote",
+        "write",
+        "writing"
+      ],
+      "answerIndex": 2,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_189",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはこの前の日曜日に手紙を書かなかった。",
+      "order": {
+        "items": [
+          "You",
+          "didn't",
+          "write",
+          "a letter",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "You didn't write a letter last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_191",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはこの前の日曜日に手紙を書かなかった。",
+      "choices": [
+        "You didn't wrote a letter last Sunday.",
+        "You didn't writes a letter last Sunday.",
+        "You didn't writing a letter last Sunday.",
+        "You didn't write a letter last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_192",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) to the library yesterday.",
+      "choices": [
+        "go",
+        "went"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_193",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) to the library yesterday.",
+      "choices": [
+        "goes",
+        "go",
+        "gone",
+        "went"
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_194",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは昨日図書館に行った。",
+      "order": {
+        "items": [
+          "Yuki",
+          "went",
+          "to the",
+          "library",
+          "yesterday"
+        ]
+      },
+      "explanation": "Yuki went to the library yesterday.　yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_196",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは昨日図書館に行った。",
+      "choices": [
+        "Yuki goes to the library yesterday.",
+        "Yuki go to the library yesterday.",
+        "Yuki went to the library yesterday.",
+        "Yuki gone to the library yesterday."
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_197",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki went to the library yesterday.",
+      "choices": [
+        "ユキは明日図書館に行くだろう。",
+        "ユキは昨日図書館に行った。",
+        "ユキは昨日図書館に行っていた。",
+        "ユキは毎日図書館に行く。"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_198",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother didn't (   ) a movie last Sunday.",
+      "choices": [
+        "see",
+        "saw"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_199",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother didn't (   ) a movie last Sunday.",
+      "choices": [
+        "seeing",
+        "sees",
+        "saw",
+        "see"
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_200",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はこの前の日曜日に映画を見なかった。",
+      "order": {
+        "items": [
+          "My brother",
+          "didn't",
+          "see",
+          "a movie",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "My brother didn't see a movie last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_202",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はこの前の日曜日に映画を見なかった。",
+      "choices": [
+        "My brother didn't see a movie last Sunday.",
+        "My brother didn't saw a movie last Sunday.",
+        "My brother didn't seeing a movie last Sunday.",
+        "My brother didn't sees a movie last Sunday."
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_203",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He didn't (   ) a song last Sunday.",
+      "choices": [
+        "sang",
+        "sing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_204",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He didn't (   ) a song last Sunday.",
+      "choices": [
+        "sings",
+        "singing",
+        "sing",
+        "sang"
+      ],
+      "answerIndex": 2,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_205",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はこの前の日曜日に歌を歌わなかった。",
+      "order": {
+        "items": [
+          "He",
+          "didn't",
+          "sing",
+          "a song",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "He didn't sing a song last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_207",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はこの前の日曜日に歌を歌わなかった。",
+      "choices": [
+        "He didn't sang a song last Sunday.",
+        "He didn't sing a song last Sunday.",
+        "He didn't singing a song last Sunday.",
+        "He didn't sings a song last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_208",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We didn't (   ) a picture last Sunday.",
+      "choices": [
+        "drew",
+        "draw"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_209",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We didn't (   ) a picture last Sunday.",
+      "choices": [
+        "drawing",
+        "draw",
+        "draws",
+        "drew"
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_210",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはこの前の日曜日に絵をかかなかった。",
+      "order": {
+        "items": [
+          "We",
+          "didn't",
+          "draw",
+          "a picture",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "We didn't draw a picture last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_212",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはこの前の日曜日に絵をかかなかった。",
+      "choices": [
+        "We didn't draw a picture last Sunday.",
+        "We didn't drawing a picture last Sunday.",
+        "We didn't draws a picture last Sunday.",
+        "We didn't drew a picture last Sunday."
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_213",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki didn't (   ) in the park last Sunday.",
+      "choices": [
+        "run",
+        "ran"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_214",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki didn't (   ) in the park last Sunday.",
+      "choices": [
+        "ran",
+        "runs",
+        "running",
+        "run"
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_215",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはこの前の日曜日に公園で走らなかった。",
+      "order": {
+        "items": [
+          "Yuki",
+          "didn't",
+          "run",
+          "in",
+          "the park",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "Yuki didn't run in the park last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_217",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはこの前の日曜日に公園で走らなかった。",
+      "choices": [
+        "Yuki didn't runs in the park last Sunday.",
+        "Yuki didn't run in the park last Sunday.",
+        "Yuki didn't running in the park last Sunday.",
+        "Yuki didn't ran in the park last Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_218",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) to the library yesterday.",
+      "choices": [
+        "go",
+        "went"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_219",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) to the library yesterday.",
+      "choices": [
+        "goes",
+        "gone",
+        "went",
+        "go"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_220",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは昨日図書館に行った。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "went",
+          "to the",
+          "library",
+          "yesterday"
+        ]
+      },
+      "explanation": "Tom and Ken went to the library yesterday.　yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_222",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは昨日図書館に行った。",
+      "choices": [
+        "Tom and Ken went to the library yesterday.",
+        "Tom and Ken goes to the library yesterday.",
+        "Tom and Ken go to the library yesterday.",
+        "Tom and Ken gone to the library yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_223",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken went to the library yesterday.",
+      "choices": [
+        "トムとケンは毎日図書館に行く。",
+        "トムとケンは昨日図書館に行っていた。",
+        "トムとケンは明日図書館に行くだろう。",
+        "トムとケンは昨日図書館に行った。"
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。go の過去形は went。",
+      "id": "english_gd_past_224",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) the dishes yesterday.",
+      "choices": [
+        "wash",
+        "washed"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_225",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) the dishes yesterday.",
+      "choices": [
+        "wash",
+        "washes",
+        "washed",
+        "washing"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_226",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは昨日皿を洗った。",
+      "order": {
+        "items": [
+          "Ken",
+          "washed",
+          "the dishes",
+          "yesterday"
+        ]
+      },
+      "explanation": "Ken washed the dishes yesterday.　yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_228",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは昨日皿を洗った。",
+      "choices": [
+        "Ken washes the dishes yesterday.",
+        "Ken washing the dishes yesterday.",
+        "Ken wash the dishes yesterday.",
+        "Ken washed the dishes yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_229",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken washed the dishes yesterday.",
+      "choices": [
+        "ケンは明日皿を洗うだろう。",
+        "ケンは毎日皿を洗う。",
+        "ケンは昨日皿を洗っていた。",
+        "ケンは昨日皿を洗った。"
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。wash の過去形は washed。",
+      "id": "english_gd_past_230",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) English yesterday.",
+      "choices": [
+        "studied",
+        "study"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。study の過去形は studied。",
+      "id": "english_gd_past_231",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) English yesterday.",
+      "choices": [
+        "studying",
+        "studied",
+        "study",
+        "studies"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。study の過去形は studied。",
+      "id": "english_gd_past_232",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは昨日英語を勉強した。",
+      "order": {
+        "items": [
+          "We",
+          "studied",
+          "English",
+          "yesterday"
+        ]
+      },
+      "explanation": "We studied English yesterday.　yesterday（昨日）があるので過去形。study の過去形は studied。",
+      "id": "english_gd_past_234",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは昨日英語を勉強した。",
+      "choices": [
+        "We studied English yesterday.",
+        "We studies English yesterday.",
+        "We studying English yesterday.",
+        "We study English yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。study の過去形は studied。",
+      "id": "english_gd_past_235",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We studied English yesterday.",
+      "choices": [
+        "私たちは明日英語を勉強するだろう。",
+        "私たちは昨日英語を勉強した。",
+        "私たちは昨日英語を勉強していた。",
+        "私たちは毎日英語を勉強する。"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。study の過去形は studied。",
+      "id": "english_gd_past_236",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken didn't (   ) dinner last Sunday.",
+      "choices": [
+        "cook",
+        "cooked"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_237",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken didn't (   ) dinner last Sunday.",
+      "choices": [
+        "cooks",
+        "cooked",
+        "cooking",
+        "cook"
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_238",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはこの前の日曜日に夕食を作らなかった。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "didn't",
+          "cook",
+          "dinner",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "Tom and Ken didn't cook dinner last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_240",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはこの前の日曜日に夕食を作らなかった。",
+      "choices": [
+        "Tom and Ken didn't cooking dinner last Sunday.",
+        "Tom and Ken didn't cooks dinner last Sunday.",
+        "Tom and Ken didn't cook dinner last Sunday.",
+        "Tom and Ken didn't cooked dinner last Sunday."
+      ],
+      "answerIndex": 2,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_241",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) tennis yesterday.",
+      "choices": [
+        "played",
+        "play"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。play の過去形は played。",
+      "id": "english_gd_past_242",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) tennis yesterday.",
+      "choices": [
+        "played",
+        "play",
+        "playing",
+        "plays"
+      ],
+      "answerIndex": 0,
+      "explanation": "yesterday（昨日）があるので過去形。play の過去形は played。",
+      "id": "english_gd_past_243",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは昨日テニスをした。",
+      "order": {
+        "items": [
+          "You",
+          "played",
+          "tennis",
+          "yesterday"
+        ]
+      },
+      "explanation": "You played tennis yesterday.　yesterday（昨日）があるので過去形。play の過去形は played。",
+      "id": "english_gd_past_245",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは昨日テニスをした。",
+      "choices": [
+        "You play tennis yesterday.",
+        "You plays tennis yesterday.",
+        "You playing tennis yesterday.",
+        "You played tennis yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。play の過去形は played。",
+      "id": "english_gd_past_246",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You played tennis yesterday.",
+      "choices": [
+        "あなたは昨日テニスをしていた。",
+        "あなたは昨日テニスをした。",
+        "あなたは毎日テニスをする。",
+        "あなたは明日テニスをするだろう。"
+      ],
+      "answerIndex": 1,
+      "explanation": "yesterday（昨日）があるので過去形。play の過去形は played。",
+      "id": "english_gd_past_247",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) TV yesterday.",
+      "choices": [
+        "watch",
+        "watched"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "yesterday（昨日）があるので過去形。watch の過去形は watched。",
+      "id": "english_gd_past_248",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) TV yesterday.",
+      "choices": [
+        "watch",
+        "watches",
+        "watched",
+        "watching"
+      ],
+      "answerIndex": 2,
+      "explanation": "yesterday（昨日）があるので過去形。watch の過去形は watched。",
+      "id": "english_gd_past_249",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは昨日テレビを見た。",
+      "order": {
+        "items": [
+          "You",
+          "watched",
+          "TV",
+          "yesterday"
+        ]
+      },
+      "explanation": "You watched TV yesterday.　yesterday（昨日）があるので過去形。watch の過去形は watched。",
+      "id": "english_gd_past_251",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは昨日テレビを見た。",
+      "choices": [
+        "You watches TV yesterday.",
+        "You watching TV yesterday.",
+        "You watch TV yesterday.",
+        "You watched TV yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。watch の過去形は watched。",
+      "id": "english_gd_past_252",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You watched TV yesterday.",
+      "choices": [
+        "あなたは昨日テレビを見ていた。",
+        "あなたは明日テレビを見るだろう。",
+        "あなたは毎日テレビを見る。",
+        "あなたは昨日テレビを見た。"
+      ],
+      "answerIndex": 3,
+      "explanation": "yesterday（昨日）があるので過去形。watch の過去形は watched。",
+      "id": "english_gd_past_253",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki didn't (   ) TV last Sunday.",
+      "choices": [
+        "watched",
+        "watch"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_254",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki didn't (   ) TV last Sunday.",
+      "choices": [
+        "watch",
+        "watching",
+        "watches",
+        "watched"
+      ],
+      "answerIndex": 0,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_255",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはこの前の日曜日にテレビを見なかった。",
+      "order": {
+        "items": [
+          "Yuki",
+          "didn't",
+          "watch",
+          "TV",
+          "last",
+          "Sunday"
+        ]
+      },
+      "explanation": "Yuki didn't watch TV last Sunday.　did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_257",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはこの前の日曜日にテレビを見なかった。",
+      "choices": [
+        "Yuki didn't watched TV last Sunday.",
+        "Yuki didn't watching TV last Sunday.",
+        "Yuki didn't watches TV last Sunday.",
+        "Yuki didn't watch TV last Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "did not（didn't）のあとの動詞は原形。",
+      "id": "english_gd_past_258",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

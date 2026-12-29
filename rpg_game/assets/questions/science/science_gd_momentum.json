@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_momentum",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg、速さ 8 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 32.0,
+        "tolerance": 0.32000000100000003,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 32。",
+      "id": "science_gd_momentum_001",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg、速さ 18 m/s で動く物体を 0.2 s で止めた。平均の力の大きさは何 N か。",
+      "numeric": {
+        "value": 450.0,
+        "tolerance": 4.500000001,
+        "unit": "N"
+      },
+      "explanation": "力積 = 運動量の変化：F×0.2 = 90。F = 450。",
+      "id": "science_gd_momentum_002",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 3 kg、速さ 8 m/s で動く物体を 0.2 s で止めた。平均の力の大きさは何 N か。",
+      "numeric": {
+        "value": 120.0,
+        "tolerance": 1.200000001,
+        "unit": "N"
+      },
+      "explanation": "力積 = 運動量の変化：F×0.2 = 24。F = 120。",
+      "id": "science_gd_momentum_003",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 10 kg、速さ 9 m/s で動く物体を 0.1 s で止めた。平均の力の大きさは何 N か。",
+      "numeric": {
+        "value": 900.0,
+        "tolerance": 9.000000001,
+        "unit": "N"
+      },
+      "explanation": "力積 = 運動量の変化：F×0.1 = 90。F = 900。",
+      "id": "science_gd_momentum_004",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg、速さ 1 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 5。",
+      "id": "science_gd_momentum_005",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 6 kg、速さ 7 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 42.0,
+        "tolerance": 0.420000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 42。",
+      "id": "science_gd_momentum_006",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 6 kg、速さ 17 m/s で動く物体を 0.1 s で止めた。平均の力の大きさは何 N か。",
+      "numeric": {
+        "value": 1020.0,
+        "tolerance": 10.200000001000001,
+        "unit": "N"
+      },
+      "explanation": "力積 = 運動量の変化：F×0.1 = 102。F = 1020。",
+      "id": "science_gd_momentum_007",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 7 kg、速さ 14 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 98.0,
+        "tolerance": 0.980000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 98。",
+      "id": "science_gd_momentum_008",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 9 kg、速さ 13 m/s で動く物体を 0.1 s で止めた。平均の力の大きさは何 N か。",
+      "numeric": {
+        "value": 1170.0,
+        "tolerance": 11.700000001000001,
+        "unit": "N"
+      },
+      "explanation": "力積 = 運動量の変化：F×0.1 = 117。F = 1170。",
+      "id": "science_gd_momentum_009",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 3 kg、速さ 19 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 57.0,
+        "tolerance": 0.570000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 57。",
+      "id": "science_gd_momentum_010",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg、速さ 6 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 30.0,
+        "tolerance": 0.300000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 30。",
+      "id": "science_gd_momentum_011",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg、速さ 7 m/s で動く物体を 0.2 s で止めた。平均の力の大きさは何 N か。",
+      "numeric": {
+        "value": 35.0,
+        "tolerance": 0.35000000100000006,
+        "unit": "N"
+      },
+      "explanation": "力積 = 運動量の変化：F×0.2 = 7。F = 35。",
+      "id": "science_gd_momentum_012",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 6 kg、速さ 12 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 72.0,
+        "tolerance": 0.720000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 72。",
+      "id": "science_gd_momentum_013",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg、速さ 7 m/s で動く物体を 0.5 s で止めた。平均の力の大きさは何 N か。",
+      "numeric": {
+        "value": 56.0,
+        "tolerance": 0.560000001,
+        "unit": "N"
+      },
+      "explanation": "力積 = 運動量の変化：F×0.5 = 28。F = 56。",
+      "id": "science_gd_momentum_014",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg、速さ 15 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 60.0,
+        "tolerance": 0.600000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 60。",
+      "id": "science_gd_momentum_015",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg、速さ 17 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 85.0,
+        "tolerance": 0.850000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 85。",
+      "id": "science_gd_momentum_016",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 7 kg、速さ 18 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 126.0,
+        "tolerance": 1.260000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 126。",
+      "id": "science_gd_momentum_017",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg、速さ 12 m/s で動く物体を 0.1 s で止めた。平均の力の大きさは何 N か。",
+      "numeric": {
+        "value": 600.0,
+        "tolerance": 6.000000001,
+        "unit": "N"
+      },
+      "explanation": "力積 = 運動量の変化：F×0.1 = 60。F = 600。",
+      "id": "science_gd_momentum_018",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg、速さ 11 m/s で動く物体を 0.1 s で止めた。平均の力の大きさは何 N か。",
+      "numeric": {
+        "value": 440.0,
+        "tolerance": 4.400000001,
+        "unit": "N"
+      },
+      "explanation": "力積 = 運動量の変化：F×0.1 = 44。F = 440。",
+      "id": "science_gd_momentum_019",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 10 kg、速さ 17 m/s の物体の運動量の大きさは何 kg·m/s か。",
+      "numeric": {
+        "value": 170.0,
+        "tolerance": 1.700000001,
+        "unit": "kg·m/s"
+      },
+      "explanation": "p = mv = 170。",
+      "id": "science_gd_momentum_020",
+      "unit": "science.physics.mechanics.momentum.impulse",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

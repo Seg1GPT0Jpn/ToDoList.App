@@ -1,0 +1,138 @@
+{
+  "setId": "science_gd_ph",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "[OH⁻] = 1.0×10⁻3 mol/L の水溶液の pH はいくらか（25℃、Kw = 1.0×10⁻¹⁴）。",
+      "numeric": {
+        "value": 11.0,
+        "tolerance": 0.110000001
+      },
+      "explanation": "[H⁺] = 10⁻11 より pH = 11。",
+      "id": "science_gd_ph_001",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "[H⁺] = 1.0×10⁻4 mol/L の水溶液の pH はいくらか。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "pH = −log[H⁺] = 4。",
+      "id": "science_gd_ph_002",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "[H⁺] = 1.0×10⁻1 mol/L の水溶液の pH はいくらか。",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001
+      },
+      "explanation": "pH = −log[H⁺] = 1。",
+      "id": "science_gd_ph_003",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "[OH⁻] = 1.0×10⁻5 mol/L の水溶液の pH はいくらか（25℃、Kw = 1.0×10⁻¹⁴）。",
+      "numeric": {
+        "value": 9.0,
+        "tolerance": 0.090000001
+      },
+      "explanation": "[H⁺] = 10⁻9 より pH = 9。",
+      "id": "science_gd_ph_004",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "[OH⁻] = 1.0×10⁻2 mol/L の水溶液の pH はいくらか（25℃、Kw = 1.0×10⁻¹⁴）。",
+      "numeric": {
+        "value": 12.0,
+        "tolerance": 0.120000001
+      },
+      "explanation": "[H⁺] = 10⁻12 より pH = 12。",
+      "id": "science_gd_ph_005",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "[H⁺] = 1.0×10⁻3 mol/L の水溶液の pH はいくらか。",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001
+      },
+      "explanation": "pH = −log[H⁺] = 3。",
+      "id": "science_gd_ph_006",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "[OH⁻] = 1.0×10⁻4 mol/L の水溶液の pH はいくらか（25℃、Kw = 1.0×10⁻¹⁴）。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001
+      },
+      "explanation": "[H⁺] = 10⁻10 より pH = 10。",
+      "id": "science_gd_ph_007",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "[H⁺] = 1.0×10⁻5 mol/L の水溶液の pH はいくらか。",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001
+      },
+      "explanation": "pH = −log[H⁺] = 5。",
+      "id": "science_gd_ph_008",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "[H⁺] = 1.0×10⁻2 mol/L の水溶液の pH はいくらか。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001
+      },
+      "explanation": "pH = −log[H⁺] = 2。",
+      "id": "science_gd_ph_009",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "[OH⁻] = 1.0×10⁻1 mol/L の水溶液の pH はいくらか（25℃、Kw = 1.0×10⁻¹⁴）。",
+      "numeric": {
+        "value": 13.0,
+        "tolerance": 0.130000001
+      },
+      "explanation": "[H⁺] = 10⁻13 より pH = 13。",
+      "id": "science_gd_ph_010",
+      "unit": "science.chemistry.change.acid.ph",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

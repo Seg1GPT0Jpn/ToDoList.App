@@ -1,0 +1,232 @@
+{
+  "setId": "science_gd_faraday",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "10 A の電流を 9650 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 96500 C。96500 ÷ 96500 = 1。",
+      "id": "science_gd_faraday_001",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 A の電流を 4825 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.05,
+        "tolerance": 0.000500001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 4825 C。4825 ÷ 96500 = 0.05。",
+      "id": "science_gd_faraday_002",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 A の電流を 1930 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.02,
+        "tolerance": 0.000200001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 1930 C。1930 ÷ 96500 = 0.02。",
+      "id": "science_gd_faraday_003",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "10 A の電流を 1930 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.2,
+        "tolerance": 0.002000001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 19300 C。19300 ÷ 96500 = 0.2。",
+      "id": "science_gd_faraday_004",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2 A の電流を 4825 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 9650 C。9650 ÷ 96500 = 0.1。",
+      "id": "science_gd_faraday_005",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5 A の電流を 965 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.05,
+        "tolerance": 0.000500001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 4825 C。4825 ÷ 96500 = 0.05。",
+      "id": "science_gd_faraday_006",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 A の電流を 9650 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 9650 C。9650 ÷ 96500 = 0.1。",
+      "id": "science_gd_faraday_007",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2 A の電流を 9650 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.2,
+        "tolerance": 0.002000001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 19300 C。19300 ÷ 96500 = 0.2。",
+      "id": "science_gd_faraday_008",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5 A の電流を 4825 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.25,
+        "tolerance": 0.002500001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 24125 C。24125 ÷ 96500 = 0.25。",
+      "id": "science_gd_faraday_009",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "10 A の電流を 4825 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.5,
+        "tolerance": 0.0050000010000000004,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 48250 C。48250 ÷ 96500 = 0.5。",
+      "id": "science_gd_faraday_010",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5 A の電流を 1930 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 9650 C。9650 ÷ 96500 = 0.1。",
+      "id": "science_gd_faraday_011",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "10 A の電流を 965 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 9650 C。9650 ÷ 96500 = 0.1。",
+      "id": "science_gd_faraday_012",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2 A の電流を 965 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.02,
+        "tolerance": 0.000200001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 1930 C。1930 ÷ 96500 = 0.02。",
+      "id": "science_gd_faraday_013",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5 A の電流を 9650 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.5,
+        "tolerance": 0.0050000010000000004,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 48250 C。48250 ÷ 96500 = 0.5。",
+      "id": "science_gd_faraday_014",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2 A の電流を 1930 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.04,
+        "tolerance": 0.00040000100000000003,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 3860 C。3860 ÷ 96500 = 0.04。",
+      "id": "science_gd_faraday_015",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 A の電流を 965 s 流した。流れた電子は何 mol か（F = 9.65×10⁴ C/mol）。",
+      "numeric": {
+        "value": 0.01,
+        "tolerance": 0.00010000100000000001,
+        "unit": "mol"
+      },
+      "explanation": "Q = It = 965 C。965 ÷ 96500 = 0.01。",
+      "id": "science_gd_faraday_016",
+      "unit": "science.chemistry.equilibrium.energy.electrolysis",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

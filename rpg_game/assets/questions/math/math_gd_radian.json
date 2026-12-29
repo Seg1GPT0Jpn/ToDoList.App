@@ -1,0 +1,218 @@
+{
+  "setId": "math_gd_radian",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "120° を弧度法で表せ。",
+      "choices": [
+        "π/3",
+        "3π/2",
+        "2π/3",
+        "4π/3"
+      ],
+      "answerIndex": 2,
+      "explanation": "180° = π より、120° = 2π/3。",
+      "id": "math_gd_radian_001",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "240° を弧度法で表せ。",
+      "choices": [
+        "3π/4",
+        "4π/3",
+        "8π/3",
+        "2π/3"
+      ],
+      "answerIndex": 1,
+      "explanation": "180° = π より、240° = 4π/3。",
+      "id": "math_gd_radian_002",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "300° を弧度法で表せ。",
+      "choices": [
+        "5π/3",
+        "10π/3",
+        "5π/6",
+        "3π/5"
+      ],
+      "answerIndex": 0,
+      "explanation": "180° = π より、300° = 5π/3。",
+      "id": "math_gd_radian_003",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "30° を弧度法で表せ。",
+      "choices": [
+        "6π",
+        "π/12",
+        "π/6",
+        "π/3"
+      ],
+      "answerIndex": 2,
+      "explanation": "180° = π より、30° = π/6。",
+      "id": "math_gd_radian_004",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "330° を弧度法で表せ。",
+      "choices": [
+        "11π/12",
+        "11π/3",
+        "6π/11",
+        "11π/6"
+      ],
+      "answerIndex": 3,
+      "explanation": "180° = π より、330° = 11π/6。",
+      "id": "math_gd_radian_005",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "45° を弧度法で表せ。",
+      "choices": [
+        "π/2",
+        "4π",
+        "π/8",
+        "π/4"
+      ],
+      "answerIndex": 3,
+      "explanation": "180° = π より、45° = π/4。",
+      "id": "math_gd_radian_006",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "360° を弧度法で表せ。",
+      "choices": [
+        "π/2",
+        "π",
+        "4π",
+        "2π"
+      ],
+      "answerIndex": 3,
+      "explanation": "180° = π より、360° = 2π。",
+      "id": "math_gd_radian_007",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "60° を弧度法で表せ。",
+      "choices": [
+        "2π/3",
+        "π/6",
+        "3π",
+        "π/3"
+      ],
+      "answerIndex": 3,
+      "explanation": "180° = π より、60° = π/3。",
+      "id": "math_gd_radian_008",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "180° を弧度法で表せ。",
+      "choices": [
+        "π/2",
+        "2π",
+        "π（2）",
+        "π"
+      ],
+      "answerIndex": 3,
+      "explanation": "180° = π より、180° = π。",
+      "id": "math_gd_radian_009",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "150° を弧度法で表せ。",
+      "choices": [
+        "6π/5",
+        "5π/3",
+        "5π/12",
+        "5π/6"
+      ],
+      "answerIndex": 3,
+      "explanation": "180° = π より、150° = 5π/6。",
+      "id": "math_gd_radian_010",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "210° を弧度法で表せ。",
+      "choices": [
+        "7π/3",
+        "7π/6",
+        "7π/12",
+        "6π/7"
+      ],
+      "answerIndex": 1,
+      "explanation": "180° = π より、210° = 7π/6。",
+      "id": "math_gd_radian_011",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "135° を弧度法で表せ。",
+      "choices": [
+        "3π/2",
+        "4π/3",
+        "3π/8",
+        "3π/4"
+      ],
+      "answerIndex": 3,
+      "explanation": "180° = π より、135° = 3π/4。",
+      "id": "math_gd_radian_012",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "90° を弧度法で表せ。",
+      "choices": [
+        "π/2",
+        "π/4",
+        "π",
+        "2π"
+      ],
+      "answerIndex": 0,
+      "explanation": "180° = π より、90° = π/2。",
+      "id": "math_gd_radian_013",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "270° を弧度法で表せ。",
+      "choices": [
+        "2π/3",
+        "3π/2",
+        "3π",
+        "3π/4"
+      ],
+      "answerIndex": 1,
+      "explanation": "180° = π より、270° = 3π/2。",
+      "id": "math_gd_radian_014",
+      "unit": "math.m2.trigfunc.general.radian",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

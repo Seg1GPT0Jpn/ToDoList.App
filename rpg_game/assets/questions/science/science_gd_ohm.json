@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_ohm",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "13 Ω と 2 Ω の抵抗を直列につないだ。合成抵抗は何 Ω か。",
+      "numeric": {
+        "value": 15.0,
+        "tolerance": 0.150000001,
+        "unit": "Ω"
+      },
+      "explanation": "直列：R = R₁ + R₂ = 15。",
+      "id": "science_gd_ohm_001",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "15 Ω と 29 Ω の抵抗を直列につないだ。合成抵抗は何 Ω か。",
+      "numeric": {
+        "value": 44.0,
+        "tolerance": 0.44000000100000003,
+        "unit": "Ω"
+      },
+      "explanation": "直列：R = R₁ + R₂ = 44。",
+      "id": "science_gd_ohm_002",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "25 Ω の抵抗に 2 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 50.0,
+        "tolerance": 0.500000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 25×2 = 50。",
+      "id": "science_gd_ohm_003",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "24 Ω の抵抗に 3 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 72.0,
+        "tolerance": 0.720000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 24×3 = 72。",
+      "id": "science_gd_ohm_004",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "8 Ω の抵抗に 0.1 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 0.8,
+        "tolerance": 0.008000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 8×0.1 = 0.8。",
+      "id": "science_gd_ohm_005",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "8 Ω の抵抗に 0.5 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 8×0.5 = 4。",
+      "id": "science_gd_ohm_006",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "37 Ω の抵抗に 0.2 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 7.4,
+        "tolerance": 0.07400000100000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 37×0.2 = 7.4。",
+      "id": "science_gd_ohm_007",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "21 Ω の抵抗に 2 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 42.0,
+        "tolerance": 0.420000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 21×2 = 42。",
+      "id": "science_gd_ohm_008",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "8 Ω の抵抗に 16 V の電圧をかけた。流れる電流は何 A か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "A"
+      },
+      "explanation": "I = V/R = 16/8 = 2。",
+      "id": "science_gd_ohm_009",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "21 Ω の抵抗に 3 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 63.0,
+        "tolerance": 0.630000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 21×3 = 63。",
+      "id": "science_gd_ohm_010",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "40 Ω の抵抗に 40 V の電圧をかけた。流れる電流は何 A か。",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "A"
+      },
+      "explanation": "I = V/R = 40/40 = 1。",
+      "id": "science_gd_ohm_011",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "30 Ω の抵抗に 3 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 90.0,
+        "tolerance": 0.900000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 30×3 = 90。",
+      "id": "science_gd_ohm_012",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "49 Ω の抵抗に 0.5 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 24.5,
+        "tolerance": 0.245000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 49×0.5 = 24.5。",
+      "id": "science_gd_ohm_013",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "34 Ω の抵抗に 0.1 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 3.4,
+        "tolerance": 0.034000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 34×0.1 = 3.4。",
+      "id": "science_gd_ohm_014",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "20 Ω と 4 Ω の抵抗を直列につないだ。合成抵抗は何 Ω か。",
+      "numeric": {
+        "value": 24.0,
+        "tolerance": 0.240000001,
+        "unit": "Ω"
+      },
+      "explanation": "直列：R = R₁ + R₂ = 24。",
+      "id": "science_gd_ohm_015",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "46 Ω の抵抗に 0.2 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 9.2,
+        "tolerance": 0.092000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 46×0.2 = 9.2。",
+      "id": "science_gd_ohm_016",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "37 Ω の抵抗に 2 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 74.0,
+        "tolerance": 0.740000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 37×2 = 74。",
+      "id": "science_gd_ohm_017",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "33 Ω の抵抗に 0.2 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 6.6,
+        "tolerance": 0.066000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 33×0.2 = 6.6。",
+      "id": "science_gd_ohm_018",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "19 Ω の抵抗に 1 A の電流が流れている。抵抗にかかる電圧は何 V か。",
+      "numeric": {
+        "value": 19.0,
+        "tolerance": 0.190000001,
+        "unit": "V"
+      },
+      "explanation": "V = RI = 19×1 = 19。",
+      "id": "science_gd_ohm_019",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "4 Ω と 31 Ω の抵抗を直列につないだ。合成抵抗は何 Ω か。",
+      "numeric": {
+        "value": 35.0,
+        "tolerance": 0.35000000100000006,
+        "unit": "Ω"
+      },
+      "explanation": "直列：R = R₁ + R₂ = 35。",
+      "id": "science_gd_ohm_020",
+      "unit": "science.physics.em.current.ohm",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

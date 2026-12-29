@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_soundstr",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.8 m の弦に 1 倍振動の定常波ができた。弦を伝わる波の速さが 210 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 131.25,
+        "tolerance": 1.312500001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 1.6 m。f = v/λ = 131.25。",
+      "id": "science_gd_soundstr_001",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.5 m の弦に 2 倍振動の定常波ができた。弦を伝わる波の速さが 160 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 320.0,
+        "tolerance": 3.2000000010000003,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.5 m。f = v/λ = 320。",
+      "id": "science_gd_soundstr_002",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 1 m の弦に 1 倍振動の定常波ができた。弦を伝わる波の速さが 210 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 105.0,
+        "tolerance": 1.0500000010000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 2 m。f = v/λ = 105。",
+      "id": "science_gd_soundstr_003",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.5 m の弦に 3 倍振動の定常波ができた。弦を伝わる波の速さが 200 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 600.0,
+        "tolerance": 6.000000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.3333 m。f = v/λ = 600。",
+      "id": "science_gd_soundstr_004",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.6 m の弦に 1 倍振動の定常波ができた。弦を伝わる波の速さが 160 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 133.3333,
+        "tolerance": 1.3333330010000002,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 1.2 m。f = v/λ = 133.33。",
+      "id": "science_gd_soundstr_005",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.8 m の弦に 2 倍振動の定常波ができた。弦を伝わる波の速さが 310 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 387.5,
+        "tolerance": 3.875000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.8 m。f = v/λ = 387.5。",
+      "id": "science_gd_soundstr_006",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.6 m の弦に 2 倍振動の定常波ができた。弦を伝わる波の速さが 230 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 383.3333,
+        "tolerance": 3.833333001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.6 m。f = v/λ = 383.33。",
+      "id": "science_gd_soundstr_007",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 1 m の弦に 3 倍振動の定常波ができた。弦を伝わる波の速さが 310 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 465.0,
+        "tolerance": 4.650000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.6667 m。f = v/λ = 465。",
+      "id": "science_gd_soundstr_008",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.8 m の弦に 3 倍振動の定常波ができた。弦を伝わる波の速さが 190 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 356.25,
+        "tolerance": 3.562500001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.5333 m。f = v/λ = 356.25。",
+      "id": "science_gd_soundstr_009",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.3 m の弦に 3 倍振動の定常波ができた。弦を伝わる波の速さが 240 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 1200.0,
+        "tolerance": 12.000000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.2 m。f = v/λ = 1200。",
+      "id": "science_gd_soundstr_010",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.5 m の弦に 2 倍振動の定常波ができた。弦を伝わる波の速さが 240 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 480.0,
+        "tolerance": 4.800000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.5 m。f = v/λ = 480。",
+      "id": "science_gd_soundstr_011",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.5 m の弦に 3 倍振動の定常波ができた。弦を伝わる波の速さが 240 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 720.0,
+        "tolerance": 7.200000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.3333 m。f = v/λ = 720。",
+      "id": "science_gd_soundstr_012",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 1 m の弦に 3 倍振動の定常波ができた。弦を伝わる波の速さが 390 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 585.0,
+        "tolerance": 5.850000001000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.6667 m。f = v/λ = 585。",
+      "id": "science_gd_soundstr_013",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.5 m の弦に 2 倍振動の定常波ができた。弦を伝わる波の速さが 100 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 200.0,
+        "tolerance": 2.000000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.5 m。f = v/λ = 200。",
+      "id": "science_gd_soundstr_014",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 1 m の弦に 3 倍振動の定常波ができた。弦を伝わる波の速さが 200 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 300.0,
+        "tolerance": 3.000000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.6667 m。f = v/λ = 300。",
+      "id": "science_gd_soundstr_015",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.5 m の弦に 1 倍振動の定常波ができた。弦を伝わる波の速さが 210 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 210.0,
+        "tolerance": 2.100000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 1 m。f = v/λ = 210。",
+      "id": "science_gd_soundstr_016",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.6 m の弦に 1 倍振動の定常波ができた。弦を伝わる波の速さが 140 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 116.6667,
+        "tolerance": 1.1666670010000002,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 1.2 m。f = v/λ = 116.67。",
+      "id": "science_gd_soundstr_017",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.3 m の弦に 1 倍振動の定常波ができた。弦を伝わる波の速さが 100 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 166.6667,
+        "tolerance": 1.666667001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.6 m。f = v/λ = 166.67。",
+      "id": "science_gd_soundstr_018",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.8 m の弦に 2 倍振動の定常波ができた。弦を伝わる波の速さが 370 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 462.5,
+        "tolerance": 4.625000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 0.8 m。f = v/λ = 462.5。",
+      "id": "science_gd_soundstr_019",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "長さ 0.8 m の弦に 1 倍振動の定常波ができた。弦を伝わる波の速さが 380 m/s のとき、振動数は何 Hz か。",
+      "numeric": {
+        "value": 237.5,
+        "tolerance": 2.375000001,
+        "unit": "Hz"
+      },
+      "explanation": "λ = 2L/n = 1.6 m。f = v/λ = 237.5。",
+      "id": "science_gd_soundstr_020",
+      "unit": "science.physics.waves.sound.string",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

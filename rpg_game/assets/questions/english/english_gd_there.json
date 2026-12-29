@@ -1,0 +1,4292 @@
+{
+  "setId": "english_gd_there",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) two students in the classroom.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_001",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) two students in the classroom.",
+      "choices": [
+        "are",
+        "was",
+        "be",
+        "is"
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_002",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：教室に2つの生徒がある（いる）。",
+      "cloze": {
+        "text": "There [1] two students in the classroom.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_003",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：教室に2つの生徒がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "two",
+          "students",
+          "in",
+          "the classroom"
+        ]
+      },
+      "explanation": "There are two students in the classroom.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_004",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "教室に2つの生徒がある（いる）。",
+      "choices": [
+        "There are two students in the classroom.",
+        "There is two students in the classroom.",
+        "There be two students in the classroom.",
+        "There was two students in the classroom."
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_005",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a pen in my bag yesterday.",
+      "choices": [
+        "was",
+        "were"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_006",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a pen in my bag yesterday.",
+      "choices": [
+        "were",
+        "was",
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_007",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：昨日、かばんの中にペンがあった（いた）。",
+      "cloze": {
+        "text": "There [1] a pen in my bag yesterday.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。過去で単数なら There was。",
+      "id": "english_gd_there_008",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：昨日、かばんの中にペンがあった（いた）。",
+      "order": {
+        "items": [
+          "There",
+          "was",
+          "a pen",
+          "in",
+          "my bag",
+          "yesterday"
+        ]
+      },
+      "explanation": "There was a pen in my bag yesterday.　過去で単数なら There was。",
+      "id": "english_gd_there_009",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "昨日、かばんの中にペンがあった（いた）。",
+      "choices": [
+        "There was a pen in my bag yesterday.",
+        "There is a pen in my bag yesterday.",
+        "There are a pen in my bag yesterday.",
+        "There were a pen in my bag yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_010",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a bird in the tree.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_011",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a bird in the tree.",
+      "choices": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_012",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：木に鳥が1つ（1人・1匹）ある（いる）。",
+      "cloze": {
+        "text": "There [1] a bird in the tree.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_013",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：木に鳥が1つ（1人・1匹）ある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "is",
+          "a bird",
+          "in",
+          "the tree"
+        ]
+      },
+      "explanation": "There is a bird in the tree.　There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_014",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "木に鳥が1つ（1人・1匹）ある（いる）。",
+      "choices": [
+        "There be a bird in the tree.",
+        "There are a bird in the tree.",
+        "There am a bird in the tree.",
+        "There is a bird in the tree."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_015",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a pen in my bag.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_016",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a pen in my bag.",
+      "choices": [
+        "be",
+        "is",
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_017",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：かばんの中にペンが1つ（1人・1匹）ある（いる）。",
+      "cloze": {
+        "text": "There [1] a pen in my bag.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_018",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：かばんの中にペンが1つ（1人・1匹）ある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "is",
+          "a pen",
+          "in",
+          "my bag"
+        ]
+      },
+      "explanation": "There is a pen in my bag.　There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_019",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "かばんの中にペンが1つ（1人・1匹）ある（いる）。",
+      "choices": [
+        "There is a pen in my bag.",
+        "There are a pen in my bag.",
+        "There be a pen in my bag.",
+        "There am a pen in my bag."
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_020",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) some pens in my bag.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_021",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) some pens in my bag.",
+      "choices": [
+        "be",
+        "was",
+        "is",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_022",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：かばんの中にいくつかのペンがある（いる）。",
+      "cloze": {
+        "text": "There [1] some pens in my bag.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_023",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：かばんの中にいくつかのペンがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "some",
+          "pens",
+          "in",
+          "my bag"
+        ]
+      },
+      "explanation": "There are some pens in my bag.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_024",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "かばんの中にいくつかのペンがある（いる）。",
+      "choices": [
+        "There be some pens in my bag.",
+        "There is some pens in my bag.",
+        "There are some pens in my bag.",
+        "There was some pens in my bag."
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_025",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) five birds in the tree.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_026",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) five birds in the tree.",
+      "choices": [
+        "be",
+        "is",
+        "was",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_027",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：木に5つの鳥がある（いる）。",
+      "cloze": {
+        "text": "There [1] five birds in the tree.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_028",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：木に5つの鳥がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "five",
+          "birds",
+          "in",
+          "the tree"
+        ]
+      },
+      "explanation": "There are five birds in the tree.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_029",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "木に5つの鳥がある（いる）。",
+      "choices": [
+        "There was five birds in the tree.",
+        "There are five birds in the tree.",
+        "There is five birds in the tree.",
+        "There be five birds in the tree."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_030",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) many pictures on the wall.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_031",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) many pictures on the wall.",
+      "choices": [
+        "be",
+        "are",
+        "is",
+        "was"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_032",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：壁にたくさんの絵がある（いる）。",
+      "cloze": {
+        "text": "There [1] many pictures on the wall.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_033",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：壁にたくさんの絵がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "many",
+          "pictures",
+          "on",
+          "the wall"
+        ]
+      },
+      "explanation": "There are many pictures on the wall.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_034",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "壁にたくさんの絵がある（いる）。",
+      "choices": [
+        "There be many pictures on the wall.",
+        "There are many pictures on the wall.",
+        "There was many pictures on the wall.",
+        "There is many pictures on the wall."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_035",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a cat under the table.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_036",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a cat under the table.",
+      "choices": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_037",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：テーブルの下にネコが1つ（1人・1匹）ある（いる）。",
+      "cloze": {
+        "text": "There [1] a cat under the table.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_038",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：テーブルの下にネコが1つ（1人・1匹）ある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "is",
+          "a cat",
+          "under",
+          "the table"
+        ]
+      },
+      "explanation": "There is a cat under the table.　There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_039",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "テーブルの下にネコが1つ（1人・1匹）ある（いる）。",
+      "choices": [
+        "There are a cat under the table.",
+        "There am a cat under the table.",
+        "There is a cat under the table.",
+        "There be a cat under the table."
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_040",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) five pictures on the wall.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_041",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) five pictures on the wall.",
+      "choices": [
+        "is",
+        "be",
+        "was",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_042",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：壁に5つの絵がある（いる）。",
+      "cloze": {
+        "text": "There [1] five pictures on the wall.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_043",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：壁に5つの絵がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "five",
+          "pictures",
+          "on",
+          "the wall"
+        ]
+      },
+      "explanation": "There are five pictures on the wall.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_044",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "壁に5つの絵がある（いる）。",
+      "choices": [
+        "There is five pictures on the wall.",
+        "There was five pictures on the wall.",
+        "There be five pictures on the wall.",
+        "There are five pictures on the wall."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_045",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) an apple in the box yesterday.",
+      "choices": [
+        "was",
+        "were"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_046",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) an apple in the box yesterday.",
+      "choices": [
+        "is",
+        "was",
+        "were",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_047",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：昨日、箱の中にりんごがあった（いた）。",
+      "cloze": {
+        "text": "There [1] an apple in the box yesterday.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。過去で単数なら There was。",
+      "id": "english_gd_there_048",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：昨日、箱の中にりんごがあった（いた）。",
+      "order": {
+        "items": [
+          "There",
+          "was",
+          "an apple",
+          "in",
+          "the box",
+          "yesterday"
+        ]
+      },
+      "explanation": "There was an apple in the box yesterday.　過去で単数なら There was。",
+      "id": "english_gd_there_049",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "昨日、箱の中にりんごがあった（いた）。",
+      "choices": [
+        "There were an apple in the box yesterday.",
+        "There are an apple in the box yesterday.",
+        "There is an apple in the box yesterday.",
+        "There was an apple in the box yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_050",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) five books on the desk.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_051",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) five books on the desk.",
+      "choices": [
+        "are",
+        "is",
+        "be",
+        "was"
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_052",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：机の上に5つの本がある（いる）。",
+      "cloze": {
+        "text": "There [1] five books on the desk.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_053",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：机の上に5つの本がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "five",
+          "books",
+          "on",
+          "the desk"
+        ]
+      },
+      "explanation": "There are five books on the desk.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_054",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "机の上に5つの本がある（いる）。",
+      "choices": [
+        "There was five books on the desk.",
+        "There be five books on the desk.",
+        "There are five books on the desk.",
+        "There is five books on the desk."
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_055",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a park near my house yesterday.",
+      "choices": [
+        "was",
+        "were"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_056",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a park near my house yesterday.",
+      "choices": [
+        "is",
+        "were",
+        "are",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_057",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：昨日、私の家の近くに公園があった（いた）。",
+      "cloze": {
+        "text": "There [1] a park near my house yesterday.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。過去で単数なら There was。",
+      "id": "english_gd_there_058",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：昨日、私の家の近くに公園があった（いた）。",
+      "order": {
+        "items": [
+          "There",
+          "was",
+          "a park",
+          "near",
+          "my house",
+          "yesterday"
+        ]
+      },
+      "explanation": "There was a park near my house yesterday.　過去で単数なら There was。",
+      "id": "english_gd_there_059",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "昨日、私の家の近くに公園があった（いた）。",
+      "choices": [
+        "There were a park near my house yesterday.",
+        "There are a park near my house yesterday.",
+        "There is a park near my house yesterday.",
+        "There was a park near my house yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_060",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) two libraries in our town.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_061",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) two libraries in our town.",
+      "choices": [
+        "is",
+        "was",
+        "be",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_062",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちの町に2つの図書館がある（いる）。",
+      "cloze": {
+        "text": "There [1] two libraries in our town.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_063",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちの町に2つの図書館がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "two",
+          "libraries",
+          "in",
+          "our town"
+        ]
+      },
+      "explanation": "There are two libraries in our town.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_064",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちの町に2つの図書館がある（いる）。",
+      "choices": [
+        "There was two libraries in our town.",
+        "There is two libraries in our town.",
+        "There be two libraries in our town.",
+        "There are two libraries in our town."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_065",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) three students in the classroom.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_066",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) three students in the classroom.",
+      "choices": [
+        "was",
+        "is",
+        "be",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_067",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：教室に3つの生徒がある（いる）。",
+      "cloze": {
+        "text": "There [1] three students in the classroom.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_068",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：教室に3つの生徒がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "three",
+          "students",
+          "in",
+          "the classroom"
+        ]
+      },
+      "explanation": "There are three students in the classroom.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_069",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "教室に3つの生徒がある（いる）。",
+      "choices": [
+        "There are three students in the classroom.",
+        "There was three students in the classroom.",
+        "There is three students in the classroom.",
+        "There be three students in the classroom."
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_070",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) three books on the desk.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_071",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) three books on the desk.",
+      "choices": [
+        "be",
+        "are",
+        "was",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_072",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：机の上に3つの本がある（いる）。",
+      "cloze": {
+        "text": "There [1] three books on the desk.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_073",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：机の上に3つの本がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "three",
+          "books",
+          "on",
+          "the desk"
+        ]
+      },
+      "explanation": "There are three books on the desk.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_074",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "机の上に3つの本がある（いる）。",
+      "choices": [
+        "There was three books on the desk.",
+        "There are three books on the desk.",
+        "There be three books on the desk.",
+        "There is three books on the desk."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_075",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a book on the desk.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_076",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a book on the desk.",
+      "choices": [
+        "are",
+        "is",
+        "be",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_077",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：机の上に本が1つ（1人・1匹）ある（いる）。",
+      "cloze": {
+        "text": "There [1] a book on the desk.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_078",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：机の上に本が1つ（1人・1匹）ある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "is",
+          "a book",
+          "on",
+          "the desk"
+        ]
+      },
+      "explanation": "There is a book on the desk.　There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_079",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "机の上に本が1つ（1人・1匹）ある（いる）。",
+      "choices": [
+        "There is a book on the desk.",
+        "There are a book on the desk.",
+        "There be a book on the desk.",
+        "There am a book on the desk."
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_080",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) some libraries in our town.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_081",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) some libraries in our town.",
+      "choices": [
+        "is",
+        "was",
+        "are",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_082",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちの町にいくつかの図書館がある（いる）。",
+      "cloze": {
+        "text": "There [1] some libraries in our town.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_083",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちの町にいくつかの図書館がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "some",
+          "libraries",
+          "in",
+          "our town"
+        ]
+      },
+      "explanation": "There are some libraries in our town.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_084",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちの町にいくつかの図書館がある（いる）。",
+      "choices": [
+        "There is some libraries in our town.",
+        "There be some libraries in our town.",
+        "There was some libraries in our town.",
+        "There are some libraries in our town."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_085",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) three libraries in our town.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_086",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) three libraries in our town.",
+      "choices": [
+        "was",
+        "is",
+        "are",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_087",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちの町に3つの図書館がある（いる）。",
+      "cloze": {
+        "text": "There [1] three libraries in our town.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_088",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちの町に3つの図書館がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "three",
+          "libraries",
+          "in",
+          "our town"
+        ]
+      },
+      "explanation": "There are three libraries in our town.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_089",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちの町に3つの図書館がある（いる）。",
+      "choices": [
+        "There was three libraries in our town.",
+        "There is three libraries in our town.",
+        "There be three libraries in our town.",
+        "There are three libraries in our town."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_090",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a cat under the table yesterday.",
+      "choices": [
+        "were",
+        "was"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_091",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a cat under the table yesterday.",
+      "choices": [
+        "is",
+        "was",
+        "are",
+        "were"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_092",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：昨日、テーブルの下にネコがあった（いた）。",
+      "cloze": {
+        "text": "There [1] a cat under the table yesterday.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。過去で単数なら There was。",
+      "id": "english_gd_there_093",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：昨日、テーブルの下にネコがあった（いた）。",
+      "order": {
+        "items": [
+          "There",
+          "was",
+          "a cat",
+          "under",
+          "the table",
+          "yesterday"
+        ]
+      },
+      "explanation": "There was a cat under the table yesterday.　過去で単数なら There was。",
+      "id": "english_gd_there_094",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "昨日、テーブルの下にネコがあった（いた）。",
+      "choices": [
+        "There are a cat under the table yesterday.",
+        "There were a cat under the table yesterday.",
+        "There is a cat under the table yesterday.",
+        "There was a cat under the table yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_095",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) two apples in the box.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_096",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) two apples in the box.",
+      "choices": [
+        "was",
+        "are",
+        "be",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_097",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：箱の中に2つのりんごがある（いる）。",
+      "cloze": {
+        "text": "There [1] two apples in the box.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_098",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：箱の中に2つのりんごがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "two",
+          "apples",
+          "in",
+          "the box"
+        ]
+      },
+      "explanation": "There are two apples in the box.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_099",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "箱の中に2つのりんごがある（いる）。",
+      "choices": [
+        "There be two apples in the box.",
+        "There was two apples in the box.",
+        "There is two apples in the box.",
+        "There are two apples in the box."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_100",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a student in the classroom.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_101",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a student in the classroom.",
+      "choices": [
+        "are",
+        "am",
+        "be",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_102",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：教室に生徒が1つ（1人・1匹）ある（いる）。",
+      "cloze": {
+        "text": "There [1] a student in the classroom.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_103",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：教室に生徒が1つ（1人・1匹）ある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "is",
+          "a student",
+          "in",
+          "the classroom"
+        ]
+      },
+      "explanation": "There is a student in the classroom.　There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_104",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "教室に生徒が1つ（1人・1匹）ある（いる）。",
+      "choices": [
+        "There are a student in the classroom.",
+        "There be a student in the classroom.",
+        "There is a student in the classroom.",
+        "There am a student in the classroom."
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_105",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a car in front of the station yesterday.",
+      "choices": [
+        "were",
+        "was"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_106",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a car in front of the station yesterday.",
+      "choices": [
+        "was",
+        "are",
+        "is",
+        "were"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_107",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：昨日、駅の前に車があった（いた）。",
+      "cloze": {
+        "text": "There [1] a car in front of the station yesterday.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。過去で単数なら There was。",
+      "id": "english_gd_there_108",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：昨日、駅の前に車があった（いた）。",
+      "order": {
+        "items": [
+          "There",
+          "was",
+          "a car",
+          "in",
+          "front",
+          "of",
+          "the station",
+          "yesterday"
+        ]
+      },
+      "explanation": "There was a car in front of the station yesterday.　過去で単数なら There was。",
+      "id": "english_gd_there_109",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "昨日、駅の前に車があった（いた）。",
+      "choices": [
+        "There was a car in front of the station yesterday.",
+        "There are a car in front of the station yesterday.",
+        "There is a car in front of the station yesterday.",
+        "There were a car in front of the station yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_110",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) many libraries in our town.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_111",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) many libraries in our town.",
+      "choices": [
+        "was",
+        "are",
+        "be",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_112",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちの町にたくさんの図書館がある（いる）。",
+      "cloze": {
+        "text": "There [1] many libraries in our town.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_113",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちの町にたくさんの図書館がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "many",
+          "libraries",
+          "in",
+          "our town"
+        ]
+      },
+      "explanation": "There are many libraries in our town.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_114",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちの町にたくさんの図書館がある（いる）。",
+      "choices": [
+        "There is many libraries in our town.",
+        "There are many libraries in our town.",
+        "There was many libraries in our town.",
+        "There be many libraries in our town."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_115",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) many birds in the tree.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_116",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) many birds in the tree.",
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_117",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：木にたくさんの鳥がある（いる）。",
+      "cloze": {
+        "text": "There [1] many birds in the tree.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_118",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：木にたくさんの鳥がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "many",
+          "birds",
+          "in",
+          "the tree"
+        ]
+      },
+      "explanation": "There are many birds in the tree.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_119",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "木にたくさんの鳥がある（いる）。",
+      "choices": [
+        "There be many birds in the tree.",
+        "There are many birds in the tree.",
+        "There was many birds in the tree.",
+        "There is many birds in the tree."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_120",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a book on the desk yesterday.",
+      "choices": [
+        "was",
+        "were"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_121",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a book on the desk yesterday.",
+      "choices": [
+        "are",
+        "is",
+        "was",
+        "were"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_122",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：昨日、机の上に本があった（いた）。",
+      "cloze": {
+        "text": "There [1] a book on the desk yesterday.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。過去で単数なら There was。",
+      "id": "english_gd_there_123",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：昨日、机の上に本があった（いた）。",
+      "order": {
+        "items": [
+          "There",
+          "was",
+          "a book",
+          "on",
+          "the desk",
+          "yesterday"
+        ]
+      },
+      "explanation": "There was a book on the desk yesterday.　過去で単数なら There was。",
+      "id": "english_gd_there_124",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "昨日、机の上に本があった（いた）。",
+      "choices": [
+        "There are a book on the desk yesterday.",
+        "There is a book on the desk yesterday.",
+        "There were a book on the desk yesterday.",
+        "There was a book on the desk yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_125",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) some cats under the table.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_126",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) some cats under the table.",
+      "choices": [
+        "is",
+        "be",
+        "was",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_127",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：テーブルの下にいくつかのネコがある（いる）。",
+      "cloze": {
+        "text": "There [1] some cats under the table.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_128",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：テーブルの下にいくつかのネコがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "some",
+          "cats",
+          "under",
+          "the table"
+        ]
+      },
+      "explanation": "There are some cats under the table.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_129",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "テーブルの下にいくつかのネコがある（いる）。",
+      "choices": [
+        "There is some cats under the table.",
+        "There was some cats under the table.",
+        "There be some cats under the table.",
+        "There are some cats under the table."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_130",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) two pictures on the wall.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_131",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) two pictures on the wall.",
+      "choices": [
+        "be",
+        "are",
+        "is",
+        "was"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_132",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：壁に2つの絵がある（いる）。",
+      "cloze": {
+        "text": "There [1] two pictures on the wall.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_133",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：壁に2つの絵がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "two",
+          "pictures",
+          "on",
+          "the wall"
+        ]
+      },
+      "explanation": "There are two pictures on the wall.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_134",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "壁に2つの絵がある（いる）。",
+      "choices": [
+        "There was two pictures on the wall.",
+        "There are two pictures on the wall.",
+        "There is two pictures on the wall.",
+        "There be two pictures on the wall."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_135",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) many pens in my bag.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_136",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) many pens in my bag.",
+      "choices": [
+        "are",
+        "be",
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_137",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：かばんの中にたくさんのペンがある（いる）。",
+      "cloze": {
+        "text": "There [1] many pens in my bag.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_138",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：かばんの中にたくさんのペンがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "many",
+          "pens",
+          "in",
+          "my bag"
+        ]
+      },
+      "explanation": "There are many pens in my bag.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_139",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "かばんの中にたくさんのペンがある（いる）。",
+      "choices": [
+        "There is many pens in my bag.",
+        "There are many pens in my bag.",
+        "There be many pens in my bag.",
+        "There was many pens in my bag."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_140",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) many cats under the table.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_141",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) many cats under the table.",
+      "choices": [
+        "are",
+        "was",
+        "be",
+        "is"
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_142",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：テーブルの下にたくさんのネコがある（いる）。",
+      "cloze": {
+        "text": "There [1] many cats under the table.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_143",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：テーブルの下にたくさんのネコがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "many",
+          "cats",
+          "under",
+          "the table"
+        ]
+      },
+      "explanation": "There are many cats under the table.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_144",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "テーブルの下にたくさんのネコがある（いる）。",
+      "choices": [
+        "There is many cats under the table.",
+        "There was many cats under the table.",
+        "There are many cats under the table.",
+        "There be many cats under the table."
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_145",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) two birds in the tree.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_146",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) two birds in the tree.",
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_147",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：木に2つの鳥がある（いる）。",
+      "cloze": {
+        "text": "There [1] two birds in the tree.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_148",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：木に2つの鳥がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "two",
+          "birds",
+          "in",
+          "the tree"
+        ]
+      },
+      "explanation": "There are two birds in the tree.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_149",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "木に2つの鳥がある（いる）。",
+      "choices": [
+        "There is two birds in the tree.",
+        "There was two birds in the tree.",
+        "There are two birds in the tree.",
+        "There be two birds in the tree."
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_150",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) three apples in the box.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_151",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) three apples in the box.",
+      "choices": [
+        "be",
+        "was",
+        "are",
+        "is"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_152",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：箱の中に3つのりんごがある（いる）。",
+      "cloze": {
+        "text": "There [1] three apples in the box.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_153",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：箱の中に3つのりんごがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "three",
+          "apples",
+          "in",
+          "the box"
+        ]
+      },
+      "explanation": "There are three apples in the box.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_154",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "箱の中に3つのりんごがある（いる）。",
+      "choices": [
+        "There are three apples in the box.",
+        "There was three apples in the box.",
+        "There be three apples in the box.",
+        "There is three apples in the box."
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_155",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) three pictures on the wall.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_156",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) three pictures on the wall.",
+      "choices": [
+        "is",
+        "be",
+        "was",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_157",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：壁に3つの絵がある（いる）。",
+      "cloze": {
+        "text": "There [1] three pictures on the wall.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_158",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：壁に3つの絵がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "three",
+          "pictures",
+          "on",
+          "the wall"
+        ]
+      },
+      "explanation": "There are three pictures on the wall.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_159",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "壁に3つの絵がある（いる）。",
+      "choices": [
+        "There was three pictures on the wall.",
+        "There be three pictures on the wall.",
+        "There is three pictures on the wall.",
+        "There are three pictures on the wall."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_160",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) two pens in my bag.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_161",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) two pens in my bag.",
+      "choices": [
+        "was",
+        "is",
+        "are",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_162",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：かばんの中に2つのペンがある（いる）。",
+      "cloze": {
+        "text": "There [1] two pens in my bag.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_163",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：かばんの中に2つのペンがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "two",
+          "pens",
+          "in",
+          "my bag"
+        ]
+      },
+      "explanation": "There are two pens in my bag.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_164",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "かばんの中に2つのペンがある（いる）。",
+      "choices": [
+        "There is two pens in my bag.",
+        "There be two pens in my bag.",
+        "There was two pens in my bag.",
+        "There are two pens in my bag."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_165",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a picture on the wall yesterday.",
+      "choices": [
+        "was",
+        "were"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_166",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a picture on the wall yesterday.",
+      "choices": [
+        "were",
+        "was",
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_167",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：昨日、壁に絵があった（いた）。",
+      "cloze": {
+        "text": "There [1] a picture on the wall yesterday.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。過去で単数なら There was。",
+      "id": "english_gd_there_168",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：昨日、壁に絵があった（いた）。",
+      "order": {
+        "items": [
+          "There",
+          "was",
+          "a picture",
+          "on",
+          "the wall",
+          "yesterday"
+        ]
+      },
+      "explanation": "There was a picture on the wall yesterday.　過去で単数なら There was。",
+      "id": "english_gd_there_169",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "昨日、壁に絵があった（いた）。",
+      "choices": [
+        "There was a picture on the wall yesterday.",
+        "There is a picture on the wall yesterday.",
+        "There were a picture on the wall yesterday.",
+        "There are a picture on the wall yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_170",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) two cars in front of the station.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_171",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) two cars in front of the station.",
+      "choices": [
+        "was",
+        "be",
+        "are",
+        "is"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_172",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：駅の前に2つの車がある（いる）。",
+      "cloze": {
+        "text": "There [1] two cars in front of the station.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_173",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：駅の前に2つの車がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "two",
+          "cars",
+          "in",
+          "front",
+          "of",
+          "the station"
+        ]
+      },
+      "explanation": "There are two cars in front of the station.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_174",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "駅の前に2つの車がある（いる）。",
+      "choices": [
+        "There is two cars in front of the station.",
+        "There was two cars in front of the station.",
+        "There be two cars in front of the station.",
+        "There are two cars in front of the station."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_175",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a car in front of the station.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_176",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a car in front of the station.",
+      "choices": [
+        "am",
+        "is",
+        "be",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_177",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：駅の前に車が1つ（1人・1匹）ある（いる）。",
+      "cloze": {
+        "text": "There [1] a car in front of the station.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_178",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：駅の前に車が1つ（1人・1匹）ある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "is",
+          "a car",
+          "in",
+          "front",
+          "of",
+          "the station"
+        ]
+      },
+      "explanation": "There is a car in front of the station.　There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_179",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "駅の前に車が1つ（1人・1匹）ある（いる）。",
+      "choices": [
+        "There are a car in front of the station.",
+        "There is a car in front of the station.",
+        "There be a car in front of the station.",
+        "There am a car in front of the station."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が単数なら is、複数なら are。",
+      "id": "english_gd_there_180",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) many students in the classroom.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_181",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) many students in the classroom.",
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_182",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：教室にたくさんの生徒がある（いる）。",
+      "cloze": {
+        "text": "There [1] many students in the classroom.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_183",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：教室にたくさんの生徒がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "many",
+          "students",
+          "in",
+          "the classroom"
+        ]
+      },
+      "explanation": "There are many students in the classroom.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_184",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "教室にたくさんの生徒がある（いる）。",
+      "choices": [
+        "There be many students in the classroom.",
+        "There are many students in the classroom.",
+        "There was many students in the classroom.",
+        "There is many students in the classroom."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_185",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) five apples in the box.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_186",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) five apples in the box.",
+      "choices": [
+        "are",
+        "is",
+        "was",
+        "be"
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_187",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：箱の中に5つのりんごがある（いる）。",
+      "cloze": {
+        "text": "There [1] five apples in the box.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_188",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：箱の中に5つのりんごがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "five",
+          "apples",
+          "in",
+          "the box"
+        ]
+      },
+      "explanation": "There are five apples in the box.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_189",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "箱の中に5つのりんごがある（いる）。",
+      "choices": [
+        "There be five apples in the box.",
+        "There are five apples in the box.",
+        "There is five apples in the box.",
+        "There was five apples in the box."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_190",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) many parks near my house.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_191",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) many parks near my house.",
+      "choices": [
+        "be",
+        "are",
+        "was",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_192",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の家の近くにたくさんの公園がある（いる）。",
+      "cloze": {
+        "text": "There [1] many parks near my house.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_193",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の家の近くにたくさんの公園がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "many",
+          "parks",
+          "near",
+          "my house"
+        ]
+      },
+      "explanation": "There are many parks near my house.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_194",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の家の近くにたくさんの公園がある（いる）。",
+      "choices": [
+        "There was many parks near my house.",
+        "There are many parks near my house.",
+        "There be many parks near my house.",
+        "There is many parks near my house."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_195",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) five pens in my bag.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_196",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) five pens in my bag.",
+      "choices": [
+        "was",
+        "be",
+        "is",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_197",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：かばんの中に5つのペンがある（いる）。",
+      "cloze": {
+        "text": "There [1] five pens in my bag.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_198",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：かばんの中に5つのペンがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "five",
+          "pens",
+          "in",
+          "my bag"
+        ]
+      },
+      "explanation": "There are five pens in my bag.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_199",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "かばんの中に5つのペンがある（いる）。",
+      "choices": [
+        "There was five pens in my bag.",
+        "There is five pens in my bag.",
+        "There are five pens in my bag.",
+        "There be five pens in my bag."
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_200",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) five students in the classroom.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_201",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) five students in the classroom.",
+      "choices": [
+        "be",
+        "was",
+        "is",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_202",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：教室に5つの生徒がある（いる）。",
+      "cloze": {
+        "text": "There [1] five students in the classroom.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_203",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：教室に5つの生徒がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "five",
+          "students",
+          "in",
+          "the classroom"
+        ]
+      },
+      "explanation": "There are five students in the classroom.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_204",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "教室に5つの生徒がある（いる）。",
+      "choices": [
+        "There is five students in the classroom.",
+        "There be five students in the classroom.",
+        "There was five students in the classroom.",
+        "There are five students in the classroom."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_205",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) five parks near my house.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_206",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) five parks near my house.",
+      "choices": [
+        "is",
+        "was",
+        "are",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_207",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の家の近くに5つの公園がある（いる）。",
+      "cloze": {
+        "text": "There [1] five parks near my house.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_208",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の家の近くに5つの公園がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "five",
+          "parks",
+          "near",
+          "my house"
+        ]
+      },
+      "explanation": "There are five parks near my house.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_209",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の家の近くに5つの公園がある（いる）。",
+      "choices": [
+        "There is five parks near my house.",
+        "There be five parks near my house.",
+        "There are five parks near my house.",
+        "There was five parks near my house."
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_210",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) five libraries in our town.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_211",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) five libraries in our town.",
+      "choices": [
+        "is",
+        "be",
+        "are",
+        "was"
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_212",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちの町に5つの図書館がある（いる）。",
+      "cloze": {
+        "text": "There [1] five libraries in our town.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_213",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちの町に5つの図書館がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "five",
+          "libraries",
+          "in",
+          "our town"
+        ]
+      },
+      "explanation": "There are five libraries in our town.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_214",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちの町に5つの図書館がある（いる）。",
+      "choices": [
+        "There be five libraries in our town.",
+        "There are five libraries in our town.",
+        "There is five libraries in our town.",
+        "There was five libraries in our town."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_215",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) two cats under the table.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_216",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：テーブルの下に2つのネコがある（いる）。",
+      "cloze": {
+        "text": "There [1] two cats under the table.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_218",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：テーブルの下に2つのネコがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "two",
+          "cats",
+          "under",
+          "the table"
+        ]
+      },
+      "explanation": "There are two cats under the table.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_219",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "テーブルの下に2つのネコがある（いる）。",
+      "choices": [
+        "There are two cats under the table.",
+        "There be two cats under the table.",
+        "There was two cats under the table.",
+        "There is two cats under the table."
+      ],
+      "answerIndex": 0,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_220",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) three parks near my house.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_221",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) three parks near my house.",
+      "choices": [
+        "was",
+        "are",
+        "is",
+        "be"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_222",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の家の近くに3つの公園がある（いる）。",
+      "cloze": {
+        "text": "There [1] three parks near my house.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_223",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の家の近くに3つの公園がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "three",
+          "parks",
+          "near",
+          "my house"
+        ]
+      },
+      "explanation": "There are three parks near my house.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_224",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の家の近くに3つの公園がある（いる）。",
+      "choices": [
+        "There is three parks near my house.",
+        "There be three parks near my house.",
+        "There are three parks near my house.",
+        "There was three parks near my house."
+      ],
+      "answerIndex": 2,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_225",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) some books on the desk.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_226",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) some books on the desk.",
+      "choices": [
+        "is",
+        "was",
+        "be",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_227",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：机の上にいくつかの本がある（いる）。",
+      "cloze": {
+        "text": "There [1] some books on the desk.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_228",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：机の上にいくつかの本がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "some",
+          "books",
+          "on",
+          "the desk"
+        ]
+      },
+      "explanation": "There are some books on the desk.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_229",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "机の上にいくつかの本がある（いる）。",
+      "choices": [
+        "There is some books on the desk.",
+        "There are some books on the desk.",
+        "There was some books on the desk.",
+        "There be some books on the desk."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_230",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) two books on the desk.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_231",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) two books on the desk.",
+      "choices": [
+        "is",
+        "be",
+        "was",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_232",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：机の上に2つの本がある（いる）。",
+      "cloze": {
+        "text": "There [1] two books on the desk.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_233",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：机の上に2つの本がある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "two",
+          "books",
+          "on",
+          "the desk"
+        ]
+      },
+      "explanation": "There are two books on the desk.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_234",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "机の上に2つの本がある（いる）。",
+      "choices": [
+        "There be two books on the desk.",
+        "There is two books on the desk.",
+        "There was two books on the desk.",
+        "There are two books on the desk."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_235",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) three pens in my bag.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_236",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) three pens in my bag.",
+      "choices": [
+        "be",
+        "are",
+        "is",
+        "was"
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_237",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：かばんの中に3つのペンがある（いる）。",
+      "cloze": {
+        "text": "There [1] three pens in my bag.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_238",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：かばんの中に3つのペンがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "three",
+          "pens",
+          "in",
+          "my bag"
+        ]
+      },
+      "explanation": "There are three pens in my bag.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_239",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "かばんの中に3つのペンがある（いる）。",
+      "choices": [
+        "There be three pens in my bag.",
+        "There was three pens in my bag.",
+        "There is three pens in my bag.",
+        "There are three pens in my bag."
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_240",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) a student in the classroom yesterday.",
+      "choices": [
+        "were",
+        "was"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_241",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) a student in the classroom yesterday.",
+      "choices": [
+        "are",
+        "is",
+        "were",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_242",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：昨日、教室に生徒があった（いた）。",
+      "cloze": {
+        "text": "There [1] a student in the classroom yesterday.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。過去で単数なら There was。",
+      "id": "english_gd_there_243",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：昨日、教室に生徒があった（いた）。",
+      "order": {
+        "items": [
+          "There",
+          "was",
+          "a student",
+          "in",
+          "the classroom",
+          "yesterday"
+        ]
+      },
+      "explanation": "There was a student in the classroom yesterday.　過去で単数なら There was。",
+      "id": "english_gd_there_244",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "昨日、教室に生徒があった（いた）。",
+      "choices": [
+        "There was a student in the classroom yesterday.",
+        "There is a student in the classroom yesterday.",
+        "There were a student in the classroom yesterday.",
+        "There are a student in the classroom yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去で単数なら There was。",
+      "id": "english_gd_there_245",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "There (   ) many apples in the box.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_246",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "There (   ) many apples in the box.",
+      "choices": [
+        "be",
+        "was",
+        "is",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_247",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：箱の中にたくさんのりんごがある（いる）。",
+      "cloze": {
+        "text": "There [1] many apples in the box.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_248",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：箱の中にたくさんのりんごがある（いる）。",
+      "order": {
+        "items": [
+          "There",
+          "are",
+          "many",
+          "apples",
+          "in",
+          "the box"
+        ]
+      },
+      "explanation": "There are many apples in the box.　There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_249",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "箱の中にたくさんのりんごがある（いる）。",
+      "choices": [
+        "There was many apples in the box.",
+        "There are many apples in the box.",
+        "There is many apples in the box.",
+        "There be many apples in the box."
+      ],
+      "answerIndex": 1,
+      "explanation": "There is / are の後ろの名詞が複数なら are。",
+      "id": "english_gd_there_250",
+      "unit": "english.eng.grammar.sentence.pattern",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

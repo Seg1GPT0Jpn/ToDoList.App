@@ -1,0 +1,2978 @@
+{
+  "setId": "english_gd_passive",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "These pictures (   ) taken in Kyoto.",
+      "choices": [
+        "were",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（These pictures）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_001",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "These pictures (   ) taken in Kyoto.",
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（These pictures）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_002",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：これらの写真は京都でとられた。",
+      "cloze": {
+        "text": "These pictures [1] taken in Kyoto.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。主語（These pictures）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_003",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これらの写真は京都でとられた。",
+      "order": {
+        "items": [
+          "These pictures",
+          "were",
+          "taken",
+          "in",
+          "Kyoto"
+        ]
+      },
+      "explanation": "These pictures were taken in Kyoto.　主語（These pictures）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_004",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これらの写真は京都でとられた。",
+      "choices": [
+        "These pictures is taken in Kyoto.",
+        "These pictures was taken in Kyoto.",
+        "These pictures were taken in Kyoto.",
+        "These pictures are taken in Kyoto."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（These pictures）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_005",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The window (   ) broken by Tom.",
+      "choices": [
+        "is",
+        "was"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（The window）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_006",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The window (   ) broken by Tom.",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（The window）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_007",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：その窓はトムによって割られた。",
+      "cloze": {
+        "text": "The window [1] broken by Tom.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（The window）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_008",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：その窓はトムによって割られた。",
+      "order": {
+        "items": [
+          "The window",
+          "was",
+          "broken",
+          "by",
+          "Tom"
+        ]
+      },
+      "explanation": "The window was broken by Tom.　主語（The window）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_009",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "その窓はトムによって割られた。",
+      "choices": [
+        "The window was broken by Tom.",
+        "The window were broken by Tom.",
+        "The window are broken by Tom.",
+        "The window is broken by Tom."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（The window）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_010",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The door was (   ) by the teacher.",
+      "choices": [
+        "opened",
+        "open"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。open の過去分詞は opened。",
+      "id": "english_gd_passive_011",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The door was (   ) by the teacher.",
+      "choices": [
+        "opening",
+        "opened",
+        "opens",
+        "open"
+      ],
+      "answerIndex": 1,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。open の過去分詞は opened。",
+      "id": "english_gd_passive_012",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（open）",
+      "cloze": {
+        "text": "The door was [1] by the teacher.",
+        "blanks": [
+          [
+            "opened",
+            "Opened"
+          ]
+        ]
+      },
+      "explanation": "答え：opened。受動態は be動詞 + 過去分詞「〜される」。open の過去分詞は opened。",
+      "id": "english_gd_passive_013",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：そのドアは先生によって開けられた。",
+      "order": {
+        "items": [
+          "The door",
+          "was",
+          "opened",
+          "by",
+          "the teacher"
+        ]
+      },
+      "explanation": "The door was opened by the teacher.　受動態は be動詞 + 過去分詞「〜される」。open の過去分詞は opened。",
+      "id": "english_gd_passive_014",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "そのドアは先生によって開けられた。",
+      "choices": [
+        "The door was opens by the teacher.",
+        "The door was open by the teacher.",
+        "The door was opened by the teacher.",
+        "The door was opening by the teacher."
+      ],
+      "answerIndex": 2,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。open の過去分詞は opened。",
+      "id": "english_gd_passive_015",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This cake (   ) made by my mother.",
+      "choices": [
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（This cake）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_016",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This cake (   ) made by my mother.",
+      "choices": [
+        "is",
+        "was",
+        "are",
+        "were"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語（This cake）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_017",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：このケーキは母によって作られた。",
+      "cloze": {
+        "text": "This cake [1] made by my mother.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（This cake）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_018",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：このケーキは母によって作られた。",
+      "order": {
+        "items": [
+          "This cake",
+          "was",
+          "made",
+          "by",
+          "my mother"
+        ]
+      },
+      "explanation": "This cake was made by my mother.　主語（This cake）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_019",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "このケーキは母によって作られた。",
+      "choices": [
+        "This cake are made by my mother.",
+        "This cake were made by my mother.",
+        "This cake was made by my mother.",
+        "This cake is made by my mother."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（This cake）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_020",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This game is (   ) by young people.",
+      "choices": [
+        "loved",
+        "love"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。love の過去分詞は loved。",
+      "id": "english_gd_passive_021",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This game is (   ) by young people.",
+      "choices": [
+        "loved",
+        "love",
+        "loves",
+        "loving"
+      ],
+      "answerIndex": 0,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。love の過去分詞は loved。",
+      "id": "english_gd_passive_022",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（love）",
+      "cloze": {
+        "text": "This game is [1] by young people.",
+        "blanks": [
+          [
+            "loved",
+            "Loved"
+          ]
+        ]
+      },
+      "explanation": "答え：loved。受動態は be動詞 + 過去分詞「〜される」。love の過去分詞は loved。",
+      "id": "english_gd_passive_023",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：このゲームは若い人たちに愛されている。",
+      "order": {
+        "items": [
+          "This game",
+          "is",
+          "loved",
+          "by",
+          "young",
+          "people"
+        ]
+      },
+      "explanation": "This game is loved by young people.　受動態は be動詞 + 過去分詞「〜される」。love の過去分詞は loved。",
+      "id": "english_gd_passive_024",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "このゲームは若い人たちに愛されている。",
+      "choices": [
+        "This game is loves by young people.",
+        "This game is love by young people.",
+        "This game is loving by young people.",
+        "This game is loved by young people."
+      ],
+      "answerIndex": 3,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。love の過去分詞は loved。",
+      "id": "english_gd_passive_025",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The car (   ) washed by my brother.",
+      "choices": [
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（The car）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_026",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The car (   ) washed by my brother.",
+      "choices": [
+        "was",
+        "is",
+        "are",
+        "were"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（The car）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_027",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：その車は兄によって洗われた。",
+      "cloze": {
+        "text": "The car [1] washed by my brother.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（The car）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_028",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：その車は兄によって洗われた。",
+      "order": {
+        "items": [
+          "The car",
+          "was",
+          "washed",
+          "by",
+          "my brother"
+        ]
+      },
+      "explanation": "The car was washed by my brother.　主語（The car）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_029",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "その車は兄によって洗われた。",
+      "choices": [
+        "The car are washed by my brother.",
+        "The car is washed by my brother.",
+        "The car was washed by my brother.",
+        "The car were washed by my brother."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（The car）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_030",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This computer is (   ) by my father.",
+      "choices": [
+        "use",
+        "used"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。use の過去分詞は used。",
+      "id": "english_gd_passive_031",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This computer is (   ) by my father.",
+      "choices": [
+        "uses",
+        "use",
+        "using",
+        "used"
+      ],
+      "answerIndex": 3,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。use の過去分詞は used。",
+      "id": "english_gd_passive_032",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：このコンピューターは父に使われている。",
+      "order": {
+        "items": [
+          "This computer",
+          "is",
+          "used",
+          "by",
+          "my father"
+        ]
+      },
+      "explanation": "This computer is used by my father.　受動態は be動詞 + 過去分詞「〜される」。use の過去分詞は used。",
+      "id": "english_gd_passive_034",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "このコンピューターは父に使われている。",
+      "choices": [
+        "This computer is used by my father.",
+        "This computer is uses by my father.",
+        "This computer is use by my father.",
+        "This computer is using by my father."
+      ],
+      "answerIndex": 0,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。use の過去分詞は used。",
+      "id": "english_gd_passive_035",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The cat (   ) found in the park.",
+      "choices": [
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（The cat）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_036",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The cat (   ) found in the park.",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（The cat）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_037",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：そのネコは公園で見つけられた。",
+      "cloze": {
+        "text": "The cat [1] found in the park.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（The cat）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_038",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：そのネコは公園で見つけられた。",
+      "order": {
+        "items": [
+          "The cat",
+          "was",
+          "found",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "The cat was found in the park.　主語（The cat）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_039",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "そのネコは公園で見つけられた。",
+      "choices": [
+        "The cat is found in the park.",
+        "The cat were found in the park.",
+        "The cat was found in the park.",
+        "The cat are found in the park."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（The cat）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_040",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This room is (   ) every day.",
+      "choices": [
+        "clean",
+        "cleaned"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。clean の過去分詞は cleaned。",
+      "id": "english_gd_passive_041",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This room is (   ) every day.",
+      "choices": [
+        "cleaning",
+        "cleaned",
+        "cleans",
+        "clean"
+      ],
+      "answerIndex": 1,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。clean の過去分詞は cleaned。",
+      "id": "english_gd_passive_042",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この部屋は毎日そうじされる。",
+      "order": {
+        "items": [
+          "This room",
+          "is",
+          "cleaned",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "This room is cleaned every day.　受動態は be動詞 + 過去分詞「〜される」。clean の過去分詞は cleaned。",
+      "id": "english_gd_passive_044",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この部屋は毎日そうじされる。",
+      "choices": [
+        "This room is clean every day.",
+        "This room is cleaning every day.",
+        "This room is cleans every day.",
+        "This room is cleaned every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。clean の過去分詞は cleaned。",
+      "id": "english_gd_passive_045",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This temple (   ) built about 500 years ago.",
+      "choices": [
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（This temple）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_046",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This temple (   ) built about 500 years ago.",
+      "choices": [
+        "were",
+        "is",
+        "are",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（This temple）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_047",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：この寺は約500年前に建てられた。",
+      "cloze": {
+        "text": "This temple [1] built about 500 years ago.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（This temple）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_048",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この寺は約500年前に建てられた。",
+      "order": {
+        "items": [
+          "This temple",
+          "was",
+          "built",
+          "about",
+          "500",
+          "years",
+          "ago"
+        ]
+      },
+      "explanation": "This temple was built about 500 years ago.　主語（This temple）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_049",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この寺は約500年前に建てられた。",
+      "choices": [
+        "This temple was built about 500 years ago.",
+        "This temple were built about 500 years ago.",
+        "This temple is built about 500 years ago.",
+        "This temple are built about 500 years ago."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（This temple）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_050",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Japanese (   ) taught at this school.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（Japanese）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_051",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Japanese (   ) taught at this school.",
+      "choices": [
+        "are",
+        "were",
+        "was",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（Japanese）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_052",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：日本語はこの学校で教えられている。",
+      "cloze": {
+        "text": "Japanese [1] taught at this school.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。主語（Japanese）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_053",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：日本語はこの学校で教えられている。",
+      "order": {
+        "items": [
+          "Japanese",
+          "is",
+          "taught",
+          "at",
+          "this school"
+        ]
+      },
+      "explanation": "Japanese is taught at this school.　主語（Japanese）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_054",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "日本語はこの学校で教えられている。",
+      "choices": [
+        "Japanese is taught at this school.",
+        "Japanese were taught at this school.",
+        "Japanese are taught at this school.",
+        "Japanese was taught at this school."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（Japanese）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_055",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The door (   ) opened by the teacher.",
+      "choices": [
+        "is",
+        "was"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（The door）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_056",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The door (   ) opened by the teacher.",
+      "choices": [
+        "are",
+        "is",
+        "was",
+        "were"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（The door）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_057",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：そのドアは先生によって開けられた。",
+      "cloze": {
+        "text": "The door [1] opened by the teacher.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（The door）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_058",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This computer (   ) used by my father.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（This computer）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_060",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This computer (   ) used by my father.",
+      "choices": [
+        "was",
+        "are",
+        "were",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（This computer）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_061",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：このコンピューターは父に使われている。",
+      "cloze": {
+        "text": "This computer [1] used by my father.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。主語（This computer）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_062",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Dinner (   ) cooked by my grandmother.",
+      "choices": [
+        "is",
+        "was"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（Dinner）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_064",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Dinner (   ) cooked by my grandmother.",
+      "choices": [
+        "was",
+        "is",
+        "are",
+        "were"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（Dinner）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_065",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：夕食は祖母によって作られた。",
+      "cloze": {
+        "text": "Dinner [1] cooked by my grandmother.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（Dinner）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_066",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：夕食は祖母によって作られた。",
+      "order": {
+        "items": [
+          "Dinner",
+          "was",
+          "cooked",
+          "by",
+          "my grandmother"
+        ]
+      },
+      "explanation": "Dinner was cooked by my grandmother.　主語（Dinner）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_067",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "夕食は祖母によって作られた。",
+      "choices": [
+        "Dinner was cooked by my grandmother.",
+        "Dinner is cooked by my grandmother.",
+        "Dinner were cooked by my grandmother.",
+        "Dinner are cooked by my grandmother."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（Dinner）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_068",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This letter (   ) written by Ken.",
+      "choices": [
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（This letter）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_069",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This letter (   ) written by Ken.",
+      "choices": [
+        "is",
+        "were",
+        "are",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（This letter）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_070",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：この手紙はケンによって書かれた。",
+      "cloze": {
+        "text": "This letter [1] written by Ken.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（This letter）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_071",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この手紙はケンによって書かれた。",
+      "order": {
+        "items": [
+          "This letter",
+          "was",
+          "written",
+          "by",
+          "Ken"
+        ]
+      },
+      "explanation": "This letter was written by Ken.　主語（This letter）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_072",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この手紙はケンによって書かれた。",
+      "choices": [
+        "This letter is written by Ken.",
+        "This letter are written by Ken.",
+        "This letter was written by Ken.",
+        "This letter were written by Ken."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（This letter）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_073",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "English (   ) spoken in many countries.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（English）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_074",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "English (   ) spoken in many countries.",
+      "choices": [
+        "are",
+        "were",
+        "was",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（English）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_075",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：英語は多くの国で話されている。",
+      "cloze": {
+        "text": "English [1] spoken in many countries.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。主語（English）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_076",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：英語は多くの国で話されている。",
+      "order": {
+        "items": [
+          "English",
+          "is",
+          "spoken",
+          "in",
+          "many",
+          "countries"
+        ]
+      },
+      "explanation": "English is spoken in many countries.　主語（English）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_077",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "英語は多くの国で話されている。",
+      "choices": [
+        "English were spoken in many countries.",
+        "English is spoken in many countries.",
+        "English was spoken in many countries.",
+        "English are spoken in many countries."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語（English）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_078",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This bridge (   ) built in 1990.",
+      "choices": [
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（This bridge）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_079",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This bridge (   ) built in 1990.",
+      "choices": [
+        "is",
+        "was",
+        "were",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語（This bridge）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_080",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：この橋は1990年に建てられた。",
+      "cloze": {
+        "text": "This bridge [1] built in 1990.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（This bridge）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_081",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この橋は1990年に建てられた。",
+      "order": {
+        "items": [
+          "This bridge",
+          "was",
+          "built",
+          "in",
+          "1990"
+        ]
+      },
+      "explanation": "This bridge was built in 1990.　主語（This bridge）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_082",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この橋は1990年に建てられた。",
+      "choices": [
+        "This bridge was built in 1990.",
+        "This bridge is built in 1990.",
+        "This bridge are built in 1990.",
+        "This bridge were built in 1990."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（This bridge）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_083",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The party was (   ) last night.",
+      "choices": [
+        "held",
+        "hold"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。hold の過去分詞は held。",
+      "id": "english_gd_passive_084",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The party was (   ) last night.",
+      "choices": [
+        "held",
+        "holding",
+        "hold",
+        "holds"
+      ],
+      "answerIndex": 0,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。hold の過去分詞は held。",
+      "id": "english_gd_passive_085",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（hold）",
+      "cloze": {
+        "text": "The party was [1] last night.",
+        "blanks": [
+          [
+            "held",
+            "Held"
+          ]
+        ]
+      },
+      "explanation": "答え：held。受動態は be動詞 + 過去分詞「〜される」。hold の過去分詞は held。",
+      "id": "english_gd_passive_086",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：そのパーティーは昨夜開かれた。",
+      "order": {
+        "items": [
+          "The party",
+          "was",
+          "held",
+          "last",
+          "night"
+        ]
+      },
+      "explanation": "The party was held last night.　受動態は be動詞 + 過去分詞「〜される」。hold の過去分詞は held。",
+      "id": "english_gd_passive_087",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "そのパーティーは昨夜開かれた。",
+      "choices": [
+        "The party was hold last night.",
+        "The party was holding last night.",
+        "The party was holds last night.",
+        "The party was held last night."
+      ],
+      "answerIndex": 3,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。hold の過去分詞は held。",
+      "id": "english_gd_passive_088",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This picture (   ) drawn by a famous artist.",
+      "choices": [
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（This picture）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_089",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This picture (   ) drawn by a famous artist.",
+      "choices": [
+        "was",
+        "is",
+        "are",
+        "were"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（This picture）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_090",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：この絵は有名な画家によってかかれた。",
+      "cloze": {
+        "text": "This picture [1] drawn by a famous artist.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（This picture）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_091",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この絵は有名な画家によってかかれた。",
+      "order": {
+        "items": [
+          "This picture",
+          "was",
+          "drawn",
+          "by",
+          "a famous",
+          "artist"
+        ]
+      },
+      "explanation": "This picture was drawn by a famous artist.　主語（This picture）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_092",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この絵は有名な画家によってかかれた。",
+      "choices": [
+        "This picture are drawn by a famous artist.",
+        "This picture were drawn by a famous artist.",
+        "This picture was drawn by a famous artist.",
+        "This picture is drawn by a famous artist."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（This picture）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_093",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The movie (   ) seen by millions of people.",
+      "choices": [
+        "was",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（The movie）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_094",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The movie (   ) seen by millions of people.",
+      "choices": [
+        "were",
+        "are",
+        "is",
+        "was"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（The movie）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_095",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：その映画は何百万人もの人に見られた。",
+      "cloze": {
+        "text": "The movie [1] seen by millions of people.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（The movie）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_096",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：その映画は何百万人もの人に見られた。",
+      "order": {
+        "items": [
+          "The movie",
+          "was",
+          "seen",
+          "by",
+          "millions",
+          "of",
+          "people"
+        ]
+      },
+      "explanation": "The movie was seen by millions of people.　主語（The movie）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_097",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "その映画は何百万人もの人に見られた。",
+      "choices": [
+        "The movie was seen by millions of people.",
+        "The movie is seen by millions of people.",
+        "The movie were seen by millions of people.",
+        "The movie are seen by millions of people."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（The movie）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_098",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This cake was (   ) by my mother.",
+      "choices": [
+        "make",
+        "made"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。make の過去分詞は made。",
+      "id": "english_gd_passive_099",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This cake was (   ) by my mother.",
+      "choices": [
+        "makes",
+        "made",
+        "making",
+        "make"
+      ],
+      "answerIndex": 1,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。make の過去分詞は made。",
+      "id": "english_gd_passive_100",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The letters (   ) sent yesterday.",
+      "choices": [
+        "is",
+        "were"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（The letters）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_103",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The letters (   ) sent yesterday.",
+      "choices": [
+        "are",
+        "is",
+        "was",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（The letters）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_104",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：その手紙は昨日送られた。",
+      "cloze": {
+        "text": "The letters [1] sent yesterday.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。主語（The letters）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_105",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：その手紙は昨日送られた。",
+      "order": {
+        "items": [
+          "The letters",
+          "were",
+          "sent",
+          "yesterday"
+        ]
+      },
+      "explanation": "The letters were sent yesterday.　主語（The letters）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_106",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "その手紙は昨日送られた。",
+      "choices": [
+        "The letters was sent yesterday.",
+        "The letters is sent yesterday.",
+        "The letters are sent yesterday.",
+        "The letters were sent yesterday."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（The letters）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_107",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This song is (   ) by many children.",
+      "choices": [
+        "sung",
+        "sing"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。sing の過去分詞は sung。",
+      "id": "english_gd_passive_108",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This song is (   ) by many children.",
+      "choices": [
+        "sung",
+        "singing",
+        "sing",
+        "sang"
+      ],
+      "answerIndex": 0,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。sing の過去分詞は sung。",
+      "id": "english_gd_passive_109",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この歌は多くの子どもたちに歌われている。",
+      "order": {
+        "items": [
+          "This song",
+          "is",
+          "sung",
+          "by",
+          "many",
+          "children"
+        ]
+      },
+      "explanation": "This song is sung by many children.　受動態は be動詞 + 過去分詞「〜される」。sing の過去分詞は sung。",
+      "id": "english_gd_passive_111",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この歌は多くの子どもたちに歌われている。",
+      "choices": [
+        "This song is sing by many children.",
+        "This song is sung by many children.",
+        "This song is sang by many children.",
+        "This song is singing by many children."
+      ],
+      "answerIndex": 1,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。sing の過去分詞は sung。",
+      "id": "english_gd_passive_112",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The letters were (   ) yesterday.",
+      "choices": [
+        "sent",
+        "send"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。send の過去分詞は sent。",
+      "id": "english_gd_passive_113",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The letters were (   ) yesterday.",
+      "choices": [
+        "sends",
+        "send",
+        "sent",
+        "sending"
+      ],
+      "answerIndex": 2,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。send の過去分詞は sent。",
+      "id": "english_gd_passive_114",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（send）",
+      "cloze": {
+        "text": "The letters were [1] yesterday.",
+        "blanks": [
+          [
+            "sent",
+            "Sent"
+          ]
+        ]
+      },
+      "explanation": "答え：sent。受動態は be動詞 + 過去分詞「〜される」。send の過去分詞は sent。",
+      "id": "english_gd_passive_115",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The party (   ) held last night.",
+      "choices": [
+        "is",
+        "was"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（The party）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_117",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The party (   ) held last night.",
+      "choices": [
+        "are",
+        "were",
+        "was",
+        "is"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（The party）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_118",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：そのパーティーは昨夜開かれた。",
+      "cloze": {
+        "text": "The party [1] held last night.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（The party）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_119",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The dishes were (   ) by my sister.",
+      "choices": [
+        "wash",
+        "washed"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。wash の過去分詞は washed。",
+      "id": "english_gd_passive_121",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The dishes were (   ) by my sister.",
+      "choices": [
+        "washs",
+        "washing",
+        "wash",
+        "washed"
+      ],
+      "answerIndex": 3,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。wash の過去分詞は washed。",
+      "id": "english_gd_passive_122",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：皿は姉によって洗われた。",
+      "order": {
+        "items": [
+          "The dishes",
+          "were",
+          "washed",
+          "by",
+          "my sister"
+        ]
+      },
+      "explanation": "The dishes were washed by my sister.　受動態は be動詞 + 過去分詞「〜される」。wash の過去分詞は washed。",
+      "id": "english_gd_passive_124",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "皿は姉によって洗われた。",
+      "choices": [
+        "The dishes were washs by my sister.",
+        "The dishes were washed by my sister.",
+        "The dishes were washing by my sister.",
+        "The dishes were wash by my sister."
+      ],
+      "answerIndex": 1,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。wash の過去分詞は washed。",
+      "id": "english_gd_passive_125",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Many stars are (   ) from this hill.",
+      "choices": [
+        "see",
+        "seen"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。see の過去分詞は seen。",
+      "id": "english_gd_passive_126",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Many stars are (   ) from this hill.",
+      "choices": [
+        "seeing",
+        "saw",
+        "seen",
+        "see"
+      ],
+      "answerIndex": 2,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。see の過去分詞は seen。",
+      "id": "english_gd_passive_127",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：この丘から多くの星が見られる。",
+      "order": {
+        "items": [
+          "Many",
+          "stars",
+          "are",
+          "seen",
+          "from",
+          "this hill"
+        ]
+      },
+      "explanation": "Many stars are seen from this hill.　受動態は be動詞 + 過去分詞「〜される」。see の過去分詞は seen。",
+      "id": "english_gd_passive_129",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "この丘から多くの星が見られる。",
+      "choices": [
+        "Many stars are saw from this hill.",
+        "Many stars are seen from this hill.",
+        "Many stars are seeing from this hill.",
+        "Many stars are see from this hill."
+      ],
+      "answerIndex": 1,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。see の過去分詞は seen。",
+      "id": "english_gd_passive_130",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Rice is (   ) in this area.",
+      "choices": [
+        "grow",
+        "grown"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。grow の過去分詞は grown。",
+      "id": "english_gd_passive_131",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Rice is (   ) in this area.",
+      "choices": [
+        "grew",
+        "grow",
+        "grown",
+        "growing"
+      ],
+      "answerIndex": 2,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。grow の過去分詞は grown。",
+      "id": "english_gd_passive_132",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（grow）",
+      "cloze": {
+        "text": "Rice is [1] in this area.",
+        "blanks": [
+          [
+            "grown",
+            "Grown"
+          ]
+        ]
+      },
+      "explanation": "答え：grown。受動態は be動詞 + 過去分詞「〜される」。grow の過去分詞は grown。",
+      "id": "english_gd_passive_133",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：米はこの地域で育てられている。",
+      "order": {
+        "items": [
+          "Rice",
+          "is",
+          "grown",
+          "in",
+          "this area"
+        ]
+      },
+      "explanation": "Rice is grown in this area.　受動態は be動詞 + 過去分詞「〜される」。grow の過去分詞は grown。",
+      "id": "english_gd_passive_134",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "米はこの地域で育てられている。",
+      "choices": [
+        "Rice is grew in this area.",
+        "Rice is growing in this area.",
+        "Rice is grown in this area.",
+        "Rice is grow in this area."
+      ],
+      "answerIndex": 2,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。grow の過去分詞は grown。",
+      "id": "english_gd_passive_135",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Japanese is (   ) at this school.",
+      "choices": [
+        "taught",
+        "teach"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。teach の過去分詞は taught。",
+      "id": "english_gd_passive_136",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Japanese is (   ) at this school.",
+      "choices": [
+        "teach",
+        "teaching",
+        "teachs",
+        "taught"
+      ],
+      "answerIndex": 3,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。teach の過去分詞は taught。",
+      "id": "english_gd_passive_137",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（teach）",
+      "cloze": {
+        "text": "Japanese is [1] at this school.",
+        "blanks": [
+          [
+            "taught",
+            "Taught"
+          ]
+        ]
+      },
+      "explanation": "答え：taught。受動態は be動詞 + 過去分詞「〜される」。teach の過去分詞は taught。",
+      "id": "english_gd_passive_138",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This temple was (   ) about 500 years ago.",
+      "choices": [
+        "build",
+        "built"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。build の過去分詞は built。",
+      "id": "english_gd_passive_140",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This temple was (   ) about 500 years ago.",
+      "choices": [
+        "builds",
+        "build",
+        "built",
+        "building"
+      ],
+      "answerIndex": 2,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。build の過去分詞は built。",
+      "id": "english_gd_passive_141",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（build）",
+      "cloze": {
+        "text": "This temple was [1] about 500 years ago.",
+        "blanks": [
+          [
+            "built",
+            "Built"
+          ]
+        ]
+      },
+      "explanation": "答え：built。受動態は be動詞 + 過去分詞「〜される」。build の過去分詞は built。",
+      "id": "english_gd_passive_142",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The dishes (   ) washed by my sister.",
+      "choices": [
+        "is",
+        "were"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（The dishes）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_144",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The dishes (   ) washed by my sister.",
+      "choices": [
+        "is",
+        "was",
+        "were",
+        "are"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（The dishes）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_145",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：皿は姉によって洗われた。",
+      "cloze": {
+        "text": "The dishes [1] washed by my sister.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。主語（The dishes）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_146",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Rice (   ) grown in this area.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（Rice）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_148",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Rice (   ) grown in this area.",
+      "choices": [
+        "was",
+        "are",
+        "is",
+        "were"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（Rice）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_149",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：米はこの地域で育てられている。",
+      "cloze": {
+        "text": "Rice [1] grown in this area.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。主語（Rice）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_150",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The movie was (   ) by millions of people.",
+      "choices": [
+        "seen",
+        "see"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。see の過去分詞は seen。",
+      "id": "english_gd_passive_152",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The movie was (   ) by millions of people.",
+      "choices": [
+        "seen",
+        "seeing",
+        "saw",
+        "see"
+      ],
+      "answerIndex": 0,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。see の過去分詞は seen。",
+      "id": "english_gd_passive_153",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "English is (   ) in many countries.",
+      "choices": [
+        "speak",
+        "spoken"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。speak の過去分詞は spoken。",
+      "id": "english_gd_passive_156",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "English is (   ) in many countries.",
+      "choices": [
+        "speaking",
+        "spoken",
+        "spoke",
+        "speak"
+      ],
+      "answerIndex": 1,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。speak の過去分詞は spoken。",
+      "id": "english_gd_passive_157",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This game (   ) loved by young people.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（This game）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_160",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This game (   ) loved by young people.",
+      "choices": [
+        "was",
+        "were",
+        "is",
+        "are"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語（This game）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_161",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：このゲームは若い人たちに愛されている。",
+      "cloze": {
+        "text": "This game [1] loved by young people.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。主語（This game）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_162",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This letter was (   ) by Ken.",
+      "choices": [
+        "write",
+        "written"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。write の過去分詞は written。",
+      "id": "english_gd_passive_164",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This letter was (   ) by Ken.",
+      "choices": [
+        "write",
+        "writing",
+        "wrote",
+        "written"
+      ],
+      "answerIndex": 3,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。write の過去分詞は written。",
+      "id": "english_gd_passive_165",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This bridge was (   ) in 1990.",
+      "choices": [
+        "build",
+        "built"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。build の過去分詞は built。",
+      "id": "english_gd_passive_168",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This bridge was (   ) in 1990.",
+      "choices": [
+        "built",
+        "building",
+        "build",
+        "builds"
+      ],
+      "answerIndex": 0,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。build の過去分詞は built。",
+      "id": "english_gd_passive_169",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The book (   ) read by many people.",
+      "choices": [
+        "is",
+        "was"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（The book）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_172",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The book (   ) read by many people.",
+      "choices": [
+        "was",
+        "are",
+        "is",
+        "were"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（The book）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_173",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：その本は多くの人に読まれた。",
+      "cloze": {
+        "text": "The book [1] read by many people.",
+        "blanks": [
+          [
+            "was",
+            "Was"
+          ]
+        ]
+      },
+      "explanation": "答え：was。主語（The book）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_174",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：その本は多くの人に読まれた。",
+      "order": {
+        "items": [
+          "The book",
+          "was",
+          "read",
+          "by",
+          "many",
+          "people"
+        ]
+      },
+      "explanation": "The book was read by many people.　主語（The book）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_175",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "その本は多くの人に読まれた。",
+      "choices": [
+        "The book were read by many people.",
+        "The book was read by many people.",
+        "The book is read by many people.",
+        "The book are read by many people."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語（The book）の数と時（過去）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_176",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "These pictures were (   ) in Kyoto.",
+      "choices": [
+        "take",
+        "taken"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。take の過去分詞は taken。",
+      "id": "english_gd_passive_177",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "These pictures were (   ) in Kyoto.",
+      "choices": [
+        "took",
+        "taken",
+        "taking",
+        "take"
+      ],
+      "answerIndex": 1,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。take の過去分詞は taken。",
+      "id": "english_gd_passive_178",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The car was (   ) by my brother.",
+      "choices": [
+        "washed",
+        "wash"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。wash の過去分詞は washed。",
+      "id": "english_gd_passive_181",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The car was (   ) by my brother.",
+      "choices": [
+        "wash",
+        "washing",
+        "washed",
+        "washs"
+      ],
+      "answerIndex": 2,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。wash の過去分詞は washed。",
+      "id": "english_gd_passive_182",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The cat was (   ) in the park.",
+      "choices": [
+        "find",
+        "found"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。find の過去分詞は found。",
+      "id": "english_gd_passive_185",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The cat was (   ) in the park.",
+      "choices": [
+        "found",
+        "finds",
+        "find",
+        "finding"
+      ],
+      "answerIndex": 0,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。find の過去分詞は found。",
+      "id": "english_gd_passive_186",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（find）",
+      "cloze": {
+        "text": "The cat was [1] in the park.",
+        "blanks": [
+          [
+            "found",
+            "Found"
+          ]
+        ]
+      },
+      "explanation": "答え：found。受動態は be動詞 + 過去分詞「〜される」。find の過去分詞は found。",
+      "id": "english_gd_passive_187",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This picture was (   ) by a famous artist.",
+      "choices": [
+        "draw",
+        "drawn"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。draw の過去分詞は drawn。",
+      "id": "english_gd_passive_189",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This picture was (   ) by a famous artist.",
+      "choices": [
+        "drawn",
+        "draw",
+        "drawing",
+        "drew"
+      ],
+      "answerIndex": 0,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。draw の過去分詞は drawn。",
+      "id": "english_gd_passive_190",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The window was (   ) by Tom.",
+      "choices": [
+        "broken",
+        "break"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。break の過去分詞は broken。",
+      "id": "english_gd_passive_193",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The window was (   ) by Tom.",
+      "choices": [
+        "broken",
+        "break",
+        "breaking",
+        "broke"
+      ],
+      "answerIndex": 0,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。break の過去分詞は broken。",
+      "id": "english_gd_passive_194",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（break）",
+      "cloze": {
+        "text": "The window was [1] by Tom.",
+        "blanks": [
+          [
+            "broken",
+            "Broken"
+          ]
+        ]
+      },
+      "explanation": "答え：broken。受動態は be動詞 + 過去分詞「〜される」。break の過去分詞は broken。",
+      "id": "english_gd_passive_195",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This room (   ) cleaned every day.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（This room）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_197",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This room (   ) cleaned every day.",
+      "choices": [
+        "is",
+        "was",
+        "are",
+        "were"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語（This room）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_198",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：この部屋は毎日そうじされる。",
+      "cloze": {
+        "text": "This room [1] cleaned every day.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。主語（This room）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_199",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This song (   ) sung by many children.",
+      "choices": [
+        "are",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（This song）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_201",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This song (   ) sung by many children.",
+      "choices": [
+        "was",
+        "is",
+        "were",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語（This song）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_202",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：この歌は多くの子どもたちに歌われている。",
+      "cloze": {
+        "text": "This song [1] sung by many children.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。主語（This song）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_203",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Dinner was (   ) by my grandmother.",
+      "choices": [
+        "cook",
+        "cooked"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。cook の過去分詞は cooked。",
+      "id": "english_gd_passive_205",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Dinner was (   ) by my grandmother.",
+      "choices": [
+        "cook",
+        "cooks",
+        "cooked",
+        "cooking"
+      ],
+      "answerIndex": 2,
+      "explanation": "受動態は be動詞 + 過去分詞「〜される」。cook の過去分詞は cooked。",
+      "id": "english_gd_passive_206",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Many stars (   ) seen from this hill.",
+      "choices": [
+        "is",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語（Many stars）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_209",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Many stars (   ) seen from this hill.",
+      "choices": [
+        "were",
+        "is",
+        "was",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語（Many stars）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_210",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：この丘から多くの星が見られる。",
+      "cloze": {
+        "text": "Many stars [1] seen from this hill.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。主語（Many stars）の数と時（現在）に合わせた be動詞を使う。",
+      "id": "english_gd_passive_211",
+      "unit": "english.eng.grammar.passive.basic",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

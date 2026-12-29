@@ -1,0 +1,224 @@
+{
+  "setId": "math_gd_expeq",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "5^x = 5 を満たす x を求めよ。",
+      "numeric": {
+        "value": 1.0
+      },
+      "explanation": "5 = 5^1 なので x = 1。",
+      "id": "math_gd_expeq_001",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5^x = 125 を満たす x を求めよ。",
+      "numeric": {
+        "value": 3.0
+      },
+      "explanation": "125 = 5^3 なので x = 3。",
+      "id": "math_gd_expeq_002",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3^x = 3 を満たす x を求めよ。",
+      "numeric": {
+        "value": 1.0
+      },
+      "explanation": "3 = 3^1 なので x = 1。",
+      "id": "math_gd_expeq_003",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2^x = 8 を満たす x を求めよ。",
+      "numeric": {
+        "value": 3.0
+      },
+      "explanation": "8 = 2^3 なので x = 3。",
+      "id": "math_gd_expeq_004",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2^x = 2 を満たす x を求めよ。",
+      "numeric": {
+        "value": 1.0
+      },
+      "explanation": "2 = 2^1 なので x = 1。",
+      "id": "math_gd_expeq_005",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3^x = 81 を満たす x を求めよ。",
+      "numeric": {
+        "value": 4.0
+      },
+      "explanation": "81 = 3^4 なので x = 4。",
+      "id": "math_gd_expeq_006",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5^x = 25 を満たす x を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "25 = 5^2 なので x = 2。",
+      "id": "math_gd_expeq_007",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3^x = 243 を満たす x を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "243 = 3^5 なので x = 5。",
+      "id": "math_gd_expeq_008",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2^x = 16 を満たす x を求めよ。",
+      "numeric": {
+        "value": 4.0
+      },
+      "explanation": "16 = 2^4 なので x = 4。",
+      "id": "math_gd_expeq_009",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2^x = 4 を満たす x を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "4 = 2^2 なので x = 2。",
+      "id": "math_gd_expeq_010",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5^x = 15625 を満たす x を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "15625 = 5^6 なので x = 6。",
+      "id": "math_gd_expeq_011",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5^x = 3125 を満たす x を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "3125 = 5^5 なので x = 5。",
+      "id": "math_gd_expeq_012",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3^x = 729 を満たす x を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "729 = 3^6 なので x = 6。",
+      "id": "math_gd_expeq_013",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3^x = 9 を満たす x を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "9 = 3^2 なので x = 2。",
+      "id": "math_gd_expeq_014",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5^x = 625 を満たす x を求めよ。",
+      "numeric": {
+        "value": 4.0
+      },
+      "explanation": "625 = 5^4 なので x = 4。",
+      "id": "math_gd_expeq_015",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3^x = 27 を満たす x を求めよ。",
+      "numeric": {
+        "value": 3.0
+      },
+      "explanation": "27 = 3^3 なので x = 3。",
+      "id": "math_gd_expeq_016",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2^x = 64 を満たす x を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "64 = 2^6 なので x = 6。",
+      "id": "math_gd_expeq_017",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2^x = 32 を満たす x を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "32 = 2^5 なので x = 5。",
+      "id": "math_gd_expeq_018",
+      "unit": "math.m2.explog.exp.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

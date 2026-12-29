@@ -1,0 +1,3409 @@
+{
+  "setId": "english_gd_part",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The woman (   ) a book over there is my friend.",
+      "choices": [
+        "reading",
+        "read"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_001",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) a book over there is my friend.",
+      "choices": [
+        "reads",
+        "reading",
+        "to read",
+        "read"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_002",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで本を読んでいる女の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The woman",
+          "reading",
+          "a book",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The woman reading a book over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_004",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで本を読んでいる女の人は私の友達だ。",
+      "choices": [
+        "The woman to read a book over there is my friend.",
+        "The woman reads a book over there is my friend.",
+        "The woman read a book over there is my friend.",
+        "The woman reading a book over there is my friend."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_005",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a cake (   ) in Japan.",
+      "choices": [
+        "made",
+        "making"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_006",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a cake (   ) in Japan.",
+      "choices": [
+        "making",
+        "to make",
+        "make",
+        "made"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_007",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは日本で作られたケーキだ。",
+      "order": {
+        "items": [
+          "This is",
+          "a cake",
+          "made",
+          "in",
+          "Japan"
+        ]
+      },
+      "explanation": "This is a cake made in Japan.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_009",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは日本で作られたケーキだ。",
+      "choices": [
+        "This is a cake making in Japan.",
+        "This is a cake to make in Japan.",
+        "This is a cake make in Japan.",
+        "This is a cake made in Japan."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_010",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) TV over there is my friend.",
+      "choices": [
+        "watch",
+        "watching"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_011",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) TV over there is my friend.",
+      "choices": [
+        "to watch",
+        "watching",
+        "watched",
+        "watch"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_012",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこでテレビを見ている女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "watching",
+          "TV",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl watching TV over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_014",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこでテレビを見ている女の子は私の友達だ。",
+      "choices": [
+        "The girl watching TV over there is my friend.",
+        "The girl watched TV over there is my friend.",
+        "The girl to watch TV over there is my friend.",
+        "The girl watch TV over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_015",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a computer (   ) by a famous person.",
+      "choices": [
+        "using",
+        "used"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_016",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a computer (   ) by a famous person.",
+      "choices": [
+        "using",
+        "used",
+        "use",
+        "to use"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_017",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは有名な人によって使われたコンピューターだ。",
+      "order": {
+        "items": [
+          "This is",
+          "a computer",
+          "used",
+          "by",
+          "a famous",
+          "person"
+        ]
+      },
+      "explanation": "This is a computer used by a famous person.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_019",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは有名な人によって使われたコンピューターだ。",
+      "choices": [
+        "This is a computer use by a famous person.",
+        "This is a computer to use by a famous person.",
+        "This is a computer using by a famous person.",
+        "This is a computer used by a famous person."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_020",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) English over there is my friend.",
+      "choices": [
+        "speaking",
+        "speak"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_021",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) English over there is my friend.",
+      "choices": [
+        "spoke",
+        "speaking",
+        "speak",
+        "to speak"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_022",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで英語を話している女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "speaking",
+          "English",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl speaking English over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_024",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで英語を話している女の子は私の友達だ。",
+      "choices": [
+        "The girl speak English over there is my friend.",
+        "The girl speaking English over there is my friend.",
+        "The girl spoke English over there is my friend.",
+        "The girl to speak English over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_025",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) a movie over there is my friend.",
+      "choices": [
+        "seeing",
+        "see"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_026",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) a movie over there is my friend.",
+      "choices": [
+        "seeing",
+        "see",
+        "to see",
+        "saw"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_027",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで映画を見ている女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "seeing",
+          "a movie",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl seeing a movie over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_029",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで映画を見ている女の子は私の友達だ。",
+      "choices": [
+        "The girl see a movie over there is my friend.",
+        "The girl saw a movie over there is my friend.",
+        "The girl seeing a movie over there is my friend.",
+        "The girl to see a movie over there is my friend."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_030",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a letter (   ) by my father.",
+      "choices": [
+        "written",
+        "writing"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_031",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a letter (   ) by my father.",
+      "choices": [
+        "writing",
+        "write",
+        "written",
+        "to write"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_032",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは父によって書かれた手紙だ。",
+      "order": {
+        "items": [
+          "This is",
+          "a letter",
+          "written",
+          "by",
+          "my father"
+        ]
+      },
+      "explanation": "This is a letter written by my father.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_034",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは父によって書かれた手紙だ。",
+      "choices": [
+        "This is a letter to write by my father.",
+        "This is a letter write by my father.",
+        "This is a letter written by my father.",
+        "This is a letter writing by my father."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_035",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) tennis over there is my friend.",
+      "choices": [
+        "playing",
+        "play"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_036",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) tennis over there is my friend.",
+      "choices": [
+        "to play",
+        "played",
+        "play",
+        "playing"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_037",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこでテニスをしている女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "playing",
+          "tennis",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl playing tennis over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_039",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこでテニスをしている女の子は私の友達だ。",
+      "choices": [
+        "The girl played tennis over there is my friend.",
+        "The girl playing tennis over there is my friend.",
+        "The girl play tennis over there is my friend.",
+        "The girl to play tennis over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_040",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The woman (   ) the teacher over there is my friend.",
+      "choices": [
+        "helping",
+        "help"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_041",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) the teacher over there is my friend.",
+      "choices": [
+        "helping",
+        "help",
+        "to help",
+        "helped"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_042",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで先生を手伝っている女の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The woman",
+          "helping",
+          "the teacher",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The woman helping the teacher over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_044",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで先生を手伝っている女の人は私の友達だ。",
+      "choices": [
+        "The woman helped the teacher over there is my friend.",
+        "The woman help the teacher over there is my friend.",
+        "The woman to help the teacher over there is my friend.",
+        "The woman helping the teacher over there is my friend."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_045",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The man (   ) lunch over there is my friend.",
+      "choices": [
+        "eat",
+        "eating"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_046",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The man (   ) lunch over there is my friend.",
+      "choices": [
+        "eating",
+        "to eat",
+        "ate",
+        "eat"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_047",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで昼ごはんを食べている男の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The man",
+          "eating",
+          "lunch",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The man eating lunch over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_049",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで昼ごはんを食べている男の人は私の友達だ。",
+      "choices": [
+        "The man ate lunch over there is my friend.",
+        "The man eat lunch over there is my friend.",
+        "The man eating lunch over there is my friend.",
+        "The man to eat lunch over there is my friend."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_050",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) in the park over there is my friend.",
+      "choices": [
+        "run",
+        "running"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_051",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) in the park over there is my friend.",
+      "choices": [
+        "running",
+        "to run",
+        "run",
+        "ran"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_052",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで公園で走っている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "running",
+          "in",
+          "the park",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy running in the park over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_054",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで公園で走っている男の子は私の友達だ。",
+      "choices": [
+        "The boy to run in the park over there is my friend.",
+        "The boy running in the park over there is my friend.",
+        "The boy run in the park over there is my friend.",
+        "The boy ran in the park over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_055",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The man (   ) to the library over there is my friend.",
+      "choices": [
+        "going",
+        "go"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_056",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The man (   ) to the library over there is my friend.",
+      "choices": [
+        "go",
+        "going",
+        "to go",
+        "went"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_057",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで図書館に行っている男の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The man",
+          "going",
+          "to the",
+          "library",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The man going to the library over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_059",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで図書館に行っている男の人は私の友達だ。",
+      "choices": [
+        "The man go to the library over there is my friend.",
+        "The man to go to the library over there is my friend.",
+        "The man went to the library over there is my friend.",
+        "The man going to the library over there is my friend."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_060",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a computer (   ) in Japan.",
+      "choices": [
+        "used",
+        "using"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_061",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a computer (   ) in Japan.",
+      "choices": [
+        "to use",
+        "used",
+        "use",
+        "using"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_062",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは日本で使われたコンピューターだ。",
+      "order": {
+        "items": [
+          "This is",
+          "a computer",
+          "used",
+          "in",
+          "Japan"
+        ]
+      },
+      "explanation": "This is a computer used in Japan.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_064",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは日本で使われたコンピューターだ。",
+      "choices": [
+        "This is a computer to use in Japan.",
+        "This is a computer used in Japan.",
+        "This is a computer use in Japan.",
+        "This is a computer using in Japan."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_065",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The woman (   ) Kyoto over there is my friend.",
+      "choices": [
+        "visiting",
+        "visit"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_066",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) Kyoto over there is my friend.",
+      "choices": [
+        "to visit",
+        "visiting",
+        "visit",
+        "visited"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_067",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで京都を訪れている女の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The woman",
+          "visiting",
+          "Kyoto",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The woman visiting Kyoto over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_069",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで京都を訪れている女の人は私の友達だ。",
+      "choices": [
+        "The woman visiting Kyoto over there is my friend.",
+        "The woman visited Kyoto over there is my friend.",
+        "The woman to visit Kyoto over there is my friend.",
+        "The woman visit Kyoto over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_070",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The woman (   ) to the library over there is my friend.",
+      "choices": [
+        "going",
+        "go"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_071",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) to the library over there is my friend.",
+      "choices": [
+        "go",
+        "going",
+        "to go",
+        "went"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_072",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで図書館に行っている女の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The woman",
+          "going",
+          "to the",
+          "library",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The woman going to the library over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_074",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで図書館に行っている女の人は私の友達だ。",
+      "choices": [
+        "The woman going to the library over there is my friend.",
+        "The woman go to the library over there is my friend.",
+        "The woman went to the library over there is my friend.",
+        "The woman to go to the library over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_075",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The woman (   ) the room over there is my friend.",
+      "choices": [
+        "clean",
+        "cleaning"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_076",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) the room over there is my friend.",
+      "choices": [
+        "cleaned",
+        "cleaning",
+        "to clean",
+        "clean"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_077",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで部屋をそうじしている女の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The woman",
+          "cleaning",
+          "the room",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The woman cleaning the room over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_079",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで部屋をそうじしている女の人は私の友達だ。",
+      "choices": [
+        "The woman to clean the room over there is my friend.",
+        "The woman cleaned the room over there is my friend.",
+        "The woman cleaning the room over there is my friend.",
+        "The woman clean the room over there is my friend."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_080",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) TV over there is my friend.",
+      "choices": [
+        "watching",
+        "watch"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_081",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) TV over there is my friend.",
+      "choices": [
+        "watching",
+        "to watch",
+        "watch",
+        "watched"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_082",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこでテレビを見ている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "watching",
+          "TV",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy watching TV over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_084",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこでテレビを見ている男の子は私の友達だ。",
+      "choices": [
+        "The boy watch TV over there is my friend.",
+        "The boy watching TV over there is my friend.",
+        "The boy watched TV over there is my friend.",
+        "The boy to watch TV over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_085",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) a letter over there is my friend.",
+      "choices": [
+        "write",
+        "writing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_086",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) a letter over there is my friend.",
+      "choices": [
+        "to write",
+        "writing",
+        "wrote",
+        "write"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_087",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで手紙を書いている女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "writing",
+          "a letter",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl writing a letter over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_089",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで手紙を書いている女の子は私の友達だ。",
+      "choices": [
+        "The girl wrote a letter over there is my friend.",
+        "The girl write a letter over there is my friend.",
+        "The girl writing a letter over there is my friend.",
+        "The girl to write a letter over there is my friend."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_090",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The woman (   ) a song over there is my friend.",
+      "choices": [
+        "sing",
+        "singing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_091",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) a song over there is my friend.",
+      "choices": [
+        "sing",
+        "sang",
+        "singing",
+        "to sing"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_092",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで歌を歌っている女の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The woman",
+          "singing",
+          "a song",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The woman singing a song over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_094",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで歌を歌っている女の人は私の友達だ。",
+      "choices": [
+        "The woman to sing a song over there is my friend.",
+        "The woman sang a song over there is my friend.",
+        "The woman singing a song over there is my friend.",
+        "The woman sing a song over there is my friend."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_095",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a letter (   ) by a famous person.",
+      "choices": [
+        "writing",
+        "written"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_096",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a letter (   ) by a famous person.",
+      "choices": [
+        "to write",
+        "written",
+        "write",
+        "writing"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_097",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは有名な人によって書かれた手紙だ。",
+      "order": {
+        "items": [
+          "This is",
+          "a letter",
+          "written",
+          "by",
+          "a famous",
+          "person"
+        ]
+      },
+      "explanation": "This is a letter written by a famous person.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_099",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは有名な人によって書かれた手紙だ。",
+      "choices": [
+        "This is a letter writing by a famous person.",
+        "This is a letter write by a famous person.",
+        "This is a letter written by a famous person.",
+        "This is a letter to write by a famous person."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_100",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) a letter over there is my friend.",
+      "choices": [
+        "writing",
+        "write"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_101",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) a letter over there is my friend.",
+      "choices": [
+        "write",
+        "writing",
+        "wrote",
+        "to write"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_102",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで手紙を書いている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "writing",
+          "a letter",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy writing a letter over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_104",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで手紙を書いている男の子は私の友達だ。",
+      "choices": [
+        "The boy writing a letter over there is my friend.",
+        "The boy to write a letter over there is my friend.",
+        "The boy write a letter over there is my friend.",
+        "The boy wrote a letter over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_105",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a bag (   ) by my father.",
+      "choices": [
+        "bought",
+        "buying"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_106",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a bag (   ) by my father.",
+      "choices": [
+        "buying",
+        "bought",
+        "buy",
+        "to buy"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_107",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは父によって買われたかばんだ。",
+      "order": {
+        "items": [
+          "This is",
+          "a bag",
+          "bought",
+          "by",
+          "my father"
+        ]
+      },
+      "explanation": "This is a bag bought by my father.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_109",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは父によって買われたかばんだ。",
+      "choices": [
+        "This is a bag buy by my father.",
+        "This is a bag to buy by my father.",
+        "This is a bag bought by my father.",
+        "This is a bag buying by my father."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_110",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The woman (   ) a letter over there is my friend.",
+      "choices": [
+        "writing",
+        "write"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_111",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) a letter over there is my friend.",
+      "choices": [
+        "to write",
+        "write",
+        "writing",
+        "wrote"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_112",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで手紙を書いている女の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The woman",
+          "writing",
+          "a letter",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The woman writing a letter over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_114",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで手紙を書いている女の人は私の友達だ。",
+      "choices": [
+        "The woman writing a letter over there is my friend.",
+        "The woman to write a letter over there is my friend.",
+        "The woman write a letter over there is my friend.",
+        "The woman wrote a letter over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_115",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a movie (   ) last year.",
+      "choices": [
+        "seen",
+        "seeing"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_116",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a movie (   ) last year.",
+      "choices": [
+        "seen",
+        "see",
+        "seeing",
+        "to see"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_117",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは去年見られた映画だ。",
+      "order": {
+        "items": [
+          "This is",
+          "a movie",
+          "seen",
+          "last",
+          "year"
+        ]
+      },
+      "explanation": "This is a movie seen last year.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_119",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは去年見られた映画だ。",
+      "choices": [
+        "This is a movie seen last year.",
+        "This is a movie see last year.",
+        "This is a movie seeing last year.",
+        "This is a movie to see last year."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_120",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) a song over there is my friend.",
+      "choices": [
+        "sing",
+        "singing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_121",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) a song over there is my friend.",
+      "choices": [
+        "singing",
+        "to sing",
+        "sang",
+        "sing"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_122",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで歌を歌っている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "singing",
+          "a song",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy singing a song over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_124",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで歌を歌っている男の子は私の友達だ。",
+      "choices": [
+        "The boy sang a song over there is my friend.",
+        "The boy singing a song over there is my friend.",
+        "The boy to sing a song over there is my friend.",
+        "The boy sing a song over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_125",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) lunch over there is my friend.",
+      "choices": [
+        "eat",
+        "eating"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_126",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) lunch over there is my friend.",
+      "choices": [
+        "to eat",
+        "ate",
+        "eating",
+        "eat"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_127",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで昼ごはんを食べている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "eating",
+          "lunch",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy eating lunch over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_129",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで昼ごはんを食べている男の子は私の友達だ。",
+      "choices": [
+        "The boy eating lunch over there is my friend.",
+        "The boy eat lunch over there is my friend.",
+        "The boy ate lunch over there is my friend.",
+        "The boy to eat lunch over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_130",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a picture (   ) in Japan.",
+      "choices": [
+        "drawn",
+        "drawing"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_131",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a picture (   ) in Japan.",
+      "choices": [
+        "drawn",
+        "draw",
+        "drawing",
+        "to draw"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_132",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは日本でかかれた絵だ。",
+      "order": {
+        "items": [
+          "This is",
+          "a picture",
+          "drawn",
+          "in",
+          "Japan"
+        ]
+      },
+      "explanation": "This is a picture drawn in Japan.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_134",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは日本でかかれた絵だ。",
+      "choices": [
+        "This is a picture to draw in Japan.",
+        "This is a picture drawing in Japan.",
+        "This is a picture draw in Japan.",
+        "This is a picture drawn in Japan."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_135",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The man (   ) a book over there is my friend.",
+      "choices": [
+        "reading",
+        "read"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_136",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The man (   ) a book over there is my friend.",
+      "choices": [
+        "reading",
+        "reads",
+        "read",
+        "to read"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_137",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで本を読んでいる男の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The man",
+          "reading",
+          "a book",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The man reading a book over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_139",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで本を読んでいる男の人は私の友達だ。",
+      "choices": [
+        "The man to read a book over there is my friend.",
+        "The man reading a book over there is my friend.",
+        "The man reads a book over there is my friend.",
+        "The man read a book over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_140",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The man (   ) a letter over there is my friend.",
+      "choices": [
+        "write",
+        "writing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_141",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The man (   ) a letter over there is my friend.",
+      "choices": [
+        "write",
+        "writing",
+        "to write",
+        "wrote"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_142",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで手紙を書いている男の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The man",
+          "writing",
+          "a letter",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The man writing a letter over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_144",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで手紙を書いている男の人は私の友達だ。",
+      "choices": [
+        "The man to write a letter over there is my friend.",
+        "The man writing a letter over there is my friend.",
+        "The man wrote a letter over there is my friend.",
+        "The man write a letter over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_145",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a bag (   ) by a famous person.",
+      "choices": [
+        "bought",
+        "buying"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_146",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a bag (   ) by a famous person.",
+      "choices": [
+        "to buy",
+        "buying",
+        "bought",
+        "buy"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_147",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは有名な人によって買われたかばんだ。",
+      "order": {
+        "items": [
+          "This is",
+          "a bag",
+          "bought",
+          "by",
+          "a famous",
+          "person"
+        ]
+      },
+      "explanation": "This is a bag bought by a famous person.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_149",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは有名な人によって買われたかばんだ。",
+      "choices": [
+        "This is a bag bought by a famous person.",
+        "This is a bag to buy by a famous person.",
+        "This is a bag buying by a famous person.",
+        "This is a bag buy by a famous person."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_150",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) the teacher over there is my friend.",
+      "choices": [
+        "help",
+        "helping"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_151",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) the teacher over there is my friend.",
+      "choices": [
+        "to help",
+        "help",
+        "helping",
+        "helped"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_152",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで先生を手伝っている女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "helping",
+          "the teacher",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl helping the teacher over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_154",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで先生を手伝っている女の子は私の友達だ。",
+      "choices": [
+        "The girl helping the teacher over there is my friend.",
+        "The girl to help the teacher over there is my friend.",
+        "The girl helped the teacher over there is my friend.",
+        "The girl help the teacher over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_155",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The man (   ) dinner over there is my friend.",
+      "choices": [
+        "cook",
+        "cooking"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_156",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The man (   ) dinner over there is my friend.",
+      "choices": [
+        "cook",
+        "cooked",
+        "to cook",
+        "cooking"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_157",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで夕食を作っている男の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The man",
+          "cooking",
+          "dinner",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The man cooking dinner over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_159",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで夕食を作っている男の人は私の友達だ。",
+      "choices": [
+        "The man cooking dinner over there is my friend.",
+        "The man to cook dinner over there is my friend.",
+        "The man cook dinner over there is my friend.",
+        "The man cooked dinner over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_160",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) the teacher over there is my friend.",
+      "choices": [
+        "help",
+        "helping"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_161",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) the teacher over there is my friend.",
+      "choices": [
+        "help",
+        "helped",
+        "helping",
+        "to help"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_162",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで先生を手伝っている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "helping",
+          "the teacher",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy helping the teacher over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_164",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで先生を手伝っている男の子は私の友達だ。",
+      "choices": [
+        "The boy to help the teacher over there is my friend.",
+        "The boy helping the teacher over there is my friend.",
+        "The boy helped the teacher over there is my friend.",
+        "The boy help the teacher over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_165",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) a bag over there is my friend.",
+      "choices": [
+        "buying",
+        "buy"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_166",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) a bag over there is my friend.",
+      "choices": [
+        "to buy",
+        "buy",
+        "buying",
+        "bought"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_167",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこでかばんを買っている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "buying",
+          "a bag",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy buying a bag over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_169",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこでかばんを買っている男の子は私の友達だ。",
+      "choices": [
+        "The boy to buy a bag over there is my friend.",
+        "The boy buying a bag over there is my friend.",
+        "The boy bought a bag over there is my friend.",
+        "The boy buy a bag over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_170",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) a book over there is my friend.",
+      "choices": [
+        "reading",
+        "read"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_171",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) a book over there is my friend.",
+      "choices": [
+        "to read",
+        "read",
+        "reading",
+        "reads"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_172",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで本を読んでいる女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "reading",
+          "a book",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl reading a book over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_174",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで本を読んでいる女の子は私の友達だ。",
+      "choices": [
+        "The girl reading a book over there is my friend.",
+        "The girl read a book over there is my friend.",
+        "The girl reads a book over there is my friend.",
+        "The girl to read a book over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_175",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) English over there is my friend.",
+      "choices": [
+        "study",
+        "studying"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_176",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) English over there is my friend.",
+      "choices": [
+        "studying",
+        "to study",
+        "studied",
+        "study"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_177",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで英語を勉強している男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "studying",
+          "English",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy studying English over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_179",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで英語を勉強している男の子は私の友達だ。",
+      "choices": [
+        "The boy to study English over there is my friend.",
+        "The boy studied English over there is my friend.",
+        "The boy study English over there is my friend.",
+        "The boy studying English over there is my friend."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_180",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a picture (   ) by my father.",
+      "choices": [
+        "drawn",
+        "drawing"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_181",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a picture (   ) by my father.",
+      "choices": [
+        "to draw",
+        "drawing",
+        "draw",
+        "drawn"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_182",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは父によってかかれた絵だ。",
+      "order": {
+        "items": [
+          "This is",
+          "a picture",
+          "drawn",
+          "by",
+          "my father"
+        ]
+      },
+      "explanation": "This is a picture drawn by my father.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_184",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは父によってかかれた絵だ。",
+      "choices": [
+        "This is a picture draw by my father.",
+        "This is a picture drawn by my father.",
+        "This is a picture to draw by my father.",
+        "This is a picture drawing by my father."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_185",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a letter (   ) last year.",
+      "choices": [
+        "writing",
+        "written"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_186",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a letter (   ) last year.",
+      "choices": [
+        "to write",
+        "writing",
+        "write",
+        "written"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_187",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは去年書かれた手紙だ。",
+      "order": {
+        "items": [
+          "This is",
+          "a letter",
+          "written",
+          "last",
+          "year"
+        ]
+      },
+      "explanation": "This is a letter written last year.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_189",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは去年書かれた手紙だ。",
+      "choices": [
+        "This is a letter written last year.",
+        "This is a letter write last year.",
+        "This is a letter to write last year.",
+        "This is a letter writing last year."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_190",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "This is a movie (   ) by a famous person.",
+      "choices": [
+        "seeing",
+        "seen"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_191",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "This is a movie (   ) by a famous person.",
+      "choices": [
+        "seeing",
+        "seen",
+        "to see",
+        "see"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_192",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：これは有名な人によって見られた映画だ。",
+      "order": {
+        "items": [
+          "This is",
+          "a movie",
+          "seen",
+          "by",
+          "a famous",
+          "person"
+        ]
+      },
+      "explanation": "This is a movie seen by a famous person.　「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_194",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "これは有名な人によって見られた映画だ。",
+      "choices": [
+        "This is a movie seeing by a famous person.",
+        "This is a movie to see by a famous person.",
+        "This is a movie see by a famous person.",
+        "This is a movie seen by a famous person."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜された…」は名詞のあとに過去分詞を置いて説明する。",
+      "id": "english_gd_part_195",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで英語を話している男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "speaking",
+          "English",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy speaking English over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_199",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで英語を話している男の子は私の友達だ。",
+      "choices": [
+        "The boy speaking English over there is my friend.",
+        "The boy speak English over there is my friend.",
+        "The boy spoke English over there is my friend.",
+        "The boy to speak English over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_200",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) tennis over there is my friend.",
+      "choices": [
+        "playing",
+        "play"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_201",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) tennis over there is my friend.",
+      "choices": [
+        "playing",
+        "to play",
+        "played",
+        "play"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_202",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこでテニスをしている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "playing",
+          "tennis",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy playing tennis over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_204",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこでテニスをしている男の子は私の友達だ。",
+      "choices": [
+        "The boy to play tennis over there is my friend.",
+        "The boy play tennis over there is my friend.",
+        "The boy playing tennis over there is my friend.",
+        "The boy played tennis over there is my friend."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_205",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) to the library over there is my friend.",
+      "choices": [
+        "going",
+        "go"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_206",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) to the library over there is my friend.",
+      "choices": [
+        "go",
+        "to go",
+        "went",
+        "going"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_207",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで図書館に行っている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "going",
+          "to the",
+          "library",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy going to the library over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_209",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで図書館に行っている男の子は私の友達だ。",
+      "choices": [
+        "The boy went to the library over there is my friend.",
+        "The boy go to the library over there is my friend.",
+        "The boy to go to the library over there is my friend.",
+        "The boy going to the library over there is my friend."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_210",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) dinner over there is my friend.",
+      "choices": [
+        "cooking",
+        "cook"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_211",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) dinner over there is my friend.",
+      "choices": [
+        "cooking",
+        "cook",
+        "to cook",
+        "cooked"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_212",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで夕食を作っている女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "cooking",
+          "dinner",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl cooking dinner over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_214",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで夕食を作っている女の子は私の友達だ。",
+      "choices": [
+        "The girl to cook dinner over there is my friend.",
+        "The girl cooked dinner over there is my friend.",
+        "The girl cook dinner over there is my friend.",
+        "The girl cooking dinner over there is my friend."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_215",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The boy (   ) a cake over there is my friend.",
+      "choices": [
+        "make",
+        "making"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_216",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The boy (   ) a cake over there is my friend.",
+      "choices": [
+        "made",
+        "to make",
+        "making",
+        "make"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_217",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこでケーキを作っている男の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The boy",
+          "making",
+          "a cake",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The boy making a cake over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_219",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこでケーキを作っている男の子は私の友達だ。",
+      "choices": [
+        "The boy to make a cake over there is my friend.",
+        "The boy make a cake over there is my friend.",
+        "The boy making a cake over there is my friend.",
+        "The boy made a cake over there is my friend."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_220",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The man (   ) a bag over there is my friend.",
+      "choices": [
+        "buying",
+        "buy"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_221",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The man (   ) a bag over there is my friend.",
+      "choices": [
+        "bought",
+        "buying",
+        "to buy",
+        "buy"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_222",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこでかばんを買っている男の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The man",
+          "buying",
+          "a bag",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The man buying a bag over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_224",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこでかばんを買っている男の人は私の友達だ。",
+      "choices": [
+        "The man to buy a bag over there is my friend.",
+        "The man buying a bag over there is my friend.",
+        "The man bought a bag over there is my friend.",
+        "The man buy a bag over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_225",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The man (   ) a picture over there is my friend.",
+      "choices": [
+        "draw",
+        "drawing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_226",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The man (   ) a picture over there is my friend.",
+      "choices": [
+        "to draw",
+        "draw",
+        "drawing",
+        "drew"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_227",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで絵をかいている男の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The man",
+          "drawing",
+          "a picture",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The man drawing a picture over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_229",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで絵をかいている男の人は私の友達だ。",
+      "choices": [
+        "The man draw a picture over there is my friend.",
+        "The man drawing a picture over there is my friend.",
+        "The man drew a picture over there is my friend.",
+        "The man to draw a picture over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_230",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The woman (   ) milk over there is my friend.",
+      "choices": [
+        "drink",
+        "drinking"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_231",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) milk over there is my friend.",
+      "choices": [
+        "drinking",
+        "to drink",
+        "drink",
+        "drank"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_232",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで牛乳を飲んでいる女の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The woman",
+          "drinking",
+          "milk",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The woman drinking milk over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_234",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで牛乳を飲んでいる女の人は私の友達だ。",
+      "choices": [
+        "The woman drank milk over there is my friend.",
+        "The woman drinking milk over there is my friend.",
+        "The woman to drink milk over there is my friend.",
+        "The woman drink milk over there is my friend."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_235",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The woman (   ) a computer over there is my friend.",
+      "choices": [
+        "use",
+        "using"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_236",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The woman (   ) a computer over there is my friend.",
+      "choices": [
+        "to use",
+        "using",
+        "use",
+        "used"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_237",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこでコンピューターを使っている女の人は私の友達だ。",
+      "order": {
+        "items": [
+          "The woman",
+          "using",
+          "a computer",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The woman using a computer over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_239",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこでコンピューターを使っている女の人は私の友達だ。",
+      "choices": [
+        "The woman using a computer over there is my friend.",
+        "The woman use a computer over there is my friend.",
+        "The woman used a computer over there is my friend.",
+        "The woman to use a computer over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_240",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) a computer over there is my friend.",
+      "choices": [
+        "use",
+        "using"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_241",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) a computer over there is my friend.",
+      "choices": [
+        "use",
+        "using",
+        "to use",
+        "used"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_242",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこでコンピューターを使っている女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "using",
+          "a computer",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl using a computer over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_244",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこでコンピューターを使っている女の子は私の友達だ。",
+      "choices": [
+        "The girl using a computer over there is my friend.",
+        "The girl to use a computer over there is my friend.",
+        "The girl used a computer over there is my friend.",
+        "The girl use a computer over there is my friend."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_245",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "The girl (   ) the room over there is my friend.",
+      "choices": [
+        "cleaning",
+        "clean"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_246",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "The girl (   ) the room over there is my friend.",
+      "choices": [
+        "to clean",
+        "clean",
+        "cleaned",
+        "cleaning"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_247",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あそこで部屋をそうじしている女の子は私の友達だ。",
+      "order": {
+        "items": [
+          "The girl",
+          "cleaning",
+          "the room",
+          "over",
+          "there",
+          "is",
+          "my friend"
+        ]
+      },
+      "explanation": "The girl cleaning the room over there is my friend.　「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_249",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あそこで部屋をそうじしている女の子は私の友達だ。",
+      "choices": [
+        "The girl clean the room over there is my friend.",
+        "The girl cleaned the room over there is my friend.",
+        "The girl to clean the room over there is my friend.",
+        "The girl cleaning the room over there is my friend."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜している…」は名詞のあとに -ing（現在分詞）を置いて説明する。",
+      "id": "english_gd_part_250",
+      "unit": "english.eng.grammar.participle.modifier",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_definite",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (3x² + 4x) dx を求めよ。",
+      "numeric": {
+        "value": 16.0
+      },
+      "explanation": "[1x³ + 2x²] を 0 から 2 まで：16。",
+      "id": "math_gd_definite_001",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (6x² + 4x) dx を求めよ。",
+      "numeric": {
+        "value": 24.0
+      },
+      "explanation": "[2x³ + 2x²] を 0 から 2 まで：24。",
+      "id": "math_gd_definite_002",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 (3x² + 6x) dx を求めよ。",
+      "numeric": {
+        "value": 54.0
+      },
+      "explanation": "[1x³ + 3x²] を 0 から 3 まで：54。",
+      "id": "math_gd_definite_003",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (3x² + 8x) dx を求めよ。",
+      "numeric": {
+        "value": 24.0
+      },
+      "explanation": "[1x³ + 4x²] を 0 から 2 まで：24。",
+      "id": "math_gd_definite_004",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (9x² + 2x) dx を求めよ。",
+      "numeric": {
+        "value": 28.0
+      },
+      "explanation": "[3x³ + 1x²] を 0 から 2 まで：28。",
+      "id": "math_gd_definite_005",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 (9x² + 8x) dx を求めよ。",
+      "numeric": {
+        "value": 7.0
+      },
+      "explanation": "[3x³ + 4x²] を 0 から 1 まで：7。",
+      "id": "math_gd_definite_006",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 (6x² + 4x) dx を求めよ。",
+      "numeric": {
+        "value": 4.0
+      },
+      "explanation": "[2x³ + 2x²] を 0 から 1 まで：4。",
+      "id": "math_gd_definite_007",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 (6x² + 8x) dx を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "[2x³ + 4x²] を 0 から 1 まで：6。",
+      "id": "math_gd_definite_008",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 (6x² + 2x) dx を求めよ。",
+      "numeric": {
+        "value": 63.0
+      },
+      "explanation": "[2x³ + 1x²] を 0 から 3 まで：63。",
+      "id": "math_gd_definite_009",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (9x² + 6x) dx を求めよ。",
+      "numeric": {
+        "value": 36.0
+      },
+      "explanation": "[3x³ + 3x²] を 0 から 2 まで：36。",
+      "id": "math_gd_definite_010",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (9x² + 4x) dx を求めよ。",
+      "numeric": {
+        "value": 32.0
+      },
+      "explanation": "[3x³ + 2x²] を 0 から 2 まで：32。",
+      "id": "math_gd_definite_011",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 (9x² + 4x) dx を求めよ。",
+      "numeric": {
+        "value": 99.0
+      },
+      "explanation": "[3x³ + 2x²] を 0 から 3 まで：99。",
+      "id": "math_gd_definite_012",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 (9x² + 8x) dx を求めよ。",
+      "numeric": {
+        "value": 117.0
+      },
+      "explanation": "[3x³ + 4x²] を 0 から 3 まで：117。",
+      "id": "math_gd_definite_013",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (3x² + 2x) dx を求めよ。",
+      "numeric": {
+        "value": 12.0
+      },
+      "explanation": "[1x³ + 1x²] を 0 から 2 まで：12。",
+      "id": "math_gd_definite_014",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (3x² + 6x) dx を求めよ。",
+      "numeric": {
+        "value": 20.0
+      },
+      "explanation": "[1x³ + 3x²] を 0 から 2 まで：20。",
+      "id": "math_gd_definite_015",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 (3x² + 8x) dx を求めよ。",
+      "numeric": {
+        "value": 63.0
+      },
+      "explanation": "[1x³ + 4x²] を 0 から 3 まで：63。",
+      "id": "math_gd_definite_016",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (6x² + 8x) dx を求めよ。",
+      "numeric": {
+        "value": 32.0
+      },
+      "explanation": "[2x³ + 4x²] を 0 から 2 まで：32。",
+      "id": "math_gd_definite_017",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 (3x² + 4x) dx を求めよ。",
+      "numeric": {
+        "value": 45.0
+      },
+      "explanation": "[1x³ + 2x²] を 0 から 3 まで：45。",
+      "id": "math_gd_definite_018",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 (6x² + 6x) dx を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "[2x³ + 3x²] を 0 から 1 まで：5。",
+      "id": "math_gd_definite_019",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 (9x² + 2x) dx を求めよ。",
+      "numeric": {
+        "value": 90.0
+      },
+      "explanation": "[3x³ + 1x²] を 0 から 3 まで：90。",
+      "id": "math_gd_definite_020",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 (9x² + 6x) dx を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "[3x³ + 3x²] を 0 から 1 まで：6。",
+      "id": "math_gd_definite_021",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 (6x² + 6x) dx を求めよ。",
+      "numeric": {
+        "value": 28.0
+      },
+      "explanation": "[2x³ + 3x²] を 0 から 2 まで：28。",
+      "id": "math_gd_definite_022",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 (6x² + 2x) dx を求めよ。",
+      "numeric": {
+        "value": 3.0
+      },
+      "explanation": "[2x³ + 1x²] を 0 から 1 まで：3。",
+      "id": "math_gd_definite_023",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 (6x² + 4x) dx を求めよ。",
+      "numeric": {
+        "value": 72.0
+      },
+      "explanation": "[2x³ + 2x²] を 0 から 3 まで：72。",
+      "id": "math_gd_definite_024",
+      "unit": "math.m2.calculus.integ.definite",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_kinetic",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "質量 18 kg の物体が 3 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 81.0,
+        "tolerance": 0.810000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×18×3² = 81。",
+      "id": "science_gd_kinetic_001",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 10 kg の物体が 4 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 80.0,
+        "tolerance": 0.800000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×10×4² = 80。",
+      "id": "science_gd_kinetic_002",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 10 kg の物体が 10 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 500.0,
+        "tolerance": 5.000000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×10×10² = 500。",
+      "id": "science_gd_kinetic_003",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 12 kg の物体が 8 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 384.0,
+        "tolerance": 3.840000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×12×8² = 384。",
+      "id": "science_gd_kinetic_004",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 18 kg の物体が 2 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 36.0,
+        "tolerance": 0.360000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×18×2² = 36。",
+      "id": "science_gd_kinetic_005",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 10 kg の物体が 1 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×10×1² = 5。",
+      "id": "science_gd_kinetic_006",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 18 kg の物体が 10 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 900.0,
+        "tolerance": 9.000000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×18×10² = 900。",
+      "id": "science_gd_kinetic_007",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg の物体が 6 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 72.0,
+        "tolerance": 0.720000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×4×6² = 72。",
+      "id": "science_gd_kinetic_008",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 12 kg の物体が 7 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 294.0,
+        "tolerance": 2.940000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×12×7² = 294。",
+      "id": "science_gd_kinetic_009",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 6 kg の物体が 6 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 108.0,
+        "tolerance": 1.0800000010000002,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×6×6² = 108。",
+      "id": "science_gd_kinetic_010",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 2 kg の物体が 5 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 25.0,
+        "tolerance": 0.250000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×2×5² = 25。",
+      "id": "science_gd_kinetic_011",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 18 kg の物体が 8 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 576.0,
+        "tolerance": 5.760000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×18×8² = 576。",
+      "id": "science_gd_kinetic_012",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 10 kg の物体が 5 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 125.0,
+        "tolerance": 1.250000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×10×5² = 125。",
+      "id": "science_gd_kinetic_013",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg の物体が 10 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 200.0,
+        "tolerance": 2.000000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×4×10² = 200。",
+      "id": "science_gd_kinetic_014",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 20 kg の物体が 7 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 490.0,
+        "tolerance": 4.900000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×20×7² = 490。",
+      "id": "science_gd_kinetic_015",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 20 kg の物体が 10 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 1000.0,
+        "tolerance": 10.000000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×20×10² = 1000。",
+      "id": "science_gd_kinetic_016",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 6 kg の物体が 5 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 75.0,
+        "tolerance": 0.750000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×6×5² = 75。",
+      "id": "science_gd_kinetic_017",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 8 kg の物体が 8 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 256.0,
+        "tolerance": 2.560000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×8×8² = 256。",
+      "id": "science_gd_kinetic_018",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 6 kg の物体が 9 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 243.0,
+        "tolerance": 2.4300000010000002,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×6×9² = 243。",
+      "id": "science_gd_kinetic_019",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 18 kg の物体が 9 m/s で動いている。運動エネルギーは何 J か。",
+      "numeric": {
+        "value": 729.0,
+        "tolerance": 7.290000001,
+        "unit": "J"
+      },
+      "explanation": "K = ½mv² = ½×18×9² = 729。",
+      "id": "science_gd_kinetic_020",
+      "unit": "science.physics.mechanics.energy.kinetic",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

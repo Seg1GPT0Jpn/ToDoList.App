@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_factor",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "x² + 2x − 35 を因数分解せよ。",
+      "choices": [
+        "(x + 7)(x − 5)",
+        "(x − 7)(x + 5)",
+        "(x + 7)(x + 5)",
+        "(x − 35)(x + 1)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして 2、かけて -35 になる2数は 7 と -5。",
+      "id": "math_gd_factor_001",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 7x + 10 を因数分解せよ。",
+      "choices": [
+        "(x + 5)(x + 2)",
+        "(x − 5)(x − 2)",
+        "(x − 5)(x + 2)",
+        "(x + 10)(x + 1)"
+      ],
+      "answerIndex": 1,
+      "explanation": "たして -7、かけて 10 になる2数は -5 と -2。",
+      "id": "math_gd_factor_002",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + 13x + 42 を因数分解せよ。",
+      "choices": [
+        "(x + 6)(x + 7)",
+        "(x − 6)(x − 7)",
+        "(x + 42)(x + 1)",
+        "(x + 6)(x − 7)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして 13、かけて 42 になる2数は 6 と 7。",
+      "id": "math_gd_factor_003",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 7x + 6 を因数分解せよ。",
+      "choices": [
+        "(x + 1)(x + 6)",
+        "(x − 1)(x − 6)",
+        "(x + 6)(x + 1)",
+        "(x − 1)(x + 6)"
+      ],
+      "answerIndex": 1,
+      "explanation": "たして -7、かけて 6 になる2数は -1 と -6。",
+      "id": "math_gd_factor_004",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + 11x + 28 を因数分解せよ。",
+      "choices": [
+        "(x + 28)(x + 1)",
+        "(x + 7)(x + 4)",
+        "(x − 7)(x − 4)",
+        "(x + 7)(x − 4)"
+      ],
+      "answerIndex": 1,
+      "explanation": "たして 11、かけて 28 になる2数は 7 と 4。",
+      "id": "math_gd_factor_005",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + 8x + 7 を因数分解せよ。",
+      "choices": [
+        "(x + 7)(x − 1)",
+        "(x − 7)(x − 1)",
+        "(x + 7)(x + 1)",
+        "(x + 7)(x + 1)（2）"
+      ],
+      "answerIndex": 2,
+      "explanation": "たして 8、かけて 7 になる2数は 7 と 1。",
+      "id": "math_gd_factor_006",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + 3x + 2 を因数分解せよ。",
+      "choices": [
+        "(x + 2)(x − 1)",
+        "(x − 2)(x − 1)",
+        "(x + 2)(x + 1)（2）",
+        "(x + 2)(x + 1)"
+      ],
+      "answerIndex": 3,
+      "explanation": "たして 3、かけて 2 になる2数は 2 と 1。",
+      "id": "math_gd_factor_007",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 8x + 12 を因数分解せよ。",
+      "choices": [
+        "(x − 6)(x + 2)",
+        "(x − 6)(x − 2)",
+        "(x + 6)(x + 2)",
+        "(x + 12)(x + 1)"
+      ],
+      "answerIndex": 1,
+      "explanation": "たして -8、かけて 12 になる2数は -6 と -2。",
+      "id": "math_gd_factor_008",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + 11x + 30 を因数分解せよ。",
+      "choices": [
+        "(x + 5)(x + 6)",
+        "(x + 5)(x − 6)",
+        "(x − 5)(x − 6)",
+        "(x + 30)(x + 1)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして 11、かけて 30 になる2数は 5 と 6。",
+      "id": "math_gd_factor_009",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + x − 6 を因数分解せよ。",
+      "choices": [
+        "(x − 2)(x − 3)",
+        "(x + 2)(x − 3)",
+        "(x − 6)(x + 1)",
+        "(x − 2)(x + 3)"
+      ],
+      "answerIndex": 3,
+      "explanation": "たして 1、かけて -6 になる2数は -2 と 3。",
+      "id": "math_gd_factor_010",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 9x + 14 を因数分解せよ。",
+      "choices": [
+        "(x + 14)(x + 1)",
+        "(x − 7)(x + 2)",
+        "(x + 7)(x + 2)",
+        "(x − 7)(x − 2)"
+      ],
+      "answerIndex": 3,
+      "explanation": "たして -9、かけて 14 になる2数は -7 と -2。",
+      "id": "math_gd_factor_011",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + x − 2 を因数分解せよ。",
+      "choices": [
+        "(x + 2)(x + 1)",
+        "(x + 2)(x − 1)（2）",
+        "(x − 2)(x + 1)",
+        "(x + 2)(x − 1)"
+      ],
+      "answerIndex": 3,
+      "explanation": "たして 1、かけて -2 になる2数は 2 と -1。",
+      "id": "math_gd_factor_012",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + 4x − 5 を因数分解せよ。",
+      "choices": [
+        "(x − 1)(x − 5)",
+        "(x + 1)(x − 5)",
+        "(x − 5)(x + 1)",
+        "(x − 1)(x + 5)"
+      ],
+      "answerIndex": 3,
+      "explanation": "たして 4、かけて -5 になる2数は -1 と 5。",
+      "id": "math_gd_factor_013",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 25 を因数分解せよ。",
+      "choices": [
+        "(x − 5)(x + 5)",
+        "(x − 5)(x − 5)",
+        "(x + 5)(x − 5)",
+        "(x − 25)(x + 1)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして 0、かけて -25 になる2数は -5 と 5。",
+      "id": "math_gd_factor_014",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 4x − 12 を因数分解せよ。",
+      "choices": [
+        "(x + 2)(x − 6)",
+        "(x + 2)(x + 6)",
+        "(x − 2)(x + 6)",
+        "(x − 12)(x + 1)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして -4、かけて -12 になる2数は 2 と -6。",
+      "id": "math_gd_factor_015",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 5x + 4 を因数分解せよ。",
+      "choices": [
+        "(x − 4)(x − 1)（2）",
+        "(x − 4)(x + 1)",
+        "(x + 4)(x + 1)",
+        "(x − 4)(x − 1)"
+      ],
+      "answerIndex": 3,
+      "explanation": "たして -5、かけて 4 になる2数は -4 と -1。",
+      "id": "math_gd_factor_016",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + x − 12 を因数分解せよ。",
+      "choices": [
+        "(x − 12)(x + 1)",
+        "(x + 3)(x − 4)",
+        "(x − 3)(x + 4)",
+        "(x − 3)(x − 4)"
+      ],
+      "answerIndex": 2,
+      "explanation": "たして 1、かけて -12 になる2数は -3 と 4。",
+      "id": "math_gd_factor_017",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 2x − 8 を因数分解せよ。",
+      "choices": [
+        "(x + 2)(x − 4)",
+        "(x − 2)(x + 4)",
+        "(x − 8)(x + 1)",
+        "(x + 2)(x + 4)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして -2、かけて -8 になる2数は 2 と -4。",
+      "id": "math_gd_factor_018",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 4x + 3 を因数分解せよ。",
+      "choices": [
+        "(x − 3)(x − 1)",
+        "(x − 3)(x + 1)",
+        "(x − 3)(x − 1)（2）",
+        "(x + 3)(x + 1)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして -4、かけて 3 になる2数は -3 と -1。",
+      "id": "math_gd_factor_019",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 7x + 12 を因数分解せよ。",
+      "choices": [
+        "(x − 4)(x − 3)",
+        "(x + 12)(x + 1)",
+        "(x + 4)(x + 3)",
+        "(x − 4)(x + 3)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして -7、かけて 12 になる2数は -4 と -3。",
+      "id": "math_gd_factor_020",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + 5x − 6 を因数分解せよ。",
+      "choices": [
+        "(x + 6)(x − 1)",
+        "(x + 6)(x − 1)（2）",
+        "(x − 6)(x + 1)",
+        "(x + 6)(x + 1)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして 5、かけて -6 になる2数は 6 と -1。",
+      "id": "math_gd_factor_021",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + 4x − 12 を因数分解せよ。",
+      "choices": [
+        "(x − 2)(x − 6)",
+        "(x + 2)(x − 6)",
+        "(x − 2)(x + 6)",
+        "(x − 12)(x + 1)"
+      ],
+      "answerIndex": 2,
+      "explanation": "たして 4、かけて -12 になる2数は -2 と 6。",
+      "id": "math_gd_factor_022",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² + x − 20 を因数分解せよ。",
+      "choices": [
+        "(x + 5)(x − 4)",
+        "(x − 5)(x + 4)",
+        "(x − 20)(x + 1)",
+        "(x + 5)(x + 4)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして 1、かけて -20 になる2数は 5 と -4。",
+      "id": "math_gd_factor_023",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "x² − 8x + 7 を因数分解せよ。",
+      "choices": [
+        "(x − 1)(x − 7)",
+        "(x + 7)(x + 1)",
+        "(x − 1)(x + 7)",
+        "(x + 1)(x + 7)"
+      ],
+      "answerIndex": 0,
+      "explanation": "たして -8、かけて 7 になる2数は -1 と -7。",
+      "id": "math_gd_factor_024",
+      "unit": "math.m1.numexpr.poly.factor",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

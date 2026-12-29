@@ -1,0 +1,3952 @@
+{
+  "setId": "english_gd_modal",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼はピアノを練習してもよい。）",
+      "sentence": "He (   ) practice the piano.",
+      "choices": [
+        "can",
+        "may"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_001",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼はピアノを練習してもよい。）",
+      "sentence": "He (   ) practice the piano.",
+      "choices": [
+        "must",
+        "can",
+        "should",
+        "may"
+      ],
+      "answerIndex": 3,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_002",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はピアノを練習してもよい。",
+      "cloze": {
+        "text": "He [1] practice the piano.",
+        "blanks": [
+          [
+            "may",
+            "May"
+          ]
+        ]
+      },
+      "explanation": "答え：may。「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_003",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はピアノを練習してもよい。",
+      "order": {
+        "items": [
+          "He",
+          "may",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "He may practice the piano.　「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_004",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はピアノを練習してもよい。",
+      "choices": [
+        "He may practice the piano.",
+        "He should practice the piano.",
+        "He must practice the piano.",
+        "He can practice the piano."
+      ],
+      "answerIndex": 0,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_005",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はコンピューターを使わなければならない。）",
+      "sentence": "She (   ) use a computer.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_006",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はコンピューターを使わなければならない。）",
+      "sentence": "She (   ) use a computer.",
+      "choices": [
+        "should",
+        "can",
+        "must",
+        "may"
+      ],
+      "answerIndex": 2,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_007",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はコンピューターを使わなければならない。",
+      "cloze": {
+        "text": "She [1] use a computer.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_008",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はコンピューターを使わなければならない。",
+      "order": {
+        "items": [
+          "She",
+          "must",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "She must use a computer.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_009",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はコンピューターを使わなければならない。",
+      "choices": [
+        "She should use a computer.",
+        "She must use a computer.",
+        "She can use a computer.",
+        "She may use a computer."
+      ],
+      "answerIndex": 1,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_010",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキはコンピューターを使わなければならない。）",
+      "sentence": "Yuki (   ) use a computer.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_011",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキはコンピューターを使わなければならない。）",
+      "sentence": "Yuki (   ) use a computer.",
+      "choices": [
+        "may",
+        "must",
+        "can",
+        "should"
+      ],
+      "answerIndex": 1,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_012",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキはコンピューターを使わなければならない。",
+      "cloze": {
+        "text": "Yuki [1] use a computer.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_013",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはコンピューターを使わなければならない。",
+      "order": {
+        "items": [
+          "Yuki",
+          "must",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "Yuki must use a computer.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_014",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはコンピューターを使わなければならない。",
+      "choices": [
+        "Yuki should use a computer.",
+        "Yuki must use a computer.",
+        "Yuki can use a computer.",
+        "Yuki may use a computer."
+      ],
+      "answerIndex": 1,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_015",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキは歌を歌うべきだ。）",
+      "sentence": "Yuki (   ) sing a song.",
+      "choices": [
+        "can",
+        "should"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_016",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキは歌を歌うべきだ。）",
+      "sentence": "Yuki (   ) sing a song.",
+      "choices": [
+        "may",
+        "can",
+        "must",
+        "should"
+      ],
+      "answerIndex": 3,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_017",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは歌を歌うべきだ。",
+      "cloze": {
+        "text": "Yuki [1] sing a song.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_018",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは歌を歌うべきだ。",
+      "order": {
+        "items": [
+          "Yuki",
+          "should",
+          "sing",
+          "a song"
+        ]
+      },
+      "explanation": "Yuki should sing a song.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_019",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは歌を歌うべきだ。",
+      "choices": [
+        "Yuki must sing a song.",
+        "Yuki should sing a song.",
+        "Yuki may sing a song.",
+        "Yuki can sing a song."
+      ],
+      "answerIndex": 1,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_020",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼らは川で泳がなければならない。）",
+      "sentence": "They (   ) swim in the river.",
+      "choices": [
+        "must",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_021",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼らは川で泳がなければならない。）",
+      "sentence": "They (   ) swim in the river.",
+      "choices": [
+        "can",
+        "may",
+        "should",
+        "must"
+      ],
+      "answerIndex": 3,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_022",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは川で泳がなければならない。",
+      "cloze": {
+        "text": "They [1] swim in the river.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_023",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは川で泳がなければならない。",
+      "order": {
+        "items": [
+          "They",
+          "must",
+          "swim",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "They must swim in the river.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_024",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは川で泳がなければならない。",
+      "choices": [
+        "They should swim in the river.",
+        "They may swim in the river.",
+        "They can swim in the river.",
+        "They must swim in the river."
+      ],
+      "answerIndex": 3,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_025",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We can (   ) to the library.",
+      "choices": [
+        "go",
+        "goes"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_026",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We can (   ) to the library.",
+      "choices": [
+        "goes",
+        "go",
+        "went",
+        "going"
+      ],
+      "answerIndex": 1,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_027",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは図書館に行くことができる。",
+      "order": {
+        "items": [
+          "We",
+          "can",
+          "go",
+          "to the",
+          "library"
+        ]
+      },
+      "explanation": "We can go to the library.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_029",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは図書館に行くことができる。",
+      "choices": [
+        "We can going to the library.",
+        "We can go to the library.",
+        "We can went to the library.",
+        "We can goes to the library."
+      ],
+      "answerIndex": 1,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_030",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She can (   ) a book.",
+      "choices": [
+        "read",
+        "reads"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_031",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She can (   ) a book.",
+      "choices": [
+        "read",
+        "to read",
+        "reading",
+        "reads"
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_032",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は本を読むことができる。",
+      "order": {
+        "items": [
+          "She",
+          "can",
+          "read",
+          "a book"
+        ]
+      },
+      "explanation": "She can read a book.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_034",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は本を読むことができる。",
+      "choices": [
+        "She can read a book.",
+        "She can to read a book.",
+        "She can reading a book.",
+        "She can reads a book."
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_035",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼は公園で走るべきだ。）",
+      "sentence": "He (   ) run in the park.",
+      "choices": [
+        "can",
+        "should"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_036",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼は公園で走るべきだ。）",
+      "sentence": "He (   ) run in the park.",
+      "choices": [
+        "should",
+        "must",
+        "may",
+        "can"
+      ],
+      "answerIndex": 0,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_037",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は公園で走るべきだ。",
+      "cloze": {
+        "text": "He [1] run in the park.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_038",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は公園で走るべきだ。",
+      "order": {
+        "items": [
+          "He",
+          "should",
+          "run",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "He should run in the park.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_039",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は公園で走るべきだ。",
+      "choices": [
+        "He must run in the park.",
+        "He may run in the park.",
+        "He should run in the park.",
+        "He can run in the park."
+      ],
+      "answerIndex": 2,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_040",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は先生を手伝うべきだ。）",
+      "sentence": "My brother (   ) help the teacher.",
+      "choices": [
+        "should",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_041",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は先生を手伝うべきだ。）",
+      "sentence": "My brother (   ) help the teacher.",
+      "choices": [
+        "may",
+        "can",
+        "should",
+        "must"
+      ],
+      "answerIndex": 2,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_042",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は先生を手伝うべきだ。",
+      "cloze": {
+        "text": "My brother [1] help the teacher.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_043",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は先生を手伝うべきだ。",
+      "order": {
+        "items": [
+          "My brother",
+          "should",
+          "help",
+          "the teacher"
+        ]
+      },
+      "explanation": "My brother should help the teacher.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_044",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は先生を手伝うべきだ。",
+      "choices": [
+        "My brother may help the teacher.",
+        "My brother can help the teacher.",
+        "My brother should help the teacher.",
+        "My brother must help the teacher."
+      ],
+      "answerIndex": 2,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_045",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼は英語を勉強するべきだ。）",
+      "sentence": "He (   ) study English.",
+      "choices": [
+        "can",
+        "should"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_046",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼は英語を勉強するべきだ。）",
+      "sentence": "He (   ) study English.",
+      "choices": [
+        "must",
+        "may",
+        "should",
+        "can"
+      ],
+      "answerIndex": 2,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_047",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は英語を勉強するべきだ。",
+      "cloze": {
+        "text": "He [1] study English.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_048",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は英語を勉強するべきだ。",
+      "order": {
+        "items": [
+          "He",
+          "should",
+          "study",
+          "English"
+        ]
+      },
+      "explanation": "He should study English.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_049",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は英語を勉強するべきだ。",
+      "choices": [
+        "He can study English.",
+        "He should study English.",
+        "He must study English.",
+        "He may study English."
+      ],
+      "answerIndex": 1,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_050",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You can (   ) lunch.",
+      "choices": [
+        "eats",
+        "eat"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_051",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You can (   ) lunch.",
+      "choices": [
+        "ate",
+        "eats",
+        "eat",
+        "eating"
+      ],
+      "answerIndex": 2,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_052",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは昼ごはんを食べることができる。",
+      "order": {
+        "items": [
+          "You",
+          "can",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "You can eat lunch.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_054",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは昼ごはんを食べることができる。",
+      "choices": [
+        "You can eats lunch.",
+        "You can ate lunch.",
+        "You can eating lunch.",
+        "You can eat lunch."
+      ],
+      "answerIndex": 3,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_055",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They can (   ) lunch.",
+      "choices": [
+        "eat",
+        "eats"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_056",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They can (   ) lunch.",
+      "choices": [
+        "ate",
+        "eating",
+        "eats",
+        "eat"
+      ],
+      "answerIndex": 3,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_057",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは昼ごはんを食べることができる。",
+      "order": {
+        "items": [
+          "They",
+          "can",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "They can eat lunch.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_059",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは昼ごはんを食べることができる。",
+      "choices": [
+        "They can ate lunch.",
+        "They can eating lunch.",
+        "They can eats lunch.",
+        "They can eat lunch."
+      ],
+      "answerIndex": 3,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_060",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼はコンピューターを使ってもよい。）",
+      "sentence": "He (   ) use a computer.",
+      "choices": [
+        "may",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_061",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼はコンピューターを使ってもよい。）",
+      "sentence": "He (   ) use a computer.",
+      "choices": [
+        "may",
+        "should",
+        "can",
+        "must"
+      ],
+      "answerIndex": 0,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_062",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はコンピューターを使ってもよい。",
+      "cloze": {
+        "text": "He [1] use a computer.",
+        "blanks": [
+          [
+            "may",
+            "May"
+          ]
+        ]
+      },
+      "explanation": "答え：may。「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_063",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はコンピューターを使ってもよい。",
+      "order": {
+        "items": [
+          "He",
+          "may",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "He may use a computer.　「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_064",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はコンピューターを使ってもよい。",
+      "choices": [
+        "He can use a computer.",
+        "He must use a computer.",
+        "He should use a computer.",
+        "He may use a computer."
+      ],
+      "answerIndex": 3,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_065",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He can (   ) the dishes.",
+      "choices": [
+        "washes",
+        "wash"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_066",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He can (   ) the dishes.",
+      "choices": [
+        "washing",
+        "washed",
+        "washes",
+        "wash"
+      ],
+      "answerIndex": 3,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_067",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は皿を洗うことができる。",
+      "order": {
+        "items": [
+          "He",
+          "can",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "He can wash the dishes.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_069",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は皿を洗うことができる。",
+      "choices": [
+        "He can wash the dishes.",
+        "He can washing the dishes.",
+        "He can washes the dishes.",
+        "He can washed the dishes."
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_070",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼はテニスをしてもよい。）",
+      "sentence": "He (   ) play tennis.",
+      "choices": [
+        "can",
+        "may"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_071",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼はテニスをしてもよい。）",
+      "sentence": "He (   ) play tennis.",
+      "choices": [
+        "may",
+        "must",
+        "can",
+        "should"
+      ],
+      "answerIndex": 0,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_072",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はテニスをしてもよい。",
+      "cloze": {
+        "text": "He [1] play tennis.",
+        "blanks": [
+          [
+            "may",
+            "May"
+          ]
+        ]
+      },
+      "explanation": "答え：may。「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_073",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はテニスをしてもよい。",
+      "order": {
+        "items": [
+          "He",
+          "may",
+          "play",
+          "tennis"
+        ]
+      },
+      "explanation": "He may play tennis.　「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_074",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はテニスをしてもよい。",
+      "choices": [
+        "He should play tennis.",
+        "He must play tennis.",
+        "He can play tennis.",
+        "He may play tennis."
+      ],
+      "answerIndex": 3,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_075",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼は皿を洗ってもよい。）",
+      "sentence": "He (   ) wash the dishes.",
+      "choices": [
+        "may",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_076",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼は皿を洗ってもよい。）",
+      "sentence": "He (   ) wash the dishes.",
+      "choices": [
+        "must",
+        "may",
+        "can",
+        "should"
+      ],
+      "answerIndex": 1,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_077",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は皿を洗ってもよい。",
+      "cloze": {
+        "text": "He [1] wash the dishes.",
+        "blanks": [
+          [
+            "may",
+            "May"
+          ]
+        ]
+      },
+      "explanation": "答え：may。「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_078",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は皿を洗ってもよい。",
+      "order": {
+        "items": [
+          "He",
+          "may",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "He may wash the dishes.　「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_079",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は皿を洗ってもよい。",
+      "choices": [
+        "He may wash the dishes.",
+        "He should wash the dishes.",
+        "He can wash the dishes.",
+        "He must wash the dishes."
+      ],
+      "answerIndex": 0,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_080",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはテレビを見ることができる。）",
+      "sentence": "Ken (   ) watch TV.",
+      "choices": [
+        "must",
+        "can"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_081",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはテレビを見ることができる。）",
+      "sentence": "Ken (   ) watch TV.",
+      "choices": [
+        "must",
+        "may",
+        "should",
+        "can"
+      ],
+      "answerIndex": 3,
+      "explanation": "「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_082",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはテレビを見ることができる。",
+      "cloze": {
+        "text": "Ken [1] watch TV.",
+        "blanks": [
+          [
+            "can",
+            "Can"
+          ]
+        ]
+      },
+      "explanation": "答え：can。「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_083",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはテレビを見ることができる。",
+      "order": {
+        "items": [
+          "Ken",
+          "can",
+          "watch",
+          "TV"
+        ]
+      },
+      "explanation": "Ken can watch TV.　「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_084",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはテレビを見ることができる。",
+      "choices": [
+        "Ken may watch TV.",
+        "Ken must watch TV.",
+        "Ken should watch TV.",
+        "Ken can watch TV."
+      ],
+      "answerIndex": 3,
+      "explanation": "「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_085",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（あなたは夕食を作らなければならない。）",
+      "sentence": "You (   ) cook dinner.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_086",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（あなたは夕食を作らなければならない。）",
+      "sentence": "You (   ) cook dinner.",
+      "choices": [
+        "can",
+        "should",
+        "may",
+        "must"
+      ],
+      "answerIndex": 3,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_087",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは夕食を作らなければならない。",
+      "cloze": {
+        "text": "You [1] cook dinner.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_088",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは夕食を作らなければならない。",
+      "order": {
+        "items": [
+          "You",
+          "must",
+          "cook",
+          "dinner"
+        ]
+      },
+      "explanation": "You must cook dinner.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_089",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは夕食を作らなければならない。",
+      "choices": [
+        "You must cook dinner.",
+        "You should cook dinner.",
+        "You can cook dinner.",
+        "You may cook dinner."
+      ],
+      "answerIndex": 0,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_090",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女は本を読まなければならない。）",
+      "sentence": "She (   ) read a book.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_091",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女は本を読まなければならない。）",
+      "sentence": "She (   ) read a book.",
+      "choices": [
+        "can",
+        "may",
+        "should",
+        "must"
+      ],
+      "answerIndex": 3,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_092",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は本を読まなければならない。",
+      "cloze": {
+        "text": "She [1] read a book.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_093",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は本を読まなければならない。",
+      "order": {
+        "items": [
+          "She",
+          "must",
+          "read",
+          "a book"
+        ]
+      },
+      "explanation": "She must read a book.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_094",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は本を読まなければならない。",
+      "choices": [
+        "She may read a book.",
+        "She must read a book.",
+        "She should read a book.",
+        "She can read a book."
+      ],
+      "answerIndex": 1,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_095",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（あなたは映画を見てもよい。）",
+      "sentence": "You (   ) see a movie.",
+      "choices": [
+        "may",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_096",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（あなたは映画を見てもよい。）",
+      "sentence": "You (   ) see a movie.",
+      "choices": [
+        "can",
+        "may",
+        "should",
+        "must"
+      ],
+      "answerIndex": 1,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_097",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは映画を見てもよい。",
+      "cloze": {
+        "text": "You [1] see a movie.",
+        "blanks": [
+          [
+            "may",
+            "May"
+          ]
+        ]
+      },
+      "explanation": "答え：may。「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_098",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは映画を見てもよい。",
+      "order": {
+        "items": [
+          "You",
+          "may",
+          "see",
+          "a movie"
+        ]
+      },
+      "explanation": "You may see a movie.　「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_099",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは映画を見てもよい。",
+      "choices": [
+        "You can see a movie.",
+        "You must see a movie.",
+        "You should see a movie.",
+        "You may see a movie."
+      ],
+      "answerIndex": 3,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_100",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken can (   ) a picture.",
+      "choices": [
+        "draws",
+        "draw"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_101",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken can (   ) a picture.",
+      "choices": [
+        "draws",
+        "drawing",
+        "drew",
+        "draw"
+      ],
+      "answerIndex": 3,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_102",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは絵をかくことができる。",
+      "order": {
+        "items": [
+          "Ken",
+          "can",
+          "draw",
+          "a picture"
+        ]
+      },
+      "explanation": "Ken can draw a picture.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_104",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは絵をかくことができる。",
+      "choices": [
+        "Ken can draw a picture.",
+        "Ken can drawing a picture.",
+        "Ken can drew a picture.",
+        "Ken can draws a picture."
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_105",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンは写真をとってもよい。）",
+      "sentence": "Ken (   ) take pictures.",
+      "choices": [
+        "may",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_106",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンは写真をとってもよい。）",
+      "sentence": "Ken (   ) take pictures.",
+      "choices": [
+        "must",
+        "can",
+        "should",
+        "may"
+      ],
+      "answerIndex": 3,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_107",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは写真をとってもよい。",
+      "cloze": {
+        "text": "Ken [1] take pictures.",
+        "blanks": [
+          [
+            "may",
+            "May"
+          ]
+        ]
+      },
+      "explanation": "答え：may。「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_108",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは写真をとってもよい。",
+      "order": {
+        "items": [
+          "Ken",
+          "may",
+          "take",
+          "pictures"
+        ]
+      },
+      "explanation": "Ken may take pictures.　「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_109",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは写真をとってもよい。",
+      "choices": [
+        "Ken can take pictures.",
+        "Ken must take pictures.",
+        "Ken should take pictures.",
+        "Ken may take pictures."
+      ],
+      "answerIndex": 3,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_110",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはテニスをしなければならない。）",
+      "sentence": "We (   ) play tennis.",
+      "choices": [
+        "must",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_111",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはテニスをしなければならない。）",
+      "sentence": "We (   ) play tennis.",
+      "choices": [
+        "must",
+        "may",
+        "can",
+        "should"
+      ],
+      "answerIndex": 0,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_112",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはテニスをしなければならない。",
+      "cloze": {
+        "text": "We [1] play tennis.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_113",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはテニスをしなければならない。",
+      "order": {
+        "items": [
+          "We",
+          "must",
+          "play",
+          "tennis"
+        ]
+      },
+      "explanation": "We must play tennis.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_114",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはテニスをしなければならない。",
+      "choices": [
+        "We should play tennis.",
+        "We must play tennis.",
+        "We can play tennis.",
+        "We may play tennis."
+      ],
+      "answerIndex": 1,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_115",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンは川で泳がなければならない。）",
+      "sentence": "Tom and Ken (   ) swim in the river.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_116",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンは川で泳がなければならない。）",
+      "sentence": "Tom and Ken (   ) swim in the river.",
+      "choices": [
+        "should",
+        "may",
+        "can",
+        "must"
+      ],
+      "answerIndex": 3,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_117",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは川で泳がなければならない。",
+      "cloze": {
+        "text": "Tom and Ken [1] swim in the river.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_118",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは川で泳がなければならない。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "must",
+          "swim",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "Tom and Ken must swim in the river.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_119",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは川で泳がなければならない。",
+      "choices": [
+        "Tom and Ken can swim in the river.",
+        "Tom and Ken may swim in the river.",
+        "Tom and Ken must swim in the river.",
+        "Tom and Ken should swim in the river."
+      ],
+      "answerIndex": 2,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_120",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They can (   ) a song.",
+      "choices": [
+        "sings",
+        "sing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_121",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They can (   ) a song.",
+      "choices": [
+        "sang",
+        "singing",
+        "sings",
+        "sing"
+      ],
+      "answerIndex": 3,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_122",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは歌を歌うことができる。",
+      "order": {
+        "items": [
+          "They",
+          "can",
+          "sing",
+          "a song"
+        ]
+      },
+      "explanation": "They can sing a song.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_124",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは歌を歌うことができる。",
+      "choices": [
+        "They can sing a song.",
+        "They can singing a song.",
+        "They can sings a song.",
+        "They can sang a song."
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_125",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちは皿を洗わなければならない。）",
+      "sentence": "We (   ) wash the dishes.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_126",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちは皿を洗わなければならない。）",
+      "sentence": "We (   ) wash the dishes.",
+      "choices": [
+        "may",
+        "can",
+        "should",
+        "must"
+      ],
+      "answerIndex": 3,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_127",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは皿を洗わなければならない。",
+      "cloze": {
+        "text": "We [1] wash the dishes.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_128",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは皿を洗わなければならない。",
+      "order": {
+        "items": [
+          "We",
+          "must",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "We must wash the dishes.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_129",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは皿を洗わなければならない。",
+      "choices": [
+        "We can wash the dishes.",
+        "We should wash the dishes.",
+        "We may wash the dishes.",
+        "We must wash the dishes."
+      ],
+      "answerIndex": 3,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_130",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（あなたは公園で走るべきだ。）",
+      "sentence": "You (   ) run in the park.",
+      "choices": [
+        "should",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_131",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（あなたは公園で走るべきだ。）",
+      "sentence": "You (   ) run in the park.",
+      "choices": [
+        "must",
+        "may",
+        "can",
+        "should"
+      ],
+      "answerIndex": 3,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_132",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは公園で走るべきだ。",
+      "cloze": {
+        "text": "You [1] run in the park.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_133",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは公園で走るべきだ。",
+      "order": {
+        "items": [
+          "You",
+          "should",
+          "run",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "You should run in the park.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_134",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは公園で走るべきだ。",
+      "choices": [
+        "You may run in the park.",
+        "You must run in the park.",
+        "You should run in the park.",
+        "You can run in the park."
+      ],
+      "answerIndex": 2,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_135",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We can (   ) the dishes.",
+      "choices": [
+        "wash",
+        "washes"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_136",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We can (   ) the dishes.",
+      "choices": [
+        "washes",
+        "washing",
+        "wash",
+        "washed"
+      ],
+      "answerIndex": 2,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_137",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは皿を洗うことができる。",
+      "order": {
+        "items": [
+          "We",
+          "can",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "We can wash the dishes.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_139",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは皿を洗うことができる。",
+      "choices": [
+        "We can washed the dishes.",
+        "We can washes the dishes.",
+        "We can wash the dishes.",
+        "We can washing the dishes."
+      ],
+      "answerIndex": 2,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_140",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は手紙を書くべきだ。）",
+      "sentence": "My brother (   ) write a letter.",
+      "choices": [
+        "can",
+        "should"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_141",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は手紙を書くべきだ。）",
+      "sentence": "My brother (   ) write a letter.",
+      "choices": [
+        "must",
+        "may",
+        "should",
+        "can"
+      ],
+      "answerIndex": 2,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_142",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は手紙を書くべきだ。",
+      "cloze": {
+        "text": "My brother [1] write a letter.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_143",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は手紙を書くべきだ。",
+      "order": {
+        "items": [
+          "My brother",
+          "should",
+          "write",
+          "a letter"
+        ]
+      },
+      "explanation": "My brother should write a letter.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_144",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は手紙を書くべきだ。",
+      "choices": [
+        "My brother must write a letter.",
+        "My brother should write a letter.",
+        "My brother can write a letter.",
+        "My brother may write a letter."
+      ],
+      "answerIndex": 1,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_145",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女は公園で走ることができる。）",
+      "sentence": "She (   ) run in the park.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_146",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女は公園で走ることができる。）",
+      "sentence": "She (   ) run in the park.",
+      "choices": [
+        "may",
+        "can",
+        "must",
+        "should"
+      ],
+      "answerIndex": 1,
+      "explanation": "「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_147",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は公園で走ることができる。",
+      "cloze": {
+        "text": "She [1] run in the park.",
+        "blanks": [
+          [
+            "can",
+            "Can"
+          ]
+        ]
+      },
+      "explanation": "答え：can。「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_148",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は公園で走ることができる。",
+      "order": {
+        "items": [
+          "She",
+          "can",
+          "run",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "She can run in the park.　「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_149",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は公園で走ることができる。",
+      "choices": [
+        "She must run in the park.",
+        "She should run in the park.",
+        "She can run in the park.",
+        "She may run in the park."
+      ],
+      "answerIndex": 2,
+      "explanation": "「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_150",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはケーキを作らなければならない。）",
+      "sentence": "We (   ) make a cake.",
+      "choices": [
+        "must",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_151",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはケーキを作らなければならない。）",
+      "sentence": "We (   ) make a cake.",
+      "choices": [
+        "should",
+        "may",
+        "must",
+        "can"
+      ],
+      "answerIndex": 2,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_152",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはケーキを作らなければならない。",
+      "cloze": {
+        "text": "We [1] make a cake.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_153",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはケーキを作らなければならない。",
+      "order": {
+        "items": [
+          "We",
+          "must",
+          "make",
+          "a cake"
+        ]
+      },
+      "explanation": "We must make a cake.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_154",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはケーキを作らなければならない。",
+      "choices": [
+        "We should make a cake.",
+        "We must make a cake.",
+        "We may make a cake.",
+        "We can make a cake."
+      ],
+      "answerIndex": 1,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_155",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはテレビを見なければならない。）",
+      "sentence": "Ken (   ) watch TV.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_156",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはテレビを見なければならない。）",
+      "sentence": "Ken (   ) watch TV.",
+      "choices": [
+        "may",
+        "can",
+        "must",
+        "should"
+      ],
+      "answerIndex": 2,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_157",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはテレビを見なければならない。",
+      "cloze": {
+        "text": "Ken [1] watch TV.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_158",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはテレビを見なければならない。",
+      "order": {
+        "items": [
+          "Ken",
+          "must",
+          "watch",
+          "TV"
+        ]
+      },
+      "explanation": "Ken must watch TV.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_159",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはテレビを見なければならない。",
+      "choices": [
+        "Ken must watch TV.",
+        "Ken may watch TV.",
+        "Ken should watch TV.",
+        "Ken can watch TV."
+      ],
+      "answerIndex": 0,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_160",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken can (   ) the dishes.",
+      "choices": [
+        "wash",
+        "washes"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_161",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken can (   ) the dishes.",
+      "choices": [
+        "wash",
+        "washed",
+        "washing",
+        "washes"
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_162",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは皿を洗うことができる。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "can",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "Tom and Ken can wash the dishes.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_164",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは皿を洗うことができる。",
+      "choices": [
+        "Tom and Ken can washes the dishes.",
+        "Tom and Ken can wash the dishes.",
+        "Tom and Ken can washed the dishes.",
+        "Tom and Ken can washing the dishes."
+      ],
+      "answerIndex": 1,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_165",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはピアノを練習するべきだ。）",
+      "sentence": "We (   ) practice the piano.",
+      "choices": [
+        "should",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_166",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはピアノを練習するべきだ。）",
+      "sentence": "We (   ) practice the piano.",
+      "choices": [
+        "must",
+        "may",
+        "can",
+        "should"
+      ],
+      "answerIndex": 3,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_167",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはピアノを練習するべきだ。",
+      "cloze": {
+        "text": "We [1] practice the piano.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_168",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはピアノを練習するべきだ。",
+      "order": {
+        "items": [
+          "We",
+          "should",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "We should practice the piano.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_169",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはピアノを練習するべきだ。",
+      "choices": [
+        "We must practice the piano.",
+        "We can practice the piano.",
+        "We may practice the piano.",
+        "We should practice the piano."
+      ],
+      "answerIndex": 3,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_170",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I can (   ) a picture.",
+      "choices": [
+        "draw",
+        "draws"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_171",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I can (   ) a picture.",
+      "choices": [
+        "drew",
+        "draws",
+        "drawing",
+        "draw"
+      ],
+      "answerIndex": 3,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_172",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は絵をかくことができる。",
+      "order": {
+        "items": [
+          "I",
+          "can",
+          "draw",
+          "a picture"
+        ]
+      },
+      "explanation": "I can draw a picture.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_174",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は絵をかくことができる。",
+      "choices": [
+        "I can draw a picture.",
+        "I can drawing a picture.",
+        "I can drew a picture.",
+        "I can draws a picture."
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_175",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You can (   ) the room.",
+      "choices": [
+        "clean",
+        "cleans"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_176",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You can (   ) the room.",
+      "choices": [
+        "cleaning",
+        "clean",
+        "cleans",
+        "cleaned"
+      ],
+      "answerIndex": 1,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_177",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは部屋をそうじすることができる。",
+      "order": {
+        "items": [
+          "You",
+          "can",
+          "clean",
+          "the room"
+        ]
+      },
+      "explanation": "You can clean the room.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_179",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは部屋をそうじすることができる。",
+      "choices": [
+        "You can cleaning the room.",
+        "You can cleans the room.",
+        "You can clean the room.",
+        "You can cleaned the room."
+      ],
+      "answerIndex": 2,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_180",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼らは昼ごはんを食べなければならない。）",
+      "sentence": "They (   ) eat lunch.",
+      "choices": [
+        "must",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_181",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼らは昼ごはんを食べなければならない。）",
+      "sentence": "They (   ) eat lunch.",
+      "choices": [
+        "must",
+        "can",
+        "may",
+        "should"
+      ],
+      "answerIndex": 0,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_182",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは昼ごはんを食べなければならない。",
+      "cloze": {
+        "text": "They [1] eat lunch.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_183",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは昼ごはんを食べなければならない。",
+      "order": {
+        "items": [
+          "They",
+          "must",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "They must eat lunch.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_184",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは昼ごはんを食べなければならない。",
+      "choices": [
+        "They may eat lunch.",
+        "They can eat lunch.",
+        "They should eat lunch.",
+        "They must eat lunch."
+      ],
+      "answerIndex": 3,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_185",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You can (   ) a movie.",
+      "choices": [
+        "sees",
+        "see"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_186",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You can (   ) a movie.",
+      "choices": [
+        "seeing",
+        "see",
+        "saw",
+        "sees"
+      ],
+      "answerIndex": 1,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_187",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは映画を見ることができる。",
+      "order": {
+        "items": [
+          "You",
+          "can",
+          "see",
+          "a movie"
+        ]
+      },
+      "explanation": "You can see a movie.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_189",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは映画を見ることができる。",
+      "choices": [
+        "You can see a movie.",
+        "You can seeing a movie.",
+        "You can sees a movie.",
+        "You can saw a movie."
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_190",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄はかばんを買うことができる。）",
+      "sentence": "My brother (   ) buy a bag.",
+      "choices": [
+        "must",
+        "can"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_191",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄はかばんを買うことができる。）",
+      "sentence": "My brother (   ) buy a bag.",
+      "choices": [
+        "may",
+        "can",
+        "should",
+        "must"
+      ],
+      "answerIndex": 1,
+      "explanation": "「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_192",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄はかばんを買うことができる。",
+      "cloze": {
+        "text": "My brother [1] buy a bag.",
+        "blanks": [
+          [
+            "can",
+            "Can"
+          ]
+        ]
+      },
+      "explanation": "答え：can。「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_193",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はかばんを買うことができる。",
+      "order": {
+        "items": [
+          "My brother",
+          "can",
+          "buy",
+          "a bag"
+        ]
+      },
+      "explanation": "My brother can buy a bag.　「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_194",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はかばんを買うことができる。",
+      "choices": [
+        "My brother may buy a bag.",
+        "My brother can buy a bag.",
+        "My brother must buy a bag.",
+        "My brother should buy a bag."
+      ],
+      "answerIndex": 1,
+      "explanation": "「ことができる」は can。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_195",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女は絵をかかなければならない。）",
+      "sentence": "She (   ) draw a picture.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_196",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女は絵をかかなければならない。）",
+      "sentence": "She (   ) draw a picture.",
+      "choices": [
+        "must",
+        "may",
+        "should",
+        "can"
+      ],
+      "answerIndex": 0,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_197",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は絵をかかなければならない。",
+      "cloze": {
+        "text": "She [1] draw a picture.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_198",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は絵をかかなければならない。",
+      "order": {
+        "items": [
+          "She",
+          "must",
+          "draw",
+          "a picture"
+        ]
+      },
+      "explanation": "She must draw a picture.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_199",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は絵をかかなければならない。",
+      "choices": [
+        "She may draw a picture.",
+        "She can draw a picture.",
+        "She must draw a picture.",
+        "She should draw a picture."
+      ],
+      "answerIndex": 2,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_200",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンは昼ごはんを食べてもよい。）",
+      "sentence": "Tom and Ken (   ) eat lunch.",
+      "choices": [
+        "may",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_201",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンは昼ごはんを食べてもよい。）",
+      "sentence": "Tom and Ken (   ) eat lunch.",
+      "choices": [
+        "may",
+        "should",
+        "must",
+        "can"
+      ],
+      "answerIndex": 0,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_202",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは昼ごはんを食べてもよい。",
+      "cloze": {
+        "text": "Tom and Ken [1] eat lunch.",
+        "blanks": [
+          [
+            "may",
+            "May"
+          ]
+        ]
+      },
+      "explanation": "答え：may。「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_203",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは昼ごはんを食べてもよい。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "may",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "Tom and Ken may eat lunch.　「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_204",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは昼ごはんを食べてもよい。",
+      "choices": [
+        "Tom and Ken may eat lunch.",
+        "Tom and Ken must eat lunch.",
+        "Tom and Ken should eat lunch.",
+        "Tom and Ken can eat lunch."
+      ],
+      "answerIndex": 0,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_205",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私は夕食を作るべきだ。）",
+      "sentence": "I (   ) cook dinner.",
+      "choices": [
+        "should",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_206",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私は夕食を作るべきだ。）",
+      "sentence": "I (   ) cook dinner.",
+      "choices": [
+        "may",
+        "should",
+        "must",
+        "can"
+      ],
+      "answerIndex": 1,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_207",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は夕食を作るべきだ。",
+      "cloze": {
+        "text": "I [1] cook dinner.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_208",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は夕食を作るべきだ。",
+      "order": {
+        "items": [
+          "I",
+          "should",
+          "cook",
+          "dinner"
+        ]
+      },
+      "explanation": "I should cook dinner.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_209",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は夕食を作るべきだ。",
+      "choices": [
+        "I must cook dinner.",
+        "I can cook dinner.",
+        "I should cook dinner.",
+        "I may cook dinner."
+      ],
+      "answerIndex": 2,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_210",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は部屋をそうじするべきだ。）",
+      "sentence": "My brother (   ) clean the room.",
+      "choices": [
+        "should",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_211",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は部屋をそうじするべきだ。）",
+      "sentence": "My brother (   ) clean the room.",
+      "choices": [
+        "should",
+        "may",
+        "can",
+        "must"
+      ],
+      "answerIndex": 0,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_212",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は部屋をそうじするべきだ。",
+      "cloze": {
+        "text": "My brother [1] clean the room.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_213",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は部屋をそうじするべきだ。",
+      "order": {
+        "items": [
+          "My brother",
+          "should",
+          "clean",
+          "the room"
+        ]
+      },
+      "explanation": "My brother should clean the room.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_214",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は部屋をそうじするべきだ。",
+      "choices": [
+        "My brother can clean the room.",
+        "My brother must clean the room.",
+        "My brother may clean the room.",
+        "My brother should clean the room."
+      ],
+      "answerIndex": 3,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_215",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私は先生を手伝わなければならない。）",
+      "sentence": "I (   ) help the teacher.",
+      "choices": [
+        "can",
+        "must"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_216",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私は先生を手伝わなければならない。）",
+      "sentence": "I (   ) help the teacher.",
+      "choices": [
+        "should",
+        "must",
+        "may",
+        "can"
+      ],
+      "answerIndex": 1,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_217",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は先生を手伝わなければならない。",
+      "cloze": {
+        "text": "I [1] help the teacher.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_218",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は先生を手伝わなければならない。",
+      "order": {
+        "items": [
+          "I",
+          "must",
+          "help",
+          "the teacher"
+        ]
+      },
+      "explanation": "I must help the teacher.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_219",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は先生を手伝わなければならない。",
+      "choices": [
+        "I can help the teacher.",
+        "I should help the teacher.",
+        "I must help the teacher.",
+        "I may help the teacher."
+      ],
+      "answerIndex": 2,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_220",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken can (   ) tennis.",
+      "choices": [
+        "play",
+        "plays"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_221",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken can (   ) tennis.",
+      "choices": [
+        "plays",
+        "played",
+        "play",
+        "playing"
+      ],
+      "answerIndex": 2,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_222",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはテニスをすることができる。",
+      "order": {
+        "items": [
+          "Ken",
+          "can",
+          "play",
+          "tennis"
+        ]
+      },
+      "explanation": "Ken can play tennis.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_224",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはテニスをすることができる。",
+      "choices": [
+        "Ken can playing tennis.",
+        "Ken can played tennis.",
+        "Ken can play tennis.",
+        "Ken can plays tennis."
+      ],
+      "answerIndex": 2,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_225",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken can (   ) dinner.",
+      "choices": [
+        "cook",
+        "cooks"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_226",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken can (   ) dinner.",
+      "choices": [
+        "cook",
+        "cooking",
+        "cooked",
+        "cooks"
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_227",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは夕食を作ることができる。",
+      "order": {
+        "items": [
+          "Ken",
+          "can",
+          "cook",
+          "dinner"
+        ]
+      },
+      "explanation": "Ken can cook dinner.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_229",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは夕食を作ることができる。",
+      "choices": [
+        "Ken can cooks dinner.",
+        "Ken can cooked dinner.",
+        "Ken can cook dinner.",
+        "Ken can cooking dinner."
+      ],
+      "answerIndex": 2,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_230",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンは牛乳を飲まなければならない。）",
+      "sentence": "Tom and Ken (   ) drink milk.",
+      "choices": [
+        "must",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_231",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンは牛乳を飲まなければならない。）",
+      "sentence": "Tom and Ken (   ) drink milk.",
+      "choices": [
+        "should",
+        "must",
+        "may",
+        "can"
+      ],
+      "answerIndex": 1,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_232",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは牛乳を飲まなければならない。",
+      "cloze": {
+        "text": "Tom and Ken [1] drink milk.",
+        "blanks": [
+          [
+            "must",
+            "Must"
+          ]
+        ]
+      },
+      "explanation": "答え：must。「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_233",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは牛乳を飲まなければならない。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "must",
+          "drink",
+          "milk"
+        ]
+      },
+      "explanation": "Tom and Ken must drink milk.　「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_234",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは牛乳を飲まなければならない。",
+      "choices": [
+        "Tom and Ken can drink milk.",
+        "Tom and Ken must drink milk.",
+        "Tom and Ken may drink milk.",
+        "Tom and Ken should drink milk."
+      ],
+      "answerIndex": 1,
+      "explanation": "「なければならない」は must。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_235",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother can (   ) the piano.",
+      "choices": [
+        "practices",
+        "practice"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_236",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother can (   ) the piano.",
+      "choices": [
+        "practice",
+        "practiced",
+        "practices",
+        "practicing"
+      ],
+      "answerIndex": 0,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_237",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はピアノを練習することができる。",
+      "order": {
+        "items": [
+          "My brother",
+          "can",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "My brother can practice the piano.　助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_239",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はピアノを練習することができる。",
+      "choices": [
+        "My brother can practices the piano.",
+        "My brother can practicing the piano.",
+        "My brother can practice the piano.",
+        "My brother can practiced the piano."
+      ],
+      "answerIndex": 2,
+      "explanation": "助動詞（can / must / will など）のあとの動詞は、いつも原形。",
+      "id": "english_gd_modal_240",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は夕食を作るべきだ。）",
+      "sentence": "My brother (   ) cook dinner.",
+      "choices": [
+        "should",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_241",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は夕食を作るべきだ。）",
+      "sentence": "My brother (   ) cook dinner.",
+      "choices": [
+        "should",
+        "can",
+        "must",
+        "may"
+      ],
+      "answerIndex": 0,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_242",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は夕食を作るべきだ。",
+      "cloze": {
+        "text": "My brother [1] cook dinner.",
+        "blanks": [
+          [
+            "should",
+            "Should"
+          ]
+        ]
+      },
+      "explanation": "答え：should。「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_243",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は夕食を作るべきだ。",
+      "order": {
+        "items": [
+          "My brother",
+          "should",
+          "cook",
+          "dinner"
+        ]
+      },
+      "explanation": "My brother should cook dinner.　「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_244",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は夕食を作るべきだ。",
+      "choices": [
+        "My brother can cook dinner.",
+        "My brother must cook dinner.",
+        "My brother should cook dinner.",
+        "My brother may cook dinner."
+      ],
+      "answerIndex": 2,
+      "explanation": "「べきだ」は should。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_245",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキは写真をとってもよい。）",
+      "sentence": "Yuki (   ) take pictures.",
+      "choices": [
+        "may",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_246",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキは写真をとってもよい。）",
+      "sentence": "Yuki (   ) take pictures.",
+      "choices": [
+        "can",
+        "must",
+        "may",
+        "should"
+      ],
+      "answerIndex": 2,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_247",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは写真をとってもよい。",
+      "cloze": {
+        "text": "Yuki [1] take pictures.",
+        "blanks": [
+          [
+            "may",
+            "May"
+          ]
+        ]
+      },
+      "explanation": "答え：may。「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_248",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは写真をとってもよい。",
+      "order": {
+        "items": [
+          "Yuki",
+          "may",
+          "take",
+          "pictures"
+        ]
+      },
+      "explanation": "Yuki may take pictures.　「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_249",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは写真をとってもよい。",
+      "choices": [
+        "Yuki can take pictures.",
+        "Yuki must take pictures.",
+        "Yuki may take pictures.",
+        "Yuki should take pictures."
+      ],
+      "answerIndex": 2,
+      "explanation": "「てもよい」は may。助動詞のあとの動詞は原形。",
+      "id": "english_gd_modal_250",
+      "unit": "english.eng.grammar.auxiliary.basic",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

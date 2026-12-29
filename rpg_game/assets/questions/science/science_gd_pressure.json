@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_pressure",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "1320 N の力が 0.1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 13200.0,
+        "tolerance": 132.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1320/0.1 = 13200。",
+      "id": "science_gd_pressure_001",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1640 N の力が 0.1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 16400.0,
+        "tolerance": 164.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1640/0.1 = 16400。",
+      "id": "science_gd_pressure_002",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "700 N の力が 0.2 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 3500.0,
+        "tolerance": 35.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 700/0.2 = 3500。",
+      "id": "science_gd_pressure_003",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1890 N の力が 0.5 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 3780.0,
+        "tolerance": 37.800000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1890/0.5 = 3780。",
+      "id": "science_gd_pressure_004",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1460 N の力が 0.1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 14600.0,
+        "tolerance": 146.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1460/0.1 = 14600。",
+      "id": "science_gd_pressure_005",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1230 N の力が 1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 1230.0,
+        "tolerance": 12.300000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1230/1 = 1230。",
+      "id": "science_gd_pressure_006",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1580 N の力が 0.2 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 7900.0,
+        "tolerance": 79.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1580/0.2 = 7900。",
+      "id": "science_gd_pressure_007",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1770 N の力が 0.5 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 3540.0,
+        "tolerance": 35.400000000999995,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1770/0.5 = 3540。",
+      "id": "science_gd_pressure_008",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "420 N の力が 2 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 210.0,
+        "tolerance": 2.100000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 420/2 = 210。",
+      "id": "science_gd_pressure_009",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1010 N の力が 1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 1010.0,
+        "tolerance": 10.100000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1010/1 = 1010。",
+      "id": "science_gd_pressure_010",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "810 N の力が 2 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 405.0,
+        "tolerance": 4.050000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 810/2 = 405。",
+      "id": "science_gd_pressure_011",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1870 N の力が 2 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 935.0,
+        "tolerance": 9.350000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1870/2 = 935。",
+      "id": "science_gd_pressure_012",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1700 N の力が 0.1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 17000.0,
+        "tolerance": 170.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1700/0.1 = 17000。",
+      "id": "science_gd_pressure_013",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "760 N の力が 0.1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 7600.0,
+        "tolerance": 76.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 760/0.1 = 7600。",
+      "id": "science_gd_pressure_014",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "580 N の力が 0.5 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 1160.0,
+        "tolerance": 11.600000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 580/0.5 = 1160。",
+      "id": "science_gd_pressure_015",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "670 N の力が 1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 670.0,
+        "tolerance": 6.700000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 670/1 = 670。",
+      "id": "science_gd_pressure_016",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1960 N の力が 0.5 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 3920.0,
+        "tolerance": 39.200000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1960/0.5 = 3920。",
+      "id": "science_gd_pressure_017",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "380 N の力が 1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 380.0,
+        "tolerance": 3.8000000010000003,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 380/1 = 380。",
+      "id": "science_gd_pressure_018",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "730 N の力が 0.1 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 7300.0,
+        "tolerance": 73.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 730/0.1 = 7300。",
+      "id": "science_gd_pressure_019",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1500 N の力が 0.2 m² の面に垂直にはたらく。圧力は何 Pa か。",
+      "numeric": {
+        "value": 7500.0,
+        "tolerance": 75.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "p = F/S = 1500/0.2 = 7500。",
+      "id": "science_gd_pressure_020",
+      "unit": "science.physics.mechanics.force.pressure",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

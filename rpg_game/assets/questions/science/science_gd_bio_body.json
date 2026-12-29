@@ -1,0 +1,1833 @@
+{
+  "setId": "science_gd_bio_body",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "興奮・緊張時にはたらき、心拍数を増やす自律神経",
+      "choices": [
+        "3ドメイン説",
+        "バイオーム",
+        "交感神経",
+        "アドレナリン"
+      ],
+      "answerIndex": 2,
+      "explanation": "交感神経：興奮・緊張時にはたらき、心拍数を増やす自律神経。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_001",
+      "unit": "science.biology.body.nerve.autonomic",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "興奮・緊張時にはたらき、心拍数を増やす自律神経",
+      "written": {
+        "modelAnswer": "交感神経",
+        "rubric": [
+          {
+            "point": "「交感神経」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "交感神経：興奮・緊張時にはたらき、心拍数を増やす自律神経。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_003",
+      "unit": "science.biology.body.nerve.autonomic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "安静時にはたらき、消化管の運動を促す自律神経",
+      "choices": [
+        "かぎ刺激",
+        "食作用",
+        "副交感神経",
+        "小脳"
+      ],
+      "answerIndex": 2,
+      "explanation": "副交感神経：安静時にはたらき、消化管の運動を促す自律神経。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_004",
+      "unit": "science.biology.body.nerve.autonomic",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "安静時にはたらき、消化管の運動を促す自律神経",
+      "written": {
+        "modelAnswer": "副交感神経",
+        "rubric": [
+          {
+            "point": "「副交感神経」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "副交感神経：安静時にはたらき、消化管の運動を促す自律神経。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_006",
+      "unit": "science.biology.body.nerve.autonomic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "すい臓のランゲルハンス島B細胞から分泌され、血糖濃度を下げるホルモン",
+      "choices": [
+        "インスリン",
+        "陽樹",
+        "フィトクロム",
+        "シナプス"
+      ],
+      "answerIndex": 0,
+      "explanation": "インスリン：すい臓のランゲルハンス島B細胞から分泌され、血糖濃度を下げるホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_007",
+      "unit": "science.biology.body.homeostasis.glucose",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "すい臓のランゲルハンス島B細胞から分泌され、血糖濃度を下げるホルモン",
+      "written": {
+        "modelAnswer": "インスリン",
+        "rubric": [
+          {
+            "point": "「インスリン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "インスリン：すい臓のランゲルハンス島B細胞から分泌され、血糖濃度を下げるホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_009",
+      "unit": "science.biology.body.homeostasis.glucose",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "すい臓のランゲルハンス島A細胞から分泌され、血糖濃度を上げるホルモン",
+      "choices": [
+        "グルカゴン",
+        "シナプス",
+        "インスリン",
+        "食作用"
+      ],
+      "answerIndex": 0,
+      "explanation": "グルカゴン：すい臓のランゲルハンス島A細胞から分泌され、血糖濃度を上げるホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_010",
+      "unit": "science.biology.body.homeostasis.glucose",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "すい臓のランゲルハンス島A細胞から分泌され、血糖濃度を上げるホルモン",
+      "written": {
+        "modelAnswer": "グルカゴン",
+        "rubric": [
+          {
+            "point": "「グルカゴン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "グルカゴン：すい臓のランゲルハンス島A細胞から分泌され、血糖濃度を上げるホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_012",
+      "unit": "science.biology.body.homeostasis.glucose",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "副腎髄質から分泌され、血糖濃度を上げるホルモン",
+      "choices": [
+        "バイオーム",
+        "グルカゴン",
+        "光周性",
+        "アドレナリン"
+      ],
+      "answerIndex": 3,
+      "explanation": "アドレナリン：副腎髄質から分泌され、血糖濃度を上げるホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_013",
+      "unit": "science.biology.body.nerve.hormone",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "副腎髄質から分泌され、血糖濃度を上げるホルモン",
+      "written": {
+        "modelAnswer": "アドレナリン",
+        "rubric": [
+          {
+            "point": "「アドレナリン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "アドレナリン：副腎髄質から分泌され、血糖濃度を上げるホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_015",
+      "unit": "science.biology.body.nerve.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "甲状腺から分泌され、代謝を促進するホルモン",
+      "choices": [
+        "チロキシン",
+        "ジベレリン",
+        "食物網",
+        "グルカゴン"
+      ],
+      "answerIndex": 0,
+      "explanation": "チロキシン：甲状腺から分泌され、代謝を促進するホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_016",
+      "unit": "science.biology.body.nerve.hormone",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "甲状腺から分泌され、代謝を促進するホルモン",
+      "written": {
+        "modelAnswer": "チロキシン",
+        "rubric": [
+          {
+            "point": "「チロキシン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "チロキシン：甲状腺から分泌され、代謝を促進するホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_018",
+      "unit": "science.biology.body.nerve.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "脳下垂体後葉から分泌され、腎臓での水の再吸収を促すホルモン",
+      "choices": [
+        "光周性",
+        "バソプレシン",
+        "アブシシン酸",
+        "アドレナリン"
+      ],
+      "answerIndex": 1,
+      "explanation": "バソプレシン：脳下垂体後葉から分泌され、腎臓での水の再吸収を促すホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_019",
+      "unit": "science.biology.body.homeostasis.organ",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "脳下垂体後葉から分泌され、腎臓での水の再吸収を促すホルモン",
+      "written": {
+        "modelAnswer": "バソプレシン",
+        "rubric": [
+          {
+            "point": "「バソプレシン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "バソプレシン：脳下垂体後葉から分泌され、腎臓での水の再吸収を促すホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_021",
+      "unit": "science.biology.body.homeostasis.organ",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "結果が原因を抑えるようにはたらく調節のしくみ",
+      "choices": [
+        "活動電位",
+        "負のフィードバック",
+        "アドレナリン",
+        "小脳"
+      ],
+      "answerIndex": 1,
+      "explanation": "負のフィードバック：結果が原因を抑えるようにはたらく調節のしくみ。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_022",
+      "unit": "science.biology.body.nerve.feedback",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「負のフィードバック」の説明として正しいものは？",
+      "choices": [
+        "結果が原因を抑えるようにはたらく調節のしくみ",
+        "一度侵入した抗原の情報を記憶細胞が保持すること",
+        "からだの平衡を保ち、運動を調節する脳の部分",
+        "特定の物質が食物連鎖を通じて高次の消費者に高濃度で蓄積する現象"
+      ],
+      "answerIndex": 0,
+      "explanation": "負のフィードバック：結果が原因を抑えるようにはたらく調節のしくみ。 ほかの選択肢は 生物濃縮、免疫記憶、小脳 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_023",
+      "unit": "science.biology.body.nerve.feedback",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "結果が原因を抑えるようにはたらく調節のしくみ",
+      "written": {
+        "modelAnswer": "負のフィードバック",
+        "rubric": [
+          {
+            "point": "「負のフィードバック」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "負のフィードバック：結果が原因を抑えるようにはたらく調節のしくみ。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_024",
+      "unit": "science.biology.body.nerve.feedback",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "自律神経系と内分泌系の中枢",
+      "choices": [
+        "自然選択",
+        "刷込み",
+        "インスリン",
+        "間脳視床下部"
+      ],
+      "answerIndex": 3,
+      "explanation": "間脳視床下部：自律神経系と内分泌系の中枢。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_025",
+      "unit": "science.biology.body.nerve.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「間脳視床下部」の説明として正しいものは？",
+      "choices": [
+        "光合成などで無機物から有機物をつくる生物",
+        "脳下垂体後葉から分泌され、腎臓での水の再吸収を促すホルモン",
+        "自律神経系と内分泌系の中枢",
+        "結果が原因を抑えるようにはたらく調節のしくみ"
+      ],
+      "answerIndex": 2,
+      "explanation": "間脳視床下部：自律神経系と内分泌系の中枢。 ほかの選択肢は バソプレシン、負のフィードバック、生産者 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_026",
+      "unit": "science.biology.body.nerve.hormone",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "自律神経系と内分泌系の中枢",
+      "written": {
+        "modelAnswer": "間脳視床下部",
+        "rubric": [
+          {
+            "point": "「間脳視床下部」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "間脳視床下部：自律神経系と内分泌系の中枢。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_027",
+      "unit": "science.biology.body.nerve.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ヘモグロビンを含み、酸素を運ぶ血球",
+      "choices": [
+        "生物濃縮",
+        "赤血球",
+        "自然選択",
+        "アレルギー"
+      ],
+      "answerIndex": 1,
+      "explanation": "赤血球：ヘモグロビンを含み、酸素を運ぶ血球。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_028",
+      "unit": "science.biology.body.homeostasis.fluid",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ヘモグロビンを含み、酸素を運ぶ血球",
+      "written": {
+        "modelAnswer": "赤血球",
+        "rubric": [
+          {
+            "point": "「赤血球」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "赤血球：ヘモグロビンを含み、酸素を運ぶ血球。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_030",
+      "unit": "science.biology.body.homeostasis.fluid",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "血液凝固にはたらく血球",
+      "choices": [
+        "血小板",
+        "グルカゴン",
+        "活動電位",
+        "アレルギー"
+      ],
+      "answerIndex": 0,
+      "explanation": "血小板：血液凝固にはたらく血球。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_031",
+      "unit": "science.biology.body.homeostasis.fluid",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "血液凝固にはたらく血球",
+      "written": {
+        "modelAnswer": "血小板",
+        "rubric": [
+          {
+            "point": "「血小板」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "血小板：血液凝固にはたらく血球。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_033",
+      "unit": "science.biology.body.homeostasis.fluid",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "尿素の合成やグリコーゲンの貯蔵を行う器官",
+      "choices": [
+        "血小板",
+        "肝臓",
+        "自然選択",
+        "陽樹"
+      ],
+      "answerIndex": 1,
+      "explanation": "肝臓：尿素の合成やグリコーゲンの貯蔵を行う器官。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_034",
+      "unit": "science.biology.body.homeostasis.organ",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "尿素の合成やグリコーゲンの貯蔵を行う器官",
+      "written": {
+        "modelAnswer": "肝臓",
+        "rubric": [
+          {
+            "point": "「肝臓」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "肝臓：尿素の合成やグリコーゲンの貯蔵を行う器官。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_036",
+      "unit": "science.biology.body.homeostasis.organ",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "血液をろ過して尿をつくる器官",
+      "choices": [
+        "腎臓",
+        "遺伝的浮動",
+        "グルカゴン",
+        "光周性"
+      ],
+      "answerIndex": 0,
+      "explanation": "腎臓：血液をろ過して尿をつくる器官。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_037",
+      "unit": "science.biology.body.homeostasis.organ",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「腎臓」の説明として正しいものは？",
+      "choices": [
+        "安静時にはたらき、消化管の運動を促す自律神経",
+        "血液をろ過して尿をつくる器官",
+        "好中球やマクロファージが異物を取り込んで分解するはたらき",
+        "尿素の合成やグリコーゲンの貯蔵を行う器官"
+      ],
+      "answerIndex": 1,
+      "explanation": "腎臓：血液をろ過して尿をつくる器官。 ほかの選択肢は 副交感神経、肝臓、食作用 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_038",
+      "unit": "science.biology.body.homeostasis.organ",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "血液をろ過して尿をつくる器官",
+      "written": {
+        "modelAnswer": "腎臓",
+        "rubric": [
+          {
+            "point": "「腎臓」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "腎臓：血液をろ過して尿をつくる器官。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_039",
+      "unit": "science.biology.body.homeostasis.organ",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "好中球やマクロファージが異物を取り込んで分解するはたらき",
+      "choices": [
+        "赤血球",
+        "副交感神経",
+        "食作用",
+        "間脳視床下部"
+      ],
+      "answerIndex": 2,
+      "explanation": "食作用：好中球やマクロファージが異物を取り込んで分解するはたらき。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_040",
+      "unit": "science.biology.body.immunity.innate",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "好中球やマクロファージが異物を取り込んで分解するはたらき",
+      "written": {
+        "modelAnswer": "食作用",
+        "rubric": [
+          {
+            "point": "「食作用」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "食作用：好中球やマクロファージが異物を取り込んで分解するはたらき。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_042",
+      "unit": "science.biology.body.immunity.innate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "B細胞が分化した形質細胞がつくる、抗原と特異的に結合するタンパク質",
+      "choices": [
+        "小脳",
+        "アドレナリン",
+        "抗体",
+        "3ドメイン説"
+      ],
+      "answerIndex": 2,
+      "explanation": "抗体：B細胞が分化した形質細胞がつくる、抗原と特異的に結合するタンパク質。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_043",
+      "unit": "science.biology.body.immunity.adaptive",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "B細胞が分化した形質細胞がつくる、抗原と特異的に結合するタンパク質",
+      "written": {
+        "modelAnswer": "抗体",
+        "rubric": [
+          {
+            "point": "「抗体」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "抗体：B細胞が分化した形質細胞がつくる、抗原と特異的に結合するタンパク質。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_045",
+      "unit": "science.biology.body.immunity.adaptive",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "一度侵入した抗原の情報を記憶細胞が保持すること",
+      "choices": [
+        "ワクチン",
+        "免疫記憶",
+        "チロキシン",
+        "シナプス"
+      ],
+      "answerIndex": 1,
+      "explanation": "免疫記憶：一度侵入した抗原の情報を記憶細胞が保持すること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_046",
+      "unit": "science.biology.body.immunity.adaptive",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「免疫記憶」の説明として正しいものは？",
+      "choices": [
+        "食う・食われるの関係が網目状につながったもの",
+        "一度侵入した抗原の情報を記憶細胞が保持すること",
+        "安静時にはたらき、消化管の運動を促す自律神経",
+        "人間の活動によって本来の生息地から別の地域に持ち込まれた生物"
+      ],
+      "answerIndex": 1,
+      "explanation": "免疫記憶：一度侵入した抗原の情報を記憶細胞が保持すること。 ほかの選択肢は 外来生物、副交感神経、食物網 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_047",
+      "unit": "science.biology.body.immunity.adaptive",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "一度侵入した抗原の情報を記憶細胞が保持すること",
+      "written": {
+        "modelAnswer": "免疫記憶",
+        "rubric": [
+          {
+            "point": "「免疫記憶」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "免疫記憶：一度侵入した抗原の情報を記憶細胞が保持すること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_048",
+      "unit": "science.biology.body.immunity.adaptive",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "弱毒化した病原体などを接種し、免疫記憶をつくらせるもの",
+      "choices": [
+        "延髄",
+        "ジベレリン",
+        "ワクチン",
+        "刷込み"
+      ],
+      "answerIndex": 2,
+      "explanation": "ワクチン：弱毒化した病原体などを接種し、免疫記憶をつくらせるもの。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_049",
+      "unit": "science.biology.body.immunity.disease",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ワクチン」の説明として正しいものは？",
+      "choices": [
+        "弱毒化した病原体などを接種し、免疫記憶をつくらせるもの",
+        "環境に適した形質をもつ個体がより多くの子を残すこと",
+        "免疫反応が過敏に起こり、からだに不利益をもたらすこと",
+        "血液をろ過して尿をつくる器官"
+      ],
+      "answerIndex": 0,
+      "explanation": "ワクチン：弱毒化した病原体などを接種し、免疫記憶をつくらせるもの。 ほかの選択肢は アレルギー、自然選択、腎臓 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_050",
+      "unit": "science.biology.body.immunity.disease",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "弱毒化した病原体などを接種し、免疫記憶をつくらせるもの",
+      "written": {
+        "modelAnswer": "ワクチン",
+        "rubric": [
+          {
+            "point": "「ワクチン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ワクチン：弱毒化した病原体などを接種し、免疫記憶をつくらせるもの。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_051",
+      "unit": "science.biology.body.immunity.disease",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "免疫反応が過敏に起こり、からだに不利益をもたらすこと",
+      "choices": [
+        "食作用",
+        "アレルギー",
+        "シナプス",
+        "副交感神経"
+      ],
+      "answerIndex": 1,
+      "explanation": "アレルギー：免疫反応が過敏に起こり、からだに不利益をもたらすこと。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_052",
+      "unit": "science.biology.body.immunity.disease",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "免疫反応が過敏に起こり、からだに不利益をもたらすこと",
+      "written": {
+        "modelAnswer": "アレルギー",
+        "rubric": [
+          {
+            "point": "「アレルギー」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "アレルギー：免疫反応が過敏に起こり、からだに不利益をもたらすこと。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_054",
+      "unit": "science.biology.body.immunity.disease",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "植生が時間とともに移り変わっていくこと",
+      "choices": [
+        "極相",
+        "チロキシン",
+        "遷移",
+        "バソプレシン"
+      ],
+      "answerIndex": 2,
+      "explanation": "遷移：植生が時間とともに移り変わっていくこと。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_055",
+      "unit": "science.biology.ecology.vegetation.succession",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "植生が時間とともに移り変わっていくこと",
+      "written": {
+        "modelAnswer": "遷移",
+        "rubric": [
+          {
+            "point": "「遷移」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "遷移：植生が時間とともに移り変わっていくこと。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_057",
+      "unit": "science.biology.ecology.vegetation.succession",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "遷移の最終段階で、構成種が大きく変化しない安定した状態",
+      "choices": [
+        "分解者",
+        "フィトクロム",
+        "極相",
+        "陽樹"
+      ],
+      "answerIndex": 2,
+      "explanation": "極相：遷移の最終段階で、構成種が大きく変化しない安定した状態。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_058",
+      "unit": "science.biology.ecology.vegetation.succession",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "遷移の最終段階で、構成種が大きく変化しない安定した状態",
+      "written": {
+        "modelAnswer": "極相",
+        "rubric": [
+          {
+            "point": "「極相」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "極相：遷移の最終段階で、構成種が大きく変化しない安定した状態。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_060",
+      "unit": "science.biology.ecology.vegetation.succession",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "強い光の下でよく成長し、遷移の初期に森林をつくる樹木",
+      "choices": [
+        "相利共生",
+        "陽樹",
+        "生産者",
+        "食物網"
+      ],
+      "answerIndex": 1,
+      "explanation": "陽樹：強い光の下でよく成長し、遷移の初期に森林をつくる樹木。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_061",
+      "unit": "science.biology.ecology.vegetation.succession",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "強い光の下でよく成長し、遷移の初期に森林をつくる樹木",
+      "written": {
+        "modelAnswer": "陽樹",
+        "rubric": [
+          {
+            "point": "「陽樹」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "陽樹：強い光の下でよく成長し、遷移の初期に森林をつくる樹木。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_063",
+      "unit": "science.biology.ecology.vegetation.succession",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ある地域の植生とそこにすむ動物などを含めた生物のまとまり",
+      "choices": [
+        "アレルギー",
+        "外来生物",
+        "バイオーム",
+        "ワクチン"
+      ],
+      "answerIndex": 2,
+      "explanation": "バイオーム：ある地域の植生とそこにすむ動物などを含めた生物のまとまり。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_064",
+      "unit": "science.biology.ecology.vegetation.biome",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ある地域の植生とそこにすむ動物などを含めた生物のまとまり",
+      "written": {
+        "modelAnswer": "バイオーム",
+        "rubric": [
+          {
+            "point": "「バイオーム」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "バイオーム：ある地域の植生とそこにすむ動物などを含めた生物のまとまり。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_066",
+      "unit": "science.biology.ecology.vegetation.biome",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "光合成などで無機物から有機物をつくる生物",
+      "choices": [
+        "延髄",
+        "ワクチン",
+        "インスリン",
+        "生産者"
+      ],
+      "answerIndex": 3,
+      "explanation": "生産者：光合成などで無機物から有機物をつくる生物。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_067",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "光合成などで無機物から有機物をつくる生物",
+      "written": {
+        "modelAnswer": "生産者",
+        "rubric": [
+          {
+            "point": "「生産者」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "生産者：光合成などで無機物から有機物をつくる生物。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_069",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "遺体や排出物の有機物を無機物に分解する生物",
+      "choices": [
+        "分解者",
+        "かぎ刺激",
+        "抗体",
+        "生物濃縮"
+      ],
+      "answerIndex": 0,
+      "explanation": "分解者：遺体や排出物の有機物を無機物に分解する生物。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_070",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "遺体や排出物の有機物を無機物に分解する生物",
+      "written": {
+        "modelAnswer": "分解者",
+        "rubric": [
+          {
+            "point": "「分解者」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "分解者：遺体や排出物の有機物を無機物に分解する生物。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_072",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "食う・食われるの関係が網目状につながったもの",
+      "choices": [
+        "光周性",
+        "ジベレリン",
+        "間脳視床下部",
+        "食物網"
+      ],
+      "answerIndex": 3,
+      "explanation": "食物網：食う・食われるの関係が網目状につながったもの。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_073",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "食う・食われるの関係が網目状につながったもの",
+      "written": {
+        "modelAnswer": "食物網",
+        "rubric": [
+          {
+            "point": "「食物網」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "食物網：食う・食われるの関係が網目状につながったもの。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_075",
+      "unit": "science.biology.ecology.ecosystem.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "特定の物質が食物連鎖を通じて高次の消費者に高濃度で蓄積する現象",
+      "choices": [
+        "免疫記憶",
+        "生物濃縮",
+        "刷込み",
+        "交感神経"
+      ],
+      "answerIndex": 1,
+      "explanation": "生物濃縮：特定の物質が食物連鎖を通じて高次の消費者に高濃度で蓄積する現象。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_076",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "特定の物質が食物連鎖を通じて高次の消費者に高濃度で蓄積する現象",
+      "written": {
+        "modelAnswer": "生物濃縮",
+        "rubric": [
+          {
+            "point": "「生物濃縮」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "生物濃縮：特定の物質が食物連鎖を通じて高次の消費者に高濃度で蓄積する現象。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_078",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "人間の活動によって本来の生息地から別の地域に持ち込まれた生物",
+      "choices": [
+        "小脳",
+        "外来生物",
+        "交感神経",
+        "ジベレリン"
+      ],
+      "answerIndex": 1,
+      "explanation": "外来生物：人間の活動によって本来の生息地から別の地域に持ち込まれた生物。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_079",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "人間の活動によって本来の生息地から別の地域に持ち込まれた生物",
+      "written": {
+        "modelAnswer": "外来生物",
+        "rubric": [
+          {
+            "point": "「外来生物」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "外来生物：人間の活動によって本来の生息地から別の地域に持ち込まれた生物。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_081",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "生態系のバランスを保つうえで大きな影響を与える種",
+      "choices": [
+        "食作用",
+        "アブシシン酸",
+        "腎臓",
+        "キーストーン種"
+      ],
+      "answerIndex": 3,
+      "explanation": "キーストーン種：生態系のバランスを保つうえで大きな影響を与える種。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_082",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "生態系のバランスを保つうえで大きな影響を与える種",
+      "written": {
+        "modelAnswer": "キーストーン種",
+        "rubric": [
+          {
+            "point": "「キーストーン種」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "キーストーン種：生態系のバランスを保つうえで大きな影響を与える種。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_084",
+      "unit": "science.biology.ecology.ecosystem.conservation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "2種の生物がたがいに利益を受ける関係",
+      "choices": [
+        "分解者",
+        "シナプス",
+        "フィトクロム",
+        "相利共生"
+      ],
+      "answerIndex": 3,
+      "explanation": "相利共生：2種の生物がたがいに利益を受ける関係。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_085",
+      "unit": "science.biology.ecology.population.interaction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「相利共生」の説明として正しいものは？",
+      "choices": [
+        "2種の生物がたがいに利益を受ける関係",
+        "気孔を閉じさせ、種子の休眠を維持する植物ホルモン",
+        "結果が原因を抑えるようにはたらく調節のしくみ",
+        "生物を細菌・アーキア・真核生物の3つに分ける考え"
+      ],
+      "answerIndex": 0,
+      "explanation": "相利共生：2種の生物がたがいに利益を受ける関係。 ほかの選択肢は アブシシン酸、負のフィードバック、3ドメイン説 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_086",
+      "unit": "science.biology.ecology.population.interaction",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "2種の生物がたがいに利益を受ける関係",
+      "written": {
+        "modelAnswer": "相利共生",
+        "rubric": [
+          {
+            "point": "「相利共生」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "相利共生：2種の生物がたがいに利益を受ける関係。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_087",
+      "unit": "science.biology.ecology.population.interaction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "生活に必要な資源が共通する異種の生物どうしの争い",
+      "choices": [
+        "光周性",
+        "間脳視床下部",
+        "種間競争",
+        "アドレナリン"
+      ],
+      "answerIndex": 2,
+      "explanation": "種間競争：生活に必要な資源が共通する異種の生物どうしの争い。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_088",
+      "unit": "science.biology.ecology.population.interaction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「種間競争」の説明として正しいものは？",
+      "choices": [
+        "植物の成長を促し、屈性に関わる植物ホルモン",
+        "血液をろ過して尿をつくる器官",
+        "生活に必要な資源が共通する異種の生物どうしの争い",
+        "ヘモグロビンを含み、酸素を運ぶ血球"
+      ],
+      "answerIndex": 2,
+      "explanation": "種間競争：生活に必要な資源が共通する異種の生物どうしの争い。 ほかの選択肢は オーキシン、赤血球、腎臓 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_089",
+      "unit": "science.biology.ecology.population.interaction",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "生活に必要な資源が共通する異種の生物どうしの争い",
+      "written": {
+        "modelAnswer": "種間競争",
+        "rubric": [
+          {
+            "point": "「種間競争」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "種間競争：生活に必要な資源が共通する異種の生物どうしの争い。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_090",
+      "unit": "science.biology.ecology.population.interaction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "環境に適した形質をもつ個体がより多くの子を残すこと",
+      "choices": [
+        "陽樹",
+        "自然選択",
+        "インスリン",
+        "ジベレリン"
+      ],
+      "answerIndex": 1,
+      "explanation": "自然選択：環境に適した形質をもつ個体がより多くの子を残すこと。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_091",
+      "unit": "science.biology.evolution.origin.mechanism",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「自然選択」の説明として正しいものは？",
+      "choices": [
+        "植生が時間とともに移り変わっていくこと",
+        "B細胞が分化した形質細胞がつくる、抗原と特異的に結合するタンパク質",
+        "環境に適した形質をもつ個体がより多くの子を残すこと",
+        "偶然によって集団内の遺伝子頻度が変化すること"
+      ],
+      "answerIndex": 2,
+      "explanation": "自然選択：環境に適した形質をもつ個体がより多くの子を残すこと。 ほかの選択肢は 遺伝的浮動、遷移、抗体 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_092",
+      "unit": "science.biology.evolution.origin.mechanism",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "環境に適した形質をもつ個体がより多くの子を残すこと",
+      "written": {
+        "modelAnswer": "自然選択",
+        "rubric": [
+          {
+            "point": "「自然選択」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "自然選択：環境に適した形質をもつ個体がより多くの子を残すこと。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_093",
+      "unit": "science.biology.evolution.origin.mechanism",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "偶然によって集団内の遺伝子頻度が変化すること",
+      "choices": [
+        "自然選択",
+        "光周性",
+        "バイオーム",
+        "遺伝的浮動"
+      ],
+      "answerIndex": 3,
+      "explanation": "遺伝的浮動：偶然によって集団内の遺伝子頻度が変化すること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_094",
+      "unit": "science.biology.evolution.origin.mechanism",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「遺伝的浮動」の説明として正しいものは？",
+      "choices": [
+        "日長の変化に反応して花芽形成などが起こる性質",
+        "特定の物質が食物連鎖を通じて高次の消費者に高濃度で蓄積する現象",
+        "偶然によって集団内の遺伝子頻度が変化すること",
+        "免疫反応が過敏に起こり、からだに不利益をもたらすこと"
+      ],
+      "answerIndex": 2,
+      "explanation": "遺伝的浮動：偶然によって集団内の遺伝子頻度が変化すること。 ほかの選択肢は アレルギー、光周性、生物濃縮 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_095",
+      "unit": "science.biology.evolution.origin.mechanism",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "偶然によって集団内の遺伝子頻度が変化すること",
+      "written": {
+        "modelAnswer": "遺伝的浮動",
+        "rubric": [
+          {
+            "point": "「遺伝的浮動」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "遺伝的浮動：偶然によって集団内の遺伝子頻度が変化すること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_096",
+      "unit": "science.biology.evolution.origin.mechanism",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "生物を細菌・アーキア・真核生物の3つに分ける考え",
+      "choices": [
+        "3ドメイン説",
+        "赤血球",
+        "グルカゴン",
+        "小脳"
+      ],
+      "answerIndex": 0,
+      "explanation": "3ドメイン説：生物を細菌・アーキア・真核生物の3つに分ける考え。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_097",
+      "unit": "science.biology.evolution.phylogeny.domain",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「3ドメイン説」の説明として正しいものは？",
+      "choices": [
+        "すい臓のランゲルハンス島B細胞から分泌され、血糖濃度を下げるホルモン",
+        "生物を細菌・アーキア・真核生物の3つに分ける考え",
+        "特定の物質が食物連鎖を通じて高次の消費者に高濃度で蓄積する現象",
+        "呼吸や心臓拍動の中枢がある脳の部分"
+      ],
+      "answerIndex": 1,
+      "explanation": "3ドメイン説：生物を細菌・アーキア・真核生物の3つに分ける考え。 ほかの選択肢は インスリン、延髄、生物濃縮 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_098",
+      "unit": "science.biology.evolution.phylogeny.domain",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "生物を細菌・アーキア・真核生物の3つに分ける考え",
+      "written": {
+        "modelAnswer": "3ドメイン説",
+        "rubric": [
+          {
+            "point": "「3ドメイン説」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "3ドメイン説：生物を細菌・アーキア・真核生物の3つに分ける考え。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_099",
+      "unit": "science.biology.evolution.phylogeny.domain",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "植物の成長を促し、屈性に関わる植物ホルモン",
+      "choices": [
+        "分解者",
+        "オーキシン",
+        "血小板",
+        "グルカゴン"
+      ],
+      "answerIndex": 1,
+      "explanation": "オーキシン：植物の成長を促し、屈性に関わる植物ホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_100",
+      "unit": "science.biology.response.plant.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「オーキシン」の説明として正しいものは？",
+      "choices": [
+        "人間の活動によって本来の生息地から別の地域に持ち込まれた生物",
+        "環境に適した形質をもつ個体がより多くの子を残すこと",
+        "植物の成長を促し、屈性に関わる植物ホルモン",
+        "すい臓のランゲルハンス島A細胞から分泌され、血糖濃度を上げるホルモン"
+      ],
+      "answerIndex": 2,
+      "explanation": "オーキシン：植物の成長を促し、屈性に関わる植物ホルモン。 ほかの選択肢は 外来生物、自然選択、グルカゴン の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_101",
+      "unit": "science.biology.response.plant.hormone",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "植物の成長を促し、屈性に関わる植物ホルモン",
+      "written": {
+        "modelAnswer": "オーキシン",
+        "rubric": [
+          {
+            "point": "「オーキシン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "オーキシン：植物の成長を促し、屈性に関わる植物ホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_102",
+      "unit": "science.biology.response.plant.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "気孔を閉じさせ、種子の休眠を維持する植物ホルモン",
+      "choices": [
+        "間脳視床下部",
+        "種間競争",
+        "アブシシン酸",
+        "腎臓"
+      ],
+      "answerIndex": 2,
+      "explanation": "アブシシン酸：気孔を閉じさせ、種子の休眠を維持する植物ホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_103",
+      "unit": "science.biology.response.plant.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「アブシシン酸」の説明として正しいものは？",
+      "choices": [
+        "気孔を閉じさせ、種子の休眠を維持する植物ホルモン",
+        "ニューロンが興奮したときに生じる膜電位の一時的な変化",
+        "結果が原因を抑えるようにはたらく調節のしくみ",
+        "遺体や排出物の有機物を無機物に分解する生物"
+      ],
+      "answerIndex": 0,
+      "explanation": "アブシシン酸：気孔を閉じさせ、種子の休眠を維持する植物ホルモン。 ほかの選択肢は 活動電位、分解者、負のフィードバック の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_104",
+      "unit": "science.biology.response.plant.hormone",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "気孔を閉じさせ、種子の休眠を維持する植物ホルモン",
+      "written": {
+        "modelAnswer": "アブシシン酸",
+        "rubric": [
+          {
+            "point": "「アブシシン酸」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "アブシシン酸：気孔を閉じさせ、種子の休眠を維持する植物ホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_105",
+      "unit": "science.biology.response.plant.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "茎の伸長や種子の発芽を促進する植物ホルモン",
+      "choices": [
+        "シナプス",
+        "ジベレリン",
+        "極相",
+        "生産者"
+      ],
+      "answerIndex": 1,
+      "explanation": "ジベレリン：茎の伸長や種子の発芽を促進する植物ホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_106",
+      "unit": "science.biology.response.plant.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ジベレリン」の説明として正しいものは？",
+      "choices": [
+        "ヘモグロビンを含み、酸素を運ぶ血球",
+        "動物に特定の行動を引き起こす刺激",
+        "茎の伸長や種子の発芽を促進する植物ホルモン",
+        "副腎髄質から分泌され、血糖濃度を上げるホルモン"
+      ],
+      "answerIndex": 2,
+      "explanation": "ジベレリン：茎の伸長や種子の発芽を促進する植物ホルモン。 ほかの選択肢は アドレナリン、赤血球、かぎ刺激 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_107",
+      "unit": "science.biology.response.plant.hormone",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "茎の伸長や種子の発芽を促進する植物ホルモン",
+      "written": {
+        "modelAnswer": "ジベレリン",
+        "rubric": [
+          {
+            "point": "「ジベレリン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ジベレリン：茎の伸長や種子の発芽を促進する植物ホルモン。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_108",
+      "unit": "science.biology.response.plant.hormone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "赤色光と遠赤色光を吸収する植物の光受容体",
+      "choices": [
+        "小脳",
+        "生物濃縮",
+        "遷移",
+        "フィトクロム"
+      ],
+      "answerIndex": 3,
+      "explanation": "フィトクロム：赤色光と遠赤色光を吸収する植物の光受容体。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_109",
+      "unit": "science.biology.response.plant.light",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「フィトクロム」の説明として正しいものは？",
+      "choices": [
+        "ヘモグロビンを含み、酸素を運ぶ血球",
+        "赤色光と遠赤色光を吸収する植物の光受容体",
+        "偶然によって集団内の遺伝子頻度が変化すること",
+        "生活に必要な資源が共通する異種の生物どうしの争い"
+      ],
+      "answerIndex": 1,
+      "explanation": "フィトクロム：赤色光と遠赤色光を吸収する植物の光受容体。 ほかの選択肢は 種間競争、遺伝的浮動、赤血球 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_110",
+      "unit": "science.biology.response.plant.light",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "赤色光と遠赤色光を吸収する植物の光受容体",
+      "written": {
+        "modelAnswer": "フィトクロム",
+        "rubric": [
+          {
+            "point": "「フィトクロム」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "フィトクロム：赤色光と遠赤色光を吸収する植物の光受容体。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_111",
+      "unit": "science.biology.response.plant.light",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "日長の変化に反応して花芽形成などが起こる性質",
+      "choices": [
+        "間脳視床下部",
+        "光周性",
+        "フィトクロム",
+        "極相"
+      ],
+      "answerIndex": 1,
+      "explanation": "光周性：日長の変化に反応して花芽形成などが起こる性質。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_112",
+      "unit": "science.biology.response.plant.light",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「光周性」の説明として正しいものは？",
+      "choices": [
+        "生活に必要な資源が共通する異種の生物どうしの争い",
+        "生まれて間もない時期に、見たものを親として記憶する学習",
+        "日長の変化に反応して花芽形成などが起こる性質",
+        "特定の物質が食物連鎖を通じて高次の消費者に高濃度で蓄積する現象"
+      ],
+      "answerIndex": 2,
+      "explanation": "光周性：日長の変化に反応して花芽形成などが起こる性質。 ほかの選択肢は 生物濃縮、種間競争、刷込み の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_113",
+      "unit": "science.biology.response.plant.light",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "日長の変化に反応して花芽形成などが起こる性質",
+      "written": {
+        "modelAnswer": "光周性",
+        "rubric": [
+          {
+            "point": "「光周性」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "光周性：日長の変化に反応して花芽形成などが起こる性質。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_114",
+      "unit": "science.biology.response.plant.light",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ニューロンが興奮したときに生じる膜電位の一時的な変化",
+      "choices": [
+        "活動電位",
+        "分解者",
+        "ワクチン",
+        "生産者"
+      ],
+      "answerIndex": 0,
+      "explanation": "活動電位：ニューロンが興奮したときに生じる膜電位の一時的な変化。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_115",
+      "unit": "science.biology.response.animal.neuron",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「活動電位」の説明として正しいものは？",
+      "choices": [
+        "血液をろ過して尿をつくる器官",
+        "弱毒化した病原体などを接種し、免疫記憶をつくらせるもの",
+        "安静時にはたらき、消化管の運動を促す自律神経",
+        "ニューロンが興奮したときに生じる膜電位の一時的な変化"
+      ],
+      "answerIndex": 3,
+      "explanation": "活動電位：ニューロンが興奮したときに生じる膜電位の一時的な変化。 ほかの選択肢は ワクチン、副交感神経、腎臓 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_116",
+      "unit": "science.biology.response.animal.neuron",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ニューロンが興奮したときに生じる膜電位の一時的な変化",
+      "written": {
+        "modelAnswer": "活動電位",
+        "rubric": [
+          {
+            "point": "「活動電位」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "活動電位：ニューロンが興奮したときに生じる膜電位の一時的な変化。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_117",
+      "unit": "science.biology.response.animal.neuron",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ニューロンどうしの接続部分",
+      "choices": [
+        "シナプス",
+        "アブシシン酸",
+        "陽樹",
+        "バソプレシン"
+      ],
+      "answerIndex": 0,
+      "explanation": "シナプス：ニューロンどうしの接続部分。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_118",
+      "unit": "science.biology.response.animal.neuron",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「シナプス」の説明として正しいものは？",
+      "choices": [
+        "偶然によって集団内の遺伝子頻度が変化すること",
+        "日長の変化に反応して花芽形成などが起こる性質",
+        "遷移の最終段階で、構成種が大きく変化しない安定した状態",
+        "ニューロンどうしの接続部分"
+      ],
+      "answerIndex": 3,
+      "explanation": "シナプス：ニューロンどうしの接続部分。 ほかの選択肢は 遺伝的浮動、光周性、極相 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_119",
+      "unit": "science.biology.response.animal.neuron",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ニューロンどうしの接続部分",
+      "written": {
+        "modelAnswer": "シナプス",
+        "rubric": [
+          {
+            "point": "「シナプス」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "シナプス：ニューロンどうしの接続部分。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_120",
+      "unit": "science.biology.response.animal.neuron",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "からだの平衡を保ち、運動を調節する脳の部分",
+      "choices": [
+        "小脳",
+        "赤血球",
+        "オーキシン",
+        "腎臓"
+      ],
+      "answerIndex": 0,
+      "explanation": "小脳：からだの平衡を保ち、運動を調節する脳の部分。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_121",
+      "unit": "science.biology.response.animal.brain",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "からだの平衡を保ち、運動を調節する脳の部分",
+      "written": {
+        "modelAnswer": "小脳",
+        "rubric": [
+          {
+            "point": "「小脳」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "小脳：からだの平衡を保ち、運動を調節する脳の部分。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_123",
+      "unit": "science.biology.response.animal.brain",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "呼吸や心臓拍動の中枢がある脳の部分",
+      "choices": [
+        "生産者",
+        "血小板",
+        "延髄",
+        "アブシシン酸"
+      ],
+      "answerIndex": 2,
+      "explanation": "延髄：呼吸や心臓拍動の中枢がある脳の部分。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_124",
+      "unit": "science.biology.response.animal.brain",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "呼吸や心臓拍動の中枢がある脳の部分",
+      "written": {
+        "modelAnswer": "延髄",
+        "rubric": [
+          {
+            "point": "「延髄」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "延髄：呼吸や心臓拍動の中枢がある脳の部分。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_126",
+      "unit": "science.biology.response.animal.brain",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "動物に特定の行動を引き起こす刺激",
+      "choices": [
+        "フィトクロム",
+        "かぎ刺激",
+        "グルカゴン",
+        "刷込み"
+      ],
+      "answerIndex": 1,
+      "explanation": "かぎ刺激：動物に特定の行動を引き起こす刺激。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_127",
+      "unit": "science.biology.response.animal.behavior",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「かぎ刺激」の説明として正しいものは？",
+      "choices": [
+        "動物に特定の行動を引き起こす刺激",
+        "自律神経系と内分泌系の中枢",
+        "免疫反応が過敏に起こり、からだに不利益をもたらすこと",
+        "偶然によって集団内の遺伝子頻度が変化すること"
+      ],
+      "answerIndex": 0,
+      "explanation": "かぎ刺激：動物に特定の行動を引き起こす刺激。 ほかの選択肢は 遺伝的浮動、アレルギー、間脳視床下部 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_128",
+      "unit": "science.biology.response.animal.behavior",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "動物に特定の行動を引き起こす刺激",
+      "written": {
+        "modelAnswer": "かぎ刺激",
+        "rubric": [
+          {
+            "point": "「かぎ刺激」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "かぎ刺激：動物に特定の行動を引き起こす刺激。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_129",
+      "unit": "science.biology.response.animal.behavior",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "生まれて間もない時期に、見たものを親として記憶する学習",
+      "choices": [
+        "肝臓",
+        "副交感神経",
+        "刷込み",
+        "インスリン"
+      ],
+      "answerIndex": 2,
+      "explanation": "刷込み：生まれて間もない時期に、見たものを親として記憶する学習。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_130",
+      "unit": "science.biology.response.animal.behavior",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「刷込み」の説明として正しいものは？",
+      "choices": [
+        "光合成などで無機物から有機物をつくる生物",
+        "生まれて間もない時期に、見たものを親として記憶する学習",
+        "植物の成長を促し、屈性に関わる植物ホルモン",
+        "特定の物質が食物連鎖を通じて高次の消費者に高濃度で蓄積する現象"
+      ],
+      "answerIndex": 1,
+      "explanation": "刷込み：生まれて間もない時期に、見たものを親として記憶する学習。 ほかの選択肢は オーキシン、生物濃縮、生産者 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_131",
+      "unit": "science.biology.response.animal.behavior",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "生まれて間もない時期に、見たものを親として記憶する学習",
+      "written": {
+        "modelAnswer": "刷込み",
+        "rubric": [
+          {
+            "point": "「刷込み」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "刷込み：生まれて間もない時期に、見たものを親として記憶する学習。",
+      "category": "knowledge",
+      "id": "science_gd_bio_body_132",
+      "unit": "science.biology.response.animal.behavior",
+      "unitLocked": true
+    }
+  ]
+}

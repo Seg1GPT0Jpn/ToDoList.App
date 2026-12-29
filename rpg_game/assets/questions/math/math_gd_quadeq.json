@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_quadeq",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "2次方程式 x² − x − 30 = 0 を解け。",
+      "choices": [
+        "x = 5, -6",
+        "x = -5, -6",
+        "x = 5, 6",
+        "x = -5, 6"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 5)(x − 6) = 0。",
+      "id": "math_gd_quadeq_001",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 5x + 4 = 0 を解け。",
+      "choices": [
+        "x = 1, -4",
+        "x = -1, 4",
+        "x = -1, -4",
+        "x = 1, 4"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x − 1)(x − 4) = 0。",
+      "id": "math_gd_quadeq_002",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − x = 0 を解け。",
+      "choices": [
+        "x = 0, 1",
+        "x = 0, 1（2）",
+        "x = 0, -1",
+        "x = 0, 1（3）"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 0)(x − 1) = 0。",
+      "id": "math_gd_quadeq_003",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 6x + 5 = 0 を解け。",
+      "choices": [
+        "x = 5, -1",
+        "x = -5, 1",
+        "x = 5, 1",
+        "x = -5, -1"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 5)(x + 1) = 0。",
+      "id": "math_gd_quadeq_004",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 7x + 6 = 0 を解け。",
+      "choices": [
+        "x = -6, 1",
+        "x = 6, 1",
+        "x = 6, -1",
+        "x = -6, -1"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 6)(x + 1) = 0。",
+      "id": "math_gd_quadeq_005",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − x − 2 = 0 を解け。",
+      "choices": [
+        "x = -1, -2",
+        "x = 1, -2",
+        "x = 1, 2",
+        "x = -1, 2"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 1)(x − 2) = 0。",
+      "id": "math_gd_quadeq_006",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 49 = 0 を解け。",
+      "choices": [
+        "x = -7, -7",
+        "x = 7, 7",
+        "x = -7, 7",
+        "x = 7, -7"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 7)(x − 7) = 0。",
+      "id": "math_gd_quadeq_007",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 12x + 32 = 0 を解け。",
+      "choices": [
+        "x = 8, -4",
+        "x = 8, 4",
+        "x = -8, 4",
+        "x = -8, -4"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 8)(x + 4) = 0。",
+      "id": "math_gd_quadeq_008",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 4x − 12 = 0 を解け。",
+      "choices": [
+        "x = -6, -2",
+        "x = 6, 2",
+        "x = -6, 2",
+        "x = 6, -2"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 6)(x − 2) = 0。",
+      "id": "math_gd_quadeq_009",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + x − 20 = 0 を解け。",
+      "choices": [
+        "x = -5, 4",
+        "x = 5, -4",
+        "x = -5, -4",
+        "x = 5, 4"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 5)(x − 4) = 0。",
+      "id": "math_gd_quadeq_010",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + x = 0 を解け。",
+      "choices": [
+        "x = -1, 0（3）",
+        "x = 1, 0",
+        "x = -1, 0（2）",
+        "x = -1, 0"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 1)(x + 0) = 0。",
+      "id": "math_gd_quadeq_011",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 7x = 0 を解け。",
+      "choices": [
+        "x = 0, -7",
+        "x = 0, 7",
+        "x = 0, 7（2）",
+        "x = 0, 7（3）"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 0)(x − 7) = 0。",
+      "id": "math_gd_quadeq_012",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 25 = 0 を解け。",
+      "choices": [
+        "x = 5, 5",
+        "x = -5, -5",
+        "x = 5, -5",
+        "x = -5, 5"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 5)(x − 5) = 0。",
+      "id": "math_gd_quadeq_013",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 2x − 48 = 0 を解け。",
+      "choices": [
+        "x = 8, 6",
+        "x = 8, -6",
+        "x = -8, 6",
+        "x = -8, -6"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 8)(x − 6) = 0。",
+      "id": "math_gd_quadeq_014",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 6x = 0 を解け。",
+      "choices": [
+        "x = 0, 6（3）",
+        "x = 0, -6",
+        "x = 0, 6",
+        "x = 0, 6（2）"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 0)(x − 6) = 0。",
+      "id": "math_gd_quadeq_015",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + x − 6 = 0 を解け。",
+      "choices": [
+        "x = -3, -2",
+        "x = 3, -2",
+        "x = -3, 2",
+        "x = 3, 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 3)(x − 2) = 0。",
+      "id": "math_gd_quadeq_016",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 2x − 15 = 0 を解け。",
+      "choices": [
+        "x = 3, 5",
+        "x = 3, -5",
+        "x = -3, -5",
+        "x = -3, 5"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 3)(x − 5) = 0。",
+      "id": "math_gd_quadeq_017",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 11x + 28 = 0 を解け。",
+      "choices": [
+        "x = -4, 7",
+        "x = -4, -7",
+        "x = 4, -7",
+        "x = 4, 7"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x − 4)(x − 7) = 0。",
+      "id": "math_gd_quadeq_018",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 5x − 14 = 0 を解け。",
+      "choices": [
+        "x = 7, 2",
+        "x = -7, -2",
+        "x = -7, 2",
+        "x = 7, -2"
+      ],
+      "answerIndex": 2,
+      "explanation": "(x + 7)(x − 2) = 0。",
+      "id": "math_gd_quadeq_019",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + 5x − 6 = 0 を解け。",
+      "choices": [
+        "x = -6, 1",
+        "x = -6, -1",
+        "x = 6, -1",
+        "x = 6, 1"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 6)(x − 1) = 0。",
+      "id": "math_gd_quadeq_020",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − 5x − 6 = 0 を解け。",
+      "choices": [
+        "x = -1, -6",
+        "x = -1, 6",
+        "x = 1, 6",
+        "x = 1, -6"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 1)(x − 6) = 0。",
+      "id": "math_gd_quadeq_021",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − x − 42 = 0 を解け。",
+      "choices": [
+        "x = 6, 7",
+        "x = -6, -7",
+        "x = 6, -7",
+        "x = -6, 7"
+      ],
+      "answerIndex": 3,
+      "explanation": "(x + 6)(x − 7) = 0。",
+      "id": "math_gd_quadeq_022",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² − x − 20 = 0 を解け。",
+      "choices": [
+        "x = -4, -5",
+        "x = -4, 5",
+        "x = 4, 5",
+        "x = 4, -5"
+      ],
+      "answerIndex": 1,
+      "explanation": "(x + 4)(x − 5) = 0。",
+      "id": "math_gd_quadeq_023",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2次方程式 x² + x − 12 = 0 を解け。",
+      "choices": [
+        "x = -4, 3",
+        "x = 4, -3",
+        "x = -4, -3",
+        "x = 4, 3"
+      ],
+      "answerIndex": 0,
+      "explanation": "(x + 4)(x − 3) = 0。",
+      "id": "math_gd_quadeq_024",
+      "unit": "math.m1.quad.eqineq.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

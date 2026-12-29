@@ -1,0 +1,4351 @@
+{
+  "setId": "english_gd_subj",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would practice the piano every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_001",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would practice the piano every day.",
+      "choices": [
+        "am",
+        "be",
+        "were",
+        "was being"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_002",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日ピアノを練習するだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would practice the piano every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_003",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日ピアノを練習するだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "practice",
+          "the piano",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would practice the piano every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_004",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日ピアノを練習するだろうに。",
+      "choices": [
+        "If I be rich, I would practice the piano every day.",
+        "If I was being rich, I would practice the piano every day.",
+        "If I were rich, I would practice the piano every day.",
+        "If I am rich, I would practice the piano every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_005",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would swim in the river every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_006",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would swim in the river every day.",
+      "choices": [
+        "be",
+        "am",
+        "was being",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_007",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日川で泳ぐだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would swim in the river every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_008",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日川で泳ぐだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "swim in",
+          "the river",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would swim in the river every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_009",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日川で泳ぐだろうに。",
+      "choices": [
+        "If I was being rich, I would swim in the river every day.",
+        "If I am rich, I would swim in the river every day.",
+        "If I were rich, I would swim in the river every day.",
+        "If I be rich, I would swim in the river every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_010",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) study English.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_011",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) study English.",
+      "choices": [
+        "would",
+        "am",
+        "will",
+        "can"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_012",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、英語を勉強するのに。",
+      "cloze": {
+        "text": "If I had time, I [1] study English.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_013",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、英語を勉強するのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "study",
+          "English"
+        ]
+      },
+      "explanation": "If I had time, I would study English.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_014",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、英語を勉強するのに。",
+      "choices": [
+        "If I had time, I can study English.",
+        "If I had time, I am study English.",
+        "If I had time, I would study English.",
+        "If I had time, I will study English."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_015",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) watch TV.",
+      "choices": [
+        "will",
+        "would"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_016",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) watch TV.",
+      "choices": [
+        "can",
+        "would",
+        "will",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_017",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、テレビを見るのに。",
+      "cloze": {
+        "text": "If I had time, I [1] watch TV.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_018",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、テレビを見るのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "watch",
+          "TV"
+        ]
+      },
+      "explanation": "If I had time, I would watch TV.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_019",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、テレビを見るのに。",
+      "choices": [
+        "If I had time, I will watch TV.",
+        "If I had time, I would watch TV.",
+        "If I had time, I am watch TV.",
+        "If I had time, I can watch TV."
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_020",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would drink milk every day.",
+      "choices": [
+        "am",
+        "were"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_021",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would drink milk every day.",
+      "choices": [
+        "am",
+        "be",
+        "was being",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_022",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日牛乳を飲むだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would drink milk every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_023",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日牛乳を飲むだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "drink",
+          "milk",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would drink milk every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_024",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日牛乳を飲むだろうに。",
+      "choices": [
+        "If I am rich, I would drink milk every day.",
+        "If I was being rich, I would drink milk every day.",
+        "If I were rich, I would drink milk every day.",
+        "If I be rich, I would drink milk every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_025",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) drink milk.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_026",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) drink milk.",
+      "choices": [
+        "can",
+        "will",
+        "would",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_027",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、牛乳を飲むのに。",
+      "cloze": {
+        "text": "If I had time, I [1] drink milk.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_028",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、牛乳を飲むのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "drink",
+          "milk"
+        ]
+      },
+      "explanation": "If I had time, I would drink milk.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_029",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、牛乳を飲むのに。",
+      "choices": [
+        "If I had time, I will drink milk.",
+        "If I had time, I can drink milk.",
+        "If I had time, I am drink milk.",
+        "If I had time, I would drink milk."
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_030",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) buy a bag.",
+      "choices": [
+        "could",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_031",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) buy a bag.",
+      "choices": [
+        "can",
+        "could",
+        "am",
+        "will"
+      ],
+      "answerIndex": 1,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_032",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：かばんを買うことができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] buy a bag.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_033",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：かばんを買うことができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "buy",
+          "a bag"
+        ]
+      },
+      "explanation": "I wish I could buy a bag.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_034",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "かばんを買うことができればいいのに。",
+      "choices": [
+        "I wish I can buy a bag.",
+        "I wish I am buy a bag.",
+        "I wish I could buy a bag.",
+        "I wish I will buy a bag."
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_035",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would see a movie every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_036",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would see a movie every day.",
+      "choices": [
+        "was being",
+        "were",
+        "be",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_037",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日映画を見るだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would see a movie every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_038",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日映画を見るだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "see",
+          "a movie",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would see a movie every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_039",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日映画を見るだろうに。",
+      "choices": [
+        "If I was being rich, I would see a movie every day.",
+        "If I be rich, I would see a movie every day.",
+        "If I am rich, I would see a movie every day.",
+        "If I were rich, I would see a movie every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_040",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) write a letter.",
+      "choices": [
+        "can",
+        "could"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_041",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) write a letter.",
+      "choices": [
+        "will",
+        "can",
+        "could",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_042",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：手紙を書くことができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] write a letter.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_043",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：手紙を書くことができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "write",
+          "a letter"
+        ]
+      },
+      "explanation": "I wish I could write a letter.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_044",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "手紙を書くことができればいいのに。",
+      "choices": [
+        "I wish I can write a letter.",
+        "I wish I am write a letter.",
+        "I wish I could write a letter.",
+        "I wish I will write a letter."
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_045",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) buy a bag.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_046",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) buy a bag.",
+      "choices": [
+        "am",
+        "will",
+        "would",
+        "can"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_047",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、かばんを買うのに。",
+      "cloze": {
+        "text": "If I had time, I [1] buy a bag.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_048",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、かばんを買うのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "buy",
+          "a bag"
+        ]
+      },
+      "explanation": "If I had time, I would buy a bag.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_049",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、かばんを買うのに。",
+      "choices": [
+        "If I had time, I will buy a bag.",
+        "If I had time, I can buy a bag.",
+        "If I had time, I would buy a bag.",
+        "If I had time, I am buy a bag."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_050",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would play tennis every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_051",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would play tennis every day.",
+      "choices": [
+        "am",
+        "was being",
+        "be",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_052",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日テニスをするだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would play tennis every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_053",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日テニスをするだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "play",
+          "tennis",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would play tennis every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_054",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日テニスをするだろうに。",
+      "choices": [
+        "If I be rich, I would play tennis every day.",
+        "If I were rich, I would play tennis every day.",
+        "If I am rich, I would play tennis every day.",
+        "If I was being rich, I would play tennis every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_055",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) draw a picture.",
+      "choices": [
+        "can",
+        "could"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_056",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) draw a picture.",
+      "choices": [
+        "am",
+        "can",
+        "could",
+        "will"
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_057",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：絵をかくことができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] draw a picture.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_058",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：絵をかくことができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "draw",
+          "a picture"
+        ]
+      },
+      "explanation": "I wish I could draw a picture.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_059",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "絵をかくことができればいいのに。",
+      "choices": [
+        "I wish I will draw a picture.",
+        "I wish I am draw a picture.",
+        "I wish I could draw a picture.",
+        "I wish I can draw a picture."
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_060",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) play tennis.",
+      "choices": [
+        "could",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_061",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) play tennis.",
+      "choices": [
+        "could",
+        "am",
+        "can",
+        "will"
+      ],
+      "answerIndex": 0,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_062",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：テニスをすることができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] play tennis.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_063",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：テニスをすることができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "play",
+          "tennis"
+        ]
+      },
+      "explanation": "I wish I could play tennis.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_064",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "テニスをすることができればいいのに。",
+      "choices": [
+        "I wish I am play tennis.",
+        "I wish I can play tennis.",
+        "I wish I could play tennis.",
+        "I wish I will play tennis."
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_065",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) speak English.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_066",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) speak English.",
+      "choices": [
+        "would",
+        "am",
+        "will",
+        "can"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_067",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、英語を話すのに。",
+      "cloze": {
+        "text": "If I had time, I [1] speak English.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_068",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、英語を話すのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "speak",
+          "English"
+        ]
+      },
+      "explanation": "If I had time, I would speak English.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_069",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、英語を話すのに。",
+      "choices": [
+        "If I had time, I will speak English.",
+        "If I had time, I am speak English.",
+        "If I had time, I would speak English.",
+        "If I had time, I can speak English."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_070",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) practice the piano.",
+      "choices": [
+        "could",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_071",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) practice the piano.",
+      "choices": [
+        "am",
+        "could",
+        "can",
+        "will"
+      ],
+      "answerIndex": 1,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_072",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ピアノを練習することができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] practice the piano.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_073",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ピアノを練習することができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "I wish I could practice the piano.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_074",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ピアノを練習することができればいいのに。",
+      "choices": [
+        "I wish I could practice the piano.",
+        "I wish I will practice the piano.",
+        "I wish I can practice the piano.",
+        "I wish I am practice the piano."
+      ],
+      "answerIndex": 0,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_075",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would wash the dishes every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_076",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would wash the dishes every day.",
+      "choices": [
+        "was being",
+        "be",
+        "were",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_077",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日皿を洗うだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would wash the dishes every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_078",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日皿を洗うだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "wash",
+          "the dishes",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would wash the dishes every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_079",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日皿を洗うだろうに。",
+      "choices": [
+        "If I were rich, I would wash the dishes every day.",
+        "If I was being rich, I would wash the dishes every day.",
+        "If I am rich, I would wash the dishes every day.",
+        "If I be rich, I would wash the dishes every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_080",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) make a cake.",
+      "choices": [
+        "could",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_081",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) make a cake.",
+      "choices": [
+        "am",
+        "could",
+        "can",
+        "will"
+      ],
+      "answerIndex": 1,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_082",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケーキを作ることができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] make a cake.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_083",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケーキを作ることができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "make",
+          "a cake"
+        ]
+      },
+      "explanation": "I wish I could make a cake.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_084",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケーキを作ることができればいいのに。",
+      "choices": [
+        "I wish I am make a cake.",
+        "I wish I will make a cake.",
+        "I wish I can make a cake.",
+        "I wish I could make a cake."
+      ],
+      "answerIndex": 3,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_085",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) eat lunch.",
+      "choices": [
+        "could",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_086",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) eat lunch.",
+      "choices": [
+        "could",
+        "can",
+        "will",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_087",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：昼ごはんを食べることができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] eat lunch.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_088",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：昼ごはんを食べることができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "I wish I could eat lunch.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_089",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "昼ごはんを食べることができればいいのに。",
+      "choices": [
+        "I wish I can eat lunch.",
+        "I wish I could eat lunch.",
+        "I wish I am eat lunch.",
+        "I wish I will eat lunch."
+      ],
+      "answerIndex": 1,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_090",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) sing a song.",
+      "choices": [
+        "can",
+        "could"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_091",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) sing a song.",
+      "choices": [
+        "am",
+        "will",
+        "can",
+        "could"
+      ],
+      "answerIndex": 3,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_092",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：歌を歌うことができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] sing a song.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_093",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：歌を歌うことができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "sing",
+          "a song"
+        ]
+      },
+      "explanation": "I wish I could sing a song.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_094",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "歌を歌うことができればいいのに。",
+      "choices": [
+        "I wish I could sing a song.",
+        "I wish I am sing a song.",
+        "I wish I will sing a song.",
+        "I wish I can sing a song."
+      ],
+      "answerIndex": 0,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_095",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) run in the park.",
+      "choices": [
+        "can",
+        "could"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_096",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) run in the park.",
+      "choices": [
+        "will",
+        "can",
+        "could",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_097",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：公園で走ることができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] run in the park.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_098",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：公園で走ることができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "run",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "I wish I could run in the park.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_099",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "公園で走ることができればいいのに。",
+      "choices": [
+        "I wish I can run in the park.",
+        "I wish I am run in the park.",
+        "I wish I could run in the park.",
+        "I wish I will run in the park."
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_100",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would write a letter every day.",
+      "choices": [
+        "am",
+        "were"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_101",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would write a letter every day.",
+      "choices": [
+        "am",
+        "was being",
+        "were",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_102",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日手紙を書くだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would write a letter every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_103",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日手紙を書くだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "write",
+          "a letter",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would write a letter every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_104",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日手紙を書くだろうに。",
+      "choices": [
+        "If I be rich, I would write a letter every day.",
+        "If I were rich, I would write a letter every day.",
+        "If I am rich, I would write a letter every day.",
+        "If I was being rich, I would write a letter every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_105",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) cook dinner.",
+      "choices": [
+        "will",
+        "would"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_106",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) cook dinner.",
+      "choices": [
+        "will",
+        "would",
+        "can",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_107",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、夕食を作るのに。",
+      "cloze": {
+        "text": "If I had time, I [1] cook dinner.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_108",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、夕食を作るのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "cook",
+          "dinner"
+        ]
+      },
+      "explanation": "If I had time, I would cook dinner.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_109",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、夕食を作るのに。",
+      "choices": [
+        "If I had time, I can cook dinner.",
+        "If I had time, I would cook dinner.",
+        "If I had time, I will cook dinner.",
+        "If I had time, I am cook dinner."
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_110",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) cook dinner.",
+      "choices": [
+        "could",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_111",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) cook dinner.",
+      "choices": [
+        "can",
+        "am",
+        "will",
+        "could"
+      ],
+      "answerIndex": 3,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_112",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：夕食を作ることができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] cook dinner.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_113",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：夕食を作ることができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "cook",
+          "dinner"
+        ]
+      },
+      "explanation": "I wish I could cook dinner.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_114",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "夕食を作ることができればいいのに。",
+      "choices": [
+        "I wish I could cook dinner.",
+        "I wish I will cook dinner.",
+        "I wish I can cook dinner.",
+        "I wish I am cook dinner."
+      ],
+      "answerIndex": 0,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_115",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would draw a picture every day.",
+      "choices": [
+        "am",
+        "were"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_116",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would draw a picture every day.",
+      "choices": [
+        "was being",
+        "be",
+        "were",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_117",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日絵をかくだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would draw a picture every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_118",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日絵をかくだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "draw",
+          "a picture",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would draw a picture every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_119",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日絵をかくだろうに。",
+      "choices": [
+        "If I be rich, I would draw a picture every day.",
+        "If I am rich, I would draw a picture every day.",
+        "If I were rich, I would draw a picture every day.",
+        "If I was being rich, I would draw a picture every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_120",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) draw a picture.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_121",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) draw a picture.",
+      "choices": [
+        "am",
+        "will",
+        "would",
+        "can"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_122",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、絵をかくのに。",
+      "cloze": {
+        "text": "If I had time, I [1] draw a picture.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_123",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、絵をかくのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "draw",
+          "a picture"
+        ]
+      },
+      "explanation": "If I had time, I would draw a picture.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_124",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、絵をかくのに。",
+      "choices": [
+        "If I had time, I can draw a picture.",
+        "If I had time, I am draw a picture.",
+        "If I had time, I will draw a picture.",
+        "If I had time, I would draw a picture."
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_125",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) use a computer.",
+      "choices": [
+        "could",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_126",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) use a computer.",
+      "choices": [
+        "am",
+        "can",
+        "will",
+        "could"
+      ],
+      "answerIndex": 3,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_127",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：コンピューターを使うことができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] use a computer.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_128",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：コンピューターを使うことができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "I wish I could use a computer.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_129",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "コンピューターを使うことができればいいのに。",
+      "choices": [
+        "I wish I can use a computer.",
+        "I wish I could use a computer.",
+        "I wish I will use a computer.",
+        "I wish I am use a computer."
+      ],
+      "answerIndex": 1,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_130",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would sing a song every day.",
+      "choices": [
+        "am",
+        "were"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_131",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would sing a song every day.",
+      "choices": [
+        "were",
+        "was being",
+        "be",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_132",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日歌を歌うだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would sing a song every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_133",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日歌を歌うだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "sing",
+          "a song",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would sing a song every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_134",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日歌を歌うだろうに。",
+      "choices": [
+        "If I was being rich, I would sing a song every day.",
+        "If I were rich, I would sing a song every day.",
+        "If I am rich, I would sing a song every day.",
+        "If I be rich, I would sing a song every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_135",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would use a computer every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_136",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would use a computer every day.",
+      "choices": [
+        "were",
+        "am",
+        "be",
+        "was being"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_137",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日コンピューターを使うだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would use a computer every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_138",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日コンピューターを使うだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "use",
+          "a computer",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would use a computer every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_139",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日コンピューターを使うだろうに。",
+      "choices": [
+        "If I be rich, I would use a computer every day.",
+        "If I am rich, I would use a computer every day.",
+        "If I were rich, I would use a computer every day.",
+        "If I was being rich, I would use a computer every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_140",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would read a book every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_141",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would read a book every day.",
+      "choices": [
+        "was being",
+        "be",
+        "were",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_142",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日本を読むだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would read a book every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_143",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日本を読むだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "read",
+          "a book",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would read a book every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_144",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日本を読むだろうに。",
+      "choices": [
+        "If I were rich, I would read a book every day.",
+        "If I was being rich, I would read a book every day.",
+        "If I be rich, I would read a book every day.",
+        "If I am rich, I would read a book every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_145",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would buy a bag every day.",
+      "choices": [
+        "am",
+        "were"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_146",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would buy a bag every day.",
+      "choices": [
+        "were",
+        "be",
+        "was being",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_147",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日かばんを買うだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would buy a bag every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_148",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日かばんを買うだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "buy",
+          "a bag",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would buy a bag every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_149",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日かばんを買うだろうに。",
+      "choices": [
+        "If I was being rich, I would buy a bag every day.",
+        "If I be rich, I would buy a bag every day.",
+        "If I am rich, I would buy a bag every day.",
+        "If I were rich, I would buy a bag every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_150",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) wash the dishes.",
+      "choices": [
+        "could",
+        "can"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_151",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) wash the dishes.",
+      "choices": [
+        "will",
+        "could",
+        "can",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_152",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：皿を洗うことができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] wash the dishes.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_153",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：皿を洗うことができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "I wish I could wash the dishes.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_154",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "皿を洗うことができればいいのに。",
+      "choices": [
+        "I wish I will wash the dishes.",
+        "I wish I can wash the dishes.",
+        "I wish I am wash the dishes.",
+        "I wish I could wash the dishes."
+      ],
+      "answerIndex": 3,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_155",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) listen to music.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_156",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) listen to music.",
+      "choices": [
+        "am",
+        "can",
+        "will",
+        "would"
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_157",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、音楽を聞くのに。",
+      "cloze": {
+        "text": "If I had time, I [1] listen to music.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_158",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、音楽を聞くのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "listen",
+          "to music"
+        ]
+      },
+      "explanation": "If I had time, I would listen to music.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_159",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、音楽を聞くのに。",
+      "choices": [
+        "If I had time, I would listen to music.",
+        "If I had time, I am listen to music.",
+        "If I had time, I can listen to music.",
+        "If I had time, I will listen to music."
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_160",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) listen to music.",
+      "choices": [
+        "can",
+        "could"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_161",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) listen to music.",
+      "choices": [
+        "am",
+        "could",
+        "can",
+        "will"
+      ],
+      "answerIndex": 1,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_162",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：音楽を聞くことができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] listen to music.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_163",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：音楽を聞くことができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "listen",
+          "to music"
+        ]
+      },
+      "explanation": "I wish I could listen to music.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_164",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "音楽を聞くことができればいいのに。",
+      "choices": [
+        "I wish I will listen to music.",
+        "I wish I am listen to music.",
+        "I wish I can listen to music.",
+        "I wish I could listen to music."
+      ],
+      "answerIndex": 3,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_165",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would go to the library every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_166",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would go to the library every day.",
+      "choices": [
+        "am",
+        "be",
+        "were",
+        "was being"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_167",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日図書館に行くだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would go to the library every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_168",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日図書館に行くだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would go",
+          "to the",
+          "library",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would go to the library every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_169",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日図書館に行くだろうに。",
+      "choices": [
+        "If I am rich, I would go to the library every day.",
+        "If I was being rich, I would go to the library every day.",
+        "If I be rich, I would go to the library every day.",
+        "If I were rich, I would go to the library every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_170",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) read a book.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_171",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) read a book.",
+      "choices": [
+        "would",
+        "can",
+        "will",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_172",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、本を読むのに。",
+      "cloze": {
+        "text": "If I had time, I [1] read a book.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_173",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、本を読むのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "read",
+          "a book"
+        ]
+      },
+      "explanation": "If I had time, I would read a book.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_174",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、本を読むのに。",
+      "choices": [
+        "If I had time, I will read a book.",
+        "If I had time, I would read a book.",
+        "If I had time, I can read a book.",
+        "If I had time, I am read a book."
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_175",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) swim in the river.",
+      "choices": [
+        "will",
+        "would"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_176",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) swim in the river.",
+      "choices": [
+        "would",
+        "will",
+        "am",
+        "can"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_177",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、川で泳ぐのに。",
+      "cloze": {
+        "text": "If I had time, I [1] swim in the river.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_178",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、川で泳ぐのに。",
+      "order": {
+        "items": [
+          "If I",
+          "had",
+          "time,",
+          "I",
+          "would",
+          "swim",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "If I had time, I would swim in the river.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_179",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、川で泳ぐのに。",
+      "choices": [
+        "If I had time, I am swim in the river.",
+        "If I had time, I would swim in the river.",
+        "If I had time, I can swim in the river.",
+        "If I had time, I will swim in the river."
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_180",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would visit Kyoto every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_181",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would visit Kyoto every day.",
+      "choices": [
+        "be",
+        "were",
+        "was being",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_182",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日京都を訪れるだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would visit Kyoto every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_183",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日京都を訪れるだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "visit",
+          "Kyoto",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would visit Kyoto every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_184",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日京都を訪れるだろうに。",
+      "choices": [
+        "If I am rich, I would visit Kyoto every day.",
+        "If I be rich, I would visit Kyoto every day.",
+        "If I were rich, I would visit Kyoto every day.",
+        "If I was being rich, I would visit Kyoto every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_185",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would study English every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_186",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would study English every day.",
+      "choices": [
+        "be",
+        "were",
+        "was being",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_187",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日英語を勉強するだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would study English every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_188",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日英語を勉強するだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "study",
+          "English",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would study English every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_189",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日英語を勉強するだろうに。",
+      "choices": [
+        "If I was being rich, I would study English every day.",
+        "If I be rich, I would study English every day.",
+        "If I were rich, I would study English every day.",
+        "If I am rich, I would study English every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_190",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) practice the piano.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_191",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) practice the piano.",
+      "choices": [
+        "would",
+        "am",
+        "can",
+        "will"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_192",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、ピアノを練習するのに。",
+      "cloze": {
+        "text": "If I had time, I [1] practice the piano.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_193",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、ピアノを練習するのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "If I had time, I would practice the piano.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_194",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、ピアノを練習するのに。",
+      "choices": [
+        "If I had time, I would practice the piano.",
+        "If I had time, I am practice the piano.",
+        "If I had time, I can practice the piano.",
+        "If I had time, I will practice the piano."
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_195",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) take pictures.",
+      "choices": [
+        "will",
+        "would"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_196",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) take pictures.",
+      "choices": [
+        "am",
+        "can",
+        "would",
+        "will"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_197",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、写真をとるのに。",
+      "cloze": {
+        "text": "If I had time, I [1] take pictures.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_198",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、写真をとるのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "take",
+          "pictures"
+        ]
+      },
+      "explanation": "If I had time, I would take pictures.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_199",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、写真をとるのに。",
+      "choices": [
+        "If I had time, I can take pictures.",
+        "If I had time, I am take pictures.",
+        "If I had time, I will take pictures.",
+        "If I had time, I would take pictures."
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_200",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) write a letter.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_201",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) write a letter.",
+      "choices": [
+        "can",
+        "would",
+        "will",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_202",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、手紙を書くのに。",
+      "cloze": {
+        "text": "If I had time, I [1] write a letter.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_203",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、手紙を書くのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "write",
+          "a letter"
+        ]
+      },
+      "explanation": "If I had time, I would write a letter.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_204",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、手紙を書くのに。",
+      "choices": [
+        "If I had time, I can write a letter.",
+        "If I had time, I would write a letter.",
+        "If I had time, I am write a letter.",
+        "If I had time, I will write a letter."
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_205",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) sing a song.",
+      "choices": [
+        "will",
+        "would"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_206",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) sing a song.",
+      "choices": [
+        "can",
+        "am",
+        "would",
+        "will"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_207",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、歌を歌うのに。",
+      "cloze": {
+        "text": "If I had time, I [1] sing a song.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_208",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、歌を歌うのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "sing",
+          "a song"
+        ]
+      },
+      "explanation": "If I had time, I would sing a song.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_209",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、歌を歌うのに。",
+      "choices": [
+        "If I had time, I can sing a song.",
+        "If I had time, I am sing a song.",
+        "If I had time, I would sing a song.",
+        "If I had time, I will sing a song."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_210",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would take pictures every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_211",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would take pictures every day.",
+      "choices": [
+        "am",
+        "be",
+        "was being",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_212",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日写真をとるだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would take pictures every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_213",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日写真をとるだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "take",
+          "pictures",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would take pictures every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_214",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日写真をとるだろうに。",
+      "choices": [
+        "If I were rich, I would take pictures every day.",
+        "If I was being rich, I would take pictures every day.",
+        "If I am rich, I would take pictures every day.",
+        "If I be rich, I would take pictures every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_215",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wish I (   ) study English.",
+      "choices": [
+        "can",
+        "could"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_216",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wish I (   ) study English.",
+      "choices": [
+        "can",
+        "will",
+        "am",
+        "could"
+      ],
+      "answerIndex": 3,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_217",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：英語を勉強することができればいいのに。",
+      "cloze": {
+        "text": "I wish I [1] study English.",
+        "blanks": [
+          [
+            "could",
+            "Could"
+          ]
+        ]
+      },
+      "explanation": "答え：could。I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_218",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：英語を勉強することができればいいのに。",
+      "order": {
+        "items": [
+          "I wish",
+          "I",
+          "could",
+          "study",
+          "English"
+        ]
+      },
+      "explanation": "I wish I could study English.　I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_219",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "英語を勉強することができればいいのに。",
+      "choices": [
+        "I wish I am study English.",
+        "I wish I can study English.",
+        "I wish I could study English.",
+        "I wish I will study English."
+      ],
+      "answerIndex": 2,
+      "explanation": "I wish + 仮定法過去で「〜ならいいのに」。can は could にする。",
+      "id": "english_gd_subj_220",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would run in the park every day.",
+      "choices": [
+        "am",
+        "were"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_221",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would run in the park every day.",
+      "choices": [
+        "am",
+        "was being",
+        "were",
+        "be"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_222",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日公園で走るだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would run in the park every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_223",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日公園で走るだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "run in",
+          "the park",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would run in the park every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_224",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日公園で走るだろうに。",
+      "choices": [
+        "If I was being rich, I would run in the park every day.",
+        "If I am rich, I would run in the park every day.",
+        "If I be rich, I would run in the park every day.",
+        "If I were rich, I would run in the park every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_225",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would clean the room every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_226",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would clean the room every day.",
+      "choices": [
+        "am",
+        "be",
+        "was being",
+        "were"
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_227",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日部屋をそうじするだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would clean the room every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_228",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日部屋をそうじするだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "clean",
+          "the room",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would clean the room every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_229",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日部屋をそうじするだろうに。",
+      "choices": [
+        "If I be rich, I would clean the room every day.",
+        "If I am rich, I would clean the room every day.",
+        "If I were rich, I would clean the room every day.",
+        "If I was being rich, I would clean the room every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_230",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) visit Kyoto.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_231",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) visit Kyoto.",
+      "choices": [
+        "am",
+        "would",
+        "will",
+        "can"
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_232",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、京都を訪れるのに。",
+      "cloze": {
+        "text": "If I had time, I [1] visit Kyoto.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_233",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、京都を訪れるのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "visit",
+          "Kyoto"
+        ]
+      },
+      "explanation": "If I had time, I would visit Kyoto.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_234",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、京都を訪れるのに。",
+      "choices": [
+        "If I had time, I would visit Kyoto.",
+        "If I had time, I will visit Kyoto.",
+        "If I had time, I am visit Kyoto.",
+        "If I had time, I can visit Kyoto."
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_235",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I (   ) rich, I would listen to music every day.",
+      "choices": [
+        "were",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_236",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I (   ) rich, I would listen to music every day.",
+      "choices": [
+        "be",
+        "were",
+        "am",
+        "was being"
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_237",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし私がお金持ちなら、毎日音楽を聞くだろうに。",
+      "cloze": {
+        "text": "If I [1] rich, I would listen to music every day.",
+        "blanks": [
+          [
+            "were",
+            "Were"
+          ]
+        ]
+      },
+      "explanation": "答え：were。仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_238",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし私がお金持ちなら、毎日音楽を聞くだろうに。",
+      "order": {
+        "items": [
+          "If I",
+          "were",
+          "rich, I",
+          "would",
+          "listen",
+          "to music",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "If I were rich, I would listen to music every day.　仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_239",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし私がお金持ちなら、毎日音楽を聞くだろうに。",
+      "choices": [
+        "If I be rich, I would listen to music every day.",
+        "If I was being rich, I would listen to music every day.",
+        "If I were rich, I would listen to music every day.",
+        "If I am rich, I would listen to music every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去：現在の事実と違うことは if + 過去形。be動詞は主語にかかわらず were がふつう。",
+      "id": "english_gd_subj_240",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) clean the room.",
+      "choices": [
+        "would",
+        "will"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_241",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) clean the room.",
+      "choices": [
+        "would",
+        "am",
+        "can",
+        "will"
+      ],
+      "answerIndex": 0,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_242",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、部屋をそうじするのに。",
+      "cloze": {
+        "text": "If I had time, I [1] clean the room.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_243",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、部屋をそうじするのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "clean",
+          "the room"
+        ]
+      },
+      "explanation": "If I had time, I would clean the room.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_244",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、部屋をそうじするのに。",
+      "choices": [
+        "If I had time, I am clean the room.",
+        "If I had time, I will clean the room.",
+        "If I had time, I can clean the room.",
+        "If I had time, I would clean the room."
+      ],
+      "answerIndex": 3,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_245",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "If I had time, I (   ) wash the dishes.",
+      "choices": [
+        "will",
+        "would"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_246",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "If I had time, I (   ) wash the dishes.",
+      "choices": [
+        "will",
+        "am",
+        "would",
+        "can"
+      ],
+      "answerIndex": 2,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_247",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：もし時間があれば、皿を洗うのに。",
+      "cloze": {
+        "text": "If I had time, I [1] wash the dishes.",
+        "blanks": [
+          [
+            "would",
+            "Would"
+          ]
+        ]
+      },
+      "explanation": "答え：would。仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_248",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：もし時間があれば、皿を洗うのに。",
+      "order": {
+        "items": [
+          "If",
+          "I had",
+          "time,",
+          "I",
+          "would",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "If I had time, I would wash the dishes.　仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_249",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "もし時間があれば、皿を洗うのに。",
+      "choices": [
+        "If I had time, I can wash the dishes.",
+        "If I had time, I would wash the dishes.",
+        "If I had time, I am wash the dishes.",
+        "If I had time, I will wash the dishes."
+      ],
+      "answerIndex": 1,
+      "explanation": "仮定法過去の文の後半は would（could / might）+ 原形。",
+      "id": "english_gd_subj_250",
+      "unit": "english.eng.grammar.subjunctive.past",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "setId": "science_gd_conserv",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "高さ 0.8 m から物体を静かに落とした。地面に着く直前の速さは何 m/s か（g = 9.8 m/s²、空気抵抗なし）。",
+      "numeric": {
+        "value": 3.9598,
+        "tolerance": 0.039598001,
+        "unit": "m/s"
+      },
+      "explanation": "mgh = ½mv² より v = √(2gh) = √(2×9.8×0.8) ≒ 4.0。",
+      "id": "science_gd_conserv_001",
+      "unit": "science.physics.mechanics.energy.conservation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "高さ 4.9 m から物体を静かに落とした。地面に着く直前の速さは何 m/s か（g = 9.8 m/s²、空気抵抗なし）。",
+      "numeric": {
+        "value": 9.8,
+        "tolerance": 0.098000001,
+        "unit": "m/s"
+      },
+      "explanation": "mgh = ½mv² より v = √(2gh) = √(2×9.8×4.9) ≒ 9.8。",
+      "id": "science_gd_conserv_002",
+      "unit": "science.physics.mechanics.energy.conservation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "高さ 40 m から物体を静かに落とした。地面に着く直前の速さは何 m/s か（g = 9.8 m/s²、空気抵抗なし）。",
+      "numeric": {
+        "value": 28.0,
+        "tolerance": 0.28000000100000005,
+        "unit": "m/s"
+      },
+      "explanation": "mgh = ½mv² より v = √(2gh) = √(2×9.8×40) ≒ 28.0。",
+      "id": "science_gd_conserv_003",
+      "unit": "science.physics.mechanics.energy.conservation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "高さ 10 m から物体を静かに落とした。地面に着く直前の速さは何 m/s か（g = 9.8 m/s²、空気抵抗なし）。",
+      "numeric": {
+        "value": 14.0,
+        "tolerance": 0.140000001,
+        "unit": "m/s"
+      },
+      "explanation": "mgh = ½mv² より v = √(2gh) = √(2×9.8×10) ≒ 14.0。",
+      "id": "science_gd_conserv_004",
+      "unit": "science.physics.mechanics.energy.conservation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "高さ 1.6 m から物体を静かに落とした。地面に着く直前の速さは何 m/s か（g = 9.8 m/s²、空気抵抗なし）。",
+      "numeric": {
+        "value": 5.6,
+        "tolerance": 0.056000000999999994,
+        "unit": "m/s"
+      },
+      "explanation": "mgh = ½mv² より v = √(2gh) = √(2×9.8×1.6) ≒ 5.6。",
+      "id": "science_gd_conserv_005",
+      "unit": "science.physics.mechanics.energy.conservation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "高さ 3.6 m から物体を静かに落とした。地面に着く直前の速さは何 m/s か（g = 9.8 m/s²、空気抵抗なし）。",
+      "numeric": {
+        "value": 8.4,
+        "tolerance": 0.084000001,
+        "unit": "m/s"
+      },
+      "explanation": "mgh = ½mv² より v = √(2gh) = √(2×9.8×3.6) ≒ 8.4。",
+      "id": "science_gd_conserv_006",
+      "unit": "science.physics.mechanics.energy.conservation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "高さ 2.5 m から物体を静かに落とした。地面に着く直前の速さは何 m/s か（g = 9.8 m/s²、空気抵抗なし）。",
+      "numeric": {
+        "value": 7.0,
+        "tolerance": 0.070000001,
+        "unit": "m/s"
+      },
+      "explanation": "mgh = ½mv² より v = √(2gh) = √(2×9.8×2.5) ≒ 7.0。",
+      "id": "science_gd_conserv_007",
+      "unit": "science.physics.mechanics.energy.conservation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "高さ 20 m から物体を静かに落とした。地面に着く直前の速さは何 m/s か（g = 9.8 m/s²、空気抵抗なし）。",
+      "numeric": {
+        "value": 19.799,
+        "tolerance": 0.197990001,
+        "unit": "m/s"
+      },
+      "explanation": "mgh = ½mv² より v = √(2gh) = √(2×9.8×20) ≒ 19.8。",
+      "id": "science_gd_conserv_008",
+      "unit": "science.physics.mechanics.energy.conservation",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

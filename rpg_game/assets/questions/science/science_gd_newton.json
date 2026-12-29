@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_newton",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "質量 9 kg の物体に加速度 1 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 9.0,
+        "tolerance": 0.090000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 9×1 = 9。",
+      "id": "science_gd_newton_001",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 2 kg の物体に加速度 5 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 2×5 = 10。",
+      "id": "science_gd_newton_002",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 11 kg の物体に加速度 6 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 66.0,
+        "tolerance": 0.660000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 11×6 = 66。",
+      "id": "science_gd_newton_003",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg の物体に加速度 4 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 20.0,
+        "tolerance": 0.200000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 5×4 = 20。",
+      "id": "science_gd_newton_004",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 7 kg の物体に 21 N の力を加えた。加速度は何 m/s² か。",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "m/s²"
+      },
+      "explanation": "a = F/m = 21/7 = 3。",
+      "id": "science_gd_newton_005",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 15 kg の物体に加速度 1 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 15.0,
+        "tolerance": 0.150000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 15×1 = 15。",
+      "id": "science_gd_newton_006",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg の物体に加速度 3 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 15.0,
+        "tolerance": 0.150000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 5×3 = 15。",
+      "id": "science_gd_newton_007",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 19 kg の物体に加速度 5 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 95.0,
+        "tolerance": 0.950000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 19×5 = 95。",
+      "id": "science_gd_newton_008",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 6 kg の物体に 18 N の力を加えた。加速度は何 m/s² か。",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "m/s²"
+      },
+      "explanation": "a = F/m = 18/6 = 3。",
+      "id": "science_gd_newton_009",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 20 kg の物体に加速度 5 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 20×5 = 100。",
+      "id": "science_gd_newton_010",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 7 kg の物体に加速度 5 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 35.0,
+        "tolerance": 0.35000000100000006,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 7×5 = 35。",
+      "id": "science_gd_newton_011",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 2 kg の物体に加速度 2 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 2×2 = 4。",
+      "id": "science_gd_newton_012",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 8 kg の物体に 48 N の力を加えた。加速度は何 m/s² か。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "m/s²"
+      },
+      "explanation": "a = F/m = 48/8 = 6。",
+      "id": "science_gd_newton_013",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 14 kg の物体に加速度 3 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 42.0,
+        "tolerance": 0.420000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 14×3 = 42。",
+      "id": "science_gd_newton_014",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 6 kg の物体に 12 N の力を加えた。加速度は何 m/s² か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "m/s²"
+      },
+      "explanation": "a = F/m = 12/6 = 2。",
+      "id": "science_gd_newton_015",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 2 kg の物体に加速度 1 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 2×1 = 2。",
+      "id": "science_gd_newton_016",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 15 kg の物体に 15 N の力を加えた。加速度は何 m/s² か。",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "m/s²"
+      },
+      "explanation": "a = F/m = 15/15 = 1。",
+      "id": "science_gd_newton_017",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 14 kg の物体に 28 N の力を加えた。加速度は何 m/s² か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "m/s²"
+      },
+      "explanation": "a = F/m = 28/14 = 2。",
+      "id": "science_gd_newton_018",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg の物体に加速度 1 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 4×1 = 4。",
+      "id": "science_gd_newton_019",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 19 kg の物体に加速度 3 m/s² を生じさせる力は何 N か。",
+      "numeric": {
+        "value": 57.0,
+        "tolerance": 0.570000001,
+        "unit": "N"
+      },
+      "explanation": "F = ma = 19×3 = 57。",
+      "id": "science_gd_newton_020",
+      "unit": "science.physics.mechanics.newton.equation",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

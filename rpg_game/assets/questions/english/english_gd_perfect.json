@@ -1,0 +1,3846 @@
+{
+  "setId": "english_gd_perfect",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) already spoken English.",
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が I なので have。",
+      "id": "english_gd_perfect_001",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) already spoken English.",
+      "choices": [
+        "is",
+        "has",
+        "have",
+        "did"
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が I なので have。",
+      "id": "english_gd_perfect_002",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私はもう英語を話した。",
+      "cloze": {
+        "text": "I [1] already spoken English.",
+        "blanks": [
+          [
+            "have",
+            "Have"
+          ]
+        ]
+      },
+      "explanation": "答え：have。完了の現在完了は have / has + 過去分詞。主語が I なので have。",
+      "id": "english_gd_perfect_003",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私はもう英語を話した。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "already",
+          "spoken",
+          "English"
+        ]
+      },
+      "explanation": "I have already spoken English.　完了の現在完了は have / has + 過去分詞。主語が I なので have。",
+      "id": "english_gd_perfect_004",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私はもう英語を話した。",
+      "choices": [
+        "I have already spoken English.",
+        "I is already spoken English.",
+        "I did already spoken English.",
+        "I has already spoken English."
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が I なので have。",
+      "id": "english_gd_perfect_005",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) already seen a movie.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_006",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) already seen a movie.",
+      "choices": [
+        "have",
+        "did",
+        "is",
+        "has"
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_007",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはもう映画を見た。",
+      "cloze": {
+        "text": "Tom and Ken [1] already seen a movie.",
+        "blanks": [
+          [
+            "have",
+            "Have"
+          ]
+        ]
+      },
+      "explanation": "答え：have。完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_008",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはもう映画を見た。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "have",
+          "already",
+          "seen",
+          "a movie"
+        ]
+      },
+      "explanation": "Tom and Ken have already seen a movie.　完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_009",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはもう映画を見た。",
+      "choices": [
+        "Tom and Ken have already seen a movie.",
+        "Tom and Ken did already seen a movie.",
+        "Tom and Ken has already seen a movie.",
+        "Tom and Ken is already seen a movie."
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_010",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken have never (   ) a computer.",
+      "choices": [
+        "use",
+        "used"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_011",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken have never (   ) a computer.",
+      "choices": [
+        "uses",
+        "used",
+        "using",
+        "use"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_012",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは一度もコンピューターを使ったことがない。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "have",
+          "never",
+          "used",
+          "a computer"
+        ]
+      },
+      "explanation": "Tom and Ken have never used a computer.　経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_014",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは一度もコンピューターを使ったことがない。",
+      "choices": [
+        "Tom and Ken have never used a computer.",
+        "Tom and Ken have never use a computer.",
+        "Tom and Ken have never uses a computer.",
+        "Tom and Ken have never using a computer."
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_015",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken have never used a computer.",
+      "choices": [
+        "トムとケンは一度もコンピューターを使うつもりはない。",
+        "トムとケンは昨日コンピューターを使った。",
+        "トムとケンは一度もコンピューターを使ったことがない。",
+        "トムとケンはまだコンピューターを使っていない。"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_016",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) already taken pictures.",
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_017",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) already taken pictures.",
+      "choices": [
+        "have",
+        "did",
+        "is",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_018",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはもう写真をとった。",
+      "cloze": {
+        "text": "Ken [1] already taken pictures.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_019",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはもう写真をとった。",
+      "order": {
+        "items": [
+          "Ken",
+          "has",
+          "already",
+          "taken",
+          "pictures"
+        ]
+      },
+      "explanation": "Ken has already taken pictures.　完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_020",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはもう写真をとった。",
+      "choices": [
+        "Ken has already taken pictures.",
+        "Ken is already taken pictures.",
+        "Ken did already taken pictures.",
+        "Ken have already taken pictures."
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_021",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She has never (   ) Kyoto.",
+      "choices": [
+        "visit",
+        "visited"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_022",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She has never (   ) Kyoto.",
+      "choices": [
+        "visit",
+        "visiting",
+        "visited",
+        "visits"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_023",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は一度も京都を訪れたことがない。",
+      "order": {
+        "items": [
+          "She",
+          "has",
+          "never",
+          "visited",
+          "Kyoto"
+        ]
+      },
+      "explanation": "She has never visited Kyoto.　経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_025",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は一度も京都を訪れたことがない。",
+      "choices": [
+        "She has never visited Kyoto.",
+        "She has never visit Kyoto.",
+        "She has never visits Kyoto.",
+        "She has never visiting Kyoto."
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_026",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She has never visited Kyoto.",
+      "choices": [
+        "彼女は昨日京都を訪れた。",
+        "彼女は一度も京都を訪れたことがない。",
+        "彼女はまだ京都を訪れていない。",
+        "彼女は一度も京都を訪れるつもりはない。"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_027",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have never (   ) the dishes.",
+      "choices": [
+        "wash",
+        "washed"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。wash の過去分詞は washed。",
+      "id": "english_gd_perfect_028",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have never (   ) the dishes.",
+      "choices": [
+        "washed",
+        "washes",
+        "washing",
+        "wash"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。wash の過去分詞は washed。",
+      "id": "english_gd_perfect_029",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は一度も皿を洗ったことがない。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "never",
+          "washed",
+          "the dishes"
+        ]
+      },
+      "explanation": "I have never washed the dishes.　経験の現在完了は have / has + 過去分詞。wash の過去分詞は washed。",
+      "id": "english_gd_perfect_031",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は一度も皿を洗ったことがない。",
+      "choices": [
+        "I have never wash the dishes.",
+        "I have never washes the dishes.",
+        "I have never washing the dishes.",
+        "I have never washed the dishes."
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。wash の過去分詞は washed。",
+      "id": "english_gd_perfect_032",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I have never washed the dishes.",
+      "choices": [
+        "私は一度も皿を洗うつもりはない。",
+        "私はまだ皿を洗っていない。",
+        "私は昨日皿を洗った。",
+        "私は一度も皿を洗ったことがない。"
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。wash の過去分詞は washed。",
+      "id": "english_gd_perfect_033",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki has never (   ) English.",
+      "choices": [
+        "spoken",
+        "speak"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。speak の過去分詞は spoken。",
+      "id": "english_gd_perfect_034",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki has never (   ) English.",
+      "choices": [
+        "spoken",
+        "speaks",
+        "spoke",
+        "speak"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。speak の過去分詞は spoken。",
+      "id": "english_gd_perfect_035",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは一度も英語を話したことがない。",
+      "order": {
+        "items": [
+          "Yuki",
+          "has",
+          "never",
+          "spoken",
+          "English"
+        ]
+      },
+      "explanation": "Yuki has never spoken English.　経験の現在完了は have / has + 過去分詞。speak の過去分詞は spoken。",
+      "id": "english_gd_perfect_037",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは一度も英語を話したことがない。",
+      "choices": [
+        "Yuki has never speak English.",
+        "Yuki has never spoke English.",
+        "Yuki has never speaks English.",
+        "Yuki has never spoken English."
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。speak の過去分詞は spoken。",
+      "id": "english_gd_perfect_038",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki has never spoken English.",
+      "choices": [
+        "ユキは一度も英語を話したことがない。",
+        "ユキは昨日英語を話した。",
+        "ユキはまだ英語を話していない。",
+        "ユキは一度も英語を話すつもりはない。"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。speak の過去分詞は spoken。",
+      "id": "english_gd_perfect_039",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) already played tennis.",
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_040",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) already played tennis.",
+      "choices": [
+        "has",
+        "is",
+        "did",
+        "have"
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_041",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはもうテニスをした。",
+      "cloze": {
+        "text": "Ken [1] already played tennis.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_042",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはもうテニスをした。",
+      "order": {
+        "items": [
+          "Ken",
+          "has",
+          "already",
+          "played",
+          "tennis"
+        ]
+      },
+      "explanation": "Ken has already played tennis.　完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_043",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはもうテニスをした。",
+      "choices": [
+        "Ken did already played tennis.",
+        "Ken have already played tennis.",
+        "Ken has already played tennis.",
+        "Ken is already played tennis."
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_044",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken has never (   ) English.",
+      "choices": [
+        "study",
+        "studied"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_045",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken has never (   ) English.",
+      "choices": [
+        "studying",
+        "studied",
+        "studies",
+        "study"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_046",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは一度も英語を勉強したことがない。",
+      "order": {
+        "items": [
+          "Ken",
+          "has",
+          "never",
+          "studied",
+          "English"
+        ]
+      },
+      "explanation": "Ken has never studied English.　経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_048",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは一度も英語を勉強したことがない。",
+      "choices": [
+        "Ken has never studies English.",
+        "Ken has never studied English.",
+        "Ken has never studying English.",
+        "Ken has never study English."
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_049",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken has never studied English.",
+      "choices": [
+        "ケンはまだ英語を勉強していない。",
+        "ケンは一度も英語を勉強したことがない。",
+        "ケンは一度も英語を勉強するつもりはない。",
+        "ケンは昨日英語を勉強した。"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_050",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) already watched TV.",
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_051",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) already watched TV.",
+      "choices": [
+        "have",
+        "has",
+        "did",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_052",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はもうテレビを見た。",
+      "cloze": {
+        "text": "He [1] already watched TV.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_053",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はもうテレビを見た。",
+      "order": {
+        "items": [
+          "He",
+          "has",
+          "already",
+          "watched",
+          "TV"
+        ]
+      },
+      "explanation": "He has already watched TV.　完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_054",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はもうテレビを見た。",
+      "choices": [
+        "He did already watched TV.",
+        "He is already watched TV.",
+        "He have already watched TV.",
+        "He has already watched TV."
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_055",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You have never (   ) milk.",
+      "choices": [
+        "drink",
+        "drunk"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_056",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You have never (   ) milk.",
+      "choices": [
+        "drinks",
+        "drunk",
+        "drank",
+        "drink"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_057",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは一度も牛乳を飲んだことがない。",
+      "order": {
+        "items": [
+          "You",
+          "have",
+          "never",
+          "drunk",
+          "milk"
+        ]
+      },
+      "explanation": "You have never drunk milk.　経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_059",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは一度も牛乳を飲んだことがない。",
+      "choices": [
+        "You have never drunk milk.",
+        "You have never drink milk.",
+        "You have never drank milk.",
+        "You have never drinks milk."
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_060",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You have never drunk milk.",
+      "choices": [
+        "あなたは一度も牛乳を飲むつもりはない。",
+        "あなたは昨日牛乳を飲んだ。",
+        "あなたはまだ牛乳を飲んでいない。",
+        "あなたは一度も牛乳を飲んだことがない。"
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_061",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) already cooked dinner.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_062",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) already cooked dinner.",
+      "choices": [
+        "is",
+        "have",
+        "did",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_063",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキはもう夕食を作った。",
+      "cloze": {
+        "text": "Yuki [1] already cooked dinner.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_064",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはもう夕食を作った。",
+      "order": {
+        "items": [
+          "Yuki",
+          "has",
+          "already",
+          "cooked",
+          "dinner"
+        ]
+      },
+      "explanation": "Yuki has already cooked dinner.　完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_065",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはもう夕食を作った。",
+      "choices": [
+        "Yuki is already cooked dinner.",
+        "Yuki did already cooked dinner.",
+        "Yuki has already cooked dinner.",
+        "Yuki have already cooked dinner."
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_066",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) already cooked dinner.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_067",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) already cooked dinner.",
+      "choices": [
+        "did",
+        "have",
+        "is",
+        "has"
+      ],
+      "answerIndex": 1,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_068",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはもう夕食を作った。",
+      "cloze": {
+        "text": "Tom and Ken [1] already cooked dinner.",
+        "blanks": [
+          [
+            "have",
+            "Have"
+          ]
+        ]
+      },
+      "explanation": "答え：have。完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_069",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはもう夕食を作った。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "have",
+          "already",
+          "cooked",
+          "dinner"
+        ]
+      },
+      "explanation": "Tom and Ken have already cooked dinner.　完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_070",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはもう夕食を作った。",
+      "choices": [
+        "Tom and Ken has already cooked dinner.",
+        "Tom and Ken is already cooked dinner.",
+        "Tom and Ken have already cooked dinner.",
+        "Tom and Ken did already cooked dinner."
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_071",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) already studied English.",
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が My brother なので has。",
+      "id": "english_gd_perfect_072",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) already studied English.",
+      "choices": [
+        "have",
+        "did",
+        "is",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が My brother なので has。",
+      "id": "english_gd_perfect_073",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄はもう英語を勉強した。",
+      "cloze": {
+        "text": "My brother [1] already studied English.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が My brother なので has。",
+      "id": "english_gd_perfect_074",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はもう英語を勉強した。",
+      "order": {
+        "items": [
+          "My brother",
+          "has",
+          "already",
+          "studied",
+          "English"
+        ]
+      },
+      "explanation": "My brother has already studied English.　完了の現在完了は have / has + 過去分詞。主語が My brother なので has。",
+      "id": "english_gd_perfect_075",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はもう英語を勉強した。",
+      "choices": [
+        "My brother is already studied English.",
+        "My brother has already studied English.",
+        "My brother have already studied English.",
+        "My brother did already studied English."
+      ],
+      "answerIndex": 1,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が My brother なので has。",
+      "id": "english_gd_perfect_076",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) already read a book.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_077",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) already read a book.",
+      "choices": [
+        "did",
+        "is",
+        "have",
+        "has"
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_078",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはもう本を読んだ。",
+      "cloze": {
+        "text": "Tom and Ken [1] already read a book.",
+        "blanks": [
+          [
+            "have",
+            "Have"
+          ]
+        ]
+      },
+      "explanation": "答え：have。完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_079",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはもう本を読んだ。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "have",
+          "already",
+          "read",
+          "a book"
+        ]
+      },
+      "explanation": "Tom and Ken have already read a book.　完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_080",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはもう本を読んだ。",
+      "choices": [
+        "Tom and Ken have already read a book.",
+        "Tom and Ken did already read a book.",
+        "Tom and Ken has already read a book.",
+        "Tom and Ken is already read a book."
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_081",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They have never (   ) the teacher.",
+      "choices": [
+        "help",
+        "helped"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_082",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They have never (   ) the teacher.",
+      "choices": [
+        "helps",
+        "help",
+        "helping",
+        "helped"
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_083",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは一度も先生を手伝ったことがない。",
+      "order": {
+        "items": [
+          "They",
+          "have",
+          "never",
+          "helped",
+          "the teacher"
+        ]
+      },
+      "explanation": "They have never helped the teacher.　経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_085",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは一度も先生を手伝ったことがない。",
+      "choices": [
+        "They have never helps the teacher.",
+        "They have never helping the teacher.",
+        "They have never helped the teacher.",
+        "They have never help the teacher."
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_086",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They have never helped the teacher.",
+      "choices": [
+        "彼らは一度も先生を手伝うつもりはない。",
+        "彼らは一度も先生を手伝ったことがない。",
+        "彼らはまだ先生を手伝っていない。",
+        "彼らは昨日先生を手伝った。"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_087",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother has never (   ) milk.",
+      "choices": [
+        "drunk",
+        "drink"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_088",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother has never (   ) milk.",
+      "choices": [
+        "drink",
+        "drank",
+        "drunk",
+        "drinks"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_089",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は一度も牛乳を飲んだことがない。",
+      "order": {
+        "items": [
+          "My brother",
+          "has",
+          "never",
+          "drunk",
+          "milk"
+        ]
+      },
+      "explanation": "My brother has never drunk milk.　経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_091",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は一度も牛乳を飲んだことがない。",
+      "choices": [
+        "My brother has never drank milk.",
+        "My brother has never drink milk.",
+        "My brother has never drunk milk.",
+        "My brother has never drinks milk."
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_092",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother has never drunk milk.",
+      "choices": [
+        "私の兄は昨日牛乳を飲んだ。",
+        "私の兄はまだ牛乳を飲んでいない。",
+        "私の兄は一度も牛乳を飲むつもりはない。",
+        "私の兄は一度も牛乳を飲んだことがない。"
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。drink の過去分詞は drunk。",
+      "id": "english_gd_perfect_093",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She has never (   ) a cake.",
+      "choices": [
+        "make",
+        "made"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。make の過去分詞は made。",
+      "id": "english_gd_perfect_094",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She has never (   ) a cake.",
+      "choices": [
+        "made",
+        "making",
+        "make",
+        "makes"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。make の過去分詞は made。",
+      "id": "english_gd_perfect_095",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は一度もケーキを作ったことがない。",
+      "order": {
+        "items": [
+          "She",
+          "has",
+          "never",
+          "made",
+          "a cake"
+        ]
+      },
+      "explanation": "She has never made a cake.　経験の現在完了は have / has + 過去分詞。make の過去分詞は made。",
+      "id": "english_gd_perfect_097",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は一度もケーキを作ったことがない。",
+      "choices": [
+        "She has never makes a cake.",
+        "She has never making a cake.",
+        "She has never make a cake.",
+        "She has never made a cake."
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。make の過去分詞は made。",
+      "id": "english_gd_perfect_098",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She has never made a cake.",
+      "choices": [
+        "彼女は一度もケーキを作るつもりはない。",
+        "彼女は昨日ケーキを作った。",
+        "彼女はまだケーキを作っていない。",
+        "彼女は一度もケーキを作ったことがない。"
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。make の過去分詞は made。",
+      "id": "english_gd_perfect_099",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She has never (   ) a computer.",
+      "choices": [
+        "used",
+        "use"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_100",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She has never (   ) a computer.",
+      "choices": [
+        "use",
+        "using",
+        "used",
+        "uses"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_101",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は一度もコンピューターを使ったことがない。",
+      "order": {
+        "items": [
+          "She",
+          "has",
+          "never",
+          "used",
+          "a computer"
+        ]
+      },
+      "explanation": "She has never used a computer.　経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_103",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は一度もコンピューターを使ったことがない。",
+      "choices": [
+        "She has never using a computer.",
+        "She has never uses a computer.",
+        "She has never used a computer.",
+        "She has never use a computer."
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_104",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She has never used a computer.",
+      "choices": [
+        "彼女は一度もコンピューターを使ったことがない。",
+        "彼女はまだコンピューターを使っていない。",
+        "彼女は一度もコンピューターを使うつもりはない。",
+        "彼女は昨日コンピューターを使った。"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。use の過去分詞は used。",
+      "id": "english_gd_perfect_105",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother has never (   ) the teacher.",
+      "choices": [
+        "help",
+        "helped"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_106",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother has never (   ) the teacher.",
+      "choices": [
+        "helps",
+        "helping",
+        "helped",
+        "help"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_107",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は一度も先生を手伝ったことがない。",
+      "order": {
+        "items": [
+          "My brother",
+          "has",
+          "never",
+          "helped",
+          "the teacher"
+        ]
+      },
+      "explanation": "My brother has never helped the teacher.　経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_109",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は一度も先生を手伝ったことがない。",
+      "choices": [
+        "My brother has never helps the teacher.",
+        "My brother has never helping the teacher.",
+        "My brother has never helped the teacher.",
+        "My brother has never help the teacher."
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_110",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother has never helped the teacher.",
+      "choices": [
+        "私の兄は昨日先生を手伝った。",
+        "私の兄はまだ先生を手伝っていない。",
+        "私の兄は一度も先生を手伝ったことがない。",
+        "私の兄は一度も先生を手伝うつもりはない。"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_111",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother has never (   ) TV.",
+      "choices": [
+        "watch",
+        "watched"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。watch の過去分詞は watched。",
+      "id": "english_gd_perfect_112",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother has never (   ) TV.",
+      "choices": [
+        "watches",
+        "watching",
+        "watched",
+        "watch"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。watch の過去分詞は watched。",
+      "id": "english_gd_perfect_113",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は一度もテレビを見たことがない。",
+      "order": {
+        "items": [
+          "My brother",
+          "has",
+          "never",
+          "watched",
+          "TV"
+        ]
+      },
+      "explanation": "My brother has never watched TV.　経験の現在完了は have / has + 過去分詞。watch の過去分詞は watched。",
+      "id": "english_gd_perfect_115",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は一度もテレビを見たことがない。",
+      "choices": [
+        "My brother has never watching TV.",
+        "My brother has never watch TV.",
+        "My brother has never watched TV.",
+        "My brother has never watches TV."
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。watch の過去分詞は watched。",
+      "id": "english_gd_perfect_116",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother has never watched TV.",
+      "choices": [
+        "私の兄は一度もテレビを見るつもりはない。",
+        "私の兄はまだテレビを見ていない。",
+        "私の兄は昨日テレビを見た。",
+        "私の兄は一度もテレビを見たことがない。"
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。watch の過去分詞は watched。",
+      "id": "english_gd_perfect_117",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He has never (   ) Kyoto.",
+      "choices": [
+        "visit",
+        "visited"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_118",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He has never (   ) Kyoto.",
+      "choices": [
+        "visits",
+        "visit",
+        "visiting",
+        "visited"
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_119",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は一度も京都を訪れたことがない。",
+      "order": {
+        "items": [
+          "He",
+          "has",
+          "never",
+          "visited",
+          "Kyoto"
+        ]
+      },
+      "explanation": "He has never visited Kyoto.　経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_121",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は一度も京都を訪れたことがない。",
+      "choices": [
+        "He has never visited Kyoto.",
+        "He has never visits Kyoto.",
+        "He has never visiting Kyoto.",
+        "He has never visit Kyoto."
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_122",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He has never visited Kyoto.",
+      "choices": [
+        "彼は昨日京都を訪れた。",
+        "彼は一度も京都を訪れたことがない。",
+        "彼は一度も京都を訪れるつもりはない。",
+        "彼はまだ京都を訪れていない。"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。visit の過去分詞は visited。",
+      "id": "english_gd_perfect_123",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) already used a computer.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_124",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) already used a computer.",
+      "choices": [
+        "has",
+        "did",
+        "is",
+        "have"
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_125",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はもうコンピューターを使った。",
+      "cloze": {
+        "text": "He [1] already used a computer.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_126",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はもうコンピューターを使った。",
+      "order": {
+        "items": [
+          "He",
+          "has",
+          "already",
+          "used",
+          "a computer"
+        ]
+      },
+      "explanation": "He has already used a computer.　完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_127",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はもうコンピューターを使った。",
+      "choices": [
+        "He did already used a computer.",
+        "He is already used a computer.",
+        "He has already used a computer.",
+        "He have already used a computer."
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_128",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) already helped the teacher.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が They なので have。",
+      "id": "english_gd_perfect_129",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) already helped the teacher.",
+      "choices": [
+        "has",
+        "did",
+        "is",
+        "have"
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が They なので have。",
+      "id": "english_gd_perfect_130",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らはもう先生を手伝った。",
+      "cloze": {
+        "text": "They [1] already helped the teacher.",
+        "blanks": [
+          [
+            "have",
+            "Have"
+          ]
+        ]
+      },
+      "explanation": "答え：have。完了の現在完了は have / has + 過去分詞。主語が They なので have。",
+      "id": "english_gd_perfect_131",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはもう先生を手伝った。",
+      "order": {
+        "items": [
+          "They",
+          "have",
+          "already",
+          "helped",
+          "the teacher"
+        ]
+      },
+      "explanation": "They have already helped the teacher.　完了の現在完了は have / has + 過去分詞。主語が They なので have。",
+      "id": "english_gd_perfect_132",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはもう先生を手伝った。",
+      "choices": [
+        "They is already helped the teacher.",
+        "They did already helped the teacher.",
+        "They have already helped the teacher.",
+        "They has already helped the teacher."
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が They なので have。",
+      "id": "english_gd_perfect_133",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They have never (   ) a song.",
+      "choices": [
+        "sung",
+        "sing"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_134",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They have never (   ) a song.",
+      "choices": [
+        "sing",
+        "sung",
+        "sings",
+        "sang"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_135",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは一度も歌を歌ったことがない。",
+      "order": {
+        "items": [
+          "They",
+          "have",
+          "never",
+          "sung",
+          "a song"
+        ]
+      },
+      "explanation": "They have never sung a song.　経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_137",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは一度も歌を歌ったことがない。",
+      "choices": [
+        "They have never sing a song.",
+        "They have never sings a song.",
+        "They have never sang a song.",
+        "They have never sung a song."
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_138",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They have never sung a song.",
+      "choices": [
+        "彼らは昨日歌を歌った。",
+        "彼らは一度も歌を歌うつもりはない。",
+        "彼らは一度も歌を歌ったことがない。",
+        "彼らはまだ歌を歌っていない。"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_139",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You have never (   ) pictures.",
+      "choices": [
+        "take",
+        "taken"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。take の過去分詞は taken。",
+      "id": "english_gd_perfect_140",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You have never (   ) pictures.",
+      "choices": [
+        "take",
+        "takes",
+        "taken",
+        "took"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。take の過去分詞は taken。",
+      "id": "english_gd_perfect_141",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは一度も写真をとったことがない。",
+      "order": {
+        "items": [
+          "You",
+          "have",
+          "never",
+          "taken",
+          "pictures"
+        ]
+      },
+      "explanation": "You have never taken pictures.　経験の現在完了は have / has + 過去分詞。take の過去分詞は taken。",
+      "id": "english_gd_perfect_143",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは一度も写真をとったことがない。",
+      "choices": [
+        "You have never take pictures.",
+        "You have never took pictures.",
+        "You have never takes pictures.",
+        "You have never taken pictures."
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。take の過去分詞は taken。",
+      "id": "english_gd_perfect_144",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You have never taken pictures.",
+      "choices": [
+        "あなたは一度も写真をとったことがない。",
+        "あなたは一度も写真をとるつもりはない。",
+        "あなたは昨日写真をとった。",
+        "あなたはまだ写真をとっていない。"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。take の過去分詞は taken。",
+      "id": "english_gd_perfect_145",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) already cooked dinner.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が You なので have。",
+      "id": "english_gd_perfect_146",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) already cooked dinner.",
+      "choices": [
+        "is",
+        "have",
+        "has",
+        "did"
+      ],
+      "answerIndex": 1,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が You なので have。",
+      "id": "english_gd_perfect_147",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたはもう夕食を作った。",
+      "cloze": {
+        "text": "You [1] already cooked dinner.",
+        "blanks": [
+          [
+            "have",
+            "Have"
+          ]
+        ]
+      },
+      "explanation": "答え：have。完了の現在完了は have / has + 過去分詞。主語が You なので have。",
+      "id": "english_gd_perfect_148",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはもう夕食を作った。",
+      "order": {
+        "items": [
+          "You",
+          "have",
+          "already",
+          "cooked",
+          "dinner"
+        ]
+      },
+      "explanation": "You have already cooked dinner.　完了の現在完了は have / has + 過去分詞。主語が You なので have。",
+      "id": "english_gd_perfect_149",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはもう夕食を作った。",
+      "choices": [
+        "You has already cooked dinner.",
+        "You did already cooked dinner.",
+        "You have already cooked dinner.",
+        "You is already cooked dinner."
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が You なので have。",
+      "id": "english_gd_perfect_150",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) already used a computer.",
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が She なので has。",
+      "id": "english_gd_perfect_151",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) already used a computer.",
+      "choices": [
+        "have",
+        "did",
+        "is",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が She なので has。",
+      "id": "english_gd_perfect_152",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はもうコンピューターを使った。",
+      "cloze": {
+        "text": "She [1] already used a computer.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が She なので has。",
+      "id": "english_gd_perfect_153",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はもうコンピューターを使った。",
+      "order": {
+        "items": [
+          "She",
+          "has",
+          "already",
+          "used",
+          "a computer"
+        ]
+      },
+      "explanation": "She has already used a computer.　完了の現在完了は have / has + 過去分詞。主語が She なので has。",
+      "id": "english_gd_perfect_154",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はもうコンピューターを使った。",
+      "choices": [
+        "She has already used a computer.",
+        "She is already used a computer.",
+        "She did already used a computer.",
+        "She have already used a computer."
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が She なので has。",
+      "id": "english_gd_perfect_155",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) already read a book.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_156",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) already read a book.",
+      "choices": [
+        "did",
+        "have",
+        "is",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_157",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はもう本を読んだ。",
+      "cloze": {
+        "text": "He [1] already read a book.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_158",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はもう本を読んだ。",
+      "order": {
+        "items": [
+          "He",
+          "has",
+          "already",
+          "read",
+          "a book"
+        ]
+      },
+      "explanation": "He has already read a book.　完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_159",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はもう本を読んだ。",
+      "choices": [
+        "He have already read a book.",
+        "He is already read a book.",
+        "He did already read a book.",
+        "He has already read a book."
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_160",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We have never (   ) the teacher.",
+      "choices": [
+        "helped",
+        "help"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_161",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We have never (   ) the teacher.",
+      "choices": [
+        "helped",
+        "helping",
+        "helps",
+        "help"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_162",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは一度も先生を手伝ったことがない。",
+      "order": {
+        "items": [
+          "We",
+          "have",
+          "never",
+          "helped",
+          "the teacher"
+        ]
+      },
+      "explanation": "We have never helped the teacher.　経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_164",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは一度も先生を手伝ったことがない。",
+      "choices": [
+        "We have never helping the teacher.",
+        "We have never helps the teacher.",
+        "We have never helped the teacher.",
+        "We have never help the teacher."
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_165",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We have never helped the teacher.",
+      "choices": [
+        "私たちはまだ先生を手伝っていない。",
+        "私たちは一度も先生を手伝ったことがない。",
+        "私たちは一度も先生を手伝うつもりはない。",
+        "私たちは昨日先生を手伝った。"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。help の過去分詞は helped。",
+      "id": "english_gd_perfect_166",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We have never (   ) English.",
+      "choices": [
+        "study",
+        "studied"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_167",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We have never (   ) English.",
+      "choices": [
+        "studying",
+        "studied",
+        "studies",
+        "study"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_168",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは一度も英語を勉強したことがない。",
+      "order": {
+        "items": [
+          "We",
+          "have",
+          "never",
+          "studied",
+          "English"
+        ]
+      },
+      "explanation": "We have never studied English.　経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_170",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは一度も英語を勉強したことがない。",
+      "choices": [
+        "We have never studying English.",
+        "We have never studies English.",
+        "We have never studied English.",
+        "We have never study English."
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_171",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We have never studied English.",
+      "choices": [
+        "私たちは一度も英語を勉強するつもりはない。",
+        "私たちはまだ英語を勉強していない。",
+        "私たちは昨日英語を勉強した。",
+        "私たちは一度も英語を勉強したことがない。"
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_172",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) already drunk milk.",
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_173",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) already drunk milk.",
+      "choices": [
+        "have",
+        "is",
+        "did",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_174",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はもう牛乳を飲んだ。",
+      "cloze": {
+        "text": "He [1] already drunk milk.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_175",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はもう牛乳を飲んだ。",
+      "order": {
+        "items": [
+          "He",
+          "has",
+          "already",
+          "drunk",
+          "milk"
+        ]
+      },
+      "explanation": "He has already drunk milk.　完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_176",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はもう牛乳を飲んだ。",
+      "choices": [
+        "He is already drunk milk.",
+        "He has already drunk milk.",
+        "He have already drunk milk.",
+        "He did already drunk milk."
+      ],
+      "answerIndex": 1,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が He なので has。",
+      "id": "english_gd_perfect_177",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He has never (   ) a letter.",
+      "choices": [
+        "written",
+        "write"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。write の過去分詞は written。",
+      "id": "english_gd_perfect_178",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He has never (   ) a letter.",
+      "choices": [
+        "write",
+        "writes",
+        "written",
+        "wrote"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。write の過去分詞は written。",
+      "id": "english_gd_perfect_179",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は一度も手紙を書いたことがない。",
+      "order": {
+        "items": [
+          "He",
+          "has",
+          "never",
+          "written",
+          "a letter"
+        ]
+      },
+      "explanation": "He has never written a letter.　経験の現在完了は have / has + 過去分詞。write の過去分詞は written。",
+      "id": "english_gd_perfect_181",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は一度も手紙を書いたことがない。",
+      "choices": [
+        "He has never wrote a letter.",
+        "He has never write a letter.",
+        "He has never written a letter.",
+        "He has never writes a letter."
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。write の過去分詞は written。",
+      "id": "english_gd_perfect_182",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He has never written a letter.",
+      "choices": [
+        "彼は一度も手紙を書いたことがない。",
+        "彼はまだ手紙を書いていない。",
+        "彼は昨日手紙を書いた。",
+        "彼は一度も手紙を書くつもりはない。"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。write の過去分詞は written。",
+      "id": "english_gd_perfect_183",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは一度も英語を話したことがない。",
+      "order": {
+        "items": [
+          "Ken",
+          "has",
+          "never",
+          "spoken",
+          "English"
+        ]
+      },
+      "explanation": "Ken has never spoken English.　経験の現在完了は have / has + 過去分詞。speak の過去分詞は spoken。",
+      "id": "english_gd_perfect_187",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは一度も英語を話したことがない。",
+      "choices": [
+        "Ken has never speaks English.",
+        "Ken has never spoken English.",
+        "Ken has never speak English.",
+        "Ken has never spoke English."
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。speak の過去分詞は spoken。",
+      "id": "english_gd_perfect_188",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken has never spoken English.",
+      "choices": [
+        "ケンは一度も英語を話すつもりはない。",
+        "ケンは昨日英語を話した。",
+        "ケンは一度も英語を話したことがない。",
+        "ケンはまだ英語を話していない。"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。speak の過去分詞は spoken。",
+      "id": "english_gd_perfect_189",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They have never (   ) in the river.",
+      "choices": [
+        "swim",
+        "swum"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。swim の過去分詞は swum。",
+      "id": "english_gd_perfect_190",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They have never (   ) in the river.",
+      "choices": [
+        "swam",
+        "swum",
+        "swims",
+        "swim"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。swim の過去分詞は swum。",
+      "id": "english_gd_perfect_191",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは一度も川で泳いだことがない。",
+      "order": {
+        "items": [
+          "They",
+          "have",
+          "never",
+          "swum",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "They have never swum in the river.　経験の現在完了は have / has + 過去分詞。swim の過去分詞は swum。",
+      "id": "english_gd_perfect_193",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは一度も川で泳いだことがない。",
+      "choices": [
+        "They have never swims in the river.",
+        "They have never swam in the river.",
+        "They have never swim in the river.",
+        "They have never swum in the river."
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。swim の過去分詞は swum。",
+      "id": "english_gd_perfect_194",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They have never swum in the river.",
+      "choices": [
+        "彼らは一度も川で泳いだことがない。",
+        "彼らは一度も川で泳ぐつもりはない。",
+        "彼らはまだ川で泳いでいない。",
+        "彼らは昨日川で泳いだ。"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。swim の過去分詞は swum。",
+      "id": "english_gd_perfect_195",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I have never (   ) a song.",
+      "choices": [
+        "sing",
+        "sung"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_196",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I have never (   ) a song.",
+      "choices": [
+        "sung",
+        "sing",
+        "sings",
+        "sang"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_197",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は一度も歌を歌ったことがない。",
+      "order": {
+        "items": [
+          "I",
+          "have",
+          "never",
+          "sung",
+          "a song"
+        ]
+      },
+      "explanation": "I have never sung a song.　経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_199",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は一度も歌を歌ったことがない。",
+      "choices": [
+        "I have never sung a song.",
+        "I have never sings a song.",
+        "I have never sing a song.",
+        "I have never sang a song."
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_200",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I have never sung a song.",
+      "choices": [
+        "私は一度も歌を歌うつもりはない。",
+        "私はまだ歌を歌っていない。",
+        "私は昨日歌を歌った。",
+        "私は一度も歌を歌ったことがない。"
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_201",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) already seen a movie.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_202",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) already seen a movie.",
+      "choices": [
+        "did",
+        "have",
+        "is",
+        "has"
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_203",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはもう映画を見た。",
+      "cloze": {
+        "text": "Ken [1] already seen a movie.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_204",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはもう映画を見た。",
+      "order": {
+        "items": [
+          "Ken",
+          "has",
+          "already",
+          "seen",
+          "a movie"
+        ]
+      },
+      "explanation": "Ken has already seen a movie.　完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_205",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはもう映画を見た。",
+      "choices": [
+        "Ken have already seen a movie.",
+        "Ken is already seen a movie.",
+        "Ken did already seen a movie.",
+        "Ken has already seen a movie."
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_206",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He has never (   ) English.",
+      "choices": [
+        "studied",
+        "study"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_207",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He has never (   ) English.",
+      "choices": [
+        "studied",
+        "studying",
+        "study",
+        "studies"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_208",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は一度も英語を勉強したことがない。",
+      "order": {
+        "items": [
+          "He",
+          "has",
+          "never",
+          "studied",
+          "English"
+        ]
+      },
+      "explanation": "He has never studied English.　経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_210",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は一度も英語を勉強したことがない。",
+      "choices": [
+        "He has never studies English.",
+        "He has never studied English.",
+        "He has never study English.",
+        "He has never studying English."
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_211",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He has never studied English.",
+      "choices": [
+        "彼は一度も英語を勉強したことがない。",
+        "彼は一度も英語を勉強するつもりはない。",
+        "彼は昨日英語を勉強した。",
+        "彼はまだ英語を勉強していない。"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_212",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother has never (   ) to music.",
+      "choices": [
+        "listened",
+        "listen"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。listen の過去分詞は listened。",
+      "id": "english_gd_perfect_213",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother has never (   ) to music.",
+      "choices": [
+        "listening",
+        "listen",
+        "listened",
+        "listens"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。listen の過去分詞は listened。",
+      "id": "english_gd_perfect_214",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は一度も音楽を聞いたことがない。",
+      "order": {
+        "items": [
+          "My brother",
+          "has",
+          "never",
+          "listened",
+          "to music"
+        ]
+      },
+      "explanation": "My brother has never listened to music.　経験の現在完了は have / has + 過去分詞。listen の過去分詞は listened。",
+      "id": "english_gd_perfect_216",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は一度も音楽を聞いたことがない。",
+      "choices": [
+        "My brother has never listen to music.",
+        "My brother has never listened to music.",
+        "My brother has never listens to music.",
+        "My brother has never listening to music."
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。listen の過去分詞は listened。",
+      "id": "english_gd_perfect_217",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother has never listened to music.",
+      "choices": [
+        "私の兄は一度も音楽を聞くつもりはない。",
+        "私の兄は一度も音楽を聞いたことがない。",
+        "私の兄はまだ音楽を聞いていない。",
+        "私の兄は昨日音楽を聞いた。"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。listen の過去分詞は listened。",
+      "id": "english_gd_perfect_218",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) already used a computer.",
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_219",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) already used a computer.",
+      "choices": [
+        "have",
+        "has",
+        "is",
+        "did"
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_220",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはもうコンピューターを使った。",
+      "cloze": {
+        "text": "Tom and Ken [1] already used a computer.",
+        "blanks": [
+          [
+            "have",
+            "Have"
+          ]
+        ]
+      },
+      "explanation": "答え：have。完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_221",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはもうコンピューターを使った。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "have",
+          "already",
+          "used",
+          "a computer"
+        ]
+      },
+      "explanation": "Tom and Ken have already used a computer.　完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_222",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはもうコンピューターを使った。",
+      "choices": [
+        "Tom and Ken has already used a computer.",
+        "Tom and Ken is already used a computer.",
+        "Tom and Ken did already used a computer.",
+        "Tom and Ken have already used a computer."
+      ],
+      "answerIndex": 3,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Tom and Ken なので have。",
+      "id": "english_gd_perfect_223",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken has never (   ) a song.",
+      "choices": [
+        "sung",
+        "sing"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_224",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken has never (   ) a song.",
+      "choices": [
+        "sings",
+        "sung",
+        "sang",
+        "sing"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_225",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは一度も歌を歌ったことがない。",
+      "order": {
+        "items": [
+          "Ken",
+          "has",
+          "never",
+          "sung",
+          "a song"
+        ]
+      },
+      "explanation": "Ken has never sung a song.　経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_227",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは一度も歌を歌ったことがない。",
+      "choices": [
+        "Ken has never sing a song.",
+        "Ken has never sings a song.",
+        "Ken has never sung a song.",
+        "Ken has never sang a song."
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_228",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken has never sung a song.",
+      "choices": [
+        "ケンは昨日歌を歌った。",
+        "ケンはまだ歌を歌っていない。",
+        "ケンは一度も歌を歌ったことがない。",
+        "ケンは一度も歌を歌うつもりはない。"
+      ],
+      "answerIndex": 2,
+      "explanation": "経験の現在完了は have / has + 過去分詞。sing の過去分詞は sung。",
+      "id": "english_gd_perfect_229",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken have never (   ) English.",
+      "choices": [
+        "studied",
+        "study"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_230",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken have never (   ) English.",
+      "choices": [
+        "studied",
+        "study",
+        "studying",
+        "studies"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_231",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは一度も英語を勉強したことがない。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "have",
+          "never",
+          "studied",
+          "English"
+        ]
+      },
+      "explanation": "Tom and Ken have never studied English.　経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_233",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは一度も英語を勉強したことがない。",
+      "choices": [
+        "Tom and Ken have never studying English.",
+        "Tom and Ken have never studied English.",
+        "Tom and Ken have never study English.",
+        "Tom and Ken have never studies English."
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_234",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken have never studied English.",
+      "choices": [
+        "トムとケンは一度も英語を勉強するつもりはない。",
+        "トムとケンは一度も英語を勉強したことがない。",
+        "トムとケンは昨日英語を勉強した。",
+        "トムとケンはまだ英語を勉強していない。"
+      ],
+      "answerIndex": 1,
+      "explanation": "経験の現在完了は have / has + 過去分詞。study の過去分詞は studied。",
+      "id": "english_gd_perfect_235",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We have never (   ) dinner.",
+      "choices": [
+        "cooked",
+        "cook"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "経験の現在完了は have / has + 過去分詞。cook の過去分詞は cooked。",
+      "id": "english_gd_perfect_236",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We have never (   ) dinner.",
+      "choices": [
+        "cooked",
+        "cooking",
+        "cook",
+        "cooks"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。cook の過去分詞は cooked。",
+      "id": "english_gd_perfect_237",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは一度も夕食を作ったことがない。",
+      "order": {
+        "items": [
+          "We",
+          "have",
+          "never",
+          "cooked",
+          "dinner"
+        ]
+      },
+      "explanation": "We have never cooked dinner.　経験の現在完了は have / has + 過去分詞。cook の過去分詞は cooked。",
+      "id": "english_gd_perfect_239",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは一度も夕食を作ったことがない。",
+      "choices": [
+        "We have never cooks dinner.",
+        "We have never cook dinner.",
+        "We have never cooking dinner.",
+        "We have never cooked dinner."
+      ],
+      "answerIndex": 3,
+      "explanation": "経験の現在完了は have / has + 過去分詞。cook の過去分詞は cooked。",
+      "id": "english_gd_perfect_240",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We have never cooked dinner.",
+      "choices": [
+        "私たちは一度も夕食を作ったことがない。",
+        "私たちは昨日夕食を作った。",
+        "私たちはまだ夕食を作っていない。",
+        "私たちは一度も夕食を作るつもりはない。"
+      ],
+      "answerIndex": 0,
+      "explanation": "経験の現在完了は have / has + 過去分詞。cook の過去分詞は cooked。",
+      "id": "english_gd_perfect_241",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) already drawn a picture.",
+      "choices": [
+        "has",
+        "have"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_242",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) already drawn a picture.",
+      "choices": [
+        "is",
+        "did",
+        "has",
+        "have"
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_243",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキはもう絵をかいた。",
+      "cloze": {
+        "text": "Yuki [1] already drawn a picture.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_244",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはもう絵をかいた。",
+      "order": {
+        "items": [
+          "Yuki",
+          "has",
+          "already",
+          "drawn",
+          "a picture"
+        ]
+      },
+      "explanation": "Yuki has already drawn a picture.　完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_245",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはもう絵をかいた。",
+      "choices": [
+        "Yuki is already drawn a picture.",
+        "Yuki has already drawn a picture.",
+        "Yuki did already drawn a picture.",
+        "Yuki have already drawn a picture."
+      ],
+      "answerIndex": 1,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Yuki なので has。",
+      "id": "english_gd_perfect_246",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) already spoken English.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_247",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) already spoken English.",
+      "choices": [
+        "has",
+        "have",
+        "did",
+        "is"
+      ],
+      "answerIndex": 0,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_248",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはもう英語を話した。",
+      "cloze": {
+        "text": "Ken [1] already spoken English.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_249",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはもう英語を話した。",
+      "order": {
+        "items": [
+          "Ken",
+          "has",
+          "already",
+          "spoken",
+          "English"
+        ]
+      },
+      "explanation": "Ken has already spoken English.　完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_250",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはもう英語を話した。",
+      "choices": [
+        "Ken have already spoken English.",
+        "Ken is already spoken English.",
+        "Ken has already spoken English.",
+        "Ken did already spoken English."
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_251",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) already cooked dinner.",
+      "choices": [
+        "have",
+        "has"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_252",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) already cooked dinner.",
+      "choices": [
+        "have",
+        "did",
+        "has",
+        "is"
+      ],
+      "answerIndex": 2,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_253",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはもう夕食を作った。",
+      "cloze": {
+        "text": "Ken [1] already cooked dinner.",
+        "blanks": [
+          [
+            "has",
+            "Has"
+          ]
+        ]
+      },
+      "explanation": "答え：has。完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_254",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはもう夕食を作った。",
+      "order": {
+        "items": [
+          "Ken",
+          "has",
+          "already",
+          "cooked",
+          "dinner"
+        ]
+      },
+      "explanation": "Ken has already cooked dinner.　完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_255",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはもう夕食を作った。",
+      "choices": [
+        "Ken have already cooked dinner.",
+        "Ken has already cooked dinner.",
+        "Ken is already cooked dinner.",
+        "Ken did already cooked dinner."
+      ],
+      "answerIndex": 1,
+      "explanation": "完了の現在完了は have / has + 過去分詞。主語が Ken なので has。",
+      "id": "english_gd_perfect_256",
+      "unit": "english.eng.grammar.tense.perfect",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

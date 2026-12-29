@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_epower",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "6 W の電気器具を 420 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 2520.0,
+        "tolerance": 25.200000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 6×420 = 2520。",
+      "id": "science_gd_epower_001",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "6 W の電気器具を 60 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 360.0,
+        "tolerance": 3.600000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 6×60 = 360。",
+      "id": "science_gd_epower_002",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "6 W の電気器具を 360 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 2160.0,
+        "tolerance": 21.600000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 6×360 = 2160。",
+      "id": "science_gd_epower_003",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "100 V の電圧で 1 A の電流が流れる電気器具の消費電力は何 W か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "W"
+      },
+      "explanation": "P = VI = 100。",
+      "id": "science_gd_epower_004",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "30 W の電気器具を 120 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 3600.0,
+        "tolerance": 36.000000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 30×120 = 3600。",
+      "id": "science_gd_epower_005",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "6 V の電圧で 1 A の電流が流れる電気器具の消費電力は何 W か。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "W"
+      },
+      "explanation": "P = VI = 6。",
+      "id": "science_gd_epower_006",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "12 V の電圧で 5 A の電流が流れる電気器具の消費電力は何 W か。",
+      "numeric": {
+        "value": 60.0,
+        "tolerance": 0.600000001,
+        "unit": "W"
+      },
+      "explanation": "P = VI = 60。",
+      "id": "science_gd_epower_007",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "12 V の電圧で 2 A の電流が流れる電気器具の消費電力は何 W か。",
+      "numeric": {
+        "value": 24.0,
+        "tolerance": 0.240000001,
+        "unit": "W"
+      },
+      "explanation": "P = VI = 24。",
+      "id": "science_gd_epower_008",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3 V の電圧で 1 A の電流が流れる電気器具の消費電力は何 W か。",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "W"
+      },
+      "explanation": "P = VI = 3。",
+      "id": "science_gd_epower_009",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "30 W の電気器具を 420 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 12600.0,
+        "tolerance": 126.000000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 30×420 = 12600。",
+      "id": "science_gd_epower_010",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3 V の電圧で 5 A の電流が流れる電気器具の消費電力は何 W か。",
+      "numeric": {
+        "value": 15.0,
+        "tolerance": 0.150000001,
+        "unit": "W"
+      },
+      "explanation": "P = VI = 15。",
+      "id": "science_gd_epower_011",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "100 V の電圧で 2 A の電流が流れる電気器具の消費電力は何 W か。",
+      "numeric": {
+        "value": 200.0,
+        "tolerance": 2.000000001,
+        "unit": "W"
+      },
+      "explanation": "P = VI = 200。",
+      "id": "science_gd_epower_012",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "200 W の電気器具を 600 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 120000.0,
+        "tolerance": 1200.000000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 200×600 = 120000。",
+      "id": "science_gd_epower_013",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "50 W の電気器具を 240 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 12000.0,
+        "tolerance": 120.000000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 50×240 = 12000。",
+      "id": "science_gd_epower_014",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1.5 W の電気器具を 180 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 270.0,
+        "tolerance": 2.7000000010000003,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 1.5×180 = 270。",
+      "id": "science_gd_epower_015",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1.5 W の電気器具を 540 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 810.0,
+        "tolerance": 8.100000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 1.5×540 = 810。",
+      "id": "science_gd_epower_016",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "15 W の電気器具を 300 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 4500.0,
+        "tolerance": 45.000000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 15×300 = 4500。",
+      "id": "science_gd_epower_017",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3 V の電圧で 0.5 A の電流が流れる電気器具の消費電力は何 W か。",
+      "numeric": {
+        "value": 1.5,
+        "tolerance": 0.015000000999999999,
+        "unit": "W"
+      },
+      "explanation": "P = VI = 1.5。",
+      "id": "science_gd_epower_018",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "3 W の電気器具を 240 s 使った。電力量は何 J か。",
+      "numeric": {
+        "value": 720.0,
+        "tolerance": 7.200000001,
+        "unit": "J"
+      },
+      "explanation": "W = Pt = 3×240 = 720。",
+      "id": "science_gd_epower_019",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "100 V の電圧で 0.5 A の電流が流れる電気器具の消費電力は何 W か。",
+      "numeric": {
+        "value": 50.0,
+        "tolerance": 0.500000001,
+        "unit": "W"
+      },
+      "explanation": "P = VI = 50。",
+      "id": "science_gd_epower_020",
+      "unit": "science.physics.em.current.power",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

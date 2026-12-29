@@ -1,0 +1,1558 @@
+{
+  "setId": "science_gd_bio_cell",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "DNAを含み、細胞の遺伝情報を保持する構造",
+      "choices": [
+        "基質特異性",
+        "ミトコンドリア",
+        "核",
+        "減数分裂"
+      ],
+      "answerIndex": 2,
+      "explanation": "核：DNAを含み、細胞の遺伝情報を保持する構造。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_001",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「核」の説明として正しいものは？",
+      "choices": [
+        "遺伝情報がDNA→RNA→タンパク質の順に流れるという考え",
+        "DNAを含み、細胞の遺伝情報を保持する構造",
+        "DNAの特定の塩基配列を認識して切断する酵素",
+        "核膜に包まれた核をもたない細胞"
+      ],
+      "answerIndex": 1,
+      "explanation": "核：DNAを含み、細胞の遺伝情報を保持する構造。 ほかの選択肢は 制限酵素、セントラルドグマ、原核細胞 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_002",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "DNAを含み、細胞の遺伝情報を保持する構造",
+      "written": {
+        "modelAnswer": "核",
+        "rubric": [
+          {
+            "point": "「核」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "核：DNAを含み、細胞の遺伝情報を保持する構造。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_003",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "呼吸によりATPをつくる細胞小器官",
+      "choices": [
+        "最適温度",
+        "細胞膜",
+        "ミトコンドリア",
+        "リボソーム"
+      ],
+      "answerIndex": 2,
+      "explanation": "ミトコンドリア：呼吸によりATPをつくる細胞小器官。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_004",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ミトコンドリア」の説明として正しいものは？",
+      "choices": [
+        "染色体数が半分になる、配偶子をつくる細胞分裂",
+        "乳酸菌がグルコースを乳酸に分解する反応",
+        "DNAを含み、細胞の遺伝情報を保持する構造",
+        "呼吸によりATPをつくる細胞小器官"
+      ],
+      "answerIndex": 3,
+      "explanation": "ミトコンドリア：呼吸によりATPをつくる細胞小器官。 ほかの選択肢は 減数分裂、乳酸発酵、核 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_005",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "呼吸によりATPをつくる細胞小器官",
+      "written": {
+        "modelAnswer": "ミトコンドリア",
+        "rubric": [
+          {
+            "point": "「ミトコンドリア」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ミトコンドリア：呼吸によりATPをつくる細胞小器官。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_006",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "光合成を行う細胞小器官",
+      "choices": [
+        "葉緑体",
+        "細胞壁",
+        "半保存的複製",
+        "PCR法"
+      ],
+      "answerIndex": 0,
+      "explanation": "葉緑体：光合成を行う細胞小器官。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_007",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「葉緑体」の説明として正しいものは？",
+      "choices": [
+        "DNAの2本のヌクレオチド鎖がねじれて巻きついた構造",
+        "染色体数が半分になる、配偶子をつくる細胞分裂",
+        "光合成を行う細胞小器官",
+        "生体内の化学反応を促進する、主にタンパク質からなる触媒"
+      ],
+      "answerIndex": 2,
+      "explanation": "葉緑体：光合成を行う細胞小器官。 ほかの選択肢は 酵素、二重らせん構造、減数分裂 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_008",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "光合成を行う細胞小器官",
+      "written": {
+        "modelAnswer": "葉緑体",
+        "rubric": [
+          {
+            "point": "「葉緑体」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "葉緑体：光合成を行う細胞小器官。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_009",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "タンパク質合成の場となる粒子",
+      "choices": [
+        "リボソーム",
+        "カルビン回路",
+        "真核細胞",
+        "ATP"
+      ],
+      "answerIndex": 0,
+      "explanation": "リボソーム：タンパク質合成の場となる粒子。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_010",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「リボソーム」の説明として正しいものは？",
+      "choices": [
+        "DNAを含み、細胞の遺伝情報を保持する構造",
+        "ある生物の生存に必要な遺伝情報のひとそろい",
+        "DNAの特定の領域を短時間で大量に増やす方法",
+        "タンパク質合成の場となる粒子"
+      ],
+      "answerIndex": 3,
+      "explanation": "リボソーム：タンパク質合成の場となる粒子。 ほかの選択肢は ゲノム、PCR法、核 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_011",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "タンパク質合成の場となる粒子",
+      "written": {
+        "modelAnswer": "リボソーム",
+        "rubric": [
+          {
+            "point": "「リボソーム」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "リボソーム：タンパク質合成の場となる粒子。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_012",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "細胞の内外を仕切り、物質の出入りを調節する膜",
+      "choices": [
+        "アルコール発酵",
+        "細胞壁",
+        "転写",
+        "細胞膜"
+      ],
+      "answerIndex": 3,
+      "explanation": "細胞膜：細胞の内外を仕切り、物質の出入りを調節する膜。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_013",
+      "unit": "science.biology.molecule.protein.membrane",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「細胞膜」の説明として正しいものは？",
+      "choices": [
+        "染色体数が半分になる、配偶子をつくる細胞分裂",
+        "細胞の内外を仕切り、物質の出入りを調節する膜",
+        "乳酸菌がグルコースを乳酸に分解する反応",
+        "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの"
+      ],
+      "answerIndex": 1,
+      "explanation": "細胞膜：細胞の内外を仕切り、物質の出入りを調節する膜。 ほかの選択肢は 減数分裂、コドン、乳酸発酵 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_014",
+      "unit": "science.biology.molecule.protein.membrane",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "細胞の内外を仕切り、物質の出入りを調節する膜",
+      "written": {
+        "modelAnswer": "細胞膜",
+        "rubric": [
+          {
+            "point": "「細胞膜」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "細胞膜：細胞の内外を仕切り、物質の出入りを調節する膜。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_015",
+      "unit": "science.biology.molecule.protein.membrane",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "植物細胞の外側にあり、セルロースを主成分とする構造",
+      "choices": [
+        "ミトコンドリア",
+        "細胞壁",
+        "制限酵素",
+        "減数分裂"
+      ],
+      "answerIndex": 1,
+      "explanation": "細胞壁：植物細胞の外側にあり、セルロースを主成分とする構造。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_016",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「細胞壁」の説明として正しいものは？",
+      "choices": [
+        "無機物の酸化で得たエネルギーで炭酸同化を行うこと",
+        "DNAの塩基配列をもとにRNAを合成すること",
+        "植物細胞の外側にあり、セルロースを主成分とする構造",
+        "新しいDNAがもとの1本鎖と新しい1本鎖からなる複製のしかた"
+      ],
+      "answerIndex": 2,
+      "explanation": "細胞壁：植物細胞の外側にあり、セルロースを主成分とする構造。 ほかの選択肢は 転写、半保存的複製、化学合成 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_017",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "植物細胞の外側にあり、セルロースを主成分とする構造",
+      "written": {
+        "modelAnswer": "細胞壁",
+        "rubric": [
+          {
+            "point": "「細胞壁」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "細胞壁：植物細胞の外側にあり、セルロースを主成分とする構造。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_018",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "植物細胞で発達し、細胞液を含む構造",
+      "choices": [
+        "葉緑体",
+        "最適温度",
+        "リボソーム",
+        "液胞"
+      ],
+      "answerIndex": 3,
+      "explanation": "液胞：植物細胞で発達し、細胞液を含む構造。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_019",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「液胞」の説明として正しいものは？",
+      "choices": [
+        "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの",
+        "新しいDNAがもとの1本鎖と新しい1本鎖からなる複製のしかた",
+        "無機物の酸化で得たエネルギーで炭酸同化を行うこと",
+        "植物細胞で発達し、細胞液を含む構造"
+      ],
+      "answerIndex": 3,
+      "explanation": "液胞：植物細胞で発達し、細胞液を含む構造。 ほかの選択肢は 半保存的複製、コドン、化学合成 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_020",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "植物細胞で発達し、細胞液を含む構造",
+      "written": {
+        "modelAnswer": "液胞",
+        "rubric": [
+          {
+            "point": "「液胞」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "液胞：植物細胞で発達し、細胞液を含む構造。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_021",
+      "unit": "science.biology.cell.common.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "核膜に包まれた核をもたない細胞",
+      "choices": [
+        "コドン",
+        "酵素",
+        "原核細胞",
+        "翻訳"
+      ],
+      "answerIndex": 2,
+      "explanation": "原核細胞：核膜に包まれた核をもたない細胞。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_022",
+      "unit": "science.biology.cell.common.kinds",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「原核細胞」の説明として正しいものは？",
+      "choices": [
+        "アデノシンに3つのリン酸が結合した、エネルギーの通貨となる物質",
+        "核膜に包まれた核をもたない細胞",
+        "タンパク質合成の場となる粒子",
+        "ミトコンドリア内膜で多くのATPを合成する反応系"
+      ],
+      "answerIndex": 1,
+      "explanation": "原核細胞：核膜に包まれた核をもたない細胞。 ほかの選択肢は ATP、電子伝達系、リボソーム の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_023",
+      "unit": "science.biology.cell.common.kinds",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "核膜に包まれた核をもたない細胞",
+      "written": {
+        "modelAnswer": "原核細胞",
+        "rubric": [
+          {
+            "point": "「原核細胞」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "原核細胞：核膜に包まれた核をもたない細胞。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_024",
+      "unit": "science.biology.cell.common.kinds",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "核膜に包まれた核をもつ細胞",
+      "choices": [
+        "解糖系",
+        "真核細胞",
+        "PCR法",
+        "減数分裂"
+      ],
+      "answerIndex": 1,
+      "explanation": "真核細胞：核膜に包まれた核をもつ細胞。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_025",
+      "unit": "science.biology.cell.common.kinds",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「真核細胞」の説明として正しいものは？",
+      "choices": [
+        "核膜に包まれた核をもつ細胞",
+        "生体内の化学反応を促進する、主にタンパク質からなる触媒",
+        "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの",
+        "遺伝情報がDNA→RNA→タンパク質の順に流れるという考え"
+      ],
+      "answerIndex": 0,
+      "explanation": "真核細胞：核膜に包まれた核をもつ細胞。 ほかの選択肢は コドン、酵素、セントラルドグマ の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_026",
+      "unit": "science.biology.cell.common.kinds",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "核膜に包まれた核をもつ細胞",
+      "written": {
+        "modelAnswer": "真核細胞",
+        "rubric": [
+          {
+            "point": "「真核細胞」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "真核細胞：核膜に包まれた核をもつ細胞。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_027",
+      "unit": "science.biology.cell.common.kinds",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "アデノシンに3つのリン酸が結合した、エネルギーの通貨となる物質",
+      "choices": [
+        "真核細胞",
+        "ATP",
+        "半保存的複製",
+        "クエン酸回路"
+      ],
+      "answerIndex": 1,
+      "explanation": "ATP：アデノシンに3つのリン酸が結合した、エネルギーの通貨となる物質。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_028",
+      "unit": "science.biology.cell.energy.atp",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ATP」の説明として正しいものは？",
+      "choices": [
+        "mRNAの塩基配列をもとにタンパク質を合成すること",
+        "グルコースをピルビン酸に分解する、細胞質基質での反応系",
+        "アデノシンに3つのリン酸が結合した、エネルギーの通貨となる物質",
+        "DNAの特定の領域を短時間で大量に増やす方法"
+      ],
+      "answerIndex": 2,
+      "explanation": "ATP：アデノシンに3つのリン酸が結合した、エネルギーの通貨となる物質。 ほかの選択肢は 解糖系、翻訳、PCR法 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_029",
+      "unit": "science.biology.cell.energy.atp",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "アデノシンに3つのリン酸が結合した、エネルギーの通貨となる物質",
+      "written": {
+        "modelAnswer": "ATP",
+        "rubric": [
+          {
+            "point": "「ATP」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ATP：アデノシンに3つのリン酸が結合した、エネルギーの通貨となる物質。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_030",
+      "unit": "science.biology.cell.energy.atp",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "生体内の化学反応を促進する、主にタンパク質からなる触媒",
+      "choices": [
+        "減数分裂",
+        "ゲノム",
+        "酵素",
+        "原核細胞"
+      ],
+      "answerIndex": 2,
+      "explanation": "酵素：生体内の化学反応を促進する、主にタンパク質からなる触媒。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_031",
+      "unit": "science.biology.cell.energy.enzyme",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「酵素」の説明として正しいものは？",
+      "choices": [
+        "植物細胞の外側にあり、セルロースを主成分とする構造",
+        "ミトコンドリアのマトリックスで進む、呼吸の反応系",
+        "DNAの特定の塩基配列を認識して切断する酵素",
+        "生体内の化学反応を促進する、主にタンパク質からなる触媒"
+      ],
+      "answerIndex": 3,
+      "explanation": "酵素：生体内の化学反応を促進する、主にタンパク質からなる触媒。 ほかの選択肢は 細胞壁、制限酵素、クエン酸回路 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_032",
+      "unit": "science.biology.cell.energy.enzyme",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "生体内の化学反応を促進する、主にタンパク質からなる触媒",
+      "written": {
+        "modelAnswer": "酵素",
+        "rubric": [
+          {
+            "point": "「酵素」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "酵素：生体内の化学反応を促進する、主にタンパク質からなる触媒。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_033",
+      "unit": "science.biology.cell.energy.enzyme",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "酵素が特定の物質にだけはたらく性質",
+      "choices": [
+        "基質特異性",
+        "翻訳",
+        "解糖系",
+        "乳酸発酵"
+      ],
+      "answerIndex": 0,
+      "explanation": "基質特異性：酵素が特定の物質にだけはたらく性質。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_034",
+      "unit": "science.biology.cell.energy.enzyme",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「基質特異性」の説明として正しいものは？",
+      "choices": [
+        "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの",
+        "呼吸によりATPをつくる細胞小器官",
+        "酵素が特定の物質にだけはたらく性質",
+        "細胞の内外を仕切り、物質の出入りを調節する膜"
+      ],
+      "answerIndex": 2,
+      "explanation": "基質特異性：酵素が特定の物質にだけはたらく性質。 ほかの選択肢は コドン、ミトコンドリア、細胞膜 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_035",
+      "unit": "science.biology.cell.energy.enzyme",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "酵素が特定の物質にだけはたらく性質",
+      "written": {
+        "modelAnswer": "基質特異性",
+        "rubric": [
+          {
+            "point": "「基質特異性」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "基質特異性：酵素が特定の物質にだけはたらく性質。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_036",
+      "unit": "science.biology.cell.energy.enzyme",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "酵素の反応速度が最大になる温度",
+      "choices": [
+        "ゲノム",
+        "原核細胞",
+        "最適温度",
+        "翻訳"
+      ],
+      "answerIndex": 2,
+      "explanation": "最適温度：酵素の反応速度が最大になる温度。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_037",
+      "unit": "science.biology.cell.energy.enzyme",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「最適温度」の説明として正しいものは？",
+      "choices": [
+        "植物細胞の外側にあり、セルロースを主成分とする構造",
+        "ある生物の生存に必要な遺伝情報のひとそろい",
+        "DNAを含み、細胞の遺伝情報を保持する構造",
+        "酵素の反応速度が最大になる温度"
+      ],
+      "answerIndex": 3,
+      "explanation": "最適温度：酵素の反応速度が最大になる温度。 ほかの選択肢は 核、ゲノム、細胞壁 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_038",
+      "unit": "science.biology.cell.energy.enzyme",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "酵素の反応速度が最大になる温度",
+      "written": {
+        "modelAnswer": "最適温度",
+        "rubric": [
+          {
+            "point": "「最適温度」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "最適温度：酵素の反応速度が最大になる温度。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_039",
+      "unit": "science.biology.cell.energy.enzyme",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "DNAの2本のヌクレオチド鎖がねじれて巻きついた構造",
+      "choices": [
+        "ゲノム",
+        "カルビン回路",
+        "二重らせん構造",
+        "半保存的複製"
+      ],
+      "answerIndex": 2,
+      "explanation": "二重らせん構造：DNAの2本のヌクレオチド鎖がねじれて巻きついた構造。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_040",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「二重らせん構造」の説明として正しいものは？",
+      "choices": [
+        "DNAの2本のヌクレオチド鎖がねじれて巻きついた構造",
+        "ある生物の生存に必要な遺伝情報のひとそろい",
+        "核膜に包まれた核をもつ細胞",
+        "葉緑体のストロマで二酸化炭素を固定する反応系"
+      ],
+      "answerIndex": 0,
+      "explanation": "二重らせん構造：DNAの2本のヌクレオチド鎖がねじれて巻きついた構造。 ほかの選択肢は ゲノム、真核細胞、カルビン回路 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_041",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "DNAの2本のヌクレオチド鎖がねじれて巻きついた構造",
+      "written": {
+        "modelAnswer": "二重らせん構造",
+        "rubric": [
+          {
+            "point": "「二重らせん構造」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "二重らせん構造：DNAの2本のヌクレオチド鎖がねじれて巻きついた構造。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_042",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "新しいDNAがもとの1本鎖と新しい1本鎖からなる複製のしかた",
+      "choices": [
+        "二重らせん構造",
+        "酵素",
+        "半保存的複製",
+        "乳酸発酵"
+      ],
+      "answerIndex": 2,
+      "explanation": "半保存的複製：新しいDNAがもとの1本鎖と新しい1本鎖からなる複製のしかた。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_043",
+      "unit": "science.biology.gene.expression.replication",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「半保存的複製」の説明として正しいものは？",
+      "choices": [
+        "酵素が特定の物質にだけはたらく性質",
+        "新しいDNAがもとの1本鎖と新しい1本鎖からなる複製のしかた",
+        "アデノシンに3つのリン酸が結合した、エネルギーの通貨となる物質",
+        "グルコースをピルビン酸に分解する、細胞質基質での反応系"
+      ],
+      "answerIndex": 1,
+      "explanation": "半保存的複製：新しいDNAがもとの1本鎖と新しい1本鎖からなる複製のしかた。 ほかの選択肢は ATP、基質特異性、解糖系 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_044",
+      "unit": "science.biology.gene.expression.replication",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "新しいDNAがもとの1本鎖と新しい1本鎖からなる複製のしかた",
+      "written": {
+        "modelAnswer": "半保存的複製",
+        "rubric": [
+          {
+            "point": "「半保存的複製」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "半保存的複製：新しいDNAがもとの1本鎖と新しい1本鎖からなる複製のしかた。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_045",
+      "unit": "science.biology.gene.expression.replication",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "DNAの塩基配列をもとにRNAを合成すること",
+      "choices": [
+        "酵素",
+        "転写",
+        "乳酸発酵",
+        "葉緑体"
+      ],
+      "answerIndex": 1,
+      "explanation": "転写：DNAの塩基配列をもとにRNAを合成すること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_046",
+      "unit": "science.biology.gene.expression.transcription",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「転写」の説明として正しいものは？",
+      "choices": [
+        "遺伝情報がDNA→RNA→タンパク質の順に流れるという考え",
+        "乳酸菌がグルコースを乳酸に分解する反応",
+        "植物細胞の外側にあり、セルロースを主成分とする構造",
+        "DNAの塩基配列をもとにRNAを合成すること"
+      ],
+      "answerIndex": 3,
+      "explanation": "転写：DNAの塩基配列をもとにRNAを合成すること。 ほかの選択肢は 乳酸発酵、セントラルドグマ、細胞壁 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_047",
+      "unit": "science.biology.gene.expression.transcription",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "DNAの塩基配列をもとにRNAを合成すること",
+      "written": {
+        "modelAnswer": "転写",
+        "rubric": [
+          {
+            "point": "「転写」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "転写：DNAの塩基配列をもとにRNAを合成すること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_048",
+      "unit": "science.biology.gene.expression.transcription",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "mRNAの塩基配列をもとにタンパク質を合成すること",
+      "choices": [
+        "電子伝達系",
+        "翻訳",
+        "PCR法",
+        "液胞"
+      ],
+      "answerIndex": 1,
+      "explanation": "翻訳：mRNAの塩基配列をもとにタンパク質を合成すること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_049",
+      "unit": "science.biology.cell.dna.expression",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「翻訳」の説明として正しいものは？",
+      "choices": [
+        "グルコースをピルビン酸に分解する、細胞質基質での反応系",
+        "mRNAの塩基配列をもとにタンパク質を合成すること",
+        "酵素の反応速度が最大になる温度",
+        "核膜に包まれた核をもつ細胞"
+      ],
+      "answerIndex": 1,
+      "explanation": "翻訳：mRNAの塩基配列をもとにタンパク質を合成すること。 ほかの選択肢は 真核細胞、解糖系、最適温度 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_050",
+      "unit": "science.biology.cell.dna.expression",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "mRNAの塩基配列をもとにタンパク質を合成すること",
+      "written": {
+        "modelAnswer": "翻訳",
+        "rubric": [
+          {
+            "point": "「翻訳」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "翻訳：mRNAの塩基配列をもとにタンパク質を合成すること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_051",
+      "unit": "science.biology.cell.dna.expression",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの",
+      "choices": [
+        "リボソーム",
+        "ATP",
+        "アルコール発酵",
+        "コドン"
+      ],
+      "answerIndex": 3,
+      "explanation": "コドン：mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_052",
+      "unit": "science.biology.cell.dna.expression",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「コドン」の説明として正しいものは？",
+      "choices": [
+        "乳酸菌がグルコースを乳酸に分解する反応",
+        "酵母がグルコースをエタノールと二酸化炭素に分解する反応",
+        "植物細胞で発達し、細胞液を含む構造",
+        "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの"
+      ],
+      "answerIndex": 3,
+      "explanation": "コドン：mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの。 ほかの選択肢は 乳酸発酵、液胞、アルコール発酵 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_053",
+      "unit": "science.biology.cell.dna.expression",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの",
+      "written": {
+        "modelAnswer": "コドン",
+        "rubric": [
+          {
+            "point": "「コドン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "コドン：mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_054",
+      "unit": "science.biology.cell.dna.expression",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ある生物の生存に必要な遺伝情報のひとそろい",
+      "choices": [
+        "電子伝達系",
+        "ゲノム",
+        "減数分裂",
+        "制限酵素"
+      ],
+      "answerIndex": 1,
+      "explanation": "ゲノム：ある生物の生存に必要な遺伝情報のひとそろい。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_055",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ゲノム」の説明として正しいものは？",
+      "choices": [
+        "ある生物の生存に必要な遺伝情報のひとそろい",
+        "酵素の反応速度が最大になる温度",
+        "核膜に包まれた核をもつ細胞",
+        "DNAを含み、細胞の遺伝情報を保持する構造"
+      ],
+      "answerIndex": 0,
+      "explanation": "ゲノム：ある生物の生存に必要な遺伝情報のひとそろい。 ほかの選択肢は 最適温度、核、真核細胞 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_056",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ある生物の生存に必要な遺伝情報のひとそろい",
+      "written": {
+        "modelAnswer": "ゲノム",
+        "rubric": [
+          {
+            "point": "「ゲノム」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ゲノム：ある生物の生存に必要な遺伝情報のひとそろい。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_057",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "遺伝情報がDNA→RNA→タンパク質の順に流れるという考え",
+      "choices": [
+        "制限酵素",
+        "セントラルドグマ",
+        "液胞",
+        "半保存的複製"
+      ],
+      "answerIndex": 1,
+      "explanation": "セントラルドグマ：遺伝情報がDNA→RNA→タンパク質の順に流れるという考え。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_058",
+      "unit": "science.biology.cell.dna.expression",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「セントラルドグマ」の説明として正しいものは？",
+      "choices": [
+        "酵母がグルコースをエタノールと二酸化炭素に分解する反応",
+        "ミトコンドリア内膜で多くのATPを合成する反応系",
+        "DNAの2本のヌクレオチド鎖がねじれて巻きついた構造",
+        "遺伝情報がDNA→RNA→タンパク質の順に流れるという考え"
+      ],
+      "answerIndex": 3,
+      "explanation": "セントラルドグマ：遺伝情報がDNA→RNA→タンパク質の順に流れるという考え。 ほかの選択肢は 電子伝達系、二重らせん構造、アルコール発酵 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_059",
+      "unit": "science.biology.cell.dna.expression",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "遺伝情報がDNA→RNA→タンパク質の順に流れるという考え",
+      "written": {
+        "modelAnswer": "セントラルドグマ",
+        "rubric": [
+          {
+            "point": "「セントラルドグマ」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "セントラルドグマ：遺伝情報がDNA→RNA→タンパク質の順に流れるという考え。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_060",
+      "unit": "science.biology.cell.dna.expression",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "グルコースをピルビン酸に分解する、細胞質基質での反応系",
+      "choices": [
+        "ミトコンドリア",
+        "半保存的複製",
+        "解糖系",
+        "葉緑体"
+      ],
+      "answerIndex": 2,
+      "explanation": "解糖系：グルコースをピルビン酸に分解する、細胞質基質での反応系。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_061",
+      "unit": "science.biology.molecule.metabolism.respiration",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「解糖系」の説明として正しいものは？",
+      "choices": [
+        "ある生物の生存に必要な遺伝情報のひとそろい",
+        "グルコースをピルビン酸に分解する、細胞質基質での反応系",
+        "新しいDNAがもとの1本鎖と新しい1本鎖からなる複製のしかた",
+        "DNAの特定の塩基配列を認識して切断する酵素"
+      ],
+      "answerIndex": 1,
+      "explanation": "解糖系：グルコースをピルビン酸に分解する、細胞質基質での反応系。 ほかの選択肢は 半保存的複製、制限酵素、ゲノム の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_062",
+      "unit": "science.biology.molecule.metabolism.respiration",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "グルコースをピルビン酸に分解する、細胞質基質での反応系",
+      "written": {
+        "modelAnswer": "解糖系",
+        "rubric": [
+          {
+            "point": "「解糖系」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "解糖系：グルコースをピルビン酸に分解する、細胞質基質での反応系。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_063",
+      "unit": "science.biology.molecule.metabolism.respiration",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ミトコンドリアのマトリックスで進む、呼吸の反応系",
+      "choices": [
+        "クエン酸回路",
+        "葉緑体",
+        "減数分裂",
+        "基質特異性"
+      ],
+      "answerIndex": 0,
+      "explanation": "クエン酸回路：ミトコンドリアのマトリックスで進む、呼吸の反応系。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_064",
+      "unit": "science.biology.molecule.metabolism.respiration",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「クエン酸回路」の説明として正しいものは？",
+      "choices": [
+        "植物細胞の外側にあり、セルロースを主成分とする構造",
+        "ミトコンドリアのマトリックスで進む、呼吸の反応系",
+        "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの",
+        "葉緑体のストロマで二酸化炭素を固定する反応系"
+      ],
+      "answerIndex": 1,
+      "explanation": "クエン酸回路：ミトコンドリアのマトリックスで進む、呼吸の反応系。 ほかの選択肢は 細胞壁、カルビン回路、コドン の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_065",
+      "unit": "science.biology.molecule.metabolism.respiration",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ミトコンドリアのマトリックスで進む、呼吸の反応系",
+      "written": {
+        "modelAnswer": "クエン酸回路",
+        "rubric": [
+          {
+            "point": "「クエン酸回路」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "クエン酸回路：ミトコンドリアのマトリックスで進む、呼吸の反応系。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_066",
+      "unit": "science.biology.molecule.metabolism.respiration",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ミトコンドリア内膜で多くのATPを合成する反応系",
+      "choices": [
+        "ATP",
+        "半保存的複製",
+        "電子伝達系",
+        "葉緑体"
+      ],
+      "answerIndex": 2,
+      "explanation": "電子伝達系：ミトコンドリア内膜で多くのATPを合成する反応系。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_067",
+      "unit": "science.biology.molecule.metabolism.respiration",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「電子伝達系」の説明として正しいものは？",
+      "choices": [
+        "細胞の内外を仕切り、物質の出入りを調節する膜",
+        "乳酸菌がグルコースを乳酸に分解する反応",
+        "ミトコンドリア内膜で多くのATPを合成する反応系",
+        "減数分裂で相同染色体の一部が交換されること"
+      ],
+      "answerIndex": 2,
+      "explanation": "電子伝達系：ミトコンドリア内膜で多くのATPを合成する反応系。 ほかの選択肢は 細胞膜、乳酸発酵、乗換え の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_068",
+      "unit": "science.biology.molecule.metabolism.respiration",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ミトコンドリア内膜で多くのATPを合成する反応系",
+      "written": {
+        "modelAnswer": "電子伝達系",
+        "rubric": [
+          {
+            "point": "「電子伝達系」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "電子伝達系：ミトコンドリア内膜で多くのATPを合成する反応系。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_069",
+      "unit": "science.biology.molecule.metabolism.respiration",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "酵母がグルコースをエタノールと二酸化炭素に分解する反応",
+      "choices": [
+        "アルコール発酵",
+        "翻訳",
+        "電子伝達系",
+        "解糖系"
+      ],
+      "answerIndex": 0,
+      "explanation": "アルコール発酵：酵母がグルコースをエタノールと二酸化炭素に分解する反応。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_070",
+      "unit": "science.biology.molecule.metabolism.fermentation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「アルコール発酵」の説明として正しいものは？",
+      "choices": [
+        "呼吸によりATPをつくる細胞小器官",
+        "タンパク質合成の場となる粒子",
+        "核膜に包まれた核をもつ細胞",
+        "酵母がグルコースをエタノールと二酸化炭素に分解する反応"
+      ],
+      "answerIndex": 3,
+      "explanation": "アルコール発酵：酵母がグルコースをエタノールと二酸化炭素に分解する反応。 ほかの選択肢は ミトコンドリア、真核細胞、リボソーム の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_071",
+      "unit": "science.biology.molecule.metabolism.fermentation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "酵母がグルコースをエタノールと二酸化炭素に分解する反応",
+      "written": {
+        "modelAnswer": "アルコール発酵",
+        "rubric": [
+          {
+            "point": "「アルコール発酵」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "アルコール発酵：酵母がグルコースをエタノールと二酸化炭素に分解する反応。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_072",
+      "unit": "science.biology.molecule.metabolism.fermentation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "乳酸菌がグルコースを乳酸に分解する反応",
+      "choices": [
+        "原核細胞",
+        "真核細胞",
+        "乳酸発酵",
+        "ミトコンドリア"
+      ],
+      "answerIndex": 2,
+      "explanation": "乳酸発酵：乳酸菌がグルコースを乳酸に分解する反応。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_073",
+      "unit": "science.biology.molecule.metabolism.fermentation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「乳酸発酵」の説明として正しいものは？",
+      "choices": [
+        "植物細胞の外側にあり、セルロースを主成分とする構造",
+        "光合成を行う細胞小器官",
+        "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの",
+        "乳酸菌がグルコースを乳酸に分解する反応"
+      ],
+      "answerIndex": 3,
+      "explanation": "乳酸発酵：乳酸菌がグルコースを乳酸に分解する反応。 ほかの選択肢は 葉緑体、コドン、細胞壁 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_074",
+      "unit": "science.biology.molecule.metabolism.fermentation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "乳酸菌がグルコースを乳酸に分解する反応",
+      "written": {
+        "modelAnswer": "乳酸発酵",
+        "rubric": [
+          {
+            "point": "「乳酸発酵」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "乳酸発酵：乳酸菌がグルコースを乳酸に分解する反応。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_075",
+      "unit": "science.biology.molecule.metabolism.fermentation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "葉緑体のストロマで二酸化炭素を固定する反応系",
+      "choices": [
+        "カルビン回路",
+        "減数分裂",
+        "基質特異性",
+        "ミトコンドリア"
+      ],
+      "answerIndex": 0,
+      "explanation": "カルビン回路：葉緑体のストロマで二酸化炭素を固定する反応系。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_076",
+      "unit": "science.biology.molecule.metabolism.photosynthesis",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「カルビン回路」の説明として正しいものは？",
+      "choices": [
+        "植物細胞で発達し、細胞液を含む構造",
+        "DNAの特定の領域を短時間で大量に増やす方法",
+        "酵母がグルコースをエタノールと二酸化炭素に分解する反応",
+        "葉緑体のストロマで二酸化炭素を固定する反応系"
+      ],
+      "answerIndex": 3,
+      "explanation": "カルビン回路：葉緑体のストロマで二酸化炭素を固定する反応系。 ほかの選択肢は 液胞、PCR法、アルコール発酵 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_077",
+      "unit": "science.biology.molecule.metabolism.photosynthesis",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "葉緑体のストロマで二酸化炭素を固定する反応系",
+      "written": {
+        "modelAnswer": "カルビン回路",
+        "rubric": [
+          {
+            "point": "「カルビン回路」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "カルビン回路：葉緑体のストロマで二酸化炭素を固定する反応系。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_078",
+      "unit": "science.biology.molecule.metabolism.photosynthesis",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "無機物の酸化で得たエネルギーで炭酸同化を行うこと",
+      "choices": [
+        "ATP",
+        "原核細胞",
+        "化学合成",
+        "カルビン回路"
+      ],
+      "answerIndex": 2,
+      "explanation": "化学合成：無機物の酸化で得たエネルギーで炭酸同化を行うこと。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_079",
+      "unit": "science.biology.molecule.metabolism.chemosynthesis",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「化学合成」の説明として正しいものは？",
+      "choices": [
+        "mRNAの連続する3つの塩基の並びで、1つのアミノ酸を指定するもの",
+        "mRNAの塩基配列をもとにタンパク質を合成すること",
+        "無機物の酸化で得たエネルギーで炭酸同化を行うこと",
+        "DNAの塩基配列をもとにRNAを合成すること"
+      ],
+      "answerIndex": 2,
+      "explanation": "化学合成：無機物の酸化で得たエネルギーで炭酸同化を行うこと。 ほかの選択肢は コドン、転写、翻訳 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_080",
+      "unit": "science.biology.molecule.metabolism.chemosynthesis",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "無機物の酸化で得たエネルギーで炭酸同化を行うこと",
+      "written": {
+        "modelAnswer": "化学合成",
+        "rubric": [
+          {
+            "point": "「化学合成」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "化学合成：無機物の酸化で得たエネルギーで炭酸同化を行うこと。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_081",
+      "unit": "science.biology.molecule.metabolism.chemosynthesis",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "染色体数が半分になる、配偶子をつくる細胞分裂",
+      "choices": [
+        "半保存的複製",
+        "細胞壁",
+        "減数分裂",
+        "最適温度"
+      ],
+      "answerIndex": 2,
+      "explanation": "減数分裂：染色体数が半分になる、配偶子をつくる細胞分裂。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_082",
+      "unit": "science.biology.evolution.origin.meiosis",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「減数分裂」の説明として正しいものは？",
+      "choices": [
+        "DNAを含み、細胞の遺伝情報を保持する構造",
+        "染色体数が半分になる、配偶子をつくる細胞分裂",
+        "乳酸菌がグルコースを乳酸に分解する反応",
+        "ミトコンドリアのマトリックスで進む、呼吸の反応系"
+      ],
+      "answerIndex": 1,
+      "explanation": "減数分裂：染色体数が半分になる、配偶子をつくる細胞分裂。 ほかの選択肢は 乳酸発酵、クエン酸回路、核 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_083",
+      "unit": "science.biology.evolution.origin.meiosis",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "染色体数が半分になる、配偶子をつくる細胞分裂",
+      "written": {
+        "modelAnswer": "減数分裂",
+        "rubric": [
+          {
+            "point": "「減数分裂」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "減数分裂：染色体数が半分になる、配偶子をつくる細胞分裂。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_084",
+      "unit": "science.biology.evolution.origin.meiosis",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "減数分裂で相同染色体の一部が交換されること",
+      "choices": [
+        "解糖系",
+        "ゲノム",
+        "最適温度",
+        "乗換え"
+      ],
+      "answerIndex": 3,
+      "explanation": "乗換え：減数分裂で相同染色体の一部が交換されること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_085",
+      "unit": "science.biology.evolution.origin.meiosis",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「乗換え」の説明として正しいものは？",
+      "choices": [
+        "光合成を行う細胞小器官",
+        "減数分裂で相同染色体の一部が交換されること",
+        "DNAの塩基配列をもとにRNAを合成すること",
+        "生体内の化学反応を促進する、主にタンパク質からなる触媒"
+      ],
+      "answerIndex": 1,
+      "explanation": "乗換え：減数分裂で相同染色体の一部が交換されること。 ほかの選択肢は 葉緑体、酵素、転写 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_086",
+      "unit": "science.biology.evolution.origin.meiosis",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "減数分裂で相同染色体の一部が交換されること",
+      "written": {
+        "modelAnswer": "乗換え",
+        "rubric": [
+          {
+            "point": "「乗換え」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "乗換え：減数分裂で相同染色体の一部が交換されること。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_087",
+      "unit": "science.biology.evolution.origin.meiosis",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "DNAの特定の領域を短時間で大量に増やす方法",
+      "choices": [
+        "ATP",
+        "クエン酸回路",
+        "制限酵素",
+        "PCR法"
+      ],
+      "answerIndex": 3,
+      "explanation": "PCR法：DNAの特定の領域を短時間で大量に増やす方法。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_088",
+      "unit": "science.biology.gene.development.technology",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「PCR法」の説明として正しいものは？",
+      "choices": [
+        "DNAの2本のヌクレオチド鎖がねじれて巻きついた構造",
+        "DNAの特定の領域を短時間で大量に増やす方法",
+        "乳酸菌がグルコースを乳酸に分解する反応",
+        "遺伝情報がDNA→RNA→タンパク質の順に流れるという考え"
+      ],
+      "answerIndex": 1,
+      "explanation": "PCR法：DNAの特定の領域を短時間で大量に増やす方法。 ほかの選択肢は 乳酸発酵、セントラルドグマ、二重らせん構造 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_089",
+      "unit": "science.biology.gene.development.technology",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "DNAの特定の領域を短時間で大量に増やす方法",
+      "written": {
+        "modelAnswer": "PCR法",
+        "rubric": [
+          {
+            "point": "「PCR法」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "PCR法：DNAの特定の領域を短時間で大量に増やす方法。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_090",
+      "unit": "science.biology.gene.development.technology",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "DNAの特定の塩基配列を認識して切断する酵素",
+      "choices": [
+        "制限酵素",
+        "ミトコンドリア",
+        "カルビン回路",
+        "液胞"
+      ],
+      "answerIndex": 0,
+      "explanation": "制限酵素：DNAの特定の塩基配列を認識して切断する酵素。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_091",
+      "unit": "science.biology.gene.development.technology",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「制限酵素」の説明として正しいものは？",
+      "choices": [
+        "生体内の化学反応を促進する、主にタンパク質からなる触媒",
+        "遺伝情報がDNA→RNA→タンパク質の順に流れるという考え",
+        "DNAの特定の領域を短時間で大量に増やす方法",
+        "DNAの特定の塩基配列を認識して切断する酵素"
+      ],
+      "answerIndex": 3,
+      "explanation": "制限酵素：DNAの特定の塩基配列を認識して切断する酵素。 ほかの選択肢は PCR法、酵素、セントラルドグマ の説明。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_092",
+      "unit": "science.biology.gene.development.technology",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "DNAの特定の塩基配列を認識して切断する酵素",
+      "written": {
+        "modelAnswer": "制限酵素",
+        "rubric": [
+          {
+            "point": "「制限酵素」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "制限酵素：DNAの特定の塩基配列を認識して切断する酵素。",
+      "category": "knowledge",
+      "id": "science_gd_bio_cell_093",
+      "unit": "science.biology.gene.development.technology",
+      "unitLocked": true
+    }
+  ]
+}

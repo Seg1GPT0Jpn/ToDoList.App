@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_capacitor",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "電気容量 10 μF のコンデンサーに 2 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 20.0,
+        "tolerance": 0.200000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 10×2 = 20。",
+      "id": "science_gd_capacitor_001",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 20 μF のコンデンサーに 2 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 40.0,
+        "tolerance": 0.40000000100000005,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 20×2 = 40。",
+      "id": "science_gd_capacitor_002",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 2 μF のコンデンサーに 5 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 2×5 = 10。",
+      "id": "science_gd_capacitor_003",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 2 μF のコンデンサーに 10 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 20.0,
+        "tolerance": 0.200000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 2×10 = 20。",
+      "id": "science_gd_capacitor_004",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 10 μF のコンデンサーに 12 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 120.0,
+        "tolerance": 1.200000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 10×12 = 120。",
+      "id": "science_gd_capacitor_005",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 20 μF のコンデンサーに 12 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 240.0,
+        "tolerance": 2.400000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 20×12 = 240。",
+      "id": "science_gd_capacitor_006",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 20 μF のコンデンサーに 5 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 20×5 = 100。",
+      "id": "science_gd_capacitor_007",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 10 μF のコンデンサーに 5 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 50.0,
+        "tolerance": 0.500000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 10×5 = 50。",
+      "id": "science_gd_capacitor_008",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 2 μF のコンデンサーに 2 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 2×2 = 4。",
+      "id": "science_gd_capacitor_009",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 10 μF のコンデンサーに 10 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 10×10 = 100。",
+      "id": "science_gd_capacitor_010",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 20 μF のコンデンサーに 10 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 200.0,
+        "tolerance": 2.000000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 20×10 = 200。",
+      "id": "science_gd_capacitor_011",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 1 μF のコンデンサーに 5 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 1×5 = 5。",
+      "id": "science_gd_capacitor_012",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 20 μF のコンデンサーに 100 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 2000.0,
+        "tolerance": 20.000000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 20×100 = 2000。",
+      "id": "science_gd_capacitor_013",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 1 μF のコンデンサーに 100 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 1×100 = 100。",
+      "id": "science_gd_capacitor_014",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 5 μF のコンデンサーに 12 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 60.0,
+        "tolerance": 0.600000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 5×12 = 60。",
+      "id": "science_gd_capacitor_015",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 1 μF のコンデンサーに 2 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 1×2 = 2。",
+      "id": "science_gd_capacitor_016",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 2 μF のコンデンサーに 12 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 24.0,
+        "tolerance": 0.240000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 2×12 = 24。",
+      "id": "science_gd_capacitor_017",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 2 μF のコンデンサーに 100 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 200.0,
+        "tolerance": 2.000000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 2×100 = 200。",
+      "id": "science_gd_capacitor_018",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 1 μF のコンデンサーに 12 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 12.0,
+        "tolerance": 0.120000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 1×12 = 12。",
+      "id": "science_gd_capacitor_019",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "電気容量 10 μF のコンデンサーに 100 V の電圧をかけた。たくわえられる電気量は何 μC か。",
+      "numeric": {
+        "value": 1000.0,
+        "tolerance": 10.000000001,
+        "unit": "μC"
+      },
+      "explanation": "Q = CV = 10×100 = 1000。",
+      "id": "science_gd_capacitor_020",
+      "unit": "science.physics.em.field.capacitor",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

@@ -1,0 +1,2783 @@
+{
+  "setId": "science_gd_chem_term",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "液体と、その液体に溶けない固体をろ紙で分ける操作",
+      "choices": [
+        "錯イオン",
+        "ろ過",
+        "金属結合",
+        "共有結合"
+      ],
+      "answerIndex": 1,
+      "explanation": "ろ過：液体と、その液体に溶けない固体をろ紙で分ける操作。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_001",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ろ過」の説明として正しいものは？",
+      "choices": [
+        "二重結合をもつ単量体が次々に付加してつながる重合",
+        "すべての分子間にはたらく弱い引力",
+        "自由電子によって金属原子どうしが結びついた結合",
+        "液体と、その液体に溶けない固体をろ紙で分ける操作"
+      ],
+      "answerIndex": 3,
+      "explanation": "ろ過：液体と、その液体に溶けない固体をろ紙で分ける操作。 ほかの選択肢は 付加重合、ファンデルワールス力、金属結合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_002",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "液体と、その液体に溶けない固体をろ紙で分ける操作",
+      "written": {
+        "modelAnswer": "ろ過",
+        "rubric": [
+          {
+            "point": "「ろ過」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ろ過：液体と、その液体に溶けない固体をろ紙で分ける操作。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_003",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "液体を加熱して気体にし、冷やして再び液体にして分ける操作",
+      "choices": [
+        "蒸留",
+        "同素体",
+        "蒸気圧",
+        "ファンデルワールス力"
+      ],
+      "answerIndex": 0,
+      "explanation": "蒸留：液体を加熱して気体にし、冷やして再び液体にして分ける操作。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_004",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「蒸留」の説明として正しいものは？",
+      "choices": [
+        "分子中の原子が別の原子や原子団に置き換わる反応",
+        "液体を加熱して気体にし、冷やして再び液体にして分ける操作",
+        "原子番号が同じで質量数が異なる原子",
+        "1 mol あたりの粒子の数（約 6.0×10²³ /mol）"
+      ],
+      "answerIndex": 1,
+      "explanation": "蒸留：液体を加熱して気体にし、冷やして再び液体にして分ける操作。 ほかの選択肢は アボガドロ定数、置換反応、同位体 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_005",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "液体を加熱して気体にし、冷やして再び液体にして分ける操作",
+      "written": {
+        "modelAnswer": "蒸留",
+        "rubric": [
+          {
+            "point": "「蒸留」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "蒸留：液体を加熱して気体にし、冷やして再び液体にして分ける操作。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_006",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "固体が直接気体になる性質を利用して分ける操作",
+      "choices": [
+        "付加反応",
+        "置換反応",
+        "昇華法",
+        "イオン化エネルギー"
+      ],
+      "answerIndex": 2,
+      "explanation": "昇華法：固体が直接気体になる性質を利用して分ける操作。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_007",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「昇華法」の説明として正しいものは？",
+      "choices": [
+        "アミノ酸の検出に使われ、赤紫〜青紫色を示す反応",
+        "固体が直接気体になる性質を利用して分ける操作",
+        "相手の物質を酸化し、自身は還元される物質",
+        "同じ元素からなる単体で、性質が異なるもの"
+      ],
+      "answerIndex": 1,
+      "explanation": "昇華法：固体が直接気体になる性質を利用して分ける操作。 ほかの選択肢は ニンヒドリン反応、酸化剤、同素体 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_008",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "固体が直接気体になる性質を利用して分ける操作",
+      "written": {
+        "modelAnswer": "昇華法",
+        "rubric": [
+          {
+            "point": "「昇華法」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "昇華法：固体が直接気体になる性質を利用して分ける操作。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_009",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "温度による溶解度の差を利用して固体を精製する操作",
+      "choices": [
+        "分圧",
+        "再結晶",
+        "浸透圧",
+        "ジアゾ化"
+      ],
+      "answerIndex": 1,
+      "explanation": "再結晶：温度による溶解度の差を利用して固体を精製する操作。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_010",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "温度による溶解度の差を利用して固体を精製する操作",
+      "written": {
+        "modelAnswer": "再結晶",
+        "rubric": [
+          {
+            "point": "「再結晶」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "再結晶：温度による溶解度の差を利用して固体を精製する操作。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_012",
+      "unit": "science.chemistry.structure.life.separation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "同じ元素からなる単体で、性質が異なるもの",
+      "choices": [
+        "同素体",
+        "凝固点降下",
+        "中和",
+        "配位結合"
+      ],
+      "answerIndex": 0,
+      "explanation": "同素体：同じ元素からなる単体で、性質が異なるもの。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_013",
+      "unit": "science.chemistry.structure.life.element",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「同素体」の説明として正しいものは？",
+      "choices": [
+        "原子どうしが電子を出し合い、電子対を共有してできる結合",
+        "同じ元素からなる単体で、性質が異なるもの",
+        "すべての分子間にはたらく弱い引力",
+        "反応熱は反応の初めと終わりの状態だけで決まり、経路によらないという法則"
+      ],
+      "answerIndex": 1,
+      "explanation": "同素体：同じ元素からなる単体で、性質が異なるもの。 ほかの選択肢は ヘスの法則、ファンデルワールス力、共有結合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_014",
+      "unit": "science.chemistry.structure.life.element",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "同じ元素からなる単体で、性質が異なるもの",
+      "written": {
+        "modelAnswer": "同素体",
+        "rubric": [
+          {
+            "point": "「同素体」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "同素体：同じ元素からなる単体で、性質が異なるもの。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_015",
+      "unit": "science.chemistry.structure.life.element",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "物質を炎の中に入れたとき、元素特有の色を示す現象",
+      "choices": [
+        "炎色反応",
+        "ファンデルワールス力",
+        "構造異性体",
+        "再結晶"
+      ],
+      "answerIndex": 0,
+      "explanation": "炎色反応：物質を炎の中に入れたとき、元素特有の色を示す現象。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_016",
+      "unit": "science.chemistry.structure.life.test",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「炎色反応」の説明として正しいものは？",
+      "choices": [
+        "半透膜を通って溶媒が溶液側へ移動しようとする圧力",
+        "アミノ酸の検出に使われ、赤紫〜青紫色を示す反応",
+        "炭酸ナトリウムをつくる工業的製法（ソルベー法）",
+        "物質を炎の中に入れたとき、元素特有の色を示す現象"
+      ],
+      "answerIndex": 3,
+      "explanation": "炎色反応：物質を炎の中に入れたとき、元素特有の色を示す現象。 ほかの選択肢は ニンヒドリン反応、浸透圧、アンモニアソーダ法 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_017",
+      "unit": "science.chemistry.structure.life.test",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "物質を炎の中に入れたとき、元素特有の色を示す現象",
+      "written": {
+        "modelAnswer": "炎色反応",
+        "rubric": [
+          {
+            "point": "「炎色反応」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "炎色反応：物質を炎の中に入れたとき、元素特有の色を示す現象。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_018",
+      "unit": "science.chemistry.structure.life.test",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "原子番号が同じで質量数が異なる原子",
+      "choices": [
+        "ファンデルワールス力",
+        "同位体",
+        "ペプチド結合",
+        "浸透圧"
+      ],
+      "answerIndex": 1,
+      "explanation": "同位体：原子番号が同じで質量数が異なる原子。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_019",
+      "unit": "science.chemistry.structure.atom.structure",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "原子番号が同じで質量数が異なる原子",
+      "written": {
+        "modelAnswer": "同位体",
+        "rubric": [
+          {
+            "point": "「同位体」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "同位体：原子番号が同じで質量数が異なる原子。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_021",
+      "unit": "science.chemistry.structure.atom.structure",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "最外殻にあり、化学結合などに関わる電子",
+      "choices": [
+        "錯イオン",
+        "ルシャトリエの原理",
+        "酸化剤",
+        "価電子"
+      ],
+      "answerIndex": 3,
+      "explanation": "価電子：最外殻にあり、化学結合などに関わる電子。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_022",
+      "unit": "science.chemistry.structure.atom.config",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「価電子」の説明として正しいものは？",
+      "choices": [
+        "亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池",
+        "Al・Zn・Sn・Pb など、酸とも強塩基とも反応する金属",
+        "最外殻にあり、化学結合などに関わる電子",
+        "気液平衡のときに蒸気が示す圧力"
+      ],
+      "answerIndex": 2,
+      "explanation": "価電子：最外殻にあり、化学結合などに関わる電子。 ほかの選択肢は 蒸気圧、ダニエル電池、両性金属 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_023",
+      "unit": "science.chemistry.structure.atom.config",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "最外殻にあり、化学結合などに関わる電子",
+      "written": {
+        "modelAnswer": "価電子",
+        "rubric": [
+          {
+            "point": "「価電子」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "価電子：最外殻にあり、化学結合などに関わる電子。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_024",
+      "unit": "science.chemistry.structure.atom.config",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "原子から電子1個を取り去って1価の陽イオンにするのに必要なエネルギー",
+      "choices": [
+        "ダニエル電池",
+        "イオン化エネルギー",
+        "アンモニアソーダ法",
+        "ろ過"
+      ],
+      "answerIndex": 1,
+      "explanation": "イオン化エネルギー：原子から電子1個を取り去って1価の陽イオンにするのに必要なエネルギー。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_025",
+      "unit": "science.chemistry.structure.atom.ion",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「イオン化エネルギー」の説明として正しいものは？",
+      "choices": [
+        "相手の物質を酸化し、自身は還元される物質",
+        "エステルを塩基で加水分解すること",
+        "原子から電子1個を取り去って1価の陽イオンにするのに必要なエネルギー",
+        "混合気体の各成分が単独で全体積を占めたときに示す圧力"
+      ],
+      "answerIndex": 2,
+      "explanation": "イオン化エネルギー：原子から電子1個を取り去って1価の陽イオンにするのに必要なエネルギー。 ほかの選択肢は 分圧、酸化剤、けん化 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_026",
+      "unit": "science.chemistry.structure.atom.ion",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "原子から電子1個を取り去って1価の陽イオンにするのに必要なエネルギー",
+      "written": {
+        "modelAnswer": "イオン化エネルギー",
+        "rubric": [
+          {
+            "point": "「イオン化エネルギー」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "イオン化エネルギー：原子から電子1個を取り去って1価の陽イオンにするのに必要なエネルギー。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_027",
+      "unit": "science.chemistry.structure.atom.ion",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー",
+      "choices": [
+        "電子親和力",
+        "ダニエル電池",
+        "価電子",
+        "理想気体"
+      ],
+      "answerIndex": 0,
+      "explanation": "電子親和力：原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_028",
+      "unit": "science.chemistry.structure.atom.ion",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「電子親和力」の説明として正しいものは？",
+      "choices": [
+        "混合気体の各成分が単独で全体積を占めたときに示す圧力",
+        "物質を炎の中に入れたとき、元素特有の色を示す現象",
+        "原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー",
+        "H⁺ を与える物質を酸、受け取る物質を塩基とする定義"
+      ],
+      "answerIndex": 2,
+      "explanation": "電子親和力：原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー。 ほかの選択肢は 炎色反応、分圧、ブレンステッド・ローリーの定義 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_029",
+      "unit": "science.chemistry.structure.atom.ion",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー",
+      "written": {
+        "modelAnswer": "電子親和力",
+        "rubric": [
+          {
+            "point": "「電子親和力」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "電子親和力：原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_030",
+      "unit": "science.chemistry.structure.atom.ion",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "原子が共有電子対を引きつける強さの尺度",
+      "choices": [
+        "浸透圧",
+        "ジアゾ化",
+        "触媒",
+        "電気陰性度"
+      ],
+      "answerIndex": 3,
+      "explanation": "電気陰性度：原子が共有電子対を引きつける強さの尺度。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_031",
+      "unit": "science.chemistry.structure.bond.polarity",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「電気陰性度」の説明として正しいものは？",
+      "choices": [
+        "炭酸ナトリウムをつくる工業的製法（ソルベー法）",
+        "原子が共有電子対を引きつける強さの尺度",
+        "相手の物質を還元し、自身は酸化される物質",
+        "二重結合をもつ単量体が次々に付加してつながる重合"
+      ],
+      "answerIndex": 1,
+      "explanation": "電気陰性度：原子が共有電子対を引きつける強さの尺度。 ほかの選択肢は アンモニアソーダ法、還元剤、付加重合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_032",
+      "unit": "science.chemistry.structure.bond.polarity",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "原子が共有電子対を引きつける強さの尺度",
+      "written": {
+        "modelAnswer": "電気陰性度",
+        "rubric": [
+          {
+            "point": "「電気陰性度」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "電気陰性度：原子が共有電子対を引きつける強さの尺度。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_033",
+      "unit": "science.chemistry.structure.bond.polarity",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "陽イオンと陰イオンが静電気的な引力で結びついた結合",
+      "choices": [
+        "緩衝液",
+        "炎色反応",
+        "イオン結合",
+        "分圧"
+      ],
+      "answerIndex": 2,
+      "explanation": "イオン結合：陽イオンと陰イオンが静電気的な引力で結びついた結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_034",
+      "unit": "science.chemistry.structure.bond.ionic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「イオン結合」の説明として正しいものは？",
+      "choices": [
+        "アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合",
+        "アルデヒドがアンモニア性硝酸銀水溶液を還元して銀を析出させる反応",
+        "反応熱は反応の初めと終わりの状態だけで決まり、経路によらないという法則",
+        "陽イオンと陰イオンが静電気的な引力で結びついた結合"
+      ],
+      "answerIndex": 3,
+      "explanation": "イオン結合：陽イオンと陰イオンが静電気的な引力で結びついた結合。 ほかの選択肢は ペプチド結合、銀鏡反応、ヘスの法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_035",
+      "unit": "science.chemistry.structure.bond.ionic",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "陽イオンと陰イオンが静電気的な引力で結びついた結合",
+      "written": {
+        "modelAnswer": "イオン結合",
+        "rubric": [
+          {
+            "point": "「イオン結合」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "イオン結合：陽イオンと陰イオンが静電気的な引力で結びついた結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_036",
+      "unit": "science.chemistry.structure.bond.ionic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "原子どうしが電子を出し合い、電子対を共有してできる結合",
+      "choices": [
+        "同位体",
+        "共有結合",
+        "活性化エネルギー",
+        "緩衝液"
+      ],
+      "answerIndex": 1,
+      "explanation": "共有結合：原子どうしが電子を出し合い、電子対を共有してできる結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_037",
+      "unit": "science.chemistry.structure.bond.covalent",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「共有結合」の説明として正しいものは？",
+      "choices": [
+        "原子どうしが電子を出し合い、電子対を共有してできる結合",
+        "Al・Zn・Sn・Pb など、酸とも強塩基とも反応する金属",
+        "単量体から水などの小さな分子がとれてつながる重合",
+        "酸と塩基が反応して、たがいの性質を打ち消し合う反応"
+      ],
+      "answerIndex": 0,
+      "explanation": "共有結合：原子どうしが電子を出し合い、電子対を共有してできる結合。 ほかの選択肢は 両性金属、縮合重合、中和 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_038",
+      "unit": "science.chemistry.structure.bond.covalent",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "原子どうしが電子を出し合い、電子対を共有してできる結合",
+      "written": {
+        "modelAnswer": "共有結合",
+        "rubric": [
+          {
+            "point": "「共有結合」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "共有結合：原子どうしが電子を出し合い、電子対を共有してできる結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_039",
+      "unit": "science.chemistry.structure.bond.covalent",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "一方の原子の非共有電子対を共有してできる結合",
+      "choices": [
+        "ペプチド結合",
+        "同素体",
+        "配位結合",
+        "鏡像異性体"
+      ],
+      "answerIndex": 2,
+      "explanation": "配位結合：一方の原子の非共有電子対を共有してできる結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_040",
+      "unit": "science.chemistry.structure.bond.covalent",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「配位結合」の説明として正しいものは？",
+      "choices": [
+        "分子式は同じだが、原子のつながり方が異なる化合物",
+        "原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー",
+        "一方の原子の非共有電子対を共有してできる結合",
+        "F・O・N に結合した H が、別の分子の F・O・N と引き合う結合"
+      ],
+      "answerIndex": 2,
+      "explanation": "配位結合：一方の原子の非共有電子対を共有してできる結合。 ほかの選択肢は 電子親和力、構造異性体、水素結合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_041",
+      "unit": "science.chemistry.structure.bond.covalent",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "一方の原子の非共有電子対を共有してできる結合",
+      "written": {
+        "modelAnswer": "配位結合",
+        "rubric": [
+          {
+            "point": "「配位結合」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "配位結合：一方の原子の非共有電子対を共有してできる結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_042",
+      "unit": "science.chemistry.structure.bond.covalent",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "自由電子によって金属原子どうしが結びついた結合",
+      "choices": [
+        "同位体",
+        "還元剤",
+        "金属結合",
+        "浸透圧"
+      ],
+      "answerIndex": 2,
+      "explanation": "金属結合：自由電子によって金属原子どうしが結びついた結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_043",
+      "unit": "science.chemistry.structure.bond.metal",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「金属結合」の説明として正しいものは？",
+      "choices": [
+        "反応が起こるために必要な最小のエネルギー",
+        "同じ元素からなる単体で、性質が異なるもの",
+        "自由電子によって金属原子どうしが結びついた結合",
+        "窒素と水素からアンモニアを合成する工業的製法"
+      ],
+      "answerIndex": 2,
+      "explanation": "金属結合：自由電子によって金属原子どうしが結びついた結合。 ほかの選択肢は 同素体、ハーバー・ボッシュ法、活性化エネルギー の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_044",
+      "unit": "science.chemistry.structure.bond.metal",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "自由電子によって金属原子どうしが結びついた結合",
+      "written": {
+        "modelAnswer": "金属結合",
+        "rubric": [
+          {
+            "point": "「金属結合」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "金属結合：自由電子によって金属原子どうしが結びついた結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_045",
+      "unit": "science.chemistry.structure.bond.metal",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "F・O・N に結合した H が、別の分子の F・O・N と引き合う結合",
+      "choices": [
+        "ビウレット反応",
+        "ヘスの法則",
+        "水素結合",
+        "エステル化"
+      ],
+      "answerIndex": 2,
+      "explanation": "水素結合：F・O・N に結合した H が、別の分子の F・O・N と引き合う結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_046",
+      "unit": "science.chemistry.structure.bond.intermolecular",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「水素結合」の説明として正しいものは？",
+      "choices": [
+        "エステルを塩基で加水分解すること",
+        "自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質",
+        "F・O・N に結合した H が、別の分子の F・O・N と引き合う結合",
+        "平衡状態の条件を変えると、その影響をやわらげる向きに平衡が移動するという原理"
+      ],
+      "answerIndex": 2,
+      "explanation": "水素結合：F・O・N に結合した H が、別の分子の F・O・N と引き合う結合。 ほかの選択肢は 触媒、けん化、ルシャトリエの原理 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_047",
+      "unit": "science.chemistry.structure.bond.intermolecular",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "F・O・N に結合した H が、別の分子の F・O・N と引き合う結合",
+      "written": {
+        "modelAnswer": "水素結合",
+        "rubric": [
+          {
+            "point": "「水素結合」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "水素結合：F・O・N に結合した H が、別の分子の F・O・N と引き合う結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_048",
+      "unit": "science.chemistry.structure.bond.intermolecular",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "すべての分子間にはたらく弱い引力",
+      "choices": [
+        "同素体",
+        "ファンデルワールス力",
+        "価電子",
+        "中和"
+      ],
+      "answerIndex": 1,
+      "explanation": "ファンデルワールス力：すべての分子間にはたらく弱い引力。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_049",
+      "unit": "science.chemistry.structure.bond.intermolecular",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ファンデルワールス力」の説明として正しいものは？",
+      "choices": [
+        "すべての分子間にはたらく弱い引力",
+        "物質を炎の中に入れたとき、元素特有の色を示す現象",
+        "アミノ酸の検出に使われ、赤紫〜青紫色を示す反応",
+        "酸と塩基が反応して、たがいの性質を打ち消し合う反応"
+      ],
+      "answerIndex": 0,
+      "explanation": "ファンデルワールス力：すべての分子間にはたらく弱い引力。 ほかの選択肢は ニンヒドリン反応、中和、炎色反応 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_050",
+      "unit": "science.chemistry.structure.bond.intermolecular",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "すべての分子間にはたらく弱い引力",
+      "written": {
+        "modelAnswer": "ファンデルワールス力",
+        "rubric": [
+          {
+            "point": "「ファンデルワールス力」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ファンデルワールス力：すべての分子間にはたらく弱い引力。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_051",
+      "unit": "science.chemistry.structure.bond.intermolecular",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "1 mol あたりの粒子の数（約 6.0×10²³ /mol）",
+      "choices": [
+        "けん化",
+        "酸化剤",
+        "ヨードホルム反応",
+        "アボガドロ定数"
+      ],
+      "answerIndex": 3,
+      "explanation": "アボガドロ定数：1 mol あたりの粒子の数（約 6.0×10²³ /mol）。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_052",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "1 mol あたりの粒子の数（約 6.0×10²³ /mol）",
+      "written": {
+        "modelAnswer": "アボガドロ定数",
+        "rubric": [
+          {
+            "point": "「アボガドロ定数」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "アボガドロ定数：1 mol あたりの粒子の数（約 6.0×10²³ /mol）。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_054",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "水に溶けて H⁺ を生じる物質を酸、OH⁻ を生じる物質を塩基とする定義",
+      "choices": [
+        "蒸気圧",
+        "銀鏡反応",
+        "ろ過",
+        "アレニウスの定義"
+      ],
+      "answerIndex": 3,
+      "explanation": "アレニウスの定義：水に溶けて H⁺ を生じる物質を酸、OH⁻ を生じる物質を塩基とする定義。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_055",
+      "unit": "science.chemistry.change.acid.define",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "水に溶けて H⁺ を生じる物質を酸、OH⁻ を生じる物質を塩基とする定義",
+      "written": {
+        "modelAnswer": "アレニウスの定義",
+        "rubric": [
+          {
+            "point": "「アレニウスの定義」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "アレニウスの定義：水に溶けて H⁺ を生じる物質を酸、OH⁻ を生じる物質を塩基とする定義。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_057",
+      "unit": "science.chemistry.change.acid.define",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "H⁺ を与える物質を酸、受け取る物質を塩基とする定義",
+      "choices": [
+        "ブレンステッド・ローリーの定義",
+        "チンダル現象",
+        "還元剤",
+        "ろ過"
+      ],
+      "answerIndex": 0,
+      "explanation": "ブレンステッド・ローリーの定義：H⁺ を与える物質を酸、受け取る物質を塩基とする定義。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_058",
+      "unit": "science.chemistry.change.acid.define",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "H⁺ を与える物質を酸、受け取る物質を塩基とする定義",
+      "written": {
+        "modelAnswer": "ブレンステッド・ローリーの定義",
+        "rubric": [
+          {
+            "point": "「ブレンステッド・ローリーの定義」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ブレンステッド・ローリーの定義：H⁺ を与える物質を酸、受け取る物質を塩基とする定義。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_060",
+      "unit": "science.chemistry.change.acid.define",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "酸と塩基が反応して、たがいの性質を打ち消し合う反応",
+      "choices": [
+        "緩衝液",
+        "ビウレット反応",
+        "中和",
+        "同素体"
+      ],
+      "answerIndex": 2,
+      "explanation": "中和：酸と塩基が反応して、たがいの性質を打ち消し合う反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_061",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「中和」の説明として正しいものは？",
+      "choices": [
+        "酸と塩基が反応して、たがいの性質を打ち消し合う反応",
+        "分子中の原子が別の原子や原子団に置き換わる反応",
+        "分子自身の体積と分子間力がないと仮定した気体",
+        "混合気体の各成分が単独で全体積を占めたときに示す圧力"
+      ],
+      "answerIndex": 0,
+      "explanation": "中和：酸と塩基が反応して、たがいの性質を打ち消し合う反応。 ほかの選択肢は 分圧、置換反応、理想気体 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_062",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "酸と塩基が反応して、たがいの性質を打ち消し合う反応",
+      "written": {
+        "modelAnswer": "中和",
+        "rubric": [
+          {
+            "point": "「中和」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "中和：酸と塩基が反応して、たがいの性質を打ち消し合う反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_063",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "弱酸や弱塩基からなる塩が水と反応して酸性や塩基性を示すこと",
+      "choices": [
+        "イオン化エネルギー",
+        "イオン化傾向",
+        "塩の加水分解",
+        "ブレンステッド・ローリーの定義"
+      ],
+      "answerIndex": 2,
+      "explanation": "塩の加水分解：弱酸や弱塩基からなる塩が水と反応して酸性や塩基性を示すこと。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_064",
+      "unit": "science.chemistry.change.acid.salt",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「塩の加水分解」の説明として正しいものは？",
+      "choices": [
+        "二重結合をもつ単量体が次々に付加してつながる重合",
+        "二重結合などが開いて、他の原子や原子団が結合する反応",
+        "弱酸や弱塩基からなる塩が水と反応して酸性や塩基性を示すこと",
+        "相手の物質を酸化し、自身は還元される物質"
+      ],
+      "answerIndex": 2,
+      "explanation": "塩の加水分解：弱酸や弱塩基からなる塩が水と反応して酸性や塩基性を示すこと。 ほかの選択肢は 付加反応、酸化剤、付加重合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_065",
+      "unit": "science.chemistry.change.acid.salt",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "弱酸や弱塩基からなる塩が水と反応して酸性や塩基性を示すこと",
+      "written": {
+        "modelAnswer": "塩の加水分解",
+        "rubric": [
+          {
+            "point": "「塩の加水分解」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "塩の加水分解：弱酸や弱塩基からなる塩が水と反応して酸性や塩基性を示すこと。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_066",
+      "unit": "science.chemistry.change.acid.salt",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "相手の物質を酸化し、自身は還元される物質",
+      "choices": [
+        "電子親和力",
+        "酸化剤",
+        "付加反応",
+        "触媒"
+      ],
+      "answerIndex": 1,
+      "explanation": "酸化剤：相手の物質を酸化し、自身は還元される物質。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_067",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「酸化剤」の説明として正しいものは？",
+      "choices": [
+        "溶液の凝固点が純溶媒より低くなる現象",
+        "アミノ酸の検出に使われ、赤紫〜青紫色を示す反応",
+        "金属の単体が水溶液中で陽イオンになろうとする性質",
+        "相手の物質を酸化し、自身は還元される物質"
+      ],
+      "answerIndex": 3,
+      "explanation": "酸化剤：相手の物質を酸化し、自身は還元される物質。 ほかの選択肢は ニンヒドリン反応、イオン化傾向、凝固点降下 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_068",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "相手の物質を酸化し、自身は還元される物質",
+      "written": {
+        "modelAnswer": "酸化剤",
+        "rubric": [
+          {
+            "point": "「酸化剤」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "酸化剤：相手の物質を酸化し、自身は還元される物質。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_069",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "相手の物質を還元し、自身は酸化される物質",
+      "choices": [
+        "共有結合",
+        "還元剤",
+        "縮合重合",
+        "酸化剤"
+      ],
+      "answerIndex": 1,
+      "explanation": "還元剤：相手の物質を還元し、自身は酸化される物質。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_070",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「還元剤」の説明として正しいものは？",
+      "choices": [
+        "相手の物質を還元し、自身は酸化される物質",
+        "アニリンに亜硝酸ナトリウムと塩酸を低温で反応させる反応",
+        "二重結合をもつ単量体が次々に付加してつながる重合",
+        "水に溶けて H⁺ を生じる物質を酸、OH⁻ を生じる物質を塩基とする定義"
+      ],
+      "answerIndex": 0,
+      "explanation": "還元剤：相手の物質を還元し、自身は酸化される物質。 ほかの選択肢は アレニウスの定義、ジアゾ化、付加重合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_071",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "相手の物質を還元し、自身は酸化される物質",
+      "written": {
+        "modelAnswer": "還元剤",
+        "rubric": [
+          {
+            "point": "「還元剤」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "還元剤：相手の物質を還元し、自身は酸化される物質。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_072",
+      "unit": "science.chemistry.change.redox.agent",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "金属の単体が水溶液中で陽イオンになろうとする性質",
+      "choices": [
+        "中和",
+        "同素体",
+        "オストワルト法",
+        "イオン化傾向"
+      ],
+      "answerIndex": 3,
+      "explanation": "イオン化傾向：金属の単体が水溶液中で陽イオンになろうとする性質。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_073",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「イオン化傾向」の説明として正しいものは？",
+      "choices": [
+        "液体と、その液体に溶けない固体をろ紙で分ける操作",
+        "トリペプチド以上のペプチドで赤紫色を示す反応",
+        "エステルを塩基で加水分解すること",
+        "金属の単体が水溶液中で陽イオンになろうとする性質"
+      ],
+      "answerIndex": 3,
+      "explanation": "イオン化傾向：金属の単体が水溶液中で陽イオンになろうとする性質。 ほかの選択肢は ビウレット反応、ろ過、けん化 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_074",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "金属の単体が水溶液中で陽イオンになろうとする性質",
+      "written": {
+        "modelAnswer": "イオン化傾向",
+        "rubric": [
+          {
+            "point": "「イオン化傾向」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "イオン化傾向：金属の単体が水溶液中で陽イオンになろうとする性質。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_075",
+      "unit": "science.chemistry.change.redox.ionization",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池",
+      "choices": [
+        "オストワルト法",
+        "けん化",
+        "ダニエル電池",
+        "錯イオン"
+      ],
+      "answerIndex": 2,
+      "explanation": "ダニエル電池：亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_076",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ダニエル電池」の説明として正しいものは？",
+      "choices": [
+        "分子中の原子が別の原子や原子団に置き換わる反応",
+        "亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池",
+        "CH₃CO− などの構造をもつ化合物で黄色沈殿が生じる反応",
+        "一方の原子の非共有電子対を共有してできる結合"
+      ],
+      "answerIndex": 1,
+      "explanation": "ダニエル電池：亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池。 ほかの選択肢は ヨードホルム反応、配位結合、置換反応 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_077",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池",
+      "written": {
+        "modelAnswer": "ダニエル電池",
+        "rubric": [
+          {
+            "point": "「ダニエル電池」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ダニエル電池：亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_078",
+      "unit": "science.chemistry.change.redox.cell",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "気液平衡のときに蒸気が示す圧力",
+      "choices": [
+        "金属結合",
+        "蒸気圧",
+        "構造異性体",
+        "付加反応"
+      ],
+      "answerIndex": 1,
+      "explanation": "蒸気圧：気液平衡のときに蒸気が示す圧力。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_079",
+      "unit": "science.chemistry.state.gas.vapor",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「蒸気圧」の説明として正しいものは？",
+      "choices": [
+        "炭酸ナトリウムをつくる工業的製法（ソルベー法）",
+        "アミノ酸の検出に使われ、赤紫〜青紫色を示す反応",
+        "原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー",
+        "気液平衡のときに蒸気が示す圧力"
+      ],
+      "answerIndex": 3,
+      "explanation": "蒸気圧：気液平衡のときに蒸気が示す圧力。 ほかの選択肢は 電子親和力、ニンヒドリン反応、アンモニアソーダ法 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_080",
+      "unit": "science.chemistry.state.gas.vapor",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "気液平衡のときに蒸気が示す圧力",
+      "written": {
+        "modelAnswer": "蒸気圧",
+        "rubric": [
+          {
+            "point": "「蒸気圧」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "蒸気圧：気液平衡のときに蒸気が示す圧力。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_081",
+      "unit": "science.chemistry.state.gas.vapor",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "混合気体の各成分が単独で全体積を占めたときに示す圧力",
+      "choices": [
+        "浸透圧",
+        "分圧",
+        "電気陰性度",
+        "縮合重合"
+      ],
+      "answerIndex": 1,
+      "explanation": "分圧：混合気体の各成分が単独で全体積を占めたときに示す圧力。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_082",
+      "unit": "science.chemistry.state.gas.mixture",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「分圧」の説明として正しいものは？",
+      "choices": [
+        "アニリンに亜硝酸ナトリウムと塩酸を低温で反応させる反応",
+        "液体と、その液体に溶けない固体をろ紙で分ける操作",
+        "コロイド溶液に光を当てると光の通路が見える現象",
+        "混合気体の各成分が単独で全体積を占めたときに示す圧力"
+      ],
+      "answerIndex": 3,
+      "explanation": "分圧：混合気体の各成分が単独で全体積を占めたときに示す圧力。 ほかの選択肢は ろ過、チンダル現象、ジアゾ化 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_083",
+      "unit": "science.chemistry.state.gas.mixture",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "混合気体の各成分が単独で全体積を占めたときに示す圧力",
+      "written": {
+        "modelAnswer": "分圧",
+        "rubric": [
+          {
+            "point": "「分圧」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "分圧：混合気体の各成分が単独で全体積を占めたときに示す圧力。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_084",
+      "unit": "science.chemistry.state.gas.mixture",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "分子自身の体積と分子間力がないと仮定した気体",
+      "choices": [
+        "アボガドロ定数",
+        "ルシャトリエの原理",
+        "凝固点降下",
+        "理想気体"
+      ],
+      "answerIndex": 3,
+      "explanation": "理想気体：分子自身の体積と分子間力がないと仮定した気体。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_085",
+      "unit": "science.chemistry.state.gas.real",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「理想気体」の説明として正しいものは？",
+      "choices": [
+        "H⁺ を与える物質を酸、受け取る物質を塩基とする定義",
+        "物質を炎の中に入れたとき、元素特有の色を示す現象",
+        "分子自身の体積と分子間力がないと仮定した気体",
+        "分子式は同じだが、原子のつながり方が異なる化合物"
+      ],
+      "answerIndex": 2,
+      "explanation": "理想気体：分子自身の体積と分子間力がないと仮定した気体。 ほかの選択肢は 構造異性体、炎色反応、ブレンステッド・ローリーの定義 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_086",
+      "unit": "science.chemistry.state.gas.real",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "分子自身の体積と分子間力がないと仮定した気体",
+      "written": {
+        "modelAnswer": "理想気体",
+        "rubric": [
+          {
+            "point": "「理想気体」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "理想気体：分子自身の体積と分子間力がないと仮定した気体。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_087",
+      "unit": "science.chemistry.state.gas.real",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "溶液の凝固点が純溶媒より低くなる現象",
+      "choices": [
+        "分圧",
+        "電子親和力",
+        "凝固点降下",
+        "ルシャトリエの原理"
+      ],
+      "answerIndex": 2,
+      "explanation": "凝固点降下：溶液の凝固点が純溶媒より低くなる現象。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_088",
+      "unit": "science.chemistry.state.solution.colligative",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「凝固点降下」の説明として正しいものは？",
+      "choices": [
+        "原子どうしが電子を出し合い、電子対を共有してできる結合",
+        "溶液の凝固点が純溶媒より低くなる現象",
+        "原子が共有電子対を引きつける強さの尺度",
+        "すべての分子間にはたらく弱い引力"
+      ],
+      "answerIndex": 1,
+      "explanation": "凝固点降下：溶液の凝固点が純溶媒より低くなる現象。 ほかの選択肢は 共有結合、電気陰性度、ファンデルワールス力 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_089",
+      "unit": "science.chemistry.state.solution.colligative",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "溶液の凝固点が純溶媒より低くなる現象",
+      "written": {
+        "modelAnswer": "凝固点降下",
+        "rubric": [
+          {
+            "point": "「凝固点降下」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "凝固点降下：溶液の凝固点が純溶媒より低くなる現象。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_090",
+      "unit": "science.chemistry.state.solution.colligative",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "半透膜を通って溶媒が溶液側へ移動しようとする圧力",
+      "choices": [
+        "共有結合",
+        "ペプチド結合",
+        "塩の加水分解",
+        "浸透圧"
+      ],
+      "answerIndex": 3,
+      "explanation": "浸透圧：半透膜を通って溶媒が溶液側へ移動しようとする圧力。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_091",
+      "unit": "science.chemistry.state.solution.colligative",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「浸透圧」の説明として正しいものは？",
+      "choices": [
+        "自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質",
+        "半透膜を通って溶媒が溶液側へ移動しようとする圧力",
+        "単量体から水などの小さな分子がとれてつながる重合",
+        "固体が直接気体になる性質を利用して分ける操作"
+      ],
+      "answerIndex": 1,
+      "explanation": "浸透圧：半透膜を通って溶媒が溶液側へ移動しようとする圧力。 ほかの選択肢は 昇華法、触媒、縮合重合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_092",
+      "unit": "science.chemistry.state.solution.colligative",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "半透膜を通って溶媒が溶液側へ移動しようとする圧力",
+      "written": {
+        "modelAnswer": "浸透圧",
+        "rubric": [
+          {
+            "point": "「浸透圧」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "浸透圧：半透膜を通って溶媒が溶液側へ移動しようとする圧力。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_093",
+      "unit": "science.chemistry.state.solution.colligative",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "コロイド溶液に光を当てると光の通路が見える現象",
+      "choices": [
+        "還元剤",
+        "分圧",
+        "チンダル現象",
+        "共有結合"
+      ],
+      "answerIndex": 2,
+      "explanation": "チンダル現象：コロイド溶液に光を当てると光の通路が見える現象。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_094",
+      "unit": "science.chemistry.state.solution.colloid",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「チンダル現象」の説明として正しいものは？",
+      "choices": [
+        "アミノ酸の検出に使われ、赤紫〜青紫色を示す反応",
+        "同じ元素からなる単体で、性質が異なるもの",
+        "弱酸や弱塩基からなる塩が水と反応して酸性や塩基性を示すこと",
+        "コロイド溶液に光を当てると光の通路が見える現象"
+      ],
+      "answerIndex": 3,
+      "explanation": "チンダル現象：コロイド溶液に光を当てると光の通路が見える現象。 ほかの選択肢は ニンヒドリン反応、塩の加水分解、同素体 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_095",
+      "unit": "science.chemistry.state.solution.colloid",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "コロイド溶液に光を当てると光の通路が見える現象",
+      "written": {
+        "modelAnswer": "チンダル現象",
+        "rubric": [
+          {
+            "point": "「チンダル現象」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "チンダル現象：コロイド溶液に光を当てると光の通路が見える現象。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_096",
+      "unit": "science.chemistry.state.solution.colloid",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "反応熱は反応の初めと終わりの状態だけで決まり、経路によらないという法則",
+      "choices": [
+        "共有結合",
+        "ヘスの法則",
+        "酸化剤",
+        "チンダル現象"
+      ],
+      "answerIndex": 1,
+      "explanation": "ヘスの法則：反応熱は反応の初めと終わりの状態だけで決まり、経路によらないという法則。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_097",
+      "unit": "science.chemistry.equilibrium.energy.hess",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ヘスの法則」の説明として正しいものは？",
+      "choices": [
+        "自由電子によって金属原子どうしが結びついた結合",
+        "反応熱は反応の初めと終わりの状態だけで決まり、経路によらないという法則",
+        "アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合",
+        "金属の単体が水溶液中で陽イオンになろうとする性質"
+      ],
+      "answerIndex": 1,
+      "explanation": "ヘスの法則：反応熱は反応の初めと終わりの状態だけで決まり、経路によらないという法則。 ほかの選択肢は 金属結合、ペプチド結合、イオン化傾向 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_098",
+      "unit": "science.chemistry.equilibrium.energy.hess",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "反応熱は反応の初めと終わりの状態だけで決まり、経路によらないという法則",
+      "written": {
+        "modelAnswer": "ヘスの法則",
+        "rubric": [
+          {
+            "point": "「ヘスの法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ヘスの法則：反応熱は反応の初めと終わりの状態だけで決まり、経路によらないという法則。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_099",
+      "unit": "science.chemistry.equilibrium.energy.hess",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "反応が起こるために必要な最小のエネルギー",
+      "choices": [
+        "エステル化",
+        "活性化エネルギー",
+        "同位体",
+        "価電子"
+      ],
+      "answerIndex": 1,
+      "explanation": "活性化エネルギー：反応が起こるために必要な最小のエネルギー。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_100",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「活性化エネルギー」の説明として正しいものは？",
+      "choices": [
+        "原子が共有電子対を引きつける強さの尺度",
+        "反応が起こるために必要な最小のエネルギー",
+        "溶液の凝固点が純溶媒より低くなる現象",
+        "液体と、その液体に溶けない固体をろ紙で分ける操作"
+      ],
+      "answerIndex": 1,
+      "explanation": "活性化エネルギー：反応が起こるために必要な最小のエネルギー。 ほかの選択肢は 電気陰性度、ろ過、凝固点降下 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_101",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "反応が起こるために必要な最小のエネルギー",
+      "written": {
+        "modelAnswer": "活性化エネルギー",
+        "rubric": [
+          {
+            "point": "「活性化エネルギー」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "活性化エネルギー：反応が起こるために必要な最小のエネルギー。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_102",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質",
+      "choices": [
+        "同位体",
+        "鏡像異性体",
+        "ジアゾ化",
+        "触媒"
+      ],
+      "answerIndex": 3,
+      "explanation": "触媒：自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_103",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「触媒」の説明として正しいものは？",
+      "choices": [
+        "最外殻にあり、化学結合などに関わる電子",
+        "液体と、その液体に溶けない固体をろ紙で分ける操作",
+        "分子自身の体積と分子間力がないと仮定した気体",
+        "自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質"
+      ],
+      "answerIndex": 3,
+      "explanation": "触媒：自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質。 ほかの選択肢は 理想気体、ろ過、価電子 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_104",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質",
+      "written": {
+        "modelAnswer": "触媒",
+        "rubric": [
+          {
+            "point": "「触媒」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "触媒：自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_105",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "平衡状態の条件を変えると、その影響をやわらげる向きに平衡が移動するという原理",
+      "choices": [
+        "ルシャトリエの原理",
+        "電子親和力",
+        "錯イオン",
+        "電気陰性度"
+      ],
+      "answerIndex": 0,
+      "explanation": "ルシャトリエの原理：平衡状態の条件を変えると、その影響をやわらげる向きに平衡が移動するという原理。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_106",
+      "unit": "science.chemistry.equilibrium.rate.shift",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ルシャトリエの原理」の説明として正しいものは？",
+      "choices": [
+        "アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合",
+        "亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池",
+        "自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質",
+        "平衡状態の条件を変えると、その影響をやわらげる向きに平衡が移動するという原理"
+      ],
+      "answerIndex": 3,
+      "explanation": "ルシャトリエの原理：平衡状態の条件を変えると、その影響をやわらげる向きに平衡が移動するという原理。 ほかの選択肢は 触媒、ダニエル電池、ペプチド結合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_107",
+      "unit": "science.chemistry.equilibrium.rate.shift",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "平衡状態の条件を変えると、その影響をやわらげる向きに平衡が移動するという原理",
+      "written": {
+        "modelAnswer": "ルシャトリエの原理",
+        "rubric": [
+          {
+            "point": "「ルシャトリエの原理」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ルシャトリエの原理：平衡状態の条件を変えると、その影響をやわらげる向きに平衡が移動するという原理。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_108",
+      "unit": "science.chemistry.equilibrium.rate.shift",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "少量の酸や塩基を加えても pH がほとんど変化しない溶液",
+      "choices": [
+        "チンダル現象",
+        "けん化",
+        "緩衝液",
+        "置換反応"
+      ],
+      "answerIndex": 2,
+      "explanation": "緩衝液：少量の酸や塩基を加えても pH がほとんど変化しない溶液。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_109",
+      "unit": "science.chemistry.equilibrium.rate.ionic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「緩衝液」の説明として正しいものは？",
+      "choices": [
+        "弱酸や弱塩基からなる塩が水と反応して酸性や塩基性を示すこと",
+        "混合気体の各成分が単独で全体積を占めたときに示す圧力",
+        "分子中の原子が別の原子や原子団に置き換わる反応",
+        "少量の酸や塩基を加えても pH がほとんど変化しない溶液"
+      ],
+      "answerIndex": 3,
+      "explanation": "緩衝液：少量の酸や塩基を加えても pH がほとんど変化しない溶液。 ほかの選択肢は 分圧、置換反応、塩の加水分解 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_110",
+      "unit": "science.chemistry.equilibrium.rate.ionic",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "少量の酸や塩基を加えても pH がほとんど変化しない溶液",
+      "written": {
+        "modelAnswer": "緩衝液",
+        "rubric": [
+          {
+            "point": "「緩衝液」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "緩衝液：少量の酸や塩基を加えても pH がほとんど変化しない溶液。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_111",
+      "unit": "science.chemistry.equilibrium.rate.ionic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "窒素と水素からアンモニアを合成する工業的製法",
+      "choices": [
+        "ヘスの法則",
+        "置換反応",
+        "ハーバー・ボッシュ法",
+        "銀鏡反応"
+      ],
+      "answerIndex": 2,
+      "explanation": "ハーバー・ボッシュ法：窒素と水素からアンモニアを合成する工業的製法。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_112",
+      "unit": "science.chemistry.inorganic.metal.industry",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ハーバー・ボッシュ法」の説明として正しいものは？",
+      "choices": [
+        "反応熱は反応の初めと終わりの状態だけで決まり、経路によらないという法則",
+        "二重結合をもつ単量体が次々に付加してつながる重合",
+        "自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質",
+        "窒素と水素からアンモニアを合成する工業的製法"
+      ],
+      "answerIndex": 3,
+      "explanation": "ハーバー・ボッシュ法：窒素と水素からアンモニアを合成する工業的製法。 ほかの選択肢は 付加重合、触媒、ヘスの法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_113",
+      "unit": "science.chemistry.inorganic.metal.industry",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "窒素と水素からアンモニアを合成する工業的製法",
+      "written": {
+        "modelAnswer": "ハーバー・ボッシュ法",
+        "rubric": [
+          {
+            "point": "「ハーバー・ボッシュ法」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ハーバー・ボッシュ法：窒素と水素からアンモニアを合成する工業的製法。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_114",
+      "unit": "science.chemistry.inorganic.metal.industry",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "アンモニアを原料に硝酸をつくる工業的製法",
+      "choices": [
+        "蒸留",
+        "錯イオン",
+        "オストワルト法",
+        "ルシャトリエの原理"
+      ],
+      "answerIndex": 2,
+      "explanation": "オストワルト法：アンモニアを原料に硝酸をつくる工業的製法。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_115",
+      "unit": "science.chemistry.inorganic.nonmetal.nitrogen",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「オストワルト法」の説明として正しいものは？",
+      "choices": [
+        "液体と、その液体に溶けない固体をろ紙で分ける操作",
+        "F・O・N に結合した H が、別の分子の F・O・N と引き合う結合",
+        "水に溶けて H⁺ を生じる物質を酸、OH⁻ を生じる物質を塩基とする定義",
+        "アンモニアを原料に硝酸をつくる工業的製法"
+      ],
+      "answerIndex": 3,
+      "explanation": "オストワルト法：アンモニアを原料に硝酸をつくる工業的製法。 ほかの選択肢は 水素結合、ろ過、アレニウスの定義 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_116",
+      "unit": "science.chemistry.inorganic.nonmetal.nitrogen",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "アンモニアを原料に硝酸をつくる工業的製法",
+      "written": {
+        "modelAnswer": "オストワルト法",
+        "rubric": [
+          {
+            "point": "「オストワルト法」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "オストワルト法：アンモニアを原料に硝酸をつくる工業的製法。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_117",
+      "unit": "science.chemistry.inorganic.nonmetal.nitrogen",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "二酸化硫黄を酸化して硫酸をつくる工業的製法",
+      "choices": [
+        "ろ過",
+        "チンダル現象",
+        "ブレンステッド・ローリーの定義",
+        "接触法"
+      ],
+      "answerIndex": 3,
+      "explanation": "接触法：二酸化硫黄を酸化して硫酸をつくる工業的製法。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_118",
+      "unit": "science.chemistry.inorganic.nonmetal.oxygen",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「接触法」の説明として正しいものは？",
+      "choices": [
+        "分子中の原子が別の原子や原子団に置き換わる反応",
+        "二酸化硫黄を酸化して硫酸をつくる工業的製法",
+        "原子が共有電子対を引きつける強さの尺度",
+        "亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池"
+      ],
+      "answerIndex": 1,
+      "explanation": "接触法：二酸化硫黄を酸化して硫酸をつくる工業的製法。 ほかの選択肢は 電気陰性度、ダニエル電池、置換反応 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_119",
+      "unit": "science.chemistry.inorganic.nonmetal.oxygen",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "二酸化硫黄を酸化して硫酸をつくる工業的製法",
+      "written": {
+        "modelAnswer": "接触法",
+        "rubric": [
+          {
+            "point": "「接触法」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "接触法：二酸化硫黄を酸化して硫酸をつくる工業的製法。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_120",
+      "unit": "science.chemistry.inorganic.nonmetal.oxygen",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "炭酸ナトリウムをつくる工業的製法（ソルベー法）",
+      "choices": [
+        "ブレンステッド・ローリーの定義",
+        "アンモニアソーダ法",
+        "構造異性体",
+        "ヘスの法則"
+      ],
+      "answerIndex": 1,
+      "explanation": "アンモニアソーダ法：炭酸ナトリウムをつくる工業的製法（ソルベー法）。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_121",
+      "unit": "science.chemistry.inorganic.metal.alkali",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「アンモニアソーダ法」の説明として正しいものは？",
+      "choices": [
+        "炭酸ナトリウムをつくる工業的製法（ソルベー法）",
+        "二重結合などが開いて、他の原子や原子団が結合する反応",
+        "コロイド溶液に光を当てると光の通路が見える現象",
+        "アルデヒドがアンモニア性硝酸銀水溶液を還元して銀を析出させる反応"
+      ],
+      "answerIndex": 0,
+      "explanation": "アンモニアソーダ法：炭酸ナトリウムをつくる工業的製法（ソルベー法）。 ほかの選択肢は チンダル現象、銀鏡反応、付加反応 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_122",
+      "unit": "science.chemistry.inorganic.metal.alkali",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "炭酸ナトリウムをつくる工業的製法（ソルベー法）",
+      "written": {
+        "modelAnswer": "アンモニアソーダ法",
+        "rubric": [
+          {
+            "point": "「アンモニアソーダ法」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "アンモニアソーダ法：炭酸ナトリウムをつくる工業的製法（ソルベー法）。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_123",
+      "unit": "science.chemistry.inorganic.metal.alkali",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "Al・Zn・Sn・Pb など、酸とも強塩基とも反応する金属",
+      "choices": [
+        "還元剤",
+        "両性金属",
+        "電気陰性度",
+        "銀鏡反応"
+      ],
+      "answerIndex": 1,
+      "explanation": "両性金属：Al・Zn・Sn・Pb など、酸とも強塩基とも反応する金属。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_124",
+      "unit": "science.chemistry.inorganic.metal.amphoteric",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「両性金属」の説明として正しいものは？",
+      "choices": [
+        "Al・Zn・Sn・Pb など、酸とも強塩基とも反応する金属",
+        "カルボン酸とアルコールから水がとれてエステルができる反応",
+        "液体と、その液体に溶けない固体をろ紙で分ける操作",
+        "固体が直接気体になる性質を利用して分ける操作"
+      ],
+      "answerIndex": 0,
+      "explanation": "両性金属：Al・Zn・Sn・Pb など、酸とも強塩基とも反応する金属。 ほかの選択肢は ろ過、昇華法、エステル化 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_125",
+      "unit": "science.chemistry.inorganic.metal.amphoteric",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "Al・Zn・Sn・Pb など、酸とも強塩基とも反応する金属",
+      "written": {
+        "modelAnswer": "両性金属",
+        "rubric": [
+          {
+            "point": "「両性金属」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "両性金属：Al・Zn・Sn・Pb など、酸とも強塩基とも反応する金属。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_126",
+      "unit": "science.chemistry.inorganic.metal.amphoteric",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "金属イオンに配位子が配位結合してできたイオン",
+      "choices": [
+        "ペプチド結合",
+        "蒸気圧",
+        "錯イオン",
+        "付加反応"
+      ],
+      "answerIndex": 2,
+      "explanation": "錯イオン：金属イオンに配位子が配位結合してできたイオン。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_127",
+      "unit": "science.chemistry.inorganic.metal.transition",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「錯イオン」の説明として正しいものは？",
+      "choices": [
+        "鏡に映した関係にあり、重ね合わせることができない立体異性体",
+        "物質を炎の中に入れたとき、元素特有の色を示す現象",
+        "金属イオンに配位子が配位結合してできたイオン",
+        "亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池"
+      ],
+      "answerIndex": 2,
+      "explanation": "錯イオン：金属イオンに配位子が配位結合してできたイオン。 ほかの選択肢は 炎色反応、鏡像異性体、ダニエル電池 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_128",
+      "unit": "science.chemistry.inorganic.metal.transition",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "金属イオンに配位子が配位結合してできたイオン",
+      "written": {
+        "modelAnswer": "錯イオン",
+        "rubric": [
+          {
+            "point": "「錯イオン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "錯イオン：金属イオンに配位子が配位結合してできたイオン。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_129",
+      "unit": "science.chemistry.inorganic.metal.transition",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "分子式は同じだが、原子のつながり方が異なる化合物",
+      "choices": [
+        "縮合重合",
+        "構造異性体",
+        "イオン化エネルギー",
+        "蒸留"
+      ],
+      "answerIndex": 1,
+      "explanation": "構造異性体：分子式は同じだが、原子のつながり方が異なる化合物。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_130",
+      "unit": "science.chemistry.organic.basic.isomer",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「構造異性体」の説明として正しいものは？",
+      "choices": [
+        "分子式は同じだが、原子のつながり方が異なる化合物",
+        "相手の物質を還元し、自身は酸化される物質",
+        "Al・Zn・Sn・Pb など、酸とも強塩基とも反応する金属",
+        "自由電子によって金属原子どうしが結びついた結合"
+      ],
+      "answerIndex": 0,
+      "explanation": "構造異性体：分子式は同じだが、原子のつながり方が異なる化合物。 ほかの選択肢は 還元剤、金属結合、両性金属 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_131",
+      "unit": "science.chemistry.organic.basic.isomer",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "分子式は同じだが、原子のつながり方が異なる化合物",
+      "written": {
+        "modelAnswer": "構造異性体",
+        "rubric": [
+          {
+            "point": "「構造異性体」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "構造異性体：分子式は同じだが、原子のつながり方が異なる化合物。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_132",
+      "unit": "science.chemistry.organic.basic.isomer",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "鏡に映した関係にあり、重ね合わせることができない立体異性体",
+      "choices": [
+        "ダニエル電池",
+        "鏡像異性体",
+        "分圧",
+        "緩衝液"
+      ],
+      "answerIndex": 1,
+      "explanation": "鏡像異性体：鏡に映した関係にあり、重ね合わせることができない立体異性体。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_133",
+      "unit": "science.chemistry.organic.basic.isomer",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「鏡像異性体」の説明として正しいものは？",
+      "choices": [
+        "自身は変化せず、反応の活性化エネルギーを小さくして反応を速める物質",
+        "二重結合をもつ単量体が次々に付加してつながる重合",
+        "鏡に映した関係にあり、重ね合わせることができない立体異性体",
+        "亜鉛と銅を電極とし、硫酸亜鉛水溶液と硫酸銅(II)水溶液を用いる電池"
+      ],
+      "answerIndex": 2,
+      "explanation": "鏡像異性体：鏡に映した関係にあり、重ね合わせることができない立体異性体。 ほかの選択肢は 触媒、ダニエル電池、付加重合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_134",
+      "unit": "science.chemistry.organic.basic.isomer",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "鏡に映した関係にあり、重ね合わせることができない立体異性体",
+      "written": {
+        "modelAnswer": "鏡像異性体",
+        "rubric": [
+          {
+            "point": "「鏡像異性体」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "鏡像異性体：鏡に映した関係にあり、重ね合わせることができない立体異性体。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_135",
+      "unit": "science.chemistry.organic.basic.isomer",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "二重結合などが開いて、他の原子や原子団が結合する反応",
+      "choices": [
+        "中和",
+        "付加反応",
+        "活性化エネルギー",
+        "ニンヒドリン反応"
+      ],
+      "answerIndex": 1,
+      "explanation": "付加反応：二重結合などが開いて、他の原子や原子団が結合する反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_136",
+      "unit": "science.chemistry.organic.aliphatic.hydrocarbon",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「付加反応」の説明として正しいものは？",
+      "choices": [
+        "アンモニアを原料に硝酸をつくる工業的製法",
+        "二重結合などが開いて、他の原子や原子団が結合する反応",
+        "分子式は同じだが、原子のつながり方が異なる化合物",
+        "アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合"
+      ],
+      "answerIndex": 1,
+      "explanation": "付加反応：二重結合などが開いて、他の原子や原子団が結合する反応。 ほかの選択肢は 構造異性体、オストワルト法、ペプチド結合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_137",
+      "unit": "science.chemistry.organic.aliphatic.hydrocarbon",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "二重結合などが開いて、他の原子や原子団が結合する反応",
+      "written": {
+        "modelAnswer": "付加反応",
+        "rubric": [
+          {
+            "point": "「付加反応」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "付加反応：二重結合などが開いて、他の原子や原子団が結合する反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_138",
+      "unit": "science.chemistry.organic.aliphatic.hydrocarbon",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "CH₃CO− などの構造をもつ化合物で黄色沈殿が生じる反応",
+      "choices": [
+        "ヨードホルム反応",
+        "分圧",
+        "付加重合",
+        "ダニエル電池"
+      ],
+      "answerIndex": 0,
+      "explanation": "ヨードホルム反応：CH₃CO− などの構造をもつ化合物で黄色沈殿が生じる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_139",
+      "unit": "science.chemistry.organic.aliphatic.carbonyl",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ヨードホルム反応」の説明として正しいものは？",
+      "choices": [
+        "気液平衡のときに蒸気が示す圧力",
+        "原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー",
+        "自由電子によって金属原子どうしが結びついた結合",
+        "CH₃CO− などの構造をもつ化合物で黄色沈殿が生じる反応"
+      ],
+      "answerIndex": 3,
+      "explanation": "ヨードホルム反応：CH₃CO− などの構造をもつ化合物で黄色沈殿が生じる反応。 ほかの選択肢は 電子親和力、蒸気圧、金属結合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_140",
+      "unit": "science.chemistry.organic.aliphatic.carbonyl",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "CH₃CO− などの構造をもつ化合物で黄色沈殿が生じる反応",
+      "written": {
+        "modelAnswer": "ヨードホルム反応",
+        "rubric": [
+          {
+            "point": "「ヨードホルム反応」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ヨードホルム反応：CH₃CO− などの構造をもつ化合物で黄色沈殿が生じる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_141",
+      "unit": "science.chemistry.organic.aliphatic.carbonyl",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "アルデヒドがアンモニア性硝酸銀水溶液を還元して銀を析出させる反応",
+      "choices": [
+        "けん化",
+        "同位体",
+        "銀鏡反応",
+        "両性金属"
+      ],
+      "answerIndex": 2,
+      "explanation": "銀鏡反応：アルデヒドがアンモニア性硝酸銀水溶液を還元して銀を析出させる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_142",
+      "unit": "science.chemistry.organic.aliphatic.carbonyl",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「銀鏡反応」の説明として正しいものは？",
+      "choices": [
+        "気液平衡のときに蒸気が示す圧力",
+        "水に溶けて H⁺ を生じる物質を酸、OH⁻ を生じる物質を塩基とする定義",
+        "アルデヒドがアンモニア性硝酸銀水溶液を還元して銀を析出させる反応",
+        "金属の単体が水溶液中で陽イオンになろうとする性質"
+      ],
+      "answerIndex": 2,
+      "explanation": "銀鏡反応：アルデヒドがアンモニア性硝酸銀水溶液を還元して銀を析出させる反応。 ほかの選択肢は イオン化傾向、蒸気圧、アレニウスの定義 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_143",
+      "unit": "science.chemistry.organic.aliphatic.carbonyl",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "アルデヒドがアンモニア性硝酸銀水溶液を還元して銀を析出させる反応",
+      "written": {
+        "modelAnswer": "銀鏡反応",
+        "rubric": [
+          {
+            "point": "「銀鏡反応」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "銀鏡反応：アルデヒドがアンモニア性硝酸銀水溶液を還元して銀を析出させる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_144",
+      "unit": "science.chemistry.organic.aliphatic.carbonyl",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "カルボン酸とアルコールから水がとれてエステルができる反応",
+      "choices": [
+        "置換反応",
+        "アレニウスの定義",
+        "構造異性体",
+        "エステル化"
+      ],
+      "answerIndex": 3,
+      "explanation": "エステル化：カルボン酸とアルコールから水がとれてエステルができる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_145",
+      "unit": "science.chemistry.organic.aliphatic.acid",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「エステル化」の説明として正しいものは？",
+      "choices": [
+        "すべての分子間にはたらく弱い引力",
+        "アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合",
+        "カルボン酸とアルコールから水がとれてエステルができる反応",
+        "原子から電子1個を取り去って1価の陽イオンにするのに必要なエネルギー"
+      ],
+      "answerIndex": 2,
+      "explanation": "エステル化：カルボン酸とアルコールから水がとれてエステルができる反応。 ほかの選択肢は ペプチド結合、イオン化エネルギー、ファンデルワールス力 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_146",
+      "unit": "science.chemistry.organic.aliphatic.acid",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "カルボン酸とアルコールから水がとれてエステルができる反応",
+      "written": {
+        "modelAnswer": "エステル化",
+        "rubric": [
+          {
+            "point": "「エステル化」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "エステル化：カルボン酸とアルコールから水がとれてエステルができる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_147",
+      "unit": "science.chemistry.organic.aliphatic.acid",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "エステルを塩基で加水分解すること",
+      "choices": [
+        "錯イオン",
+        "ペプチド結合",
+        "イオン結合",
+        "けん化"
+      ],
+      "answerIndex": 3,
+      "explanation": "けん化：エステルを塩基で加水分解すること。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_148",
+      "unit": "science.chemistry.organic.aliphatic.fat",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「けん化」の説明として正しいものは？",
+      "choices": [
+        "同じ元素からなる単体で、性質が異なるもの",
+        "一方の原子の非共有電子対を共有してできる結合",
+        "エステルを塩基で加水分解すること",
+        "水に溶けて H⁺ を生じる物質を酸、OH⁻ を生じる物質を塩基とする定義"
+      ],
+      "answerIndex": 2,
+      "explanation": "けん化：エステルを塩基で加水分解すること。 ほかの選択肢は 配位結合、同素体、アレニウスの定義 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_149",
+      "unit": "science.chemistry.organic.aliphatic.fat",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "エステルを塩基で加水分解すること",
+      "written": {
+        "modelAnswer": "けん化",
+        "rubric": [
+          {
+            "point": "「けん化」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "けん化：エステルを塩基で加水分解すること。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_150",
+      "unit": "science.chemistry.organic.aliphatic.fat",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "分子中の原子が別の原子や原子団に置き換わる反応",
+      "choices": [
+        "構造異性体",
+        "鏡像異性体",
+        "緩衝液",
+        "置換反応"
+      ],
+      "answerIndex": 3,
+      "explanation": "置換反応：分子中の原子が別の原子や原子団に置き換わる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_151",
+      "unit": "science.chemistry.organic.aromatic.benzene",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「置換反応」の説明として正しいものは？",
+      "choices": [
+        "原子が電子1個を受け取って1価の陰イオンになるときに放出されるエネルギー",
+        "分子中の原子が別の原子や原子団に置き換わる反応",
+        "気液平衡のときに蒸気が示す圧力",
+        "物質を炎の中に入れたとき、元素特有の色を示す現象"
+      ],
+      "answerIndex": 1,
+      "explanation": "置換反応：分子中の原子が別の原子や原子団に置き換わる反応。 ほかの選択肢は 蒸気圧、電子親和力、炎色反応 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_152",
+      "unit": "science.chemistry.organic.aromatic.benzene",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "分子中の原子が別の原子や原子団に置き換わる反応",
+      "written": {
+        "modelAnswer": "置換反応",
+        "rubric": [
+          {
+            "point": "「置換反応」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "置換反応：分子中の原子が別の原子や原子団に置き換わる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_153",
+      "unit": "science.chemistry.organic.aromatic.benzene",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "アニリンに亜硝酸ナトリウムと塩酸を低温で反応させる反応",
+      "choices": [
+        "炎色反応",
+        "ファンデルワールス力",
+        "イオン結合",
+        "ジアゾ化"
+      ],
+      "answerIndex": 3,
+      "explanation": "ジアゾ化：アニリンに亜硝酸ナトリウムと塩酸を低温で反応させる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_154",
+      "unit": "science.chemistry.organic.aromatic.amine",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ジアゾ化」の説明として正しいものは？",
+      "choices": [
+        "二重結合をもつ単量体が次々に付加してつながる重合",
+        "アニリンに亜硝酸ナトリウムと塩酸を低温で反応させる反応",
+        "分子自身の体積と分子間力がないと仮定した気体",
+        "分子中の原子が別の原子や原子団に置き換わる反応"
+      ],
+      "answerIndex": 1,
+      "explanation": "ジアゾ化：アニリンに亜硝酸ナトリウムと塩酸を低温で反応させる反応。 ほかの選択肢は 置換反応、理想気体、付加重合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_155",
+      "unit": "science.chemistry.organic.aromatic.amine",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "アニリンに亜硝酸ナトリウムと塩酸を低温で反応させる反応",
+      "written": {
+        "modelAnswer": "ジアゾ化",
+        "rubric": [
+          {
+            "point": "「ジアゾ化」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ジアゾ化：アニリンに亜硝酸ナトリウムと塩酸を低温で反応させる反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_156",
+      "unit": "science.chemistry.organic.aromatic.amine",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "二重結合をもつ単量体が次々に付加してつながる重合",
+      "choices": [
+        "再結晶",
+        "浸透圧",
+        "配位結合",
+        "付加重合"
+      ],
+      "answerIndex": 3,
+      "explanation": "付加重合：二重結合をもつ単量体が次々に付加してつながる重合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_157",
+      "unit": "science.chemistry.organic.polymer.synthetic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「付加重合」の説明として正しいものは？",
+      "choices": [
+        "一方の原子の非共有電子対を共有してできる結合",
+        "エステルを塩基で加水分解すること",
+        "温度による溶解度の差を利用して固体を精製する操作",
+        "二重結合をもつ単量体が次々に付加してつながる重合"
+      ],
+      "answerIndex": 3,
+      "explanation": "付加重合：二重結合をもつ単量体が次々に付加してつながる重合。 ほかの選択肢は 配位結合、けん化、再結晶 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_158",
+      "unit": "science.chemistry.organic.polymer.synthetic",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "二重結合をもつ単量体が次々に付加してつながる重合",
+      "written": {
+        "modelAnswer": "付加重合",
+        "rubric": [
+          {
+            "point": "「付加重合」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "付加重合：二重結合をもつ単量体が次々に付加してつながる重合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_159",
+      "unit": "science.chemistry.organic.polymer.synthetic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "単量体から水などの小さな分子がとれてつながる重合",
+      "choices": [
+        "同位体",
+        "蒸留",
+        "同素体",
+        "縮合重合"
+      ],
+      "answerIndex": 3,
+      "explanation": "縮合重合：単量体から水などの小さな分子がとれてつながる重合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_160",
+      "unit": "science.chemistry.organic.polymer.synthetic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「縮合重合」の説明として正しいものは？",
+      "choices": [
+        "単量体から水などの小さな分子がとれてつながる重合",
+        "物質を炎の中に入れたとき、元素特有の色を示す現象",
+        "炭酸ナトリウムをつくる工業的製法（ソルベー法）",
+        "アニリンに亜硝酸ナトリウムと塩酸を低温で反応させる反応"
+      ],
+      "answerIndex": 0,
+      "explanation": "縮合重合：単量体から水などの小さな分子がとれてつながる重合。 ほかの選択肢は アンモニアソーダ法、ジアゾ化、炎色反応 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_161",
+      "unit": "science.chemistry.organic.polymer.synthetic",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "単量体から水などの小さな分子がとれてつながる重合",
+      "written": {
+        "modelAnswer": "縮合重合",
+        "rubric": [
+          {
+            "point": "「縮合重合」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "縮合重合：単量体から水などの小さな分子がとれてつながる重合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_162",
+      "unit": "science.chemistry.organic.polymer.synthetic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合",
+      "choices": [
+        "アンモニアソーダ法",
+        "チンダル現象",
+        "ペプチド結合",
+        "銀鏡反応"
+      ],
+      "answerIndex": 2,
+      "explanation": "ペプチド結合：アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_163",
+      "unit": "science.chemistry.organic.polymer.protein",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ペプチド結合」の説明として正しいものは？",
+      "choices": [
+        "1 mol あたりの粒子の数（約 6.0×10²³ /mol）",
+        "酸と塩基が反応して、たがいの性質を打ち消し合う反応",
+        "アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合",
+        "相手の物質を酸化し、自身は還元される物質"
+      ],
+      "answerIndex": 2,
+      "explanation": "ペプチド結合：アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合。 ほかの選択肢は アボガドロ定数、酸化剤、中和 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_164",
+      "unit": "science.chemistry.organic.polymer.protein",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合",
+      "written": {
+        "modelAnswer": "ペプチド結合",
+        "rubric": [
+          {
+            "point": "「ペプチド結合」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ペプチド結合：アミノ酸どうしのカルボキシ基とアミノ基が縮合してできる結合。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_165",
+      "unit": "science.chemistry.organic.polymer.protein",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "トリペプチド以上のペプチドで赤紫色を示す反応",
+      "choices": [
+        "中和",
+        "活性化エネルギー",
+        "イオン化傾向",
+        "ビウレット反応"
+      ],
+      "answerIndex": 3,
+      "explanation": "ビウレット反応：トリペプチド以上のペプチドで赤紫色を示す反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_166",
+      "unit": "science.chemistry.organic.polymer.protein",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ビウレット反応」の説明として正しいものは？",
+      "choices": [
+        "自由電子によって金属原子どうしが結びついた結合",
+        "トリペプチド以上のペプチドで赤紫色を示す反応",
+        "分子式は同じだが、原子のつながり方が異なる化合物",
+        "相手の物質を酸化し、自身は還元される物質"
+      ],
+      "answerIndex": 1,
+      "explanation": "ビウレット反応：トリペプチド以上のペプチドで赤紫色を示す反応。 ほかの選択肢は 構造異性体、金属結合、酸化剤 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_167",
+      "unit": "science.chemistry.organic.polymer.protein",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "トリペプチド以上のペプチドで赤紫色を示す反応",
+      "written": {
+        "modelAnswer": "ビウレット反応",
+        "rubric": [
+          {
+            "point": "「ビウレット反応」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ビウレット反応：トリペプチド以上のペプチドで赤紫色を示す反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_168",
+      "unit": "science.chemistry.organic.polymer.protein",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "アミノ酸の検出に使われ、赤紫〜青紫色を示す反応",
+      "choices": [
+        "ニンヒドリン反応",
+        "ブレンステッド・ローリーの定義",
+        "配位結合",
+        "電気陰性度"
+      ],
+      "answerIndex": 0,
+      "explanation": "ニンヒドリン反応：アミノ酸の検出に使われ、赤紫〜青紫色を示す反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_169",
+      "unit": "science.chemistry.organic.polymer.protein",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ニンヒドリン反応」の説明として正しいものは？",
+      "choices": [
+        "鏡に映した関係にあり、重ね合わせることができない立体異性体",
+        "アミノ酸の検出に使われ、赤紫〜青紫色を示す反応",
+        "すべての分子間にはたらく弱い引力",
+        "H⁺ を与える物質を酸、受け取る物質を塩基とする定義"
+      ],
+      "answerIndex": 1,
+      "explanation": "ニンヒドリン反応：アミノ酸の検出に使われ、赤紫〜青紫色を示す反応。 ほかの選択肢は ファンデルワールス力、ブレンステッド・ローリーの定義、鏡像異性体 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_170",
+      "unit": "science.chemistry.organic.polymer.protein",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "アミノ酸の検出に使われ、赤紫〜青紫色を示す反応",
+      "written": {
+        "modelAnswer": "ニンヒドリン反応",
+        "rubric": [
+          {
+            "point": "「ニンヒドリン反応」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ニンヒドリン反応：アミノ酸の検出に使われ、赤紫〜青紫色を示す反応。",
+      "category": "knowledge",
+      "id": "science_gd_chem_term_171",
+      "unit": "science.chemistry.organic.polymer.protein",
+      "unitLocked": true
+    }
+  ]
+}

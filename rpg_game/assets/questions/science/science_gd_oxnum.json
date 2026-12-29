@@ -1,0 +1,190 @@
+{
+  "setId": "science_gd_oxnum",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "Cl₂ の中の Cl の酸化数はいくらか。",
+      "numeric": {
+        "value": 0.0,
+        "tolerance": 1e-09
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。Cl は +0。",
+      "id": "science_gd_oxnum_001",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "K₂Cr₂O₇ の中の Cr の酸化数はいくらか。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。Cr は +6。",
+      "id": "science_gd_oxnum_002",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "H₂S の中の S の酸化数はいくらか。",
+      "numeric": {
+        "value": -2.0,
+        "tolerance": 0.020000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。S は -2。",
+      "id": "science_gd_oxnum_003",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "SO₂ の中の S の酸化数はいくらか。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。S は +4。",
+      "id": "science_gd_oxnum_004",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CH₄ の中の C の酸化数はいくらか。",
+      "numeric": {
+        "value": -4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。C は -4。",
+      "id": "science_gd_oxnum_005",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "KMnO₄ の中の Mn の酸化数はいくらか。",
+      "numeric": {
+        "value": 7.0,
+        "tolerance": 0.070000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。Mn は +7。",
+      "id": "science_gd_oxnum_006",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "H₂O₂ の中の O の酸化数はいくらか。",
+      "numeric": {
+        "value": -1.0,
+        "tolerance": 0.010000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。O は -1。",
+      "id": "science_gd_oxnum_007",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NH₃ の中の N の酸化数はいくらか。",
+      "numeric": {
+        "value": -3.0,
+        "tolerance": 0.030000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。N は -3。",
+      "id": "science_gd_oxnum_008",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NO₂ の中の N の酸化数はいくらか。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。N は +4。",
+      "id": "science_gd_oxnum_009",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CO₂ の中の C の酸化数はいくらか。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。C は +4。",
+      "id": "science_gd_oxnum_010",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "MnO₂ の中の Mn の酸化数はいくらか。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。Mn は +4。",
+      "id": "science_gd_oxnum_011",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "Fe₂O₃ の中の Fe の酸化数はいくらか。",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。Fe は +3。",
+      "id": "science_gd_oxnum_012",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "H₂SO₄ の中の S の酸化数はいくらか。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。S は +6。",
+      "id": "science_gd_oxnum_013",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "HNO₃ の中の N の酸化数はいくらか。",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001
+      },
+      "explanation": "化合物全体の酸化数の和は 0（H は +1、O は −2 として計算）。N は +5。",
+      "id": "science_gd_oxnum_014",
+      "unit": "science.chemistry.change.redox.oxnum",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

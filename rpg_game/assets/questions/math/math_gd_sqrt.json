@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_sqrt",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "√27 を簡単にせよ。",
+      "choices": [
+        "3√3（2）",
+        "3√9",
+        "9√3",
+        "3√3"
+      ],
+      "answerIndex": 3,
+      "explanation": "27 = 3² × 3 より √27 = 3√3。",
+      "id": "math_gd_sqrt_001",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√96 を簡単にせよ。",
+      "choices": [
+        "6√4",
+        "4√6",
+        "4√24",
+        "16√6"
+      ],
+      "answerIndex": 1,
+      "explanation": "96 = 4² × 6 より √96 = 4√6。",
+      "id": "math_gd_sqrt_002",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√175 を簡単にせよ。",
+      "choices": [
+        "5√35",
+        "25√7",
+        "7√5",
+        "5√7"
+      ],
+      "answerIndex": 3,
+      "explanation": "175 = 5² × 7 より √175 = 5√7。",
+      "id": "math_gd_sqrt_003",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√24 を簡単にせよ。",
+      "choices": [
+        "2√12",
+        "2√6",
+        "4√6",
+        "6√2"
+      ],
+      "answerIndex": 1,
+      "explanation": "24 = 2² × 6 より √24 = 2√6。",
+      "id": "math_gd_sqrt_004",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√54 を簡単にせよ。",
+      "choices": [
+        "6√3",
+        "9√6",
+        "3√6",
+        "3√18"
+      ],
+      "answerIndex": 2,
+      "explanation": "54 = 3² × 6 より √54 = 3√6。",
+      "id": "math_gd_sqrt_005",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√18 を簡単にせよ。",
+      "choices": [
+        "3√6",
+        "3√2",
+        "9√2",
+        "2√3"
+      ],
+      "answerIndex": 1,
+      "explanation": "18 = 3² × 2 より √18 = 3√2。",
+      "id": "math_gd_sqrt_006",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√125 を簡単にせよ。",
+      "choices": [
+        "5√5",
+        "5√5（2）",
+        "25√5",
+        "5√25"
+      ],
+      "answerIndex": 0,
+      "explanation": "125 = 5² × 5 より √125 = 5√5。",
+      "id": "math_gd_sqrt_007",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√75 を簡単にせよ。",
+      "choices": [
+        "5√15",
+        "3√5",
+        "5√3",
+        "25√3"
+      ],
+      "answerIndex": 2,
+      "explanation": "75 = 5² × 3 より √75 = 5√3。",
+      "id": "math_gd_sqrt_008",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√50 を簡単にせよ。",
+      "choices": [
+        "5√10",
+        "2√5",
+        "25√2",
+        "5√2"
+      ],
+      "answerIndex": 3,
+      "explanation": "50 = 5² × 2 より √50 = 5√2。",
+      "id": "math_gd_sqrt_009",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√252 を簡単にせよ。",
+      "choices": [
+        "6√42",
+        "6√7",
+        "36√7",
+        "7√6"
+      ],
+      "answerIndex": 1,
+      "explanation": "252 = 6² × 7 より √252 = 6√7。",
+      "id": "math_gd_sqrt_010",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√32 を簡単にせよ。",
+      "choices": [
+        "4√8",
+        "16√2",
+        "4√2",
+        "2√4"
+      ],
+      "answerIndex": 2,
+      "explanation": "32 = 4² × 2 より √32 = 4√2。",
+      "id": "math_gd_sqrt_011",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√28 を簡単にせよ。",
+      "choices": [
+        "2√7",
+        "7√2",
+        "2√14",
+        "4√7"
+      ],
+      "answerIndex": 0,
+      "explanation": "28 = 2² × 7 より √28 = 2√7。",
+      "id": "math_gd_sqrt_012",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√80 を簡単にせよ。",
+      "choices": [
+        "5√4",
+        "4√5",
+        "4√20",
+        "16√5"
+      ],
+      "answerIndex": 1,
+      "explanation": "80 = 4² × 5 より √80 = 4√5。",
+      "id": "math_gd_sqrt_013",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√12 を簡単にせよ。",
+      "choices": [
+        "4√3",
+        "2√3",
+        "3√2",
+        "2√6"
+      ],
+      "answerIndex": 1,
+      "explanation": "12 = 2² × 3 より √12 = 2√3。",
+      "id": "math_gd_sqrt_014",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√45 を簡単にせよ。",
+      "choices": [
+        "3√5",
+        "5√3",
+        "9√5",
+        "3√15"
+      ],
+      "answerIndex": 0,
+      "explanation": "45 = 3² × 5 より √45 = 3√5。",
+      "id": "math_gd_sqrt_015",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√8 を簡単にせよ。",
+      "choices": [
+        "4√2",
+        "2√2",
+        "2√2（2）",
+        "2√4"
+      ],
+      "answerIndex": 1,
+      "explanation": "8 = 2² × 2 より √8 = 2√2。",
+      "id": "math_gd_sqrt_016",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√63 を簡単にせよ。",
+      "choices": [
+        "3√7",
+        "3√21",
+        "9√7",
+        "7√3"
+      ],
+      "answerIndex": 0,
+      "explanation": "63 = 3² × 7 より √63 = 3√7。",
+      "id": "math_gd_sqrt_017",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√180 を簡単にせよ。",
+      "choices": [
+        "5√6",
+        "6√30",
+        "36√5",
+        "6√5"
+      ],
+      "answerIndex": 3,
+      "explanation": "180 = 6² × 5 より √180 = 6√5。",
+      "id": "math_gd_sqrt_018",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√150 を簡単にせよ。",
+      "choices": [
+        "6√5",
+        "5√6",
+        "5√30",
+        "25√6"
+      ],
+      "answerIndex": 1,
+      "explanation": "150 = 5² × 6 より √150 = 5√6。",
+      "id": "math_gd_sqrt_019",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√72 を簡単にせよ。",
+      "choices": [
+        "2√6",
+        "6√12",
+        "36√2",
+        "6√2"
+      ],
+      "answerIndex": 3,
+      "explanation": "72 = 6² × 2 より √72 = 6√2。",
+      "id": "math_gd_sqrt_020",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√20 を簡単にせよ。",
+      "choices": [
+        "2√5",
+        "4√5",
+        "5√2",
+        "2√10"
+      ],
+      "answerIndex": 0,
+      "explanation": "20 = 2² × 5 より √20 = 2√5。",
+      "id": "math_gd_sqrt_021",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√112 を簡単にせよ。",
+      "choices": [
+        "7√4",
+        "4√28",
+        "16√7",
+        "4√7"
+      ],
+      "answerIndex": 3,
+      "explanation": "112 = 4² × 7 より √112 = 4√7。",
+      "id": "math_gd_sqrt_022",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√48 を簡単にせよ。",
+      "choices": [
+        "4√3",
+        "3√4",
+        "16√3",
+        "4√12"
+      ],
+      "answerIndex": 0,
+      "explanation": "48 = 4² × 3 より √48 = 4√3。",
+      "id": "math_gd_sqrt_023",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "√216 を簡単にせよ。",
+      "choices": [
+        "6√6",
+        "6√6（2）",
+        "6√36",
+        "36√6"
+      ],
+      "answerIndex": 0,
+      "explanation": "216 = 6² × 6 より √216 = 6√6。",
+      "id": "math_gd_sqrt_024",
+      "unit": "math.m1.numexpr.real.sqrt",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

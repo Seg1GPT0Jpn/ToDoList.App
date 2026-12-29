@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_variance",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "データ 2, 3, 4, 5, 6 の分散を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "平均は 4。偏差の2乗の平均 = 2。",
+      "id": "math_gd_variance_001",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 7, 8, 9, 10, 11 の分散を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "平均は 9。偏差の2乗の平均 = 2。",
+      "id": "math_gd_variance_002",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 0, 4, 8 の分散を求めよ。",
+      "numeric": {
+        "value": 10.666666666666666
+      },
+      "explanation": "平均は 4。偏差の2乗の平均 = 32/3。",
+      "id": "math_gd_variance_003",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 1, 2, 3, 4, 5 の分散を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "平均は 3。偏差の2乗の平均 = 2。",
+      "id": "math_gd_variance_004",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 2, 4, 6, 8 の分散を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "平均は 5。偏差の2乗の平均 = 5。",
+      "id": "math_gd_variance_005",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 6, 9, 12 の分散を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "平均は 9。偏差の2乗の平均 = 6。",
+      "id": "math_gd_variance_006",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 8, 9, 10, 11, 12 の分散を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "平均は 10。偏差の2乗の平均 = 2。",
+      "id": "math_gd_variance_007",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 5, 7, 7, 9 の分散を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "平均は 7。偏差の2乗の平均 = 2。",
+      "id": "math_gd_variance_008",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 6, 8, 10, 12 の分散を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "平均は 9。偏差の2乗の平均 = 5。",
+      "id": "math_gd_variance_009",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 3, 5, 7, 9 の分散を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "平均は 6。偏差の2乗の平均 = 5。",
+      "id": "math_gd_variance_010",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 2, 6, 10 の分散を求めよ。",
+      "numeric": {
+        "value": 10.666666666666666
+      },
+      "explanation": "平均は 6。偏差の2乗の平均 = 32/3。",
+      "id": "math_gd_variance_011",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 5, 8, 11 の分散を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "平均は 8。偏差の2乗の平均 = 6。",
+      "id": "math_gd_variance_012",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 1, 4, 7 の分散を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "平均は 4。偏差の2乗の平均 = 6。",
+      "id": "math_gd_variance_013",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 3, 6, 9 の分散を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "平均は 6。偏差の2乗の平均 = 6。",
+      "id": "math_gd_variance_014",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 3, 7, 11 の分散を求めよ。",
+      "numeric": {
+        "value": 10.666666666666666
+      },
+      "explanation": "平均は 7。偏差の2乗の平均 = 32/3。",
+      "id": "math_gd_variance_015",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 0, 3, 6 の分散を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "平均は 3。偏差の2乗の平均 = 6。",
+      "id": "math_gd_variance_016",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ -1, 3, 7 の分散を求めよ。",
+      "numeric": {
+        "value": 10.666666666666666
+      },
+      "explanation": "平均は 3。偏差の2乗の平均 = 32/3。",
+      "id": "math_gd_variance_017",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 4, 8, 12 の分散を求めよ。",
+      "numeric": {
+        "value": 10.666666666666666
+      },
+      "explanation": "平均は 8。偏差の2乗の平均 = 32/3。",
+      "id": "math_gd_variance_018",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 5, 9, 13 の分散を求めよ。",
+      "numeric": {
+        "value": 10.666666666666666
+      },
+      "explanation": "平均は 9。偏差の2乗の平均 = 32/3。",
+      "id": "math_gd_variance_019",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 0, 2, 4, 6 の分散を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "平均は 3。偏差の2乗の平均 = 5。",
+      "id": "math_gd_variance_020",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 4, 5, 6, 7, 8 の分散を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "平均は 6。偏差の2乗の平均 = 2。",
+      "id": "math_gd_variance_021",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 4, 6, 8, 10 の分散を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "平均は 7。偏差の2乗の平均 = 5。",
+      "id": "math_gd_variance_022",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 6, 8, 8, 10 の分散を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "平均は 8。偏差の2乗の平均 = 2。",
+      "id": "math_gd_variance_023",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 7, 10, 13 の分散を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "平均は 10。偏差の2乗の平均 = 6。",
+      "id": "math_gd_variance_024",
+      "unit": "math.m1.data.stats.variance",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

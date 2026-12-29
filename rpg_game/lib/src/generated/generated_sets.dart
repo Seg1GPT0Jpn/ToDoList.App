@@ -144,7 +144,10 @@ abstract final class GeneratedSets {
       explanation: g.explanation,
       targetGrade: sample.targetGrade,
       phase: sample.phase,
-      tags: [...sample.tags, 'generated'],
+      tags: [
+        ...sample.tags.where((t) => t != QuizQuestion.twoChoiceTag),
+        'generated',
+      ],
     );
   }
 

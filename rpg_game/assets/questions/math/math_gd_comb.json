@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_comb",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "7人から4人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 35.0
+      },
+      "explanation": "7C4 = 35。",
+      "id": "math_gd_comb_001",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "11人から4人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 330.0
+      },
+      "explanation": "11C4 = 330。",
+      "id": "math_gd_comb_002",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "12人から2人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 66.0
+      },
+      "explanation": "12C2 = 66。",
+      "id": "math_gd_comb_003",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "11人から2人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 55.0
+      },
+      "explanation": "11C2 = 55。",
+      "id": "math_gd_comb_004",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "8人から2人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 28.0
+      },
+      "explanation": "8C2 = 28。",
+      "id": "math_gd_comb_005",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "12人から4人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 495.0
+      },
+      "explanation": "12C4 = 495。",
+      "id": "math_gd_comb_006",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "9人から2人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 36.0
+      },
+      "explanation": "9C2 = 36。",
+      "id": "math_gd_comb_007",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "8人から3人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 56.0
+      },
+      "explanation": "8C3 = 56。",
+      "id": "math_gd_comb_008",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "10人から4人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 210.0
+      },
+      "explanation": "10C4 = 210。",
+      "id": "math_gd_comb_009",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "7人から3人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 35.0
+      },
+      "explanation": "7C3 = 35。",
+      "id": "math_gd_comb_010",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "7人から2人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 21.0
+      },
+      "explanation": "7C2 = 21。",
+      "id": "math_gd_comb_011",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "6人から3人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 20.0
+      },
+      "explanation": "6C3 = 20。",
+      "id": "math_gd_comb_012",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "11人から3人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 165.0
+      },
+      "explanation": "11C3 = 165。",
+      "id": "math_gd_comb_013",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "6人から2人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "6C2 = 15。",
+      "id": "math_gd_comb_014",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "8人から4人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 70.0
+      },
+      "explanation": "8C4 = 70。",
+      "id": "math_gd_comb_015",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "9人から4人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 126.0
+      },
+      "explanation": "9C4 = 126。",
+      "id": "math_gd_comb_016",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "6人から4人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "6C4 = 15。",
+      "id": "math_gd_comb_017",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "10人から3人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 120.0
+      },
+      "explanation": "10C3 = 120。",
+      "id": "math_gd_comb_018",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5人から2人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "5C2 = 10。",
+      "id": "math_gd_comb_019",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "9人から3人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 84.0
+      },
+      "explanation": "9C3 = 84。",
+      "id": "math_gd_comb_020",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "10人から2人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 45.0
+      },
+      "explanation": "10C2 = 45。",
+      "id": "math_gd_comb_021",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5人から3人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "5C3 = 10。",
+      "id": "math_gd_comb_022",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5人から4人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "5C4 = 5。",
+      "id": "math_gd_comb_023",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "12人から3人の委員を選ぶ方法は何通りか。",
+      "numeric": {
+        "value": 220.0
+      },
+      "explanation": "12C3 = 220。",
+      "id": "math_gd_comb_024",
+      "unit": "math.ma.prob.count.combination",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

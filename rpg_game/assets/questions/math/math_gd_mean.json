@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_mean",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "データ 3, 19, 5, 3, 20, 6, 7 の平均値を求めよ。",
+      "numeric": {
+        "value": 9.0
+      },
+      "explanation": "合計 63 ÷ 7 = 9。",
+      "id": "math_gd_mean_001",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 3, 3, 8, 6, 19, 7, 9 の中央値を求めよ。",
+      "numeric": {
+        "value": 7.0
+      },
+      "explanation": "小さい順に並べると 3, 3, 6, 7, 8, 9, 19。真ん中の値は 7。",
+      "id": "math_gd_mean_002",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 16, 8, 5, 7, 18 の中央値を求めよ。",
+      "numeric": {
+        "value": 8.0
+      },
+      "explanation": "小さい順に並べると 5, 7, 8, 16, 18。真ん中の値は 8。",
+      "id": "math_gd_mean_003",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 8, 4, 18, 15, 12, 18, 13 の中央値を求めよ。",
+      "numeric": {
+        "value": 13.0
+      },
+      "explanation": "小さい順に並べると 4, 8, 12, 13, 15, 18, 18。真ん中の値は 13。",
+      "id": "math_gd_mean_004",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 10, 15, 7, 9, 13, 19, 13 の中央値を求めよ。",
+      "numeric": {
+        "value": 13.0
+      },
+      "explanation": "小さい順に並べると 7, 9, 10, 13, 13, 15, 19。真ん中の値は 13。",
+      "id": "math_gd_mean_005",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 8, 2, 2, 3, 11, 12, 10 の中央値を求めよ。",
+      "numeric": {
+        "value": 8.0
+      },
+      "explanation": "小さい順に並べると 2, 2, 3, 8, 10, 11, 12。真ん中の値は 8。",
+      "id": "math_gd_mean_006",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 12, 9, 16, 15, 3 の中央値を求めよ。",
+      "numeric": {
+        "value": 12.0
+      },
+      "explanation": "小さい順に並べると 3, 9, 12, 15, 16。真ん中の値は 12。",
+      "id": "math_gd_mean_007",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 19, 18, 11, 14, 18, 5, 7 の中央値を求めよ。",
+      "numeric": {
+        "value": 14.0
+      },
+      "explanation": "小さい順に並べると 5, 7, 11, 14, 18, 18, 19。真ん中の値は 14。",
+      "id": "math_gd_mean_008",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 18, 5, 6, 20, 20 の中央値を求めよ。",
+      "numeric": {
+        "value": 18.0
+      },
+      "explanation": "小さい順に並べると 5, 6, 18, 20, 20。真ん中の値は 18。",
+      "id": "math_gd_mean_009",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 11, 5, 16, 15, 19, 18, 7 の平均値を求めよ。",
+      "numeric": {
+        "value": 13.0
+      },
+      "explanation": "合計 91 ÷ 7 = 13。",
+      "id": "math_gd_mean_010",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 14, 18, 2, 11, 10 の平均値を求めよ。",
+      "numeric": {
+        "value": 11.0
+      },
+      "explanation": "合計 55 ÷ 5 = 11。",
+      "id": "math_gd_mean_011",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 7, 20, 10, 10, 11, 13, 13 の平均値を求めよ。",
+      "numeric": {
+        "value": 12.0
+      },
+      "explanation": "合計 84 ÷ 7 = 12。",
+      "id": "math_gd_mean_012",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 1, 11, 2, 5, 14, 8, 15 の平均値を求めよ。",
+      "numeric": {
+        "value": 8.0
+      },
+      "explanation": "合計 56 ÷ 7 = 8。",
+      "id": "math_gd_mean_013",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 9, 8, 8, 12, 16 の中央値を求めよ。",
+      "numeric": {
+        "value": 9.0
+      },
+      "explanation": "小さい順に並べると 8, 8, 9, 12, 16。真ん中の値は 9。",
+      "id": "math_gd_mean_014",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 19, 7, 17, 17, 10 の平均値を求めよ。",
+      "numeric": {
+        "value": 14.0
+      },
+      "explanation": "合計 70 ÷ 5 = 14。",
+      "id": "math_gd_mean_015",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 3, 3, 18, 13, 15 の中央値を求めよ。",
+      "numeric": {
+        "value": 13.0
+      },
+      "explanation": "小さい順に並べると 3, 3, 13, 15, 18。真ん中の値は 13。",
+      "id": "math_gd_mean_016",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 4, 13, 14, 6, 2, 6, 18 の平均値を求めよ。",
+      "numeric": {
+        "value": 9.0
+      },
+      "explanation": "合計 63 ÷ 7 = 9。",
+      "id": "math_gd_mean_017",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 5, 6, 5, 5, 9, 14, 12 の平均値を求めよ。",
+      "numeric": {
+        "value": 8.0
+      },
+      "explanation": "合計 56 ÷ 7 = 8。",
+      "id": "math_gd_mean_018",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 16, 10, 6, 5, 13 の中央値を求めよ。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "小さい順に並べると 5, 6, 10, 13, 16。真ん中の値は 10。",
+      "id": "math_gd_mean_019",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 17, 3, 7, 1, 12 の平均値を求めよ。",
+      "numeric": {
+        "value": 8.0
+      },
+      "explanation": "合計 40 ÷ 5 = 8。",
+      "id": "math_gd_mean_020",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 16, 20, 12, 3, 20, 15, 12 の中央値を求めよ。",
+      "numeric": {
+        "value": 15.0
+      },
+      "explanation": "小さい順に並べると 3, 12, 12, 15, 16, 20, 20。真ん中の値は 15。",
+      "id": "math_gd_mean_021",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 10, 7, 20, 16, 12 の平均値を求めよ。",
+      "numeric": {
+        "value": 13.0
+      },
+      "explanation": "合計 65 ÷ 5 = 13。",
+      "id": "math_gd_mean_022",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 15, 2, 8, 20, 15 の平均値を求めよ。",
+      "numeric": {
+        "value": 12.0
+      },
+      "explanation": "合計 60 ÷ 5 = 12。",
+      "id": "math_gd_mean_023",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "データ 8, 20, 8, 17, 7, 5, 14 の中央値を求めよ。",
+      "numeric": {
+        "value": 8.0
+      },
+      "explanation": "小さい順に並べると 5, 7, 8, 8, 14, 17, 20。真ん中の値は 8。",
+      "id": "math_gd_mean_024",
+      "unit": "math.m1.data.stats.center",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

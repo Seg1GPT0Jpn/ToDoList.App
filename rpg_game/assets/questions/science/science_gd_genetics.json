@@ -1,0 +1,120 @@
+{
+  "setId": "science_gd_genetics",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "Aa どうしを交配したとき、子で優性（顕性）の形質が現れる割合は何 % か。",
+      "numeric": {
+        "value": 75.0,
+        "tolerance": 0.750000001,
+        "unit": "%"
+      },
+      "explanation": "AA : Aa : aa = 1 : 2 : 1。顕性は 3/4 = 75%。",
+      "id": "science_gd_genetics_001",
+      "unit": "science.biology.gene.development.inheritance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "AaBb どうしを交配して子が 320 個体できた（A・B は独立）。両方とも潜性の形質を示す個体はおよそ何個体か。",
+      "numeric": {
+        "value": 20.0,
+        "tolerance": 0.200000001,
+        "unit": "個体"
+      },
+      "explanation": "aabb は 1/16。320 ÷ 16 = 20。",
+      "id": "science_gd_genetics_002",
+      "unit": "science.biology.gene.development.inheritance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "AaBb どうしを交配して子が 640 個体できた（A・B は独立）。両方とも潜性の形質を示す個体はおよそ何個体か。",
+      "numeric": {
+        "value": 40.0,
+        "tolerance": 0.40000000100000005,
+        "unit": "個体"
+      },
+      "explanation": "aabb は 1/16。640 ÷ 16 = 40。",
+      "id": "science_gd_genetics_003",
+      "unit": "science.biology.gene.development.inheritance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "Aa どうしを交配して子が 400 個体できた。劣性（潜性）の形質を示す個体はおよそ何個体か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "個体"
+      },
+      "explanation": "aa は 1/4。400 ÷ 4 = 100。",
+      "id": "science_gd_genetics_004",
+      "unit": "science.biology.gene.development.inheritance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "Aa どうしを交配して子が 800 個体できた。劣性（潜性）の形質を示す個体はおよそ何個体か。",
+      "numeric": {
+        "value": 200.0,
+        "tolerance": 2.000000001,
+        "unit": "個体"
+      },
+      "explanation": "aa は 1/4。800 ÷ 4 = 200。",
+      "id": "science_gd_genetics_005",
+      "unit": "science.biology.gene.development.inheritance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "AaBb どうしを交配して子が 160 個体できた（A・B は独立）。両方とも潜性の形質を示す個体はおよそ何個体か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "個体"
+      },
+      "explanation": "aabb は 1/16。160 ÷ 16 = 10。",
+      "id": "science_gd_genetics_006",
+      "unit": "science.biology.gene.development.inheritance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "Aa どうしを交配して子が 1200 個体できた。劣性（潜性）の形質を示す個体はおよそ何個体か。",
+      "numeric": {
+        "value": 300.0,
+        "tolerance": 3.000000001,
+        "unit": "個体"
+      },
+      "explanation": "aa は 1/4。1200 ÷ 4 = 300。",
+      "id": "science_gd_genetics_007",
+      "unit": "science.biology.gene.development.inheritance",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "Aa どうしを交配して子が 1600 個体できた。劣性（潜性）の形質を示す個体はおよそ何個体か。",
+      "numeric": {
+        "value": 400.0,
+        "tolerance": 4.000000001,
+        "unit": "個体"
+      },
+      "explanation": "aa は 1/4。1600 ÷ 4 = 400。",
+      "id": "science_gd_genetics_008",
+      "unit": "science.biology.gene.development.inheritance",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

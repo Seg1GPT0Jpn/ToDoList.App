@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_circular",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg の物体が半径 2 m の円周上を速さ 2 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 4×2²/2 = 8。",
+      "id": "science_gd_circular_001",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 3 kg の物体が半径 4 m の円周上を速さ 10 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 75.0,
+        "tolerance": 0.750000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 3×10²/4 = 75。",
+      "id": "science_gd_circular_002",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg の物体が半径 0.5 m の円周上を速さ 3 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 90.0,
+        "tolerance": 0.900000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 5×3²/0.5 = 90。",
+      "id": "science_gd_circular_003",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 3 kg の物体が半径 1 m の円周上を速さ 5 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 75.0,
+        "tolerance": 0.750000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 3×5²/1 = 75。",
+      "id": "science_gd_circular_004",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg の物体が半径 2 m の円周上を速さ 7 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 122.5,
+        "tolerance": 1.2250000010000002,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 5×7²/2 = 122.5。",
+      "id": "science_gd_circular_005",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg の物体が半径 0.5 m の円周上を速さ 9 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 648.0,
+        "tolerance": 6.4800000010000005,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 4×9²/0.5 = 648。",
+      "id": "science_gd_circular_006",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg の物体が半径 4 m の円周上を速さ 9 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 81.0,
+        "tolerance": 0.810000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 4×9²/4 = 81。",
+      "id": "science_gd_circular_007",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg の物体が半径 0.5 m の円周上を速さ 5 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 200.0,
+        "tolerance": 2.000000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 4×5²/0.5 = 200。",
+      "id": "science_gd_circular_008",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 3 kg の物体が半径 1 m の円周上を速さ 6 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 108.0,
+        "tolerance": 1.0800000010000002,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 3×6²/1 = 108。",
+      "id": "science_gd_circular_009",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg の物体が半径 1 m の円周上を速さ 7 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 245.0,
+        "tolerance": 2.4500000010000003,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 5×7²/1 = 245。",
+      "id": "science_gd_circular_010",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg の物体が半径 2 m の円周上を速さ 6 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 18.0,
+        "tolerance": 0.180000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 1×6²/2 = 18。",
+      "id": "science_gd_circular_011",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg の物体が半径 1 m の円周上を速さ 6 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 180.0,
+        "tolerance": 1.8000000010000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 5×6²/1 = 180。",
+      "id": "science_gd_circular_012",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg の物体が半径 0.5 m の円周上を速さ 2 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 1×2²/0.5 = 8。",
+      "id": "science_gd_circular_013",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 2 kg の物体が半径 4 m の円周上を速さ 7 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 24.5,
+        "tolerance": 0.245000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 2×7²/4 = 24.5。",
+      "id": "science_gd_circular_014",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg の物体が半径 1 m の円周上を速さ 10 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 1×10²/1 = 100。",
+      "id": "science_gd_circular_015",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 3 kg の物体が半径 0.5 m の円周上を速さ 2 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 24.0,
+        "tolerance": 0.240000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 3×2²/0.5 = 24。",
+      "id": "science_gd_circular_016",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg の物体が半径 2 m の円周上を速さ 6 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 90.0,
+        "tolerance": 0.900000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 5×6²/2 = 90。",
+      "id": "science_gd_circular_017",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 2 kg の物体が半径 2 m の円周上を速さ 8 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 64.0,
+        "tolerance": 0.640000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 2×8²/2 = 64。",
+      "id": "science_gd_circular_018",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg の物体が半径 2 m の円周上を速さ 7 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 24.5,
+        "tolerance": 0.245000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 1×7²/2 = 24.5。",
+      "id": "science_gd_circular_019",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg の物体が半径 0.5 m の円周上を速さ 6 m/s で等速円運動している。向心力の大きさは何 N か。",
+      "numeric": {
+        "value": 72.0,
+        "tolerance": 0.720000001,
+        "unit": "N"
+      },
+      "explanation": "F = mv²/r = 1×6²/0.5 = 72。",
+      "id": "science_gd_circular_020",
+      "unit": "science.physics.mechanics.circular.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

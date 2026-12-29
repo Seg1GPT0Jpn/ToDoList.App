@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_moment",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 1 m の点に、腕に垂直な 23 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 23.0,
+        "tolerance": 0.230000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 23×1 = 23。",
+      "id": "science_gd_moment_001",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 1 m の点に、腕に垂直な 16 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 16×1 = 16。",
+      "id": "science_gd_moment_002",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.5 m の点に、腕に垂直な 27 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 13.5,
+        "tolerance": 0.135000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 27×0.5 = 13.5。",
+      "id": "science_gd_moment_003",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 1.5 m の点に、腕に垂直な 26 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 39.0,
+        "tolerance": 0.39000000100000004,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 26×1.5 = 39。",
+      "id": "science_gd_moment_004",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 2 m の点に、腕に垂直な 9 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 18.0,
+        "tolerance": 0.180000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 9×2 = 18。",
+      "id": "science_gd_moment_005",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.2 m の点に、腕に垂直な 14 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 2.8,
+        "tolerance": 0.028000000999999997,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 14×0.2 = 2.8。",
+      "id": "science_gd_moment_006",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.1 m の点に、腕に垂直な 8 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 0.8,
+        "tolerance": 0.008000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 8×0.1 = 0.8。",
+      "id": "science_gd_moment_007",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.2 m の点に、腕に垂直な 26 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 5.2,
+        "tolerance": 0.052000001000000004,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 26×0.2 = 5.2。",
+      "id": "science_gd_moment_008",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.5 m の点に、腕に垂直な 24 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 12.0,
+        "tolerance": 0.120000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 24×0.5 = 12。",
+      "id": "science_gd_moment_009",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.5 m の点に、腕に垂直な 18 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 9.0,
+        "tolerance": 0.090000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 18×0.5 = 9。",
+      "id": "science_gd_moment_010",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 1.5 m の点に、腕に垂直な 14 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 21.0,
+        "tolerance": 0.210000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 14×1.5 = 21。",
+      "id": "science_gd_moment_011",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.5 m の点に、腕に垂直な 4 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 4×0.5 = 2。",
+      "id": "science_gd_moment_012",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.2 m の点に、腕に垂直な 13 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 2.6,
+        "tolerance": 0.026000001000000002,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 13×0.2 = 2.6。",
+      "id": "science_gd_moment_013",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 1 m の点に、腕に垂直な 28 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 28.0,
+        "tolerance": 0.28000000100000005,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 28×1 = 28。",
+      "id": "science_gd_moment_014",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.1 m の点に、腕に垂直な 27 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 2.7,
+        "tolerance": 0.027000001000000003,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 27×0.1 = 2.7。",
+      "id": "science_gd_moment_015",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.1 m の点に、腕に垂直な 25 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 2.5,
+        "tolerance": 0.025000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 25×0.1 = 2.5。",
+      "id": "science_gd_moment_016",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.1 m の点に、腕に垂直な 3 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 0.3,
+        "tolerance": 0.003000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 3×0.1 = 0.3。",
+      "id": "science_gd_moment_017",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 1.5 m の点に、腕に垂直な 25 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 37.5,
+        "tolerance": 0.375000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 25×1.5 = 37.5。",
+      "id": "science_gd_moment_018",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 0.5 m の点に、腕に垂直な 15 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 7.5,
+        "tolerance": 0.075000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 15×0.5 = 7.5。",
+      "id": "science_gd_moment_019",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "回転軸から 2 m の点に、腕に垂直な 11 N の力を加えた。力のモーメントの大きさは何 N·m か。",
+      "numeric": {
+        "value": 22.0,
+        "tolerance": 0.220000001,
+        "unit": "N·m"
+      },
+      "explanation": "M = Fd = 11×2 = 22。",
+      "id": "science_gd_moment_020",
+      "unit": "science.physics.mechanics.rigid.moment",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

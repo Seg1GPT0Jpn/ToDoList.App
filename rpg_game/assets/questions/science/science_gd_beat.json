@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_beat",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "振動数 444 Hz と 450 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 6。",
+      "id": "science_gd_beat_001",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 444 Hz と 445 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 1。",
+      "id": "science_gd_beat_002",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 445 Hz と 449 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 4。",
+      "id": "science_gd_beat_003",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 445 Hz と 451 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 6。",
+      "id": "science_gd_beat_004",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 422 Hz と 428 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 6。",
+      "id": "science_gd_beat_005",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 441 Hz と 447 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 6。",
+      "id": "science_gd_beat_006",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 432 Hz と 436 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 4。",
+      "id": "science_gd_beat_007",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 400 Hz と 402 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 2。",
+      "id": "science_gd_beat_008",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 435 Hz と 440 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 5。",
+      "id": "science_gd_beat_009",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 408 Hz と 414 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 6。",
+      "id": "science_gd_beat_010",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 425 Hz と 428 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 3。",
+      "id": "science_gd_beat_011",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 407 Hz と 410 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 3。",
+      "id": "science_gd_beat_012",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 449 Hz と 452 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 3。",
+      "id": "science_gd_beat_013",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 402 Hz と 408 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 6。",
+      "id": "science_gd_beat_014",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 426 Hz と 427 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 1。",
+      "id": "science_gd_beat_015",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 407 Hz と 413 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 6。",
+      "id": "science_gd_beat_016",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 448 Hz と 454 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 6。",
+      "id": "science_gd_beat_017",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 421 Hz と 425 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 4。",
+      "id": "science_gd_beat_018",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 401 Hz と 404 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 3。",
+      "id": "science_gd_beat_019",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 400 Hz と 403 Hz のおんさを同時に鳴らした。1 秒間のうなりの回数は？",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "回"
+      },
+      "explanation": "うなりの回数 = |f₁ − f₂| = 3。",
+      "id": "science_gd_beat_020",
+      "unit": "science.physics.waves.sound.beat",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

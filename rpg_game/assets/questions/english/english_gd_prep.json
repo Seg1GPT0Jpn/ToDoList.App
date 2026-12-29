@@ -1,0 +1,4276 @@
+{
+  "setId": "english_gd_prep",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken made a cake (   ) 2020.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_001",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken made a cake (   ) 2020.",
+      "choices": [
+        "for",
+        "in",
+        "at",
+        "on"
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_002",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは2020年にケーキを作った。",
+      "cloze": {
+        "text": "Tom and Ken made a cake [1] 2020.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_003",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは2020年にケーキを作った。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "made",
+          "a cake",
+          "in",
+          "2020"
+        ]
+      },
+      "explanation": "Tom and Ken made a cake in 2020.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_004",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは2020年にケーキを作った。",
+      "choices": [
+        "Tom and Ken made a cake at 2020.",
+        "Tom and Ken made a cake in 2020.",
+        "Tom and Ken made a cake for 2020.",
+        "Tom and Ken made a cake on 2020."
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_005",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He ran in the park (   ) winter.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_006",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He ran in the park (   ) winter.",
+      "choices": [
+        "at",
+        "on",
+        "for",
+        "in"
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_007",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は冬に公園で走った。",
+      "cloze": {
+        "text": "He ran in the park [1] winter.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_008",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は冬に公園で走った。",
+      "order": {
+        "items": [
+          "He",
+          "ran",
+          "in the park",
+          "in",
+          "winter"
+        ]
+      },
+      "explanation": "He ran in the park in winter.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_009",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は冬に公園で走った。",
+      "choices": [
+        "He ran in the park for winter.",
+        "He ran in the park at winter.",
+        "He ran in the park in winter.",
+        "He ran in the park on winter."
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_010",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We helped the teacher (   ) 6:30.",
+      "choices": [
+        "at",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_011",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We helped the teacher (   ) 6:30.",
+      "choices": [
+        "at",
+        "in",
+        "for",
+        "on"
+      ],
+      "answerIndex": 0,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_012",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは6時30分に先生を手伝った。",
+      "cloze": {
+        "text": "We helped the teacher [1] 6:30.",
+        "blanks": [
+          [
+            "at",
+            "At"
+          ]
+        ]
+      },
+      "explanation": "答え：at。時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_013",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは6時30分に先生を手伝った。",
+      "order": {
+        "items": [
+          "We",
+          "helped",
+          "the teacher",
+          "at",
+          "6:30"
+        ]
+      },
+      "explanation": "We helped the teacher at 6:30.　時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_014",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは6時30分に先生を手伝った。",
+      "choices": [
+        "We helped the teacher in 6:30.",
+        "We helped the teacher on 6:30.",
+        "We helped the teacher at 6:30.",
+        "We helped the teacher for 6:30."
+      ],
+      "answerIndex": 2,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_015",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki ran in the park (   ) my birthday.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_016",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki ran in the park (   ) my birthday.",
+      "choices": [
+        "on",
+        "at",
+        "for",
+        "in"
+      ],
+      "answerIndex": 0,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_017",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは私の誕生日に公園で走った。",
+      "cloze": {
+        "text": "Yuki ran in the park [1] my birthday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_018",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは私の誕生日に公園で走った。",
+      "order": {
+        "items": [
+          "Yuki",
+          "ran",
+          "in",
+          "the park",
+          "on",
+          "my birthday"
+        ]
+      },
+      "explanation": "Yuki ran in the park on my birthday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_019",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは私の誕生日に公園で走った。",
+      "choices": [
+        "Yuki ran in the park in my birthday.",
+        "Yuki ran in the park for my birthday.",
+        "Yuki ran in the park on my birthday.",
+        "Yuki ran in the park at my birthday."
+      ],
+      "answerIndex": 2,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_020",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She cleaned the room (   ) Monday.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_021",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She cleaned the room (   ) Monday.",
+      "choices": [
+        "in",
+        "for",
+        "at",
+        "on"
+      ],
+      "answerIndex": 3,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_022",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は月曜日に部屋をそうじした。",
+      "cloze": {
+        "text": "She cleaned the room [1] Monday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_023",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は月曜日に部屋をそうじした。",
+      "order": {
+        "items": [
+          "She",
+          "cleaned",
+          "the room",
+          "on",
+          "Monday"
+        ]
+      },
+      "explanation": "She cleaned the room on Monday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_024",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は月曜日に部屋をそうじした。",
+      "choices": [
+        "She cleaned the room for Monday.",
+        "She cleaned the room in Monday.",
+        "She cleaned the room on Monday.",
+        "She cleaned the room at Monday."
+      ],
+      "answerIndex": 2,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_025",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She ate lunch (   ) my birthday.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_026",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She ate lunch (   ) my birthday.",
+      "choices": [
+        "on",
+        "for",
+        "at",
+        "in"
+      ],
+      "answerIndex": 0,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_027",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は私の誕生日に昼ごはんを食べた。",
+      "cloze": {
+        "text": "She ate lunch [1] my birthday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_028",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は私の誕生日に昼ごはんを食べた。",
+      "order": {
+        "items": [
+          "She",
+          "ate",
+          "lunch",
+          "on",
+          "my birthday"
+        ]
+      },
+      "explanation": "She ate lunch on my birthday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_029",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は私の誕生日に昼ごはんを食べた。",
+      "choices": [
+        "She ate lunch in my birthday.",
+        "She ate lunch for my birthday.",
+        "She ate lunch on my birthday.",
+        "She ate lunch at my birthday."
+      ],
+      "answerIndex": 2,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_030",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He visited Kyoto (   ) December.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_031",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He visited Kyoto (   ) December.",
+      "choices": [
+        "for",
+        "in",
+        "at",
+        "on"
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_032",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は12月に京都を訪れた。",
+      "cloze": {
+        "text": "He visited Kyoto [1] December.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_033",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は12月に京都を訪れた。",
+      "order": {
+        "items": [
+          "He",
+          "visited",
+          "Kyoto",
+          "in",
+          "December"
+        ]
+      },
+      "explanation": "He visited Kyoto in December.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_034",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は12月に京都を訪れた。",
+      "choices": [
+        "He visited Kyoto on December.",
+        "He visited Kyoto in December.",
+        "He visited Kyoto for December.",
+        "He visited Kyoto at December."
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_035",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki cooked dinner (   ) summer.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_036",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki cooked dinner (   ) summer.",
+      "choices": [
+        "in",
+        "for",
+        "on",
+        "at"
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_037",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは夏に夕食を作った。",
+      "cloze": {
+        "text": "Yuki cooked dinner [1] summer.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_038",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは夏に夕食を作った。",
+      "order": {
+        "items": [
+          "Yuki",
+          "cooked",
+          "dinner",
+          "in",
+          "summer"
+        ]
+      },
+      "explanation": "Yuki cooked dinner in summer.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_039",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは夏に夕食を作った。",
+      "choices": [
+        "Yuki cooked dinner in summer.",
+        "Yuki cooked dinner on summer.",
+        "Yuki cooked dinner for summer.",
+        "Yuki cooked dinner at summer."
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_040",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki ran in the park (   ) 2020.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_041",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki ran in the park (   ) 2020.",
+      "choices": [
+        "for",
+        "on",
+        "in",
+        "at"
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_042",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは2020年に公園で走った。",
+      "cloze": {
+        "text": "Yuki ran in the park [1] 2020.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_043",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは2020年に公園で走った。",
+      "order": {
+        "items": [
+          "Yuki",
+          "ran",
+          "in the park",
+          "in",
+          "2020"
+        ]
+      },
+      "explanation": "Yuki ran in the park in 2020.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_044",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは2020年に公園で走った。",
+      "choices": [
+        "Yuki ran in the park at 2020.",
+        "Yuki ran in the park on 2020.",
+        "Yuki ran in the park in 2020.",
+        "Yuki ran in the park for 2020."
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_045",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wrote a letter (   ) the morning.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_046",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wrote a letter (   ) the morning.",
+      "choices": [
+        "on",
+        "for",
+        "at",
+        "in"
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_047",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は朝に手紙を書いた。",
+      "cloze": {
+        "text": "I wrote a letter [1] the morning.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_048",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は朝に手紙を書いた。",
+      "order": {
+        "items": [
+          "I",
+          "wrote",
+          "a letter",
+          "in",
+          "the morning"
+        ]
+      },
+      "explanation": "I wrote a letter in the morning.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_049",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は朝に手紙を書いた。",
+      "choices": [
+        "I wrote a letter in the morning.",
+        "I wrote a letter on the morning.",
+        "I wrote a letter at the morning.",
+        "I wrote a letter for the morning."
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_050",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother sang a song (   ) my birthday.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_051",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother sang a song (   ) my birthday.",
+      "choices": [
+        "on",
+        "for",
+        "in",
+        "at"
+      ],
+      "answerIndex": 0,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_052",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は私の誕生日に歌を歌った。",
+      "cloze": {
+        "text": "My brother sang a song [1] my birthday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_053",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は私の誕生日に歌を歌った。",
+      "order": {
+        "items": [
+          "My brother",
+          "sang",
+          "a song",
+          "on",
+          "my birthday"
+        ]
+      },
+      "explanation": "My brother sang a song on my birthday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_054",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は私の誕生日に歌を歌った。",
+      "choices": [
+        "My brother sang a song in my birthday.",
+        "My brother sang a song on my birthday.",
+        "My brother sang a song for my birthday.",
+        "My brother sang a song at my birthday."
+      ],
+      "answerIndex": 1,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_055",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother ate lunch (   ) April.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_056",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother ate lunch (   ) April.",
+      "choices": [
+        "for",
+        "on",
+        "at",
+        "in"
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_057",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は4月に昼ごはんを食べた。",
+      "cloze": {
+        "text": "My brother ate lunch [1] April.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_058",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は4月に昼ごはんを食べた。",
+      "order": {
+        "items": [
+          "My brother",
+          "ate",
+          "lunch",
+          "in",
+          "April"
+        ]
+      },
+      "explanation": "My brother ate lunch in April.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_059",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は4月に昼ごはんを食べた。",
+      "choices": [
+        "My brother ate lunch on April.",
+        "My brother ate lunch at April.",
+        "My brother ate lunch for April.",
+        "My brother ate lunch in April."
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_060",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We made a cake (   ) Sunday.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_061",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We made a cake (   ) Sunday.",
+      "choices": [
+        "at",
+        "on",
+        "for",
+        "in"
+      ],
+      "answerIndex": 1,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_062",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは日曜日にケーキを作った。",
+      "cloze": {
+        "text": "We made a cake [1] Sunday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_063",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは日曜日にケーキを作った。",
+      "order": {
+        "items": [
+          "We",
+          "made",
+          "a cake",
+          "on",
+          "Sunday"
+        ]
+      },
+      "explanation": "We made a cake on Sunday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_064",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは日曜日にケーキを作った。",
+      "choices": [
+        "We made a cake in Sunday.",
+        "We made a cake on Sunday.",
+        "We made a cake at Sunday.",
+        "We made a cake for Sunday."
+      ],
+      "answerIndex": 1,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_065",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken studied English (   ) noon.",
+      "choices": [
+        "at",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_066",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken studied English (   ) noon.",
+      "choices": [
+        "at",
+        "for",
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_067",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは正午に英語を勉強した。",
+      "cloze": {
+        "text": "Ken studied English [1] noon.",
+        "blanks": [
+          [
+            "at",
+            "At"
+          ]
+        ]
+      },
+      "explanation": "答え：at。時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_068",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは正午に英語を勉強した。",
+      "order": {
+        "items": [
+          "Ken",
+          "studied",
+          "English",
+          "at",
+          "noon"
+        ]
+      },
+      "explanation": "Ken studied English at noon.　時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_069",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは正午に英語を勉強した。",
+      "choices": [
+        "Ken studied English on noon.",
+        "Ken studied English in noon.",
+        "Ken studied English at noon.",
+        "Ken studied English for noon."
+      ],
+      "answerIndex": 2,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_070",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We spoke English (   ) summer.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_071",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We spoke English (   ) summer.",
+      "choices": [
+        "at",
+        "on",
+        "for",
+        "in"
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_072",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは夏に英語を話した。",
+      "cloze": {
+        "text": "We spoke English [1] summer.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_073",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは夏に英語を話した。",
+      "order": {
+        "items": [
+          "We",
+          "spoke",
+          "English",
+          "in",
+          "summer"
+        ]
+      },
+      "explanation": "We spoke English in summer.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_074",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは夏に英語を話した。",
+      "choices": [
+        "We spoke English on summer.",
+        "We spoke English in summer.",
+        "We spoke English for summer.",
+        "We spoke English at summer."
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_075",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken visited Kyoto (   ) Friday.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_076",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken visited Kyoto (   ) Friday.",
+      "choices": [
+        "at",
+        "for",
+        "in",
+        "on"
+      ],
+      "answerIndex": 3,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_077",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは金曜日に京都を訪れた。",
+      "cloze": {
+        "text": "Tom and Ken visited Kyoto [1] Friday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_078",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは金曜日に京都を訪れた。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "visited",
+          "Kyoto",
+          "on",
+          "Friday"
+        ]
+      },
+      "explanation": "Tom and Ken visited Kyoto on Friday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_079",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは金曜日に京都を訪れた。",
+      "choices": [
+        "Tom and Ken visited Kyoto at Friday.",
+        "Tom and Ken visited Kyoto in Friday.",
+        "Tom and Ken visited Kyoto for Friday.",
+        "Tom and Ken visited Kyoto on Friday."
+      ],
+      "answerIndex": 3,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_080",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother spoke English (   ) my birthday.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_081",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother spoke English (   ) my birthday.",
+      "choices": [
+        "on",
+        "at",
+        "for",
+        "in"
+      ],
+      "answerIndex": 0,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_082",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は私の誕生日に英語を話した。",
+      "cloze": {
+        "text": "My brother spoke English [1] my birthday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_083",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は私の誕生日に英語を話した。",
+      "order": {
+        "items": [
+          "My brother",
+          "spoke",
+          "English",
+          "on",
+          "my birthday"
+        ]
+      },
+      "explanation": "My brother spoke English on my birthday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_084",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は私の誕生日に英語を話した。",
+      "choices": [
+        "My brother spoke English for my birthday.",
+        "My brother spoke English on my birthday.",
+        "My brother spoke English at my birthday.",
+        "My brother spoke English in my birthday."
+      ],
+      "answerIndex": 1,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_085",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken bought a bag (   ) winter.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_086",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken bought a bag (   ) winter.",
+      "choices": [
+        "at",
+        "on",
+        "for",
+        "in"
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_087",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは冬にかばんを買った。",
+      "cloze": {
+        "text": "Tom and Ken bought a bag [1] winter.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_088",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは冬にかばんを買った。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "bought",
+          "a bag",
+          "in",
+          "winter"
+        ]
+      },
+      "explanation": "Tom and Ken bought a bag in winter.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_089",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは冬にかばんを買った。",
+      "choices": [
+        "Tom and Ken bought a bag in winter.",
+        "Tom and Ken bought a bag for winter.",
+        "Tom and Ken bought a bag at winter.",
+        "Tom and Ken bought a bag on winter."
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_090",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You cooked dinner (   ) 2020.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_091",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You cooked dinner (   ) 2020.",
+      "choices": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_092",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは2020年に夕食を作った。",
+      "cloze": {
+        "text": "You cooked dinner [1] 2020.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_093",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは2020年に夕食を作った。",
+      "order": {
+        "items": [
+          "You",
+          "cooked",
+          "dinner",
+          "in",
+          "2020"
+        ]
+      },
+      "explanation": "You cooked dinner in 2020.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_094",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは2020年に夕食を作った。",
+      "choices": [
+        "You cooked dinner at 2020.",
+        "You cooked dinner in 2020.",
+        "You cooked dinner on 2020.",
+        "You cooked dinner for 2020."
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_095",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother swam in the river (   ) 6:30.",
+      "choices": [
+        "in",
+        "at"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_096",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother swam in the river (   ) 6:30.",
+      "choices": [
+        "for",
+        "in",
+        "at",
+        "on"
+      ],
+      "answerIndex": 2,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_097",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は6時30分に川で泳いだ。",
+      "cloze": {
+        "text": "My brother swam in the river [1] 6:30.",
+        "blanks": [
+          [
+            "at",
+            "At"
+          ]
+        ]
+      },
+      "explanation": "答え：at。時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_098",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は6時30分に川で泳いだ。",
+      "order": {
+        "items": [
+          "My brother",
+          "swam",
+          "in",
+          "the river",
+          "at",
+          "6:30"
+        ]
+      },
+      "explanation": "My brother swam in the river at 6:30.　時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_099",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は6時30分に川で泳いだ。",
+      "choices": [
+        "My brother swam in the river for 6:30.",
+        "My brother swam in the river in 6:30.",
+        "My brother swam in the river at 6:30.",
+        "My brother swam in the river on 6:30."
+      ],
+      "answerIndex": 2,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_100",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She studied English (   ) the morning.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_101",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She studied English (   ) the morning.",
+      "choices": [
+        "on",
+        "at",
+        "in",
+        "for"
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_102",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は朝に英語を勉強した。",
+      "cloze": {
+        "text": "She studied English [1] the morning.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_103",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は朝に英語を勉強した。",
+      "order": {
+        "items": [
+          "She",
+          "studied",
+          "English",
+          "in",
+          "the morning"
+        ]
+      },
+      "explanation": "She studied English in the morning.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_104",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は朝に英語を勉強した。",
+      "choices": [
+        "She studied English at the morning.",
+        "She studied English on the morning.",
+        "She studied English for the morning.",
+        "She studied English in the morning."
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_105",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I wrote a letter (   ) winter.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_106",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I wrote a letter (   ) winter.",
+      "choices": [
+        "on",
+        "for",
+        "at",
+        "in"
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_107",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は冬に手紙を書いた。",
+      "cloze": {
+        "text": "I wrote a letter [1] winter.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_108",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は冬に手紙を書いた。",
+      "order": {
+        "items": [
+          "I",
+          "wrote",
+          "a letter",
+          "in",
+          "winter"
+        ]
+      },
+      "explanation": "I wrote a letter in winter.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_109",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は冬に手紙を書いた。",
+      "choices": [
+        "I wrote a letter for winter.",
+        "I wrote a letter at winter.",
+        "I wrote a letter on winter.",
+        "I wrote a letter in winter."
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_110",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He swam in the river (   ) ten.",
+      "choices": [
+        "in",
+        "at"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_111",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He swam in the river (   ) ten.",
+      "choices": [
+        "on",
+        "for",
+        "at",
+        "in"
+      ],
+      "answerIndex": 2,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_112",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は10時に川で泳いだ。",
+      "cloze": {
+        "text": "He swam in the river [1] ten.",
+        "blanks": [
+          [
+            "at",
+            "At"
+          ]
+        ]
+      },
+      "explanation": "答え：at。時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_113",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は10時に川で泳いだ。",
+      "order": {
+        "items": [
+          "He",
+          "swam",
+          "in",
+          "the river",
+          "at",
+          "ten"
+        ]
+      },
+      "explanation": "He swam in the river at ten.　時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_114",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は10時に川で泳いだ。",
+      "choices": [
+        "He swam in the river at ten.",
+        "He swam in the river in ten.",
+        "He swam in the river for ten.",
+        "He swam in the river on ten."
+      ],
+      "answerIndex": 0,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_115",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken listened to music (   ) Friday.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_116",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken listened to music (   ) Friday.",
+      "choices": [
+        "at",
+        "in",
+        "for",
+        "on"
+      ],
+      "answerIndex": 3,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_117",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは金曜日に音楽を聞いた。",
+      "cloze": {
+        "text": "Ken listened to music [1] Friday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_118",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは金曜日に音楽を聞いた。",
+      "order": {
+        "items": [
+          "Ken",
+          "listened",
+          "to music",
+          "on",
+          "Friday"
+        ]
+      },
+      "explanation": "Ken listened to music on Friday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_119",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは金曜日に音楽を聞いた。",
+      "choices": [
+        "Ken listened to music in Friday.",
+        "Ken listened to music for Friday.",
+        "Ken listened to music at Friday.",
+        "Ken listened to music on Friday."
+      ],
+      "answerIndex": 3,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_120",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You swam in the river (   ) 2020.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_121",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You swam in the river (   ) 2020.",
+      "choices": [
+        "on",
+        "in",
+        "for",
+        "at"
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_122",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは2020年に川で泳いだ。",
+      "cloze": {
+        "text": "You swam in the river [1] 2020.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_123",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは2020年に川で泳いだ。",
+      "order": {
+        "items": [
+          "You",
+          "swam",
+          "in the river",
+          "in",
+          "2020"
+        ]
+      },
+      "explanation": "You swam in the river in 2020.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_124",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは2020年に川で泳いだ。",
+      "choices": [
+        "You swam in the river in 2020.",
+        "You swam in the river on 2020.",
+        "You swam in the river for 2020.",
+        "You swam in the river at 2020."
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_125",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We played tennis (   ) December.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_126",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We played tennis (   ) December.",
+      "choices": [
+        "on",
+        "at",
+        "in",
+        "for"
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_127",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは12月にテニスをした。",
+      "cloze": {
+        "text": "We played tennis [1] December.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_128",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは12月にテニスをした。",
+      "order": {
+        "items": [
+          "We",
+          "played",
+          "tennis",
+          "in",
+          "December"
+        ]
+      },
+      "explanation": "We played tennis in December.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_129",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは12月にテニスをした。",
+      "choices": [
+        "We played tennis in December.",
+        "We played tennis at December.",
+        "We played tennis for December.",
+        "We played tennis on December."
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_130",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken helped the teacher (   ) the morning.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_131",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken helped the teacher (   ) the morning.",
+      "choices": [
+        "for",
+        "in",
+        "on",
+        "at"
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_132",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは朝に先生を手伝った。",
+      "cloze": {
+        "text": "Ken helped the teacher [1] the morning.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_133",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは朝に先生を手伝った。",
+      "order": {
+        "items": [
+          "Ken",
+          "helped",
+          "the teacher",
+          "in",
+          "the morning"
+        ]
+      },
+      "explanation": "Ken helped the teacher in the morning.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_134",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは朝に先生を手伝った。",
+      "choices": [
+        "Ken helped the teacher in the morning.",
+        "Ken helped the teacher on the morning.",
+        "Ken helped the teacher at the morning.",
+        "Ken helped the teacher for the morning."
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_135",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He cleaned the room (   ) winter.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_136",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He cleaned the room (   ) winter.",
+      "choices": [
+        "in",
+        "for",
+        "on",
+        "at"
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_137",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は冬に部屋をそうじした。",
+      "cloze": {
+        "text": "He cleaned the room [1] winter.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_138",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は冬に部屋をそうじした。",
+      "order": {
+        "items": [
+          "He",
+          "cleaned",
+          "the room",
+          "in",
+          "winter"
+        ]
+      },
+      "explanation": "He cleaned the room in winter.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_139",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は冬に部屋をそうじした。",
+      "choices": [
+        "He cleaned the room for winter.",
+        "He cleaned the room on winter.",
+        "He cleaned the room in winter.",
+        "He cleaned the room at winter."
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_140",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He listened to music (   ) ten.",
+      "choices": [
+        "in",
+        "at"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_141",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He listened to music (   ) ten.",
+      "choices": [
+        "on",
+        "for",
+        "at",
+        "in"
+      ],
+      "answerIndex": 2,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_142",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は10時に音楽を聞いた。",
+      "cloze": {
+        "text": "He listened to music [1] ten.",
+        "blanks": [
+          [
+            "at",
+            "At"
+          ]
+        ]
+      },
+      "explanation": "答え：at。時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_143",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は10時に音楽を聞いた。",
+      "order": {
+        "items": [
+          "He",
+          "listened",
+          "to music",
+          "at",
+          "ten"
+        ]
+      },
+      "explanation": "He listened to music at ten.　時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_144",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は10時に音楽を聞いた。",
+      "choices": [
+        "He listened to music in ten.",
+        "He listened to music on ten.",
+        "He listened to music for ten.",
+        "He listened to music at ten."
+      ],
+      "answerIndex": 3,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_145",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They listened to music (   ) summer.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_146",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They listened to music (   ) summer.",
+      "choices": [
+        "for",
+        "on",
+        "in",
+        "at"
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_147",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは夏に音楽を聞いた。",
+      "cloze": {
+        "text": "They listened to music [1] summer.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_148",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは夏に音楽を聞いた。",
+      "order": {
+        "items": [
+          "They",
+          "listened",
+          "to music",
+          "in",
+          "summer"
+        ]
+      },
+      "explanation": "They listened to music in summer.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_149",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは夏に音楽を聞いた。",
+      "choices": [
+        "They listened to music for summer.",
+        "They listened to music at summer.",
+        "They listened to music on summer.",
+        "They listened to music in summer."
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_150",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He read a book (   ) summer.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_151",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He read a book (   ) summer.",
+      "choices": [
+        "on",
+        "at",
+        "for",
+        "in"
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_152",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は夏に本を読んだ。",
+      "cloze": {
+        "text": "He read a book [1] summer.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_153",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は夏に本を読んだ。",
+      "order": {
+        "items": [
+          "He",
+          "read",
+          "a book",
+          "in",
+          "summer"
+        ]
+      },
+      "explanation": "He read a book in summer.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_154",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は夏に本を読んだ。",
+      "choices": [
+        "He read a book in summer.",
+        "He read a book at summer.",
+        "He read a book on summer.",
+        "He read a book for summer."
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_155",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She studied English (   ) winter.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_156",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She studied English (   ) winter.",
+      "choices": [
+        "at",
+        "in",
+        "for",
+        "on"
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_157",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は冬に英語を勉強した。",
+      "cloze": {
+        "text": "She studied English [1] winter.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_158",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は冬に英語を勉強した。",
+      "order": {
+        "items": [
+          "She",
+          "studied",
+          "English",
+          "in",
+          "winter"
+        ]
+      },
+      "explanation": "She studied English in winter.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_159",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は冬に英語を勉強した。",
+      "choices": [
+        "She studied English on winter.",
+        "She studied English in winter.",
+        "She studied English for winter.",
+        "She studied English at winter."
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_160",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother watched TV (   ) the morning.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_161",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother watched TV (   ) the morning.",
+      "choices": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_162",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は朝にテレビを見た。",
+      "cloze": {
+        "text": "My brother watched TV [1] the morning.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_163",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は朝にテレビを見た。",
+      "order": {
+        "items": [
+          "My brother",
+          "watched",
+          "TV",
+          "in",
+          "the morning"
+        ]
+      },
+      "explanation": "My brother watched TV in the morning.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_164",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は朝にテレビを見た。",
+      "choices": [
+        "My brother watched TV on the morning.",
+        "My brother watched TV for the morning.",
+        "My brother watched TV at the morning.",
+        "My brother watched TV in the morning."
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_165",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken bought a bag (   ) May 5.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_166",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken bought a bag (   ) May 5.",
+      "choices": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answerIndex": 2,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_167",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは5月5日にかばんを買った。",
+      "cloze": {
+        "text": "Tom and Ken bought a bag [1] May 5.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_168",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは5月5日にかばんを買った。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "bought",
+          "a bag",
+          "on",
+          "May",
+          "5"
+        ]
+      },
+      "explanation": "Tom and Ken bought a bag on May 5.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_169",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは5月5日にかばんを買った。",
+      "choices": [
+        "Tom and Ken bought a bag on May 5.",
+        "Tom and Ken bought a bag at May 5.",
+        "Tom and Ken bought a bag for May 5.",
+        "Tom and Ken bought a bag in May 5."
+      ],
+      "answerIndex": 0,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_170",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She helped the teacher (   ) noon.",
+      "choices": [
+        "at",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_171",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She helped the teacher (   ) noon.",
+      "choices": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_172",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は正午に先生を手伝った。",
+      "cloze": {
+        "text": "She helped the teacher [1] noon.",
+        "blanks": [
+          [
+            "at",
+            "At"
+          ]
+        ]
+      },
+      "explanation": "答え：at。時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_173",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は正午に先生を手伝った。",
+      "order": {
+        "items": [
+          "She",
+          "helped",
+          "the teacher",
+          "at",
+          "noon"
+        ]
+      },
+      "explanation": "She helped the teacher at noon.　時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_174",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は正午に先生を手伝った。",
+      "choices": [
+        "She helped the teacher on noon.",
+        "She helped the teacher for noon.",
+        "She helped the teacher at noon.",
+        "She helped the teacher in noon."
+      ],
+      "answerIndex": 2,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_175",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken sang a song (   ) ten.",
+      "choices": [
+        "at",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_176",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken sang a song (   ) ten.",
+      "choices": [
+        "at",
+        "on",
+        "in",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_177",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは10時に歌を歌った。",
+      "cloze": {
+        "text": "Ken sang a song [1] ten.",
+        "blanks": [
+          [
+            "at",
+            "At"
+          ]
+        ]
+      },
+      "explanation": "答え：at。時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_178",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは10時に歌を歌った。",
+      "order": {
+        "items": [
+          "Ken",
+          "sang",
+          "a song",
+          "at",
+          "ten"
+        ]
+      },
+      "explanation": "Ken sang a song at ten.　時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_179",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは10時に歌を歌った。",
+      "choices": [
+        "Ken sang a song in ten.",
+        "Ken sang a song at ten.",
+        "Ken sang a song on ten.",
+        "Ken sang a song for ten."
+      ],
+      "answerIndex": 1,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_180",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He bought a bag (   ) the morning.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_181",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He bought a bag (   ) the morning.",
+      "choices": [
+        "for",
+        "at",
+        "on",
+        "in"
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_182",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は朝にかばんを買った。",
+      "cloze": {
+        "text": "He bought a bag [1] the morning.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_183",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は朝にかばんを買った。",
+      "order": {
+        "items": [
+          "He",
+          "bought",
+          "a bag",
+          "in",
+          "the morning"
+        ]
+      },
+      "explanation": "He bought a bag in the morning.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_184",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は朝にかばんを買った。",
+      "choices": [
+        "He bought a bag for the morning.",
+        "He bought a bag at the morning.",
+        "He bought a bag on the morning.",
+        "He bought a bag in the morning."
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_185",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother ran in the park (   ) April.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_186",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother ran in the park (   ) April.",
+      "choices": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_187",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は4月に公園で走った。",
+      "cloze": {
+        "text": "My brother ran in the park [1] April.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_188",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は4月に公園で走った。",
+      "order": {
+        "items": [
+          "My brother",
+          "ran",
+          "in the park",
+          "in",
+          "April"
+        ]
+      },
+      "explanation": "My brother ran in the park in April.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_189",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は4月に公園で走った。",
+      "choices": [
+        "My brother ran in the park in April.",
+        "My brother ran in the park for April.",
+        "My brother ran in the park at April.",
+        "My brother ran in the park on April."
+      ],
+      "answerIndex": 0,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_190",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken ate lunch (   ) 2020.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_191",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken ate lunch (   ) 2020.",
+      "choices": [
+        "on",
+        "in",
+        "for",
+        "at"
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_192",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは2020年に昼ごはんを食べた。",
+      "cloze": {
+        "text": "Tom and Ken ate lunch [1] 2020.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_193",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは2020年に昼ごはんを食べた。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "ate",
+          "lunch",
+          "in",
+          "2020"
+        ]
+      },
+      "explanation": "Tom and Ken ate lunch in 2020.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_194",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは2020年に昼ごはんを食べた。",
+      "choices": [
+        "Tom and Ken ate lunch on 2020.",
+        "Tom and Ken ate lunch at 2020.",
+        "Tom and Ken ate lunch in 2020.",
+        "Tom and Ken ate lunch for 2020."
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_195",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken studied English (   ) seven.",
+      "choices": [
+        "at",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_196",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken studied English (   ) seven.",
+      "choices": [
+        "at",
+        "for",
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_197",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは7時に英語を勉強した。",
+      "cloze": {
+        "text": "Ken studied English [1] seven.",
+        "blanks": [
+          [
+            "at",
+            "At"
+          ]
+        ]
+      },
+      "explanation": "答え：at。時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_198",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは7時に英語を勉強した。",
+      "order": {
+        "items": [
+          "Ken",
+          "studied",
+          "English",
+          "at",
+          "seven"
+        ]
+      },
+      "explanation": "Ken studied English at seven.　時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_199",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは7時に英語を勉強した。",
+      "choices": [
+        "Ken studied English in seven.",
+        "Ken studied English at seven.",
+        "Ken studied English for seven.",
+        "Ken studied English on seven."
+      ],
+      "answerIndex": 1,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_200",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken visited Kyoto (   ) April.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_201",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken visited Kyoto (   ) April.",
+      "choices": [
+        "on",
+        "for",
+        "at",
+        "in"
+      ],
+      "answerIndex": 3,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_202",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは4月に京都を訪れた。",
+      "cloze": {
+        "text": "Tom and Ken visited Kyoto [1] April.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_203",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは4月に京都を訪れた。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "visited",
+          "Kyoto",
+          "in",
+          "April"
+        ]
+      },
+      "explanation": "Tom and Ken visited Kyoto in April.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_204",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは4月に京都を訪れた。",
+      "choices": [
+        "Tom and Ken visited Kyoto at April.",
+        "Tom and Ken visited Kyoto on April.",
+        "Tom and Ken visited Kyoto in April.",
+        "Tom and Ken visited Kyoto for April."
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_205",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They watched TV (   ) 6:30.",
+      "choices": [
+        "at",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_206",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They watched TV (   ) 6:30.",
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "answerIndex": 2,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_207",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは6時30分にテレビを見た。",
+      "cloze": {
+        "text": "They watched TV [1] 6:30.",
+        "blanks": [
+          [
+            "at",
+            "At"
+          ]
+        ]
+      },
+      "explanation": "答え：at。時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_208",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは6時30分にテレビを見た。",
+      "order": {
+        "items": [
+          "They",
+          "watched",
+          "TV",
+          "at",
+          "6:30"
+        ]
+      },
+      "explanation": "They watched TV at 6:30.　時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_209",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは6時30分にテレビを見た。",
+      "choices": [
+        "They watched TV at 6:30.",
+        "They watched TV for 6:30.",
+        "They watched TV in 6:30.",
+        "They watched TV on 6:30."
+      ],
+      "answerIndex": 0,
+      "explanation": "時刻・正午・夜（night）には at。",
+      "id": "english_gd_prep_210",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You cooked dinner (   ) December.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_211",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You cooked dinner (   ) December.",
+      "choices": [
+        "for",
+        "on",
+        "in",
+        "at"
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_212",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは12月に夕食を作った。",
+      "cloze": {
+        "text": "You cooked dinner [1] December.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_213",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは12月に夕食を作った。",
+      "order": {
+        "items": [
+          "You",
+          "cooked",
+          "dinner",
+          "in",
+          "December"
+        ]
+      },
+      "explanation": "You cooked dinner in December.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_214",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは12月に夕食を作った。",
+      "choices": [
+        "You cooked dinner on December.",
+        "You cooked dinner for December.",
+        "You cooked dinner in December.",
+        "You cooked dinner at December."
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_215",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You spoke English (   ) Monday.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_216",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You spoke English (   ) Monday.",
+      "choices": [
+        "for",
+        "in",
+        "on",
+        "at"
+      ],
+      "answerIndex": 2,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_217",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは月曜日に英語を話した。",
+      "cloze": {
+        "text": "You spoke English [1] Monday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_218",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは月曜日に英語を話した。",
+      "order": {
+        "items": [
+          "You",
+          "spoke",
+          "English",
+          "on",
+          "Monday"
+        ]
+      },
+      "explanation": "You spoke English on Monday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_219",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは月曜日に英語を話した。",
+      "choices": [
+        "You spoke English on Monday.",
+        "You spoke English for Monday.",
+        "You spoke English in Monday.",
+        "You spoke English at Monday."
+      ],
+      "answerIndex": 0,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_220",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She cooked dinner (   ) the morning.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_221",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She cooked dinner (   ) the morning.",
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_222",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は朝に夕食を作った。",
+      "cloze": {
+        "text": "She cooked dinner [1] the morning.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_223",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は朝に夕食を作った。",
+      "order": {
+        "items": [
+          "She",
+          "cooked",
+          "dinner",
+          "in",
+          "the morning"
+        ]
+      },
+      "explanation": "She cooked dinner in the morning.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_224",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は朝に夕食を作った。",
+      "choices": [
+        "She cooked dinner on the morning.",
+        "She cooked dinner at the morning.",
+        "She cooked dinner in the morning.",
+        "She cooked dinner for the morning."
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_225",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They read a book (   ) my birthday.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_226",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They read a book (   ) my birthday.",
+      "choices": [
+        "at",
+        "for",
+        "on",
+        "in"
+      ],
+      "answerIndex": 2,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_227",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは私の誕生日に本を読んだ。",
+      "cloze": {
+        "text": "They read a book [1] my birthday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_228",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは私の誕生日に本を読んだ。",
+      "order": {
+        "items": [
+          "They",
+          "read",
+          "a book",
+          "on",
+          "my birthday"
+        ]
+      },
+      "explanation": "They read a book on my birthday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_229",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは私の誕生日に本を読んだ。",
+      "choices": [
+        "They read a book for my birthday.",
+        "They read a book on my birthday.",
+        "They read a book at my birthday.",
+        "They read a book in my birthday."
+      ],
+      "answerIndex": 1,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_230",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You cleaned the room (   ) May 5.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_231",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You cleaned the room (   ) May 5.",
+      "choices": [
+        "at",
+        "on",
+        "in",
+        "for"
+      ],
+      "answerIndex": 1,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_232",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは5月5日に部屋をそうじした。",
+      "cloze": {
+        "text": "You cleaned the room [1] May 5.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_233",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは5月5日に部屋をそうじした。",
+      "order": {
+        "items": [
+          "You",
+          "cleaned",
+          "the room",
+          "on",
+          "May",
+          "5"
+        ]
+      },
+      "explanation": "You cleaned the room on May 5.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_234",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは5月5日に部屋をそうじした。",
+      "choices": [
+        "You cleaned the room for May 5.",
+        "You cleaned the room at May 5.",
+        "You cleaned the room on May 5.",
+        "You cleaned the room in May 5."
+      ],
+      "answerIndex": 2,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_235",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He ran in the park (   ) Friday.",
+      "choices": [
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_236",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He ran in the park (   ) Friday.",
+      "choices": [
+        "for",
+        "in",
+        "at",
+        "on"
+      ],
+      "answerIndex": 3,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_237",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は金曜日に公園で走った。",
+      "cloze": {
+        "text": "He ran in the park [1] Friday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_238",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は金曜日に公園で走った。",
+      "order": {
+        "items": [
+          "He",
+          "ran",
+          "in",
+          "the park",
+          "on",
+          "Friday"
+        ]
+      },
+      "explanation": "He ran in the park on Friday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_239",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は金曜日に公園で走った。",
+      "choices": [
+        "He ran in the park in Friday.",
+        "He ran in the park for Friday.",
+        "He ran in the park at Friday.",
+        "He ran in the park on Friday."
+      ],
+      "answerIndex": 3,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_240",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I ate lunch (   ) Sunday.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_241",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I ate lunch (   ) Sunday.",
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "answerIndex": 0,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_242",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は日曜日に昼ごはんを食べた。",
+      "cloze": {
+        "text": "I ate lunch [1] Sunday.",
+        "blanks": [
+          [
+            "on",
+            "On"
+          ]
+        ]
+      },
+      "explanation": "答え：on。曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_243",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は日曜日に昼ごはんを食べた。",
+      "order": {
+        "items": [
+          "I",
+          "ate",
+          "lunch",
+          "on",
+          "Sunday"
+        ]
+      },
+      "explanation": "I ate lunch on Sunday.　曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_244",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は日曜日に昼ごはんを食べた。",
+      "choices": [
+        "I ate lunch at Sunday.",
+        "I ate lunch for Sunday.",
+        "I ate lunch in Sunday.",
+        "I ate lunch on Sunday."
+      ],
+      "answerIndex": 3,
+      "explanation": "曜日・日付・特定の日には on。",
+      "id": "english_gd_prep_245",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I studied English (   ) 2020.",
+      "choices": [
+        "in",
+        "on"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_246",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I studied English (   ) 2020.",
+      "choices": [
+        "on",
+        "for",
+        "in",
+        "at"
+      ],
+      "answerIndex": 2,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_247",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は2020年に英語を勉強した。",
+      "cloze": {
+        "text": "I studied English [1] 2020.",
+        "blanks": [
+          [
+            "in",
+            "In"
+          ]
+        ]
+      },
+      "explanation": "答え：in。月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_248",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は2020年に英語を勉強した。",
+      "order": {
+        "items": [
+          "I",
+          "studied",
+          "English",
+          "in",
+          "2020"
+        ]
+      },
+      "explanation": "I studied English in 2020.　月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_249",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は2020年に英語を勉強した。",
+      "choices": [
+        "I studied English on 2020.",
+        "I studied English in 2020.",
+        "I studied English for 2020.",
+        "I studied English at 2020."
+      ],
+      "answerIndex": 1,
+      "explanation": "月・季節・年・朝/午後には in。",
+      "id": "english_gd_prep_250",
+      "unit": "english.eng.grammar.adjadv.preposition",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_tangent",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −x² + x + 1 上の点（x = 2）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -3.0
+      },
+      "explanation": "y′ = −2x + 1。x = 2 で -3。",
+      "id": "math_gd_tangent_001",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = x² + 5x + 1 上の点（x = 3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 11.0
+      },
+      "explanation": "y′ = 2x + 5。x = 3 で 11。",
+      "id": "math_gd_tangent_002",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −2x² − x + 1 上の点（x = 0）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -1.0
+      },
+      "explanation": "y′ = −4x − 1。x = 0 で -1。",
+      "id": "math_gd_tangent_003",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −3x² − 5x + 1 上の点（x = 3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -23.0
+      },
+      "explanation": "y′ = −6x − 5。x = 3 で -23。",
+      "id": "math_gd_tangent_004",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = 3x² + 1 上の点（x = -1）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -6.0
+      },
+      "explanation": "y′ = 6x。x = -1 で -6。",
+      "id": "math_gd_tangent_005",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = x² − 4x + 1 上の点（x = 3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "y′ = 2x − 4。x = 3 で 2。",
+      "id": "math_gd_tangent_006",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = x² + 2x + 1 上の点（x = 3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 8.0
+      },
+      "explanation": "y′ = 2x + 2。x = 3 で 8。",
+      "id": "math_gd_tangent_007",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −2x² − 3x + 1 上の点（x = 3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -15.0
+      },
+      "explanation": "y′ = −4x − 3。x = 3 で -15。",
+      "id": "math_gd_tangent_008",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −x² − 4x + 1 上の点（x = -3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "y′ = −2x − 4。x = -3 で 2。",
+      "id": "math_gd_tangent_009",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −3x² − x + 1 上の点（x = 3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -19.0
+      },
+      "explanation": "y′ = −6x − 1。x = 3 で -19。",
+      "id": "math_gd_tangent_010",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −2x² + 5x + 1 上の点（x = 3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -7.0
+      },
+      "explanation": "y′ = −4x + 5。x = 3 で -7。",
+      "id": "math_gd_tangent_011",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −2x² + 2x + 1 上の点（x = 2）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -6.0
+      },
+      "explanation": "y′ = −4x + 2。x = 2 で -6。",
+      "id": "math_gd_tangent_012",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −2x² + 4x + 1 上の点（x = -2）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 12.0
+      },
+      "explanation": "y′ = −4x + 4。x = -2 で 12。",
+      "id": "math_gd_tangent_013",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = x² − 4x + 1 上の点（x = 2）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 0.0
+      },
+      "explanation": "y′ = 2x − 4。x = 2 で 0。",
+      "id": "math_gd_tangent_014",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = 3x² + 2x + 1 上の点（x = 0）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "y′ = 6x + 2。x = 0 で 2。",
+      "id": "math_gd_tangent_015",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −3x² − 2x + 1 上の点（x = -3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 16.0
+      },
+      "explanation": "y′ = −6x − 2。x = -3 で 16。",
+      "id": "math_gd_tangent_016",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = 2x² − 4x + 1 上の点（x = 0）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -4.0
+      },
+      "explanation": "y′ = 4x − 4。x = 0 で -4。",
+      "id": "math_gd_tangent_017",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = 3x² + 1 上の点（x = -3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -18.0
+      },
+      "explanation": "y′ = 6x。x = -3 で -18。",
+      "id": "math_gd_tangent_018",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = x² + x + 1 上の点（x = -2）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -3.0
+      },
+      "explanation": "y′ = 2x + 1。x = -2 で -3。",
+      "id": "math_gd_tangent_019",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = x² + 5x + 1 上の点（x = 2）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 9.0
+      },
+      "explanation": "y′ = 2x + 5。x = 2 で 9。",
+      "id": "math_gd_tangent_020",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −3x² + 4x + 1 上の点（x = -2）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 16.0
+      },
+      "explanation": "y′ = −6x + 4。x = -2 で 16。",
+      "id": "math_gd_tangent_021",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = −2x² − x + 1 上の点（x = -2）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 7.0
+      },
+      "explanation": "y′ = −4x − 1。x = -2 で 7。",
+      "id": "math_gd_tangent_022",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = x² − 3x + 1 上の点（x = 3）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": 3.0
+      },
+      "explanation": "y′ = 2x − 3。x = 3 で 3。",
+      "id": "math_gd_tangent_023",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "曲線 y = x² − 2x + 1 上の点（x = -1）における接線の傾きを求めよ。",
+      "numeric": {
+        "value": -4.0
+      },
+      "explanation": "y′ = 2x − 2。x = -1 で -4。",
+      "id": "math_gd_tangent_024",
+      "unit": "math.m2.calculus.diff.tangent",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

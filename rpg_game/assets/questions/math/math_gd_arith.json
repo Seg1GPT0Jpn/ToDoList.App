@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_arith",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "初項 9、公差 -4 の等差数列の第 19 項を求めよ。",
+      "numeric": {
+        "value": -63.0
+      },
+      "explanation": "aₙ = a + (n−1)d = -63。",
+      "id": "math_gd_arith_001",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 0、公差 2 の等差数列の第 13 項を求めよ。",
+      "numeric": {
+        "value": 24.0
+      },
+      "explanation": "aₙ = a + (n−1)d = 24。",
+      "id": "math_gd_arith_002",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -7、公差 -2 の等差数列の第 20 項を求めよ。",
+      "numeric": {
+        "value": -45.0
+      },
+      "explanation": "aₙ = a + (n−1)d = -45。",
+      "id": "math_gd_arith_003",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -6、公差 -2 の等差数列の第 19 項を求めよ。",
+      "numeric": {
+        "value": -42.0
+      },
+      "explanation": "aₙ = a + (n−1)d = -42。",
+      "id": "math_gd_arith_004",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 1、公差 3 の等差数列の第 11 項を求めよ。",
+      "numeric": {
+        "value": 31.0
+      },
+      "explanation": "aₙ = a + (n−1)d = 31。",
+      "id": "math_gd_arith_005",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -3、公差 -4 の等差数列の初項から第 15 項までの和を求めよ。",
+      "numeric": {
+        "value": -465.0
+      },
+      "explanation": "Sₙ = n{2a + (n−1)d}/2 = -465。",
+      "id": "math_gd_arith_006",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -8、公差 2 の等差数列の初項から第 8 項までの和を求めよ。",
+      "numeric": {
+        "value": -8.0
+      },
+      "explanation": "Sₙ = n{2a + (n−1)d}/2 = -8。",
+      "id": "math_gd_arith_007",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 7、公差 5 の等差数列の第 13 項を求めよ。",
+      "numeric": {
+        "value": 67.0
+      },
+      "explanation": "aₙ = a + (n−1)d = 67。",
+      "id": "math_gd_arith_008",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 1、公差 3 の等差数列の第 7 項を求めよ。",
+      "numeric": {
+        "value": 19.0
+      },
+      "explanation": "aₙ = a + (n−1)d = 19。",
+      "id": "math_gd_arith_009",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 0、公差 -2 の等差数列の初項から第 11 項までの和を求めよ。",
+      "numeric": {
+        "value": -110.0
+      },
+      "explanation": "Sₙ = n{2a + (n−1)d}/2 = -110。",
+      "id": "math_gd_arith_010",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -2、公差 -3 の等差数列の第 17 項を求めよ。",
+      "numeric": {
+        "value": -50.0
+      },
+      "explanation": "aₙ = a + (n−1)d = -50。",
+      "id": "math_gd_arith_011",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -9、公差 -5 の等差数列の初項から第 14 項までの和を求めよ。",
+      "numeric": {
+        "value": -581.0
+      },
+      "explanation": "Sₙ = n{2a + (n−1)d}/2 = -581。",
+      "id": "math_gd_arith_012",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -9、公差 4 の等差数列の初項から第 17 項までの和を求めよ。",
+      "numeric": {
+        "value": 391.0
+      },
+      "explanation": "Sₙ = n{2a + (n−1)d}/2 = 391。",
+      "id": "math_gd_arith_013",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -6、公差 -3 の等差数列の第 17 項を求めよ。",
+      "numeric": {
+        "value": -54.0
+      },
+      "explanation": "aₙ = a + (n−1)d = -54。",
+      "id": "math_gd_arith_014",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 1、公差 1 の等差数列の第 18 項を求めよ。",
+      "numeric": {
+        "value": 18.0
+      },
+      "explanation": "aₙ = a + (n−1)d = 18。",
+      "id": "math_gd_arith_015",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 6、公差 4 の等差数列の第 8 項を求めよ。",
+      "numeric": {
+        "value": 34.0
+      },
+      "explanation": "aₙ = a + (n−1)d = 34。",
+      "id": "math_gd_arith_016",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -5、公差 1 の等差数列の初項から第 10 項までの和を求めよ。",
+      "numeric": {
+        "value": -5.0
+      },
+      "explanation": "Sₙ = n{2a + (n−1)d}/2 = -5。",
+      "id": "math_gd_arith_017",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -3、公差 5 の等差数列の第 13 項を求めよ。",
+      "numeric": {
+        "value": 57.0
+      },
+      "explanation": "aₙ = a + (n−1)d = 57。",
+      "id": "math_gd_arith_018",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -4、公差 -1 の等差数列の第 18 項を求めよ。",
+      "numeric": {
+        "value": -21.0
+      },
+      "explanation": "aₙ = a + (n−1)d = -21。",
+      "id": "math_gd_arith_019",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -1、公差 6 の等差数列の初項から第 7 項までの和を求めよ。",
+      "numeric": {
+        "value": 119.0
+      },
+      "explanation": "Sₙ = n{2a + (n−1)d}/2 = 119。",
+      "id": "math_gd_arith_020",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 6、公差 -2 の等差数列の第 15 項を求めよ。",
+      "numeric": {
+        "value": -22.0
+      },
+      "explanation": "aₙ = a + (n−1)d = -22。",
+      "id": "math_gd_arith_021",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -7、公差 6 の等差数列の第 5 項を求めよ。",
+      "numeric": {
+        "value": 17.0
+      },
+      "explanation": "aₙ = a + (n−1)d = 17。",
+      "id": "math_gd_arith_022",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 -3、公差 1 の等差数列の初項から第 6 項までの和を求めよ。",
+      "numeric": {
+        "value": -3.0
+      },
+      "explanation": "Sₙ = n{2a + (n−1)d}/2 = -3。",
+      "id": "math_gd_arith_023",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "初項 5、公差 -5 の等差数列の初項から第 19 項までの和を求めよ。",
+      "numeric": {
+        "value": -760.0
+      },
+      "explanation": "Sₙ = n{2a + (n−1)d}/2 = -760。",
+      "id": "math_gd_arith_024",
+      "unit": "math.mb.seq.arith.arithmetic",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

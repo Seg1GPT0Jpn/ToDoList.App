@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_dna",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 28% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 22.0,
+        "tolerance": 0.220000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 22%。",
+      "id": "science_gd_dna_001",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 34% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 16%。",
+      "id": "science_gd_dna_002",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 12% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 38.0,
+        "tolerance": 0.38000000100000003,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 38%。",
+      "id": "science_gd_dna_003",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 36% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 14.0,
+        "tolerance": 0.140000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 14%。",
+      "id": "science_gd_dna_004",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 15% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 35.0,
+        "tolerance": 0.35000000100000006,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 35%。",
+      "id": "science_gd_dna_005",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 30% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 20.0,
+        "tolerance": 0.200000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 20%。",
+      "id": "science_gd_dna_006",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 20% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 30.0,
+        "tolerance": 0.300000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 30%。",
+      "id": "science_gd_dna_007",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 22% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 28.0,
+        "tolerance": 0.28000000100000005,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 28%。",
+      "id": "science_gd_dna_008",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 16% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 34.0,
+        "tolerance": 0.34000000100000005,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 34%。",
+      "id": "science_gd_dna_009",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 10% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 40.0,
+        "tolerance": 0.40000000100000005,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 40%。",
+      "id": "science_gd_dna_010",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 25% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 25.0,
+        "tolerance": 0.250000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 25%。",
+      "id": "science_gd_dna_011",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 11% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 39.0,
+        "tolerance": 0.39000000100000004,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 39%。",
+      "id": "science_gd_dna_012",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 13% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 37.0,
+        "tolerance": 0.370000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 37%。",
+      "id": "science_gd_dna_013",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 29% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 21.0,
+        "tolerance": 0.210000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 21%。",
+      "id": "science_gd_dna_014",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 19% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 31.0,
+        "tolerance": 0.310000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 31%。",
+      "id": "science_gd_dna_015",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 17% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 33.0,
+        "tolerance": 0.33000000100000004,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 33%。",
+      "id": "science_gd_dna_016",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 18% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 32.0,
+        "tolerance": 0.32000000100000003,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 32%。",
+      "id": "science_gd_dna_017",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 21% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 29.0,
+        "tolerance": 0.290000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 29%。",
+      "id": "science_gd_dna_018",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 37% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 13.0,
+        "tolerance": 0.130000001,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 13%。",
+      "id": "science_gd_dna_019",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "2本鎖DNAで、アデニン（A）の割合が 24% のとき、グアニン（G）の割合は何 % か。",
+      "numeric": {
+        "value": 26.0,
+        "tolerance": 0.26000000100000004,
+        "unit": "%"
+      },
+      "explanation": "A = T、G = C より A + G = 50%。G = 26%。",
+      "id": "science_gd_dna_020",
+      "unit": "science.biology.cell.dna.structure",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

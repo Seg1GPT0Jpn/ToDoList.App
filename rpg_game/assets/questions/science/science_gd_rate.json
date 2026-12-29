@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_rate",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 20 s の間に 1 mol/L から 0.9 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.005,
+        "tolerance": 5.0001000000000005e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.1 ÷ 20 = 0.005。",
+      "id": "science_gd_rate_001",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 50 s の間に 0.8 mol/L から 0.6 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.004,
+        "tolerance": 4.0001000000000005e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.2 ÷ 50 = 0.004。",
+      "id": "science_gd_rate_002",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 10 s の間に 0.6 mol/L から 0.4 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.02,
+        "tolerance": 0.000200001,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.2 ÷ 10 = 0.02。",
+      "id": "science_gd_rate_003",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 50 s の間に 0.8 mol/L から 0.7 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.002,
+        "tolerance": 2.0001e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.1 ÷ 50 = 0.002。",
+      "id": "science_gd_rate_004",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 50 s の間に 0.8 mol/L から 0.5 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.006,
+        "tolerance": 6.0001000000000004e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.3 ÷ 50 = 0.006。",
+      "id": "science_gd_rate_005",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 50 s の間に 1 mol/L から 0.9 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.002,
+        "tolerance": 2.0001e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.1 ÷ 50 = 0.002。",
+      "id": "science_gd_rate_006",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 50 s の間に 1 mol/L から 0.8 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.004,
+        "tolerance": 4.0001000000000005e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.2 ÷ 50 = 0.004。",
+      "id": "science_gd_rate_007",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 10 s の間に 0.6 mol/L から 0.3 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.03,
+        "tolerance": 0.000300001,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.3 ÷ 10 = 0.03。",
+      "id": "science_gd_rate_008",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 20 s の間に 0.8 mol/L から 0.5 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.015,
+        "tolerance": 0.00015000099999999998,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.3 ÷ 20 = 0.015。",
+      "id": "science_gd_rate_009",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 20 s の間に 0.8 mol/L から 0.6 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.01,
+        "tolerance": 0.00010000100000000001,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.2 ÷ 20 = 0.01。",
+      "id": "science_gd_rate_010",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 10 s の間に 1 mol/L から 0.7 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.03,
+        "tolerance": 0.000300001,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.3 ÷ 10 = 0.03。",
+      "id": "science_gd_rate_011",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 50 s の間に 0.6 mol/L から 0.5 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.002,
+        "tolerance": 2.0001e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.1 ÷ 50 = 0.002。",
+      "id": "science_gd_rate_012",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 10 s の間に 0.8 mol/L から 0.6 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.02,
+        "tolerance": 0.000200001,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.2 ÷ 10 = 0.02。",
+      "id": "science_gd_rate_013",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 20 s の間に 0.6 mol/L から 0.3 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.015,
+        "tolerance": 0.00015000099999999998,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.3 ÷ 20 = 0.015。",
+      "id": "science_gd_rate_014",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 20 s の間に 0.8 mol/L から 0.7 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.005,
+        "tolerance": 5.0001000000000005e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.1 ÷ 20 = 0.005。",
+      "id": "science_gd_rate_015",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 10 s の間に 1 mol/L から 0.9 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.01,
+        "tolerance": 0.00010000100000000001,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.1 ÷ 10 = 0.01。",
+      "id": "science_gd_rate_016",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 50 s の間に 1 mol/L から 0.7 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.006,
+        "tolerance": 6.0001000000000004e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.3 ÷ 50 = 0.006。",
+      "id": "science_gd_rate_017",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 10 s の間に 0.6 mol/L から 0.5 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.01,
+        "tolerance": 0.00010000100000000001,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.1 ÷ 10 = 0.01。",
+      "id": "science_gd_rate_018",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 50 s の間に 0.6 mol/L から 0.4 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.004,
+        "tolerance": 4.0001000000000005e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.2 ÷ 50 = 0.004。",
+      "id": "science_gd_rate_019",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "ある物質の濃度が 20 s の間に 0.6 mol/L から 0.5 mol/L に減った。平均の分解速度は何 mol/(L·s) か。",
+      "numeric": {
+        "value": 0.005,
+        "tolerance": 5.0001000000000005e-05,
+        "unit": "mol/(L·s)"
+      },
+      "explanation": "v = 濃度の変化 ÷ 時間 = 0.1 ÷ 20 = 0.005。",
+      "id": "science_gd_rate_020",
+      "unit": "science.chemistry.equilibrium.rate.rate",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

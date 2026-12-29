@@ -16,8 +16,8 @@ final Map<String, List<String>> curriculumUnitSets = {
 };
 
 const _counts = r'''
-english 3231
-english.eng 3231
+english 7655
+english.eng 7655
 english.eng.vocab 375
 english.eng.vocab.basic 169
 english.eng.vocab.basic.meaning 139
@@ -35,64 +35,64 @@ english.eng.vocab.idiom.collocation 1
 english.eng.vocab.synonym 11
 english.eng.vocab.synonym.synonym 10
 english.eng.vocab.synonym.usage 1
-english.eng.grammar 2210
-english.eng.grammar.sentence 177
-english.eng.grammar.sentence.pattern 73
+english.eng.grammar 6634
+english.eng.grammar.sentence 426
+english.eng.grammar.sentence.pattern 322
 english.eng.grammar.sentence.verb 93
-english.eng.grammar.tense 205
-english.eng.grammar.tense.simple 22
-english.eng.grammar.tense.progressive 9
-english.eng.grammar.tense.perfect 53
+english.eng.grammar.tense 1654
+english.eng.grammar.tense.simple 979
+english.eng.grammar.tense.progressive 273
+english.eng.grammar.tense.perfect 281
 english.eng.grammar.tense.agreement 5
-english.eng.grammar.auxiliary 121
-english.eng.grammar.auxiliary.basic 23
+english.eng.grammar.auxiliary 356
+english.eng.grammar.auxiliary.basic 258
 english.eng.grammar.auxiliary.perfect 8
 english.eng.grammar.auxiliary.idiom 12
-english.eng.grammar.passive 97
-english.eng.grammar.passive.basic 19
+english.eng.grammar.passive 272
+english.eng.grammar.passive.basic 194
 english.eng.grammar.passive.advanced 6
-english.eng.grammar.infinitive 166
-english.eng.grammar.infinitive.usage 20
+english.eng.grammar.infinitive 368
+english.eng.grammar.infinitive.usage 222
 english.eng.grammar.infinitive.subject 10
 english.eng.grammar.infinitive.construction 11
 english.eng.grammar.infinitive.causative 17
-english.eng.grammar.gerund 143
-english.eng.grammar.gerund.usage 37
+english.eng.grammar.gerund 351
+english.eng.grammar.gerund.usage 245
 english.eng.grammar.gerund.contrast 19
 english.eng.grammar.gerund.idiom 14
-english.eng.grammar.participle 129
-english.eng.grammar.participle.modifier 41
+english.eng.grammar.participle 327
+english.eng.grammar.participle.modifier 239
 english.eng.grammar.participle.complement 4
-english.eng.grammar.construction 118
-english.eng.grammar.construction.basic 27
+english.eng.grammar.construction 368
+english.eng.grammar.construction.basic 277
 english.eng.grammar.construction.advanced 71
-english.eng.grammar.comparison 136
-english.eng.grammar.comparison.basic 48
+english.eng.grammar.comparison 351
+english.eng.grammar.comparison.basic 263
 english.eng.grammar.comparison.idiom 14
 english.eng.grammar.comparison.latin 4
-english.eng.grammar.relative 181
-english.eng.grammar.relative.pronoun 39
+english.eng.grammar.relative 431
+english.eng.grammar.relative.pronoun 289
 english.eng.grammar.relative.adverb 18
 english.eng.grammar.relative.nonrestrictive 6
 english.eng.grammar.relative.what 10
 english.eng.grammar.relative.compound 11
-english.eng.grammar.subjunctive 176
-english.eng.grammar.subjunctive.past 46
+english.eng.grammar.subjunctive 426
+english.eng.grammar.subjunctive.past 296
 english.eng.grammar.subjunctive.pastperfect 8
 english.eng.grammar.subjunctive.wish 7
 english.eng.grammar.subjunctive.advanced 24
-english.eng.grammar.conj 136
+english.eng.grammar.conj 629
 english.eng.grammar.conj.coordinate 12
-english.eng.grammar.conj.subordinate 19
-english.eng.grammar.conj.noun 7
+english.eng.grammar.conj.subordinate 269
+english.eng.grammar.conj.noun 250
 english.eng.grammar.pronoun 178
 english.eng.grammar.pronoun.noun 76
 english.eng.grammar.pronoun.pronoun 82
 english.eng.grammar.pronoun.article 10
-english.eng.grammar.adjadv 162
+english.eng.grammar.adjadv 412
 english.eng.grammar.adjadv.adjective 78
 english.eng.grammar.adjadv.adverb 5
-english.eng.grammar.adjadv.preposition 79
+english.eng.grammar.adjadv.preposition 329
 english.eng.grammar.negation 85
 english.eng.grammar.negation.partial 5
 english.eng.grammar.negation.idiom 7
@@ -145,342 +145,342 @@ english.eng.exam.common 3
 english.eng.exam.common.reading 3
 english.eng.exam.advanced 10
 english.eng.exam.advanced.synthesis 5
-science 3802
-science.physics 623
-science.physics.mechanics 304
-science.physics.mechanics.kinematics 95
+science 5187
+science.physics 1234
+science.physics.mechanics 589
+science.physics.mechanics.kinematics 145
 science.physics.mechanics.kinematics.measure 8
-science.physics.mechanics.kinematics.velocity 37
-science.physics.mechanics.kinematics.accel 2
+science.physics.mechanics.kinematics.velocity 57
+science.physics.mechanics.kinematics.accel 22
 science.physics.mechanics.kinematics.graph 20
-science.physics.mechanics.kinematics.fall 16
-science.physics.mechanics.force 41
+science.physics.mechanics.kinematics.fall 26
+science.physics.mechanics.force 81
 science.physics.mechanics.force.kinds 20
 science.physics.mechanics.force.balance 4
-science.physics.mechanics.force.friction 6
-science.physics.mechanics.force.pressure 4
-science.physics.mechanics.newton 34
-science.physics.mechanics.newton.laws 10
-science.physics.mechanics.newton.equation 4
+science.physics.mechanics.force.friction 26
+science.physics.mechanics.force.pressure 24
+science.physics.mechanics.newton 63
+science.physics.mechanics.newton.laws 16
+science.physics.mechanics.newton.equation 24
 science.physics.mechanics.newton.system 1
-science.physics.mechanics.newton.resistance 2
-science.physics.mechanics.energy 34
-science.physics.mechanics.energy.work 16
-science.physics.mechanics.energy.kinetic 4
-science.physics.mechanics.energy.potential 6
-science.physics.mechanics.energy.conservation 3
+science.physics.mechanics.newton.resistance 5
+science.physics.mechanics.energy 102
+science.physics.mechanics.energy.work 36
+science.physics.mechanics.energy.kinetic 24
+science.physics.mechanics.energy.potential 26
+science.physics.mechanics.energy.conservation 11
 science.physics.mechanics.plane 33
 science.physics.mechanics.plane.vector 10
 science.physics.mechanics.plane.projectile 10
-science.physics.mechanics.rigid 13
-science.physics.mechanics.rigid.moment 10
-science.physics.mechanics.rigid.center 3
-science.physics.mechanics.momentum 21
-science.physics.mechanics.momentum.impulse 10
-science.physics.mechanics.momentum.conservation 2
-science.physics.mechanics.momentum.collision 8
-science.physics.mechanics.circular 33
-science.physics.mechanics.circular.circular 21
-science.physics.mechanics.circular.inertial 1
-science.physics.mechanics.circular.shm 4
-science.physics.mechanics.circular.gravity 7
-science.physics.thermo 70
-science.physics.thermo.heat 37
-science.physics.thermo.heat.temperature 14
-science.physics.thermo.heat.capacity 17
-science.physics.thermo.heat.state 2
+science.physics.mechanics.rigid 36
+science.physics.mechanics.rigid.moment 30
+science.physics.mechanics.rigid.center 6
+science.physics.mechanics.momentum 64
+science.physics.mechanics.momentum.impulse 30
+science.physics.mechanics.momentum.conservation 22
+science.physics.mechanics.momentum.collision 11
+science.physics.mechanics.circular 65
+science.physics.mechanics.circular.circular 41
+science.physics.mechanics.circular.inertial 4
+science.physics.mechanics.circular.shm 7
+science.physics.mechanics.circular.gravity 13
+science.physics.thermo 125
+science.physics.thermo.heat 63
+science.physics.thermo.heat.temperature 17
+science.physics.thermo.heat.capacity 37
+science.physics.thermo.heat.state 5
 science.physics.thermo.heat.conversion 1
-science.physics.thermo.gas 33
-science.physics.thermo.gas.law 8
+science.physics.thermo.gas 62
+science.physics.thermo.gas.law 28
 science.physics.thermo.gas.kinetic 6
-science.physics.thermo.gas.first 7
-science.physics.thermo.gas.cycle 4
-science.physics.waves 70
-science.physics.waves.basic 33
-science.physics.waves.basic.describe 24
-science.physics.waves.basic.kinds 3
-science.physics.waves.basic.superposition 1
-science.physics.waves.basic.reflection 5
-science.physics.waves.sound 21
+science.physics.thermo.gas.first 13
+science.physics.thermo.gas.cycle 7
+science.physics.waves 166
+science.physics.waves.basic 71
+science.physics.waves.basic.describe 44
+science.physics.waves.basic.kinds 9
+science.physics.waves.basic.superposition 7
+science.physics.waves.basic.reflection 11
+science.physics.waves.sound 67
 science.physics.waves.sound.nature 9
-science.physics.waves.sound.string 4
-science.physics.waves.sound.column 1
-science.physics.waves.sound.beat 2
-science.physics.waves.sound.doppler 1
-science.physics.waves.light 16
-science.physics.waves.light.nature 6
-science.physics.waves.light.lens 2
-science.physics.waves.light.interference 7
-science.physics.em 141
-science.physics.em.current 50
-science.physics.em.current.charge 17
-science.physics.em.current.ohm 14
-science.physics.em.current.power 8
-science.physics.em.current.ac 9
-science.physics.em.field 35
-science.physics.em.field.coulomb 11
-science.physics.em.field.potential 4
-science.physics.em.field.capacitor 15
-science.physics.em.field.circuit 2
-science.physics.em.magnetism 56
-science.physics.em.magnetism.field 16
-science.physics.em.magnetism.force 2
-science.physics.em.magnetism.induction 8
-science.physics.em.magnetism.inductance 12
-science.physics.em.magnetism.ac 15
-science.physics.atom 38
-science.physics.atom.quantum 16
-science.physics.atom.quantum.electron 6
-science.physics.atom.quantum.photo 7
-science.physics.atom.quantum.xray 2
-science.physics.atom.quantum.wave 1
-science.physics.atom.nucleus 22
-science.physics.atom.nucleus.bohr 2
-science.physics.atom.nucleus.decay 9
-science.physics.atom.nucleus.reaction 3
-science.physics.atom.nucleus.particle 2
-science.chemistry 1440
-science.chemistry.structure 139
-science.chemistry.structure.life 35
-science.chemistry.structure.life.separation 8
-science.chemistry.structure.life.element 12
-science.chemistry.structure.life.test 3
+science.physics.waves.sound.string 24
+science.physics.waves.sound.column 4
+science.physics.waves.sound.beat 22
+science.physics.waves.sound.doppler 4
+science.physics.waves.light 28
+science.physics.waves.light.nature 12
+science.physics.waves.light.lens 5
+science.physics.waves.light.interference 10
+science.physics.em 254
+science.physics.em.current 99
+science.physics.em.current.charge 20
+science.physics.em.current.ohm 34
+science.physics.em.current.power 31
+science.physics.em.current.ac 12
+science.physics.em.field 81
+science.physics.em.field.coulomb 31
+science.physics.em.field.potential 7
+science.physics.em.field.capacitor 35
+science.physics.em.field.circuit 5
+science.physics.em.magnetism 74
+science.physics.em.magnetism.field 19
+science.physics.em.magnetism.force 5
+science.physics.em.magnetism.induction 14
+science.physics.em.magnetism.inductance 15
+science.physics.em.magnetism.ac 18
+science.physics.atom 100
+science.physics.atom.quantum 37
+science.physics.atom.quantum.electron 9
+science.physics.atom.quantum.photo 19
+science.physics.atom.quantum.xray 5
+science.physics.atom.quantum.wave 4
+science.physics.atom.nucleus 63
+science.physics.atom.nucleus.bohr 5
+science.physics.atom.nucleus.decay 38
+science.physics.atom.nucleus.reaction 9
+science.physics.atom.nucleus.particle 5
+science.chemistry 1779
+science.chemistry.structure 188
+science.chemistry.structure.life 52
+science.chemistry.structure.life.separation 19
+science.chemistry.structure.life.element 15
+science.chemistry.structure.life.test 6
 science.chemistry.structure.life.heat 1
-science.chemistry.structure.atom 38
-science.chemistry.structure.atom.structure 23
-science.chemistry.structure.atom.config 9
-science.chemistry.structure.atom.ion 3
+science.chemistry.structure.atom 49
+science.chemistry.structure.atom.structure 25
+science.chemistry.structure.atom.config 12
+science.chemistry.structure.atom.ion 9
 science.chemistry.structure.periodic 32
 science.chemistry.structure.periodic.law 18
 science.chemistry.structure.periodic.property 9
-science.chemistry.structure.bond 34
-science.chemistry.structure.bond.ionic 4
-science.chemistry.structure.bond.covalent 15
-science.chemistry.structure.bond.polarity 2
-science.chemistry.structure.bond.intermolecular 1
-science.chemistry.structure.bond.metal 9
-science.chemistry.change 1016
-science.chemistry.change.mole 460
-science.chemistry.change.mole.mass 140
-science.chemistry.change.mole.mole 129
-science.chemistry.change.mole.concentration 144
-science.chemistry.change.equation 234
+science.chemistry.structure.bond 55
+science.chemistry.structure.bond.ionic 7
+science.chemistry.structure.bond.covalent 21
+science.chemistry.structure.bond.polarity 5
+science.chemistry.structure.bond.intermolecular 7
+science.chemistry.structure.bond.metal 12
+science.chemistry.change 1157
+science.chemistry.change.mole 520
+science.chemistry.change.mole.mass 158
+science.chemistry.change.mole.mole 151
+science.chemistry.change.mole.concentration 164
+science.chemistry.change.equation 249
 science.chemistry.change.equation.write 125
-science.chemistry.change.equation.quantity 4
-science.chemistry.change.acid 243
-science.chemistry.change.acid.define 109
-science.chemistry.change.acid.ph 38
-science.chemistry.change.acid.neutral 46
-science.chemistry.change.acid.salt 46
-science.chemistry.change.redox 79
-science.chemistry.change.redox.oxnum 41
-science.chemistry.change.redox.agent 12
-science.chemistry.change.redox.ionization 13
-science.chemistry.change.redox.cell 11
-science.chemistry.state 68
-science.chemistry.state.gas 35
-science.chemistry.state.gas.vapor 11
-science.chemistry.state.gas.law 4
-science.chemistry.state.gas.mixture 3
-science.chemistry.state.gas.real 2
+science.chemistry.change.equation.quantity 19
+science.chemistry.change.acid 283
+science.chemistry.change.acid.define 113
+science.chemistry.change.acid.ph 48
+science.chemistry.change.acid.neutral 69
+science.chemistry.change.acid.salt 49
+science.chemistry.change.redox 105
+science.chemistry.change.redox.oxnum 55
+science.chemistry.change.redox.agent 18
+science.chemistry.change.redox.ionization 16
+science.chemistry.change.redox.cell 14
+science.chemistry.state 106
+science.chemistry.state.gas 64
+science.chemistry.state.gas.vapor 14
+science.chemistry.state.gas.law 24
+science.chemistry.state.gas.mixture 6
+science.chemistry.state.gas.real 5
 science.chemistry.state.gas.crystal 2
-science.chemistry.state.solution 33
+science.chemistry.state.solution 42
 science.chemistry.state.solution.solubility 6
-science.chemistry.state.solution.colligative 12
-science.chemistry.state.solution.colloid 7
-science.chemistry.equilibrium 68
-science.chemistry.equilibrium.energy 34
+science.chemistry.state.solution.colligative 18
+science.chemistry.state.solution.colloid 10
+science.chemistry.equilibrium 119
+science.chemistry.equilibrium.energy 53
 science.chemistry.equilibrium.energy.enthalpy 12
-science.chemistry.equilibrium.energy.hess 2
+science.chemistry.equilibrium.energy.hess 5
 science.chemistry.equilibrium.energy.cell 9
-science.chemistry.equilibrium.energy.electrolysis 8
-science.chemistry.equilibrium.rate 34
-science.chemistry.equilibrium.rate.rate 11
+science.chemistry.equilibrium.energy.electrolysis 24
+science.chemistry.equilibrium.rate 66
+science.chemistry.equilibrium.rate.rate 37
 science.chemistry.equilibrium.rate.constant 5
-science.chemistry.equilibrium.rate.shift 2
-science.chemistry.equilibrium.rate.ionic 7
-science.chemistry.inorganic 70
-science.chemistry.inorganic.nonmetal 35
+science.chemistry.equilibrium.rate.shift 5
+science.chemistry.equilibrium.rate.ionic 10
+science.chemistry.inorganic 88
+science.chemistry.inorganic.nonmetal 41
 science.chemistry.inorganic.nonmetal.halogen 7
-science.chemistry.inorganic.nonmetal.oxygen 6
-science.chemistry.inorganic.nonmetal.nitrogen 9
+science.chemistry.inorganic.nonmetal.oxygen 9
+science.chemistry.inorganic.nonmetal.nitrogen 12
 science.chemistry.inorganic.nonmetal.carbon 5
 science.chemistry.inorganic.nonmetal.gas 1
-science.chemistry.inorganic.metal 35
-science.chemistry.inorganic.metal.alkali 8
-science.chemistry.inorganic.metal.amphoteric 4
-science.chemistry.inorganic.metal.transition 7
+science.chemistry.inorganic.metal 47
+science.chemistry.inorganic.metal.alkali 11
+science.chemistry.inorganic.metal.amphoteric 7
+science.chemistry.inorganic.metal.transition 10
 science.chemistry.inorganic.metal.separation 5
-science.chemistry.inorganic.metal.industry 2
-science.chemistry.organic 79
-science.chemistry.organic.basic 10
+science.chemistry.inorganic.metal.industry 5
+science.chemistry.organic 121
+science.chemistry.organic.basic 16
 science.chemistry.organic.basic.feature 1
 science.chemistry.organic.basic.analysis 4
-science.chemistry.organic.basic.isomer 5
-science.chemistry.organic.aliphatic 22
-science.chemistry.organic.aliphatic.hydrocarbon 8
+science.chemistry.organic.basic.isomer 11
+science.chemistry.organic.aliphatic 37
+science.chemistry.organic.aliphatic.hydrocarbon 11
 science.chemistry.organic.aliphatic.alcohol 7
-science.chemistry.organic.aliphatic.carbonyl 3
-science.chemistry.organic.aliphatic.acid 3
-science.chemistry.organic.aliphatic.fat 1
-science.chemistry.organic.aromatic 15
-science.chemistry.organic.aromatic.benzene 5
+science.chemistry.organic.aliphatic.carbonyl 9
+science.chemistry.organic.aliphatic.acid 6
+science.chemistry.organic.aliphatic.fat 4
+science.chemistry.organic.aromatic 21
+science.chemistry.organic.aromatic.benzene 8
 science.chemistry.organic.aromatic.phenol 3
-science.chemistry.organic.aromatic.amine 4
+science.chemistry.organic.aromatic.amine 7
 science.chemistry.organic.aromatic.separation 3
-science.chemistry.organic.polymer 32
-science.chemistry.organic.polymer.synthetic 10
+science.chemistry.organic.polymer 47
+science.chemistry.organic.polymer.synthetic 16
 science.chemistry.organic.polymer.sugar 5
-science.chemistry.organic.polymer.protein 10
+science.chemistry.organic.polymer.protein 19
 science.chemistry.organic.polymer.nucleic 1
 science.chemistry.organic.polymer.role 2
-science.biology 1188
-science.biology.cell 112
-science.biology.cell.common 37
+science.biology 1416
+science.biology.cell 183
+science.biology.cell.common 61
 science.biology.cell.common.common 1
-science.biology.cell.common.structure 27
-science.biology.cell.common.kinds 1
+science.biology.cell.common.structure 45
+science.biology.cell.common.kinds 7
 science.biology.cell.common.microscope 5
-science.biology.cell.energy 36
-science.biology.cell.energy.atp 11
-science.biology.cell.energy.enzyme 14
+science.biology.cell.energy 48
+science.biology.cell.energy.atp 14
+science.biology.cell.energy.enzyme 23
 science.biology.cell.energy.overview 9
-science.biology.cell.dna 39
-science.biology.cell.dna.structure 26
+science.biology.cell.dna 74
+science.biology.cell.dna.structure 52
 science.biology.cell.dna.replication 6
-science.biology.cell.dna.expression 5
-science.biology.body 505
-science.biology.body.nerve 178
-science.biology.body.nerve.autonomic 64
-science.biology.body.nerve.hormone 101
-science.biology.body.nerve.feedback 7
-science.biology.body.homeostasis 162
-science.biology.body.homeostasis.fluid 64
-science.biology.body.homeostasis.glucose 32
+science.biology.cell.dna.expression 14
+science.biology.body 546
+science.biology.body.nerve 192
+science.biology.body.nerve.autonomic 68
+science.biology.body.nerve.hormone 108
+science.biology.body.nerve.feedback 10
+science.biology.body.homeostasis 177
+science.biology.body.homeostasis.fluid 68
+science.biology.body.homeostasis.glucose 36
 science.biology.body.homeostasis.temperature 14
-science.biology.body.homeostasis.organ 31
-science.biology.body.immunity 165
-science.biology.body.immunity.innate 23
-science.biology.body.immunity.adaptive 77
-science.biology.body.immunity.disease 32
-science.biology.ecology 340
-science.biology.ecology.vegetation 193
+science.biology.body.homeostasis.organ 38
+science.biology.body.immunity 177
+science.biology.body.immunity.innate 25
+science.biology.body.immunity.adaptive 82
+science.biology.body.immunity.disease 37
+science.biology.ecology 366
+science.biology.ecology.vegetation 201
 science.biology.ecology.vegetation.vegetation 57
-science.biology.ecology.vegetation.succession 49
-science.biology.ecology.vegetation.biome 74
-science.biology.ecology.ecosystem 121
-science.biology.ecology.ecosystem.structure 50
+science.biology.ecology.vegetation.succession 55
+science.biology.ecology.vegetation.biome 76
+science.biology.ecology.ecosystem 133
+science.biology.ecology.ecosystem.structure 56
 science.biology.ecology.ecosystem.cycle 11
-science.biology.ecology.ecosystem.conservation 35
-science.biology.ecology.population 26
+science.biology.ecology.ecosystem.conservation 41
+science.biology.ecology.population 32
 science.biology.ecology.population.population 6
-science.biology.ecology.population.interaction 7
+science.biology.ecology.population.interaction 13
 science.biology.ecology.population.production 4
-science.biology.evolution 68
-science.biology.evolution.origin 34
+science.biology.evolution 83
+science.biology.evolution.origin 46
 science.biology.evolution.origin.origin 5
-science.biology.evolution.origin.mechanism 9
-science.biology.evolution.origin.meiosis 2
-science.biology.evolution.phylogeny 34
+science.biology.evolution.origin.mechanism 15
+science.biology.evolution.origin.meiosis 8
+science.biology.evolution.phylogeny 37
 science.biology.evolution.phylogeny.classification 9
-science.biology.evolution.phylogeny.domain 7
+science.biology.evolution.phylogeny.domain 10
 science.biology.evolution.phylogeny.human 2
-science.biology.molecule 64
-science.biology.molecule.protein 32
+science.biology.molecule 88
+science.biology.molecule.protein 35
 science.biology.molecule.protein.protein 11
-science.biology.molecule.protein.membrane 8
+science.biology.molecule.protein.membrane 11
 science.biology.molecule.protein.signal 2
-science.biology.molecule.metabolism 32
-science.biology.molecule.metabolism.respiration 13
-science.biology.molecule.metabolism.fermentation 3
-science.biology.molecule.metabolism.photosynthesis 11
-science.biology.molecule.metabolism.chemosynthesis 3
-science.biology.gene 67
-science.biology.gene.expression 32
-science.biology.gene.expression.replication 1
-science.biology.gene.expression.transcription 13
+science.biology.molecule.metabolism 53
+science.biology.molecule.metabolism.respiration 22
+science.biology.molecule.metabolism.fermentation 9
+science.biology.molecule.metabolism.photosynthesis 14
+science.biology.molecule.metabolism.chemosynthesis 6
+science.biology.gene 87
+science.biology.gene.expression 38
+science.biology.gene.expression.replication 4
+science.biology.gene.expression.transcription 16
 science.biology.gene.expression.regulation 1
-science.biology.gene.development 35
-science.biology.gene.development.inheritance 12
+science.biology.gene.development 49
+science.biology.gene.development.inheritance 20
 science.biology.gene.development.animal 11
 science.biology.gene.development.plant 2
-science.biology.gene.development.technology 1
-science.biology.response 32
-science.biology.response.animal 21
+science.biology.gene.development.technology 7
+science.biology.response 63
+science.biology.response.animal 37
 science.biology.response.animal.receptor 3
-science.biology.response.animal.neuron 9
-science.biology.response.animal.brain 1
+science.biology.response.animal.neuron 15
+science.biology.response.animal.brain 5
 science.biology.response.animal.effector 2
-science.biology.response.animal.behavior 1
-science.biology.response.plant 11
-science.biology.response.plant.hormone 4
-science.biology.response.plant.light 5
+science.biology.response.animal.behavior 7
+science.biology.response.plant 26
+science.biology.response.plant.hormone 13
+science.biology.response.plant.light 11
 science.biology.response.plant.tropism 2
-science.earth 551
-science.earth.solid 207
-science.earth.solid.shape 52
-science.earth.solid.shape.shape 1
-science.earth.solid.shape.interior 30
-science.earth.solid.plate 35
-science.earth.solid.plate.plate 31
-science.earth.solid.plate.history 2
-science.earth.solid.plate.hotspot 1
-science.earth.solid.quake 39
-science.earth.solid.quake.mechanism 17
-science.earth.solid.quake.scale 9
-science.earth.solid.quake.wave 6
-science.earth.solid.quake.disaster 2
-science.earth.solid.volcano 35
-science.earth.solid.volcano.magma 22
-science.earth.solid.volcano.rock 6
-science.earth.solid.volcano.mineral 5
-science.earth.solid.deform 46
-science.earth.solid.deform.orogeny 14
-science.earth.solid.deform.metamorphic 5
+science.earth 758
+science.earth.solid 286
+science.earth.solid.shape 61
+science.earth.solid.shape.shape 4
+science.earth.solid.shape.interior 36
+science.earth.solid.plate 50
+science.earth.solid.plate.plate 40
+science.earth.solid.plate.history 5
+science.earth.solid.plate.hotspot 4
+science.earth.solid.quake 76
+science.earth.solid.quake.mechanism 23
+science.earth.solid.quake.scale 15
+science.earth.solid.quake.wave 28
+science.earth.solid.quake.disaster 5
+science.earth.solid.volcano 47
+science.earth.solid.volcano.magma 25
+science.earth.solid.volcano.rock 12
+science.earth.solid.volcano.mineral 8
+science.earth.solid.deform 52
+science.earth.solid.deform.orogeny 17
+science.earth.solid.deform.metamorphic 8
 science.earth.solid.deform.heat 8
-science.earth.history 72
-science.earth.history.strata 36
-science.earth.history.strata.stratum 14
-science.earth.history.strata.sediment 7
-science.earth.history.strata.fossil 5
-science.earth.history.strata.age 3
-science.earth.history.life 36
-science.earth.history.life.early 3
-science.earth.history.life.paleozoic 12
-science.earth.history.life.mesozoic 6
-science.earth.history.life.extinction 3
-science.earth.history.life.japan 2
-science.earth.atmos 167
-science.earth.atmos.structure 36
-science.earth.atmos.structure.layer 3
-science.earth.atmos.structure.radiation 5
-science.earth.atmos.structure.water 23
-science.earth.atmos.circulation 54
-science.earth.atmos.circulation.atmos 5
-science.earth.atmos.circulation.ocean 23
-science.earth.atmos.circulation.interaction 2
-science.earth.atmos.weather 41
-science.earth.atmos.weather.wind 15
-science.earth.atmos.weather.front 12
-science.earth.atmos.weather.typhoon 9
-science.earth.atmos.weather.japan 1
-science.earth.atmos.environment 36
+science.earth.history 105
+science.earth.history.strata 54
+science.earth.history.strata.stratum 20
+science.earth.history.strata.sediment 10
+science.earth.history.strata.fossil 11
+science.earth.history.strata.age 6
+science.earth.history.life 51
+science.earth.history.life.early 6
+science.earth.history.life.paleozoic 15
+science.earth.history.life.mesozoic 9
+science.earth.history.life.extinction 6
+science.earth.history.life.japan 5
+science.earth.atmos 226
+science.earth.atmos.structure 68
+science.earth.atmos.structure.layer 9
+science.earth.atmos.structure.radiation 8
+science.earth.atmos.structure.water 46
+science.earth.atmos.circulation 63
+science.earth.atmos.circulation.atmos 9
+science.earth.atmos.circulation.ocean 26
+science.earth.atmos.circulation.interaction 4
+science.earth.atmos.weather 56
+science.earth.atmos.weather.wind 18
+science.earth.atmos.weather.front 18
+science.earth.atmos.weather.typhoon 12
+science.earth.atmos.weather.japan 4
+science.earth.atmos.environment 39
 science.earth.atmos.environment.climate 4
-science.earth.atmos.environment.ozone 7
+science.earth.atmos.environment.ozone 10
 science.earth.atmos.environment.disaster 4
-science.earth.space 105
-science.earth.space.solar 39
-science.earth.space.solar.sun 23
-science.earth.space.solar.planet 9
-science.earth.space.solar.origin 2
-science.earth.space.solar.motion 1
-science.earth.space.star 32
-science.earth.space.star.brightness 17
-science.earth.space.star.hr 10
-science.earth.space.star.evolution 2
-science.earth.space.universe 34
-science.earth.space.universe.galaxy 24
-science.earth.space.universe.expansion 8
+science.earth.space 141
+science.earth.space.solar 54
+science.earth.space.solar.sun 26
+science.earth.space.solar.planet 15
+science.earth.space.solar.origin 5
+science.earth.space.solar.motion 4
+science.earth.space.star 44
+science.earth.space.star.brightness 20
+science.earth.space.star.hr 16
+science.earth.space.star.evolution 5
+science.earth.space.universe 43
+science.earth.space.universe.galaxy 27
+science.earth.space.universe.expansion 14
 social 4430
 social.geo 865
 social.geo.map 83
@@ -1033,97 +1033,97 @@ japanese.kanbun.text.history 109
 japanese.kanbun.text.history.shiden 9
 japanese.kanbun.text.history.koji 55
 japanese.kanbun.text.history.synthesis 36
-math 2702
-math.m1 680
-math.m1.numexpr 148
-math.m1.numexpr.poly 81
+math 3679
+math.m1 1074
+math.m1.numexpr 292
+math.m1.numexpr.poly 129
 math.m1.numexpr.poly.arrange 5
-math.m1.numexpr.poly.expand 14
-math.m1.numexpr.poly.factor 26
+math.m1.numexpr.poly.expand 38
+math.m1.numexpr.poly.factor 50
 math.m1.numexpr.poly.factor_adv 3
 math.m1.numexpr.poly.symmetric 5
-math.m1.numexpr.real 39
+math.m1.numexpr.real 87
 math.m1.numexpr.real.numbers 5
-math.m1.numexpr.real.absolute 3
-math.m1.numexpr.real.sqrt 27
+math.m1.numexpr.real.absolute 27
+math.m1.numexpr.real.sqrt 51
 math.m1.numexpr.real.nested 2
 math.m1.numexpr.real.intpart 2
-math.m1.numexpr.ineq1 28
+math.m1.numexpr.ineq1 76
 math.m1.numexpr.ineq1.property 3
-math.m1.numexpr.ineq1.solve 2
+math.m1.numexpr.ineq1.solve 26
 math.m1.numexpr.ineq1.system 3
-math.m1.numexpr.ineq1.absineq 4
+math.m1.numexpr.ineq1.absineq 28
 math.m1.numexpr.ineq1.apply 3
-math.m1.logic 18
-math.m1.logic.set 7
+math.m1.logic 42
+math.m1.logic.set 31
 math.m1.logic.set.notation 1
-math.m1.logic.set.operation 6
+math.m1.logic.set.operation 30
 math.m1.logic.prop 11
 math.m1.logic.prop.condition 5
 math.m1.logic.prop.necessary 3
 math.m1.logic.prop.converse 1
 math.m1.logic.prop.contradiction 2
-math.m1.quad 158
-math.m1.quad.graph 35
+math.m1.quad 278
+math.m1.quad.graph 59
 math.m1.quad.graph.function 1
-math.m1.quad.graph.vertex 28
+math.m1.quad.graph.vertex 52
 math.m1.quad.graph.move 3
 math.m1.quad.graph.determine 3
-math.m1.quad.maxmin 54
-math.m1.quad.maxmin.basic 42
+math.m1.quad.maxmin 78
+math.m1.quad.maxmin.basic 66
 math.m1.quad.maxmin.param 2
 math.m1.quad.maxmin.apply 5
-math.m1.quad.eqineq 69
-math.m1.quad.eqineq.equation 18
-math.m1.quad.eqineq.discriminant 10
+math.m1.quad.eqineq 141
+math.m1.quad.eqineq.equation 42
+math.m1.quad.eqineq.discriminant 34
 math.m1.quad.eqineq.intersect 6
-math.m1.quad.eqineq.inequality 20
+math.m1.quad.eqineq.inequality 44
 math.m1.quad.eqineq.always 4
 math.m1.quad.eqineq.distribution 3
-math.m1.trig 93
-math.m1.trig.ratio 52
-math.m1.trig.ratio.define 33
+math.m1.trig 151
+math.m1.trig.ratio 62
+math.m1.trig.ratio.define 43
 math.m1.trig.ratio.relation 7
 math.m1.trig.ratio.obtuse 6
 math.m1.trig.ratio.equation 2
-math.m1.trig.solve 41
+math.m1.trig.solve 89
 math.m1.trig.solve.sine 9
-math.m1.trig.solve.cosine 3
-math.m1.trig.solve.area 11
+math.m1.trig.solve.cosine 27
+math.m1.trig.solve.area 35
 math.m1.trig.solve.incircle 3
 math.m1.trig.solve.solid 5
-math.m1.data 263
-math.m1.data.stats 263
-math.m1.data.stats.center 59
+math.m1.data 311
+math.m1.data.stats 311
+math.m1.data.stats.center 83
 math.m1.data.stats.spread 72
-math.m1.data.stats.variance 92
+math.m1.data.stats.variance 116
 math.m1.data.stats.correlation 25
 math.m1.data.stats.transform 1
 math.m1.data.stats.hypothesis 4
-math.ma 490
-math.ma.prob 124
-math.ma.prob.count 60
+math.ma 645
+math.ma.prob 183
+math.ma.prob.count 107
 math.ma.prob.count.principle 1
-math.ma.prob.count.permutation 14
-math.ma.prob.count.circular 3
-math.ma.prob.count.combination 15
+math.ma.prob.count.permutation 32
+math.ma.prob.count.circular 8
+math.ma.prob.count.combination 39
 math.ma.prob.count.same 2
 math.ma.prob.count.divide 4
-math.ma.prob.probability 64
-math.ma.prob.probability.basic 48
-math.ma.prob.probability.complement 4
+math.ma.prob.probability 76
+math.ma.prob.probability.basic 57
+math.ma.prob.probability.complement 7
 math.ma.prob.probability.independent 2
 math.ma.prob.probability.repeated 4
 math.ma.prob.probability.conditional 2
 math.ma.prob.probability.expected 3
-math.ma.geometry 95
+math.ma.geometry 119
 math.ma.geometry.triangle 52
 math.ma.geometry.triangle.bisector 4
 math.ma.geometry.triangle.centers 12
 math.ma.geometry.triangle.ceva 8
 math.ma.geometry.triangle.sides 1
-math.ma.geometry.circle 31
-math.ma.geometry.circle.inscribed 12
+math.ma.geometry.circle 55
+math.ma.geometry.circle.inscribed 36
 math.ma.geometry.circle.tangent 12
 math.ma.geometry.circle.power 2
 math.ma.geometry.circle.two 5
@@ -1131,49 +1131,49 @@ math.ma.geometry.construct 12
 math.ma.geometry.construct.construction 2
 math.ma.geometry.construct.space 2
 math.ma.geometry.construct.polyhedron 8
-math.ma.integer 271
-math.ma.integer.divisor 184
-math.ma.integer.divisor.divisor 139
-math.ma.integer.divisor.gcd 2
+math.ma.integer 343
+math.ma.integer.divisor 232
+math.ma.integer.divisor.divisor 163
+math.ma.integer.divisor.gcd 26
 math.ma.integer.divisor.remainder 24
 math.ma.integer.euclid 23
 math.ma.integer.euclid.euclid 3
 math.ma.integer.euclid.diophantine 19
 math.ma.integer.euclid.nonlinear 1
-math.ma.integer.base 64
-math.ma.integer.base.nary 62
+math.ma.integer.base 88
+math.ma.integer.base.nary 86
 math.ma.integer.base.activity 2
-math.m2 640
-math.m2.expr 385
+math.m2 888
+math.m2.expr 433
 math.m2.expr.proof 157
 math.m2.expr.proof.binomial 41
 math.m2.expr.proof.division 29
 math.m2.expr.proof.identity 20
 math.m2.expr.proof.equality 3
 math.m2.expr.proof.inequality 27
-math.m2.expr.complex 228
-math.m2.expr.complex.complex 54
+math.m2.expr.complex 276
+math.m2.expr.complex.complex 78
 math.m2.expr.complex.discriminant 20
 math.m2.expr.complex.vieta 23
-math.m2.expr.complex.remainder 38
+math.m2.expr.complex.remainder 62
 math.m2.expr.complex.higher 10
-math.m2.coord 62
-math.m2.coord.lines 28
-math.m2.coord.lines.point 4
+math.m2.coord 134
+math.m2.coord.lines 76
+math.m2.coord.lines.point 28
 math.m2.coord.lines.line 5
 math.m2.coord.lines.relation 4
-math.m2.coord.lines.distance 2
-math.m2.coord.circles 17
-math.m2.coord.circles.equation 9
+math.m2.coord.lines.distance 26
+math.m2.coord.circles 41
+math.m2.coord.circles.equation 33
 math.m2.coord.circles.line 6
 math.m2.coord.circles.two 2
 math.m2.coord.locus 17
 math.m2.coord.locus.locus 7
 math.m2.coord.locus.region 6
 math.m2.coord.locus.linear 4
-math.m2.trigfunc 61
-math.m2.trigfunc.general 32
-math.m2.trigfunc.general.radian 25
+math.m2.trigfunc 75
+math.m2.trigfunc.general 46
+math.m2.trigfunc.general.radian 39
 math.m2.trigfunc.general.graph 3
 math.m2.trigfunc.general.equation 1
 math.m2.trigfunc.addition 29
@@ -1181,38 +1181,38 @@ math.m2.trigfunc.addition.addition 5
 math.m2.trigfunc.addition.double 2
 math.m2.trigfunc.addition.synthesis 1
 math.m2.trigfunc.addition.maxmin 8
-math.m2.explog 66
-math.m2.explog.exp 26
+math.m2.explog 108
+math.m2.explog.exp 44
 math.m2.explog.exp.rational 2
 math.m2.explog.exp.function 2
-math.m2.explog.exp.equation 11
-math.m2.explog.log 40
-math.m2.explog.log.property 22
+math.m2.explog.exp.equation 29
+math.m2.explog.log 64
+math.m2.explog.log.property 46
 math.m2.explog.log.base 2
 math.m2.explog.log.function 1
 math.m2.explog.log.common 9
-math.m2.calculus 66
-math.m2.calculus.diff 17
+math.m2.calculus 138
+math.m2.calculus.diff 65
 math.m2.calculus.diff.limit 4
-math.m2.calculus.diff.derivative 6
-math.m2.calculus.diff.tangent 6
+math.m2.calculus.diff.derivative 30
+math.m2.calculus.diff.tangent 30
 math.m2.calculus.apply 14
 math.m2.calculus.apply.extremum 6
 math.m2.calculus.apply.maxmin 5
 math.m2.calculus.apply.equation 3
-math.m2.calculus.integ 35
+math.m2.calculus.integ 59
 math.m2.calculus.integ.indefinite 17
-math.m2.calculus.integ.definite 2
+math.m2.calculus.integ.definite 26
 math.m2.calculus.integ.area 14
 math.m2.calculus.integ.function 2
-math.mb 251
-math.mb.seq 129
-math.mb.seq.arith 39
-math.mb.seq.arith.arithmetic 12
-math.mb.seq.arith.geometric 9
+math.mb 347
+math.mb.seq 201
+math.mb.seq.arith 87
+math.mb.seq.arith.arithmetic 36
+math.mb.seq.arith.geometric 33
 math.mb.seq.arith.mean 2
-math.mb.seq.sum 27
-math.mb.seq.sum.sigma 18
+math.mb.seq.sum 51
+math.mb.seq.sum.sigma 42
 math.mb.seq.sum.difference 2
 math.mb.seq.sum.telescoping 2
 math.mb.seq.sum.group 5
@@ -1220,11 +1220,11 @@ math.mb.seq.recur 63
 math.mb.seq.recur.basic 5
 math.mb.seq.recur.linear 2
 math.mb.seq.recur.induction 12
-math.mb.stat 62
-math.mb.stat.random 38
+math.mb.stat 86
+math.mb.stat.random 62
 math.mb.stat.random.variable 24
 math.mb.stat.random.linear 2
-math.mb.stat.random.binomial 2
+math.mb.stat.random.binomial 26
 math.mb.stat.random.normal 5
 math.mb.stat.infer 24
 math.mb.stat.infer.sample 14
@@ -1235,16 +1235,16 @@ math.mb.society.model 60
 math.mb.society.model.model 11
 math.mb.society.model.finance 6
 math.mb.society.model.ranking 2
-math.mc 333
-math.mc.vector 150
-math.mc.vector.plane 90
+math.mc 381
+math.mc.vector 198
+math.mc.vector.plane 114
 math.mc.vector.plane.operation 18
-math.mc.vector.plane.inner 15
+math.mc.vector.plane.inner 39
 math.mc.vector.plane.position 13
 math.mc.vector.plane.figure 6
 math.mc.vector.plane.equation 4
-math.mc.vector.space 60
-math.mc.vector.space.coord 3
+math.mc.vector.space 84
+math.mc.vector.space.coord 27
 math.mc.vector.space.vector 6
 math.mc.vector.space.figure 27
 math.mc.vector.space.sphere 2
@@ -1267,11 +1267,11 @@ math.mc.express.express 60
 math.mc.express.express.chart 13
 math.mc.express.express.matrix 16
 math.mc.express.express.network 12
-math.m3 308
-math.m3.limit 67
-math.m3.limit.seq 38
+math.m3 344
+math.m3.limit 91
+math.m3.limit.seq 62
 math.m3.limit.seq.limit 21
-math.m3.limit.seq.geometric 1
+math.m3.limit.seq.geometric 25
 math.m3.limit.seq.series 7
 math.m3.limit.func 29
 math.m3.limit.func.function 20
@@ -1292,9 +1292,9 @@ math.m3.diff.apply.meanvalue 3
 math.m3.diff.apply.graph 10
 math.m3.diff.apply.inequality 5
 math.m3.diff.apply.velocity 7
-math.m3.integ 121
-math.m3.integ.method 60
-math.m3.integ.method.basic 2
+math.m3.integ 133
+math.m3.integ.method 72
+math.m3.integ.method.basic 14
 math.m3.integ.method.substitution 5
 math.m3.integ.method.parts 7
 math.m3.integ.method.definite 1
@@ -1629,61 +1629,61 @@ english.eng.vocab.idiom.collocation english_stage_07
 english.eng.vocab.synonym.synonym english_v4_01
 english.eng.vocab.synonym.usage english_stage_06
 english.eng.grammar.sentence sea_g1_01
-english.eng.grammar.sentence.pattern english_grammar_exam_05 english_gx_pattern english_stage_01 sea_g1_01
+english.eng.grammar.sentence.pattern english_gd_there english_grammar_exam_05 english_gx_pattern english_stage_01 sea_g1_01
 english.eng.grammar.sentence.verb english_grammar_exam_04 english_grammar_exam_05 english_gx_verb english_stage_01
 english.eng.grammar.tense english_gx_agree english_gx_tense english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
-english.eng.grammar.tense.simple english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
-english.eng.grammar.tense.progressive english_grammar_exam_01 english_grammar_exam_05 english_stage_01 sea_g1_02 sea_g3_08
-english.eng.grammar.tense.perfect english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_01 english_shonan_104_ec1_02 english_shonan_104_ec1_grammar_01 english_stage_01 english_stage_exam_01 sea_g1_02 sea_g2_01 sea_g3_07 sea_g3_08
+english.eng.grammar.tense.simple english_gd_future english_gd_negq english_gd_past english_gd_present english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 english_stage_01 sea_g1_02 sea_g2_01 sea_g3_08
+english.eng.grammar.tense.progressive english_gd_prog english_grammar_exam_01 english_grammar_exam_05 english_stage_01 sea_g1_02 sea_g3_08
+english.eng.grammar.tense.perfect english_gd_perfect english_grammar_exam_01 english_grammar_exam_05 english_shonan_104_ec1_01 english_shonan_104_ec1_02 english_shonan_104_ec1_grammar_01 english_stage_01 english_stage_exam_01 sea_g1_02 sea_g2_01 sea_g3_07 sea_g3_08
 english.eng.grammar.tense.agreement english_grammar_exam_01 english_v4_02
 english.eng.grammar.auxiliary english_gx_aux english_stage_02 sea_g1_03 sea_g2_02
-english.eng.grammar.auxiliary.basic english_stage_02 sea_g1_03 sea_g2_02 sea_g3_07 sea_g3_08
+english.eng.grammar.auxiliary.basic english_gd_modal english_stage_02 sea_g1_03 sea_g2_02 sea_g3_07 sea_g3_08
 english.eng.grammar.auxiliary.perfect english_grammar_exam_01 english_grammar_exam_05 english_v4_02
 english.eng.grammar.auxiliary.idiom english_grammar_exam_01 english_stage_02 sea_g1_03 sea_g2_02
 english.eng.grammar.passive english_gx_voice sea_g1_07
-english.eng.grammar.passive.basic english_grammar_exam_01 english_grammar_exam_05 sea_g1_07 sea_g3_07 sea_g3_08
+english.eng.grammar.passive.basic english_gd_passive english_grammar_exam_01 english_grammar_exam_05 sea_g1_07 sea_g3_07 sea_g3_08
 english.eng.grammar.passive.advanced english_grammar_exam_01 english_v4_02
 english.eng.grammar.infinitive english_gx_inf english_stage_03 english_stage_04 sea_g1_04 sea_g2_03 sea_g3_07
-english.eng.grammar.infinitive.usage english_grammar_exam_02 english_stage_03 sea_g1_04 sea_g2_03
+english.eng.grammar.infinitive.usage english_gd_inf english_grammar_exam_02 english_stage_03 sea_g1_04 sea_g2_03
 english.eng.grammar.infinitive.subject english_stage_04 sea_g1_12 sea_g2_03
 english.eng.grammar.infinitive.construction english_grammar_exam_02 english_grammar_exam_05 english_stage_03 sea_g1_04 sea_g2_03
 english.eng.grammar.infinitive.causative english_grammar_exam_02 english_grammar_exam_05 english_stage_01 english_stage_03 english_stage_04 sea_g1_04 sea_g2_03 sea_g3_07 sea_g3_08
 english.eng.grammar.gerund english_gx_ger english_stage_05 sea_g1_05 sea_g2_04
-english.eng.grammar.gerund.usage english_grammar_exam_02 english_grammar_exam_05 english_stage_05 sea_g1_05 sea_g2_04 sea_g3_07
+english.eng.grammar.gerund.usage english_gd_ger english_grammar_exam_02 english_grammar_exam_05 english_stage_05 sea_g1_05 sea_g2_04 sea_g3_07
 english.eng.grammar.gerund.contrast english_formats_01 english_grammar_exam_02 english_grammar_exam_05 english_stage_05 sea_g1_05 sea_g2_04 sea_g3_07
 english.eng.grammar.gerund.idiom english_formats_01 english_grammar_exam_02 sea_g1_05 sea_g2_04 sea_g3_07
 english.eng.grammar.participle english_grammar_exam_02 english_grammar_exam_05 english_gx_part english_stage_06 sea_g1_06
-english.eng.grammar.participle.modifier english_grammar_exam_02 english_grammar_exam_05 english_stage_01 english_stage_06 sea_g1_06 sea_g3_07 sea_g3_08
+english.eng.grammar.participle.modifier english_gd_part english_grammar_exam_02 english_grammar_exam_05 english_stage_01 english_stage_06 sea_g1_06 sea_g3_07 sea_g3_08
 english.eng.grammar.participle.complement english_grammar_exam_02 english_stage_01
 english.eng.grammar.construction english_stage_07 sea_g2_05 sea_g3_06
-english.eng.grammar.construction.basic english_stage_07 sea_g2_05 sea_g3_06
+english.eng.grammar.construction.basic english_gd_wh english_stage_07 sea_g2_05 sea_g3_06
 english.eng.grammar.construction.advanced english_gx_mixed english_stage_07 sea_g2_05 sea_g3_06
 english.eng.grammar.comparison english_gx_comp sea_g1_08 sea_g2_08
-english.eng.grammar.comparison.basic english_grammar_exam_03 english_grammar_exam_05 english_stage_08 sea_g1_08 sea_g2_08
+english.eng.grammar.comparison.basic english_gd_comp english_grammar_exam_03 english_grammar_exam_05 english_stage_08 sea_g1_08 sea_g2_08
 english.eng.grammar.comparison.idiom english_grammar_exam_03 english_stage_08 sea_g1_08 sea_g2_08
 english.eng.grammar.comparison.latin english_grammar_exam_03 english_grammar_exam_05 english_v4_02
 english.eng.grammar.relative english_grammar_exam_03 english_gx_rel english_stage_09 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
-english.eng.grammar.relative.pronoun english_grammar_exam_03 english_grammar_exam_05 english_stage_09 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
+english.eng.grammar.relative.pronoun english_gd_rel english_grammar_exam_03 english_grammar_exam_05 english_stage_09 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
 english.eng.grammar.relative.adverb english_grammar_exam_03 english_grammar_exam_05 english_stage_09 english_stage_10 sea_g1_09 sea_g2_06
 english.eng.grammar.relative.nonrestrictive english_grammar_exam_03 english_grammar_exam_05 english_stage_09 sea_g2_06
 english.eng.grammar.relative.what english_grammar_exam_03 english_grammar_exam_05 english_stage_10 sea_g1_09 sea_g2_06 sea_g3_01
 english.eng.grammar.relative.compound english_grammar_exam_03 english_stage_10 sea_g2_06 sea_g3_01
 english.eng.grammar.subjunctive english_gx_subj english_stage_11 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
-english.eng.grammar.subjunctive.past english_formats_01 english_grammar_exam_01 english_grammar_exam_05 english_stage_11 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
+english.eng.grammar.subjunctive.past english_formats_01 english_gd_subj english_grammar_exam_01 english_grammar_exam_05 english_stage_11 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
 english.eng.grammar.subjunctive.pastperfect english_grammar_exam_01 english_stage_12 sea_g2_07 sea_g3_02
 english.eng.grammar.subjunctive.wish english_grammar_exam_01 english_grammar_exam_05 english_stage_11 sea_g2_07 sea_g3_02
 english.eng.grammar.subjunctive.advanced english_grammar_exam_01 english_grammar_exam_05 english_stage_12 sea_g1_10 sea_g2_07 sea_g3_02
 english.eng.grammar.conj english_gx_conj sea_g1_11 sea_g2_11
 english.eng.grammar.conj.coordinate english_grammar_exam_03 english_shonan_104_ec1_01 english_shonan_104_ec1_grammar_01 sea_g1_11 sea_g1_12
-english.eng.grammar.conj.subordinate english_grammar_exam_03 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 sea_g1_11
-english.eng.grammar.conj.noun english_grammar_exam_03 english_grammar_exam_05 sea_g1_11 sea_g2_11
+english.eng.grammar.conj.subordinate english_gd_conj english_grammar_exam_03 english_grammar_exam_05 english_shonan_104_ec1_grammar_01 sea_g1_11
+english.eng.grammar.conj.noun english_gd_indirect english_grammar_exam_03 english_grammar_exam_05 sea_g1_11 sea_g2_11
 english.eng.grammar.pronoun sea_g1_12
 english.eng.grammar.pronoun.noun english_formats_01 english_grammar_exam_04 english_grammar_exam_05 english_gx_noun
 english.eng.grammar.pronoun.pronoun english_grammar_exam_04 english_gx_pron english_shonan_104_ec1_grammar_01 sea_g1_12
 english.eng.grammar.pronoun.article english_grammar_exam_04 english_shonan_104_ec1_02 english_shonan_104_ec1_03 english_v4_02
 english.eng.grammar.adjadv.adjective english_grammar_exam_04 english_gx_adj english_v4_01 sea_g1_12
 english.eng.grammar.adjadv.adverb english_grammar_exam_04 english_v4_01
-english.eng.grammar.adjadv.preposition english_grammar_exam_04 english_gx_prep english_stage_exam_01 english_v4_01 sea_g1_12
+english.eng.grammar.adjadv.preposition english_gd_prep english_grammar_exam_04 english_gx_prep english_stage_exam_01 english_v4_01 sea_g1_12
 english.eng.grammar.negation english_gx_neg sea_g2_09
 english.eng.grammar.negation.partial english_grammar_exam_04 sea_g2_09
 english.eng.grammar.negation.idiom english_grammar_exam_04 sea_g2_09
@@ -1726,305 +1726,305 @@ english.eng.exam.advanced english_stage_exam_01
 english.eng.exam.advanced.synthesis english_v4_01
 science.physics.mechanics.kinematics science_graph_01 science_physics_01 science_physics_02 science_physics_basic_01
 science.physics.mechanics.kinematics.measure science_physics_01 science_physics_10
-science.physics.mechanics.kinematics.velocity science_graph_01 science_physics_01 science_physics_02 science_physics_10 science_physics_basic_01
-science.physics.mechanics.kinematics.accel science_physics_02
+science.physics.mechanics.kinematics.velocity science_gd_speed science_graph_01 science_physics_01 science_physics_02 science_physics_10 science_physics_basic_01
+science.physics.mechanics.kinematics.accel science_gd_accel science_physics_02
 science.physics.mechanics.kinematics.graph science_graph_01 science_physics_01 science_physics_02 science_physics_basic_01
-science.physics.mechanics.kinematics.fall science_formats_01 science_graph_01 science_physics_02 science_physics_basic_01
+science.physics.mechanics.kinematics.fall science_formats_01 science_gd_fall science_graph_01 science_physics_02 science_physics_basic_01
 science.physics.mechanics.force science_physics_03
 science.physics.mechanics.force.kinds science_formats_01 science_graph_01 science_physics_03 science_physics_10 science_physics_basic_01
 science.physics.mechanics.force.balance science_physics_03 science_physics_10 science_physics_basic_01
-science.physics.mechanics.force.friction science_physics_03 science_physics_basic_01
-science.physics.mechanics.force.pressure science_physics_03
+science.physics.mechanics.force.friction science_gd_weight science_physics_03 science_physics_basic_01
+science.physics.mechanics.force.pressure science_gd_pressure science_physics_03
 science.physics.mechanics.newton science_physics_04
-science.physics.mechanics.newton.laws science_physics_04
-science.physics.mechanics.newton.equation science_physics_04
+science.physics.mechanics.newton.laws science_gd_phys_term science_physics_04
+science.physics.mechanics.newton.equation science_gd_newton science_physics_04
 science.physics.mechanics.newton.system science_physics_04
-science.physics.mechanics.newton.resistance science_v4_02
+science.physics.mechanics.newton.resistance science_gd_phys_term science_v4_02
 science.physics.mechanics.energy science_physics_05
-science.physics.mechanics.energy.work science_physics_05 science_physics_basic_01
-science.physics.mechanics.energy.kinetic science_physics_05
-science.physics.mechanics.energy.potential science_physics_05
-science.physics.mechanics.energy.conservation science_physics_05
+science.physics.mechanics.energy.work science_gd_work science_physics_05 science_physics_basic_01
+science.physics.mechanics.energy.kinetic science_gd_kinetic science_physics_05
+science.physics.mechanics.energy.potential science_gd_potential science_physics_05
+science.physics.mechanics.energy.conservation science_gd_conserv science_physics_05
 science.physics.mechanics.plane science_physics_09
 science.physics.mechanics.plane.vector science_graph_01 science_physics_09
 science.physics.mechanics.plane.projectile science_physics_09
-science.physics.mechanics.rigid.moment science_physics_10 science_v4_01
-science.physics.mechanics.rigid.center science_physics_10 science_v4_01
+science.physics.mechanics.rigid.moment science_gd_moment science_physics_10 science_v4_01
+science.physics.mechanics.rigid.center science_gd_phys_term science_physics_10 science_v4_01
 science.physics.mechanics.momentum science_physics_10
-science.physics.mechanics.momentum.impulse science_physics_10
-science.physics.mechanics.momentum.conservation science_v4_02
-science.physics.mechanics.momentum.collision science_physics_10
-science.physics.mechanics.circular.circular science_physics_11
-science.physics.mechanics.circular.inertial science_physics_11
-science.physics.mechanics.circular.shm science_physics_11 science_v4_01
-science.physics.mechanics.circular.gravity science_physics_11
+science.physics.mechanics.momentum.impulse science_gd_momentum science_physics_10
+science.physics.mechanics.momentum.conservation science_gd_collide science_v4_02
+science.physics.mechanics.momentum.collision science_gd_phys_term science_physics_10
+science.physics.mechanics.circular.circular science_gd_circular science_physics_11
+science.physics.mechanics.circular.inertial science_gd_phys_term science_physics_11
+science.physics.mechanics.circular.shm science_gd_phys_term science_physics_11 science_v4_01
+science.physics.mechanics.circular.gravity science_gd_phys_term science_physics_11
 science.physics.thermo.heat science_physics_07
-science.physics.thermo.heat.temperature science_graph_01 science_physics_07
-science.physics.thermo.heat.capacity science_graph_01 science_physics_07 science_physics_basic_01
-science.physics.thermo.heat.state science_v4_02
+science.physics.thermo.heat.temperature science_gd_phys_term science_graph_01 science_physics_07
+science.physics.thermo.heat.capacity science_gd_heat science_graph_01 science_physics_07 science_physics_basic_01
+science.physics.thermo.heat.state science_gd_phys_term science_v4_02
 science.physics.thermo.heat.conversion science_physics_07
 science.physics.thermo.gas science_physics_12
-science.physics.thermo.gas.law science_physics_12
+science.physics.thermo.gas.law science_gd_gaslaw science_physics_12
 science.physics.thermo.gas.kinetic science_physics_12
-science.physics.thermo.gas.first science_physics_12
-science.physics.thermo.gas.cycle science_physics_12 science_v4_01
-science.physics.waves.basic.describe science_physics_06 science_physics_13 science_physics_basic_01
-science.physics.waves.basic.kinds science_physics_06
-science.physics.waves.basic.superposition science_physics_06
-science.physics.waves.basic.reflection science_physics_13
+science.physics.thermo.gas.first science_gd_phys_term science_physics_12
+science.physics.thermo.gas.cycle science_gd_phys_term science_physics_12 science_v4_01
+science.physics.waves.basic.describe science_gd_wave science_physics_06 science_physics_13 science_physics_basic_01
+science.physics.waves.basic.kinds science_gd_phys_term science_physics_06
+science.physics.waves.basic.superposition science_gd_phys_term science_physics_06
+science.physics.waves.basic.reflection science_gd_phys_term science_physics_13
 science.physics.waves.sound science_physics_06
 science.physics.waves.sound.nature science_physics_06 science_physics_13 science_physics_basic_01
-science.physics.waves.sound.string science_physics_06
-science.physics.waves.sound.column science_physics_06
-science.physics.waves.sound.beat science_physics_06
-science.physics.waves.sound.doppler science_physics_13
+science.physics.waves.sound.string science_gd_soundstr science_physics_06
+science.physics.waves.sound.column science_gd_phys_term science_physics_06
+science.physics.waves.sound.beat science_gd_beat science_physics_06
+science.physics.waves.sound.doppler science_gd_phys_term science_physics_13
 science.physics.waves.light science_physics_13
-science.physics.waves.light.nature science_physics_13
-science.physics.waves.light.lens science_v4_02
-science.physics.waves.light.interference science_physics_13 science_v4_01
+science.physics.waves.light.nature science_gd_phys_term science_physics_13
+science.physics.waves.light.lens science_gd_phys_term science_v4_02
+science.physics.waves.light.interference science_gd_phys_term science_physics_13 science_v4_01
 science.physics.em.current science_physics_08
-science.physics.em.current.charge science_physics_08 science_physics_basic_01 science_physics_rlc_01
-science.physics.em.current.ohm science_graph_01 science_physics_08 science_physics_basic_01
-science.physics.em.current.power science_physics_08 science_physics_basic_01 science_physics_rlc_01
-science.physics.em.current.ac science_physics_08 science_physics_basic_01 science_physics_rlc_01
+science.physics.em.current.charge science_gd_phys_term science_physics_08 science_physics_basic_01 science_physics_rlc_01
+science.physics.em.current.ohm science_gd_ohm science_graph_01 science_physics_08 science_physics_basic_01
+science.physics.em.current.power science_gd_epower science_gd_phys_term science_physics_08 science_physics_basic_01 science_physics_rlc_01
+science.physics.em.current.ac science_gd_phys_term science_physics_08 science_physics_basic_01 science_physics_rlc_01
 science.physics.em.field science_physics_14
-science.physics.em.field.coulomb science_physics_14
-science.physics.em.field.potential science_physics_14
-science.physics.em.field.capacitor science_physics_14 science_physics_rlc_01
-science.physics.em.field.circuit science_v4_02
+science.physics.em.field.coulomb science_gd_coulomb science_physics_14
+science.physics.em.field.potential science_gd_phys_term science_physics_14
+science.physics.em.field.capacitor science_gd_capacitor science_physics_14 science_physics_rlc_01
+science.physics.em.field.circuit science_gd_phys_term science_v4_02
 science.physics.em.magnetism science_physics_15
-science.physics.em.magnetism.field science_physics_15 science_physics_rlc_01
-science.physics.em.magnetism.force science_v4_02
-science.physics.em.magnetism.induction science_physics_15 science_physics_rlc_01 science_v4_01
-science.physics.em.magnetism.inductance science_physics_15 science_physics_rlc_01
-science.physics.em.magnetism.ac science_physics_15 science_physics_rlc_01
-science.physics.atom.quantum.electron science_physics_16
-science.physics.atom.quantum.photo science_physics_16
-science.physics.atom.quantum.xray science_v4_02
-science.physics.atom.quantum.wave science_physics_16
+science.physics.em.magnetism.field science_gd_phys_term science_physics_15 science_physics_rlc_01
+science.physics.em.magnetism.force science_gd_phys_term science_v4_02
+science.physics.em.magnetism.induction science_gd_phys_term science_physics_15 science_physics_rlc_01 science_v4_01
+science.physics.em.magnetism.inductance science_gd_phys_term science_physics_15 science_physics_rlc_01
+science.physics.em.magnetism.ac science_gd_phys_term science_physics_15 science_physics_rlc_01
+science.physics.atom.quantum.electron science_gd_phys_term science_physics_16
+science.physics.atom.quantum.photo science_gd_photon science_gd_phys_term science_physics_16
+science.physics.atom.quantum.xray science_gd_phys_term science_v4_02
+science.physics.atom.quantum.wave science_gd_phys_term science_physics_16
 science.physics.atom.nucleus science_physics_16
-science.physics.atom.nucleus.bohr science_v4_02
-science.physics.atom.nucleus.decay science_physics_16
-science.physics.atom.nucleus.reaction science_physics_16
-science.physics.atom.nucleus.particle science_v4_02
+science.physics.atom.nucleus.bohr science_gd_phys_term science_v4_02
+science.physics.atom.nucleus.decay science_gd_halflife science_gd_phys_term science_physics_16
+science.physics.atom.nucleus.reaction science_gd_phys_term science_physics_16
+science.physics.atom.nucleus.particle science_gd_phys_term science_v4_02
 science.chemistry.structure.life science_chemistry_01
-science.chemistry.structure.life.separation science_chem_basic_01 science_chemistry_01
-science.chemistry.structure.life.element science_chem_basic_01 science_chemistry_01
-science.chemistry.structure.life.test science_chem_basic_01 science_chemistry_01
+science.chemistry.structure.life.separation science_chem_basic_01 science_chemistry_01 science_gd_chem_term
+science.chemistry.structure.life.element science_chem_basic_01 science_chemistry_01 science_gd_chem_term
+science.chemistry.structure.life.test science_chem_basic_01 science_chemistry_01 science_gd_chem_term
 science.chemistry.structure.life.heat science_chemistry_01
 science.chemistry.structure.atom science_chemistry_02
-science.chemistry.structure.atom.structure science_chem_basic_01 science_chemistry_02
-science.chemistry.structure.atom.config science_chem_basic_01 science_chemistry_02
-science.chemistry.structure.atom.ion science_chem_basic_01 science_chemistry_02
+science.chemistry.structure.atom.structure science_chem_basic_01 science_chemistry_02 science_gd_chem_term
+science.chemistry.structure.atom.config science_chem_basic_01 science_chemistry_02 science_gd_chem_term
+science.chemistry.structure.atom.ion science_chem_basic_01 science_chemistry_02 science_gd_chem_term
 science.chemistry.structure.periodic science_chemistry_03
 science.chemistry.structure.periodic.law science_chemistry_03
 science.chemistry.structure.periodic.property science_chemistry_03
 science.chemistry.structure.bond science_chemistry_04
-science.chemistry.structure.bond.ionic science_chemistry_04
-science.chemistry.structure.bond.covalent science_chem_basic_01 science_chemistry_04
-science.chemistry.structure.bond.polarity science_chemistry_04
-science.chemistry.structure.bond.intermolecular science_chemistry_04
-science.chemistry.structure.bond.metal science_chem_basic_01 science_chemistry_04
+science.chemistry.structure.bond.ionic science_chemistry_04 science_gd_chem_term
+science.chemistry.structure.bond.covalent science_chem_basic_01 science_chemistry_04 science_gd_chem_term
+science.chemistry.structure.bond.polarity science_chemistry_04 science_gd_chem_term
+science.chemistry.structure.bond.intermolecular science_chemistry_04 science_gd_chem_term
+science.chemistry.structure.bond.metal science_chem_basic_01 science_chemistry_04 science_gd_chem_term
 science.chemistry.change.mole science_chemistry_05 science_shonan_104_chem_mole_01 science_shonan_104_chem_mole_02 science_shonan_104_chem_mole_03 science_shonan_104_chem_mole_04 science_shonan_104_chem_mole_05 science_shonan_104_chem_mole_06 science_shonan_104_chem_terms_01
-science.chemistry.change.mole.mass science_chem_basic_01 science_chemistry_05 science_shonan_104_chem_mole_01 science_shonan_104_chem_mole_02 science_shonan_104_chem_mole_03 science_shonan_104_chem_mole_04 science_shonan_104_chem_mole_05 science_shonan_104_chem_mole_06 science_shonan_104_chem_terms_01
-science.chemistry.change.mole.mole science_chem_basic_01 science_chemistry_05 science_shonan_104_chem_mole_01 science_shonan_104_chem_mole_02 science_shonan_104_chem_mole_03 science_shonan_104_chem_mole_04 science_shonan_104_chem_mole_05 science_shonan_104_chem_mole_06 science_shonan_104_chem_terms_01
-science.chemistry.change.mole.concentration science_chem_basic_01 science_chemistry_05 science_shonan_104_chem_solution_01 science_shonan_104_chem_solution_02 science_shonan_104_chem_solution_03 science_shonan_104_chem_solution_04 science_shonan_104_chem_terms_01
+science.chemistry.change.mole.mass science_chem_basic_01 science_chemistry_05 science_gd_molar science_shonan_104_chem_mole_01 science_shonan_104_chem_mole_02 science_shonan_104_chem_mole_03 science_shonan_104_chem_mole_04 science_shonan_104_chem_mole_05 science_shonan_104_chem_mole_06 science_shonan_104_chem_terms_01
+science.chemistry.change.mole.mole science_chem_basic_01 science_chemistry_05 science_gd_chem_term science_gd_mole science_shonan_104_chem_mole_01 science_shonan_104_chem_mole_02 science_shonan_104_chem_mole_03 science_shonan_104_chem_mole_04 science_shonan_104_chem_mole_05 science_shonan_104_chem_mole_06 science_shonan_104_chem_terms_01
+science.chemistry.change.mole.concentration science_chem_basic_01 science_chemistry_05 science_gd_conc science_shonan_104_chem_solution_01 science_shonan_104_chem_solution_02 science_shonan_104_chem_solution_03 science_shonan_104_chem_solution_04 science_shonan_104_chem_terms_01
 science.chemistry.change.equation science_chemistry_06 science_shonan_104_chem_reaction_01 science_shonan_104_chem_reaction_02 science_shonan_104_chem_reaction_03 science_shonan_104_chem_reaction_04 science_shonan_104_chem_reaction_05 science_shonan_104_chem_terms_02
 science.chemistry.change.equation.write science_chem_basic_01 science_chemistry_06 science_formats_01 science_shonan_104_chem_laws_01 science_shonan_104_chem_reaction_01 science_shonan_104_chem_reaction_02 science_shonan_104_chem_reaction_03 science_shonan_104_chem_reaction_04 science_shonan_104_chem_reaction_05 science_shonan_104_chem_terms_02
-science.chemistry.change.equation.quantity science_shonan_104_chem_terms_02 science_v4_02
+science.chemistry.change.equation.quantity science_gd_reaction science_shonan_104_chem_terms_02 science_v4_02
 science.chemistry.change.acid science_shonan_104_chem_terms_03
-science.chemistry.change.acid.define science_chem_basic_01 science_chemistry_07 science_shonan_104_chem_acid_01 science_shonan_104_chem_acid_02 science_shonan_104_chem_acid_03 science_shonan_104_chem_terms_03
-science.chemistry.change.acid.ph science_chem_basic_01 science_chemistry_07 science_shonan_104_chem_acid_01 science_shonan_104_chem_acid_02 science_shonan_104_chem_acid_03
-science.chemistry.change.acid.neutral science_chem_basic_01 science_chemistry_07 science_formats_01 science_graph_01 science_shonan_104_chem_neutral_01 science_shonan_104_chem_neutral_02
-science.chemistry.change.acid.salt science_chem_basic_01 science_chemistry_07 science_shonan_104_chem_neutral_01 science_shonan_104_chem_neutral_02
+science.chemistry.change.acid.define science_chem_basic_01 science_chemistry_07 science_gd_chem_term science_shonan_104_chem_acid_01 science_shonan_104_chem_acid_02 science_shonan_104_chem_acid_03 science_shonan_104_chem_terms_03
+science.chemistry.change.acid.ph science_chem_basic_01 science_chemistry_07 science_gd_ph science_shonan_104_chem_acid_01 science_shonan_104_chem_acid_02 science_shonan_104_chem_acid_03
+science.chemistry.change.acid.neutral science_chem_basic_01 science_chemistry_07 science_formats_01 science_gd_chem_term science_gd_neutral science_graph_01 science_shonan_104_chem_neutral_01 science_shonan_104_chem_neutral_02
+science.chemistry.change.acid.salt science_chem_basic_01 science_chemistry_07 science_gd_chem_term science_shonan_104_chem_neutral_01 science_shonan_104_chem_neutral_02
 science.chemistry.change.redox science_chemistry_08
-science.chemistry.change.redox.oxnum science_chem_basic_01 science_chemistry_08 science_formats_01 science_shonan_104_chem_redox_01
-science.chemistry.change.redox.agent science_shonan_104_chem_redox_01 science_v4_02
-science.chemistry.change.redox.ionization science_chemistry_08 science_shonan_104_chem_redox_01
-science.chemistry.change.redox.cell science_chem_basic_01 science_chemistry_08 science_shonan_104_chem_redox_01
+science.chemistry.change.redox.oxnum science_chem_basic_01 science_chemistry_08 science_formats_01 science_gd_oxnum science_shonan_104_chem_redox_01
+science.chemistry.change.redox.agent science_gd_chem_term science_shonan_104_chem_redox_01 science_v4_02
+science.chemistry.change.redox.ionization science_chemistry_08 science_gd_chem_term science_shonan_104_chem_redox_01
+science.chemistry.change.redox.cell science_chem_basic_01 science_chemistry_08 science_gd_chem_term science_shonan_104_chem_redox_01
 science.chemistry.state.gas science_chemistry_09
-science.chemistry.state.gas.vapor science_chemistry_09
-science.chemistry.state.gas.law science_chemistry_09 science_v4_01
-science.chemistry.state.gas.mixture science_chemistry_09
-science.chemistry.state.gas.real science_chemistry_09
+science.chemistry.state.gas.vapor science_chemistry_09 science_gd_chem_term
+science.chemistry.state.gas.law science_chemistry_09 science_gd_gaslaw2 science_v4_01
+science.chemistry.state.gas.mixture science_chemistry_09 science_gd_chem_term
+science.chemistry.state.gas.real science_chemistry_09 science_gd_chem_term
 science.chemistry.state.gas.crystal science_v4_02
 science.chemistry.state.solution science_chemistry_10
 science.chemistry.state.solution.solubility science_chemistry_10 science_graph_01
-science.chemistry.state.solution.colligative science_chemistry_10
-science.chemistry.state.solution.colloid science_chemistry_10
+science.chemistry.state.solution.colligative science_chemistry_10 science_gd_chem_term
+science.chemistry.state.solution.colloid science_chemistry_10 science_gd_chem_term
 science.chemistry.equilibrium.energy science_chemistry_11
 science.chemistry.equilibrium.energy.enthalpy science_chemistry_11
-science.chemistry.equilibrium.energy.hess science_v4_02
+science.chemistry.equilibrium.energy.hess science_gd_chem_term science_v4_02
 science.chemistry.equilibrium.energy.cell science_chemistry_11
-science.chemistry.equilibrium.energy.electrolysis science_chemistry_11
+science.chemistry.equilibrium.energy.electrolysis science_chemistry_11 science_gd_faraday
 science.chemistry.equilibrium.rate science_chemistry_12
-science.chemistry.equilibrium.rate.rate science_chemistry_12
+science.chemistry.equilibrium.rate.rate science_chemistry_12 science_gd_chem_term science_gd_rate
 science.chemistry.equilibrium.rate.constant science_chemistry_12
-science.chemistry.equilibrium.rate.shift science_chemistry_12 science_v4_01
-science.chemistry.equilibrium.rate.ionic science_chemistry_12 science_v4_01
+science.chemistry.equilibrium.rate.shift science_chemistry_12 science_gd_chem_term science_v4_01
+science.chemistry.equilibrium.rate.ionic science_chemistry_12 science_gd_chem_term science_v4_01
 science.chemistry.inorganic.nonmetal science_chemistry_13
 science.chemistry.inorganic.nonmetal.halogen science_chemistry_13
-science.chemistry.inorganic.nonmetal.oxygen science_chemistry_13
-science.chemistry.inorganic.nonmetal.nitrogen science_chemistry_13 science_graph_01
+science.chemistry.inorganic.nonmetal.oxygen science_chemistry_13 science_gd_chem_term
+science.chemistry.inorganic.nonmetal.nitrogen science_chemistry_13 science_gd_chem_term science_graph_01
 science.chemistry.inorganic.nonmetal.carbon science_chemistry_13 science_graph_01
 science.chemistry.inorganic.nonmetal.gas science_chem_basic_01
 science.chemistry.inorganic.metal science_chemistry_14
-science.chemistry.inorganic.metal.alkali science_chemistry_14
-science.chemistry.inorganic.metal.amphoteric science_chemistry_14
-science.chemistry.inorganic.metal.transition science_chemistry_14 science_graph_01
+science.chemistry.inorganic.metal.alkali science_chemistry_14 science_gd_chem_term
+science.chemistry.inorganic.metal.amphoteric science_chemistry_14 science_gd_chem_term
+science.chemistry.inorganic.metal.transition science_chemistry_14 science_gd_chem_term science_graph_01
 science.chemistry.inorganic.metal.separation science_chemistry_14
-science.chemistry.inorganic.metal.industry science_v4_02
+science.chemistry.inorganic.metal.industry science_gd_chem_term science_v4_02
 science.chemistry.organic.basic.feature science_v4_01
 science.chemistry.organic.basic.analysis science_chemistry_15 science_v4_01
-science.chemistry.organic.basic.isomer science_chemistry_15 science_v4_01
-science.chemistry.organic.aliphatic.hydrocarbon science_chemistry_15
+science.chemistry.organic.basic.isomer science_chemistry_15 science_gd_chem_term science_v4_01
+science.chemistry.organic.aliphatic.hydrocarbon science_chemistry_15 science_gd_chem_term
 science.chemistry.organic.aliphatic.alcohol science_chemistry_15
-science.chemistry.organic.aliphatic.carbonyl science_chemistry_15
-science.chemistry.organic.aliphatic.acid science_chemistry_15
-science.chemistry.organic.aliphatic.fat science_chemistry_15
-science.chemistry.organic.aromatic.benzene science_chemistry_15 science_v4_01
+science.chemistry.organic.aliphatic.carbonyl science_chemistry_15 science_gd_chem_term
+science.chemistry.organic.aliphatic.acid science_chemistry_15 science_gd_chem_term
+science.chemistry.organic.aliphatic.fat science_chemistry_15 science_gd_chem_term
+science.chemistry.organic.aromatic.benzene science_chemistry_15 science_gd_chem_term science_v4_01
 science.chemistry.organic.aromatic.phenol science_chemistry_15 science_v4_01
-science.chemistry.organic.aromatic.amine science_chemistry_15 science_v4_01
+science.chemistry.organic.aromatic.amine science_chemistry_15 science_gd_chem_term science_v4_01
 science.chemistry.organic.aromatic.separation science_v4_01
 science.chemistry.organic.polymer science_chemistry_16
-science.chemistry.organic.polymer.synthetic science_chemistry_16
+science.chemistry.organic.polymer.synthetic science_chemistry_16 science_gd_chem_term
 science.chemistry.organic.polymer.sugar science_chemistry_16
-science.chemistry.organic.polymer.protein science_chemistry_16
+science.chemistry.organic.polymer.protein science_chemistry_16 science_gd_chem_term
 science.chemistry.organic.polymer.nucleic science_chemistry_16
 science.chemistry.organic.polymer.role science_chemistry_16
 science.biology.cell.common science_biology_01
 science.biology.cell.common.common science_biology_01
-science.biology.cell.common.structure science_bio_basic_01 science_biology_01
-science.biology.cell.common.kinds science_v4_02
+science.biology.cell.common.structure science_bio_basic_01 science_biology_01 science_gd_bio_cell
+science.biology.cell.common.kinds science_gd_bio_cell science_v4_02
 science.biology.cell.common.microscope science_biology_01
 science.biology.cell.energy science_biology_02
-science.biology.cell.energy.atp science_bio_basic_01 science_biology_02
-science.biology.cell.energy.enzyme science_bio_basic_01 science_biology_02 science_graph_01
+science.biology.cell.energy.atp science_bio_basic_01 science_biology_02 science_gd_bio_cell
+science.biology.cell.energy.enzyme science_bio_basic_01 science_biology_02 science_gd_bio_cell science_graph_01
 science.biology.cell.energy.overview science_biology_02 science_formats_01
 science.biology.cell.dna science_biology_03
-science.biology.cell.dna.structure science_bio_basic_01 science_biology_03
+science.biology.cell.dna.structure science_bio_basic_01 science_biology_03 science_gd_bio_cell science_gd_dna
 science.biology.cell.dna.replication science_bio_basic_01 science_biology_03 science_formats_01
-science.biology.cell.dna.expression science_biology_03 science_v4_01
+science.biology.cell.dna.expression science_biology_03 science_gd_bio_cell science_v4_01
 science.biology.body.nerve science_biology_04
-science.biology.body.nerve.autonomic science_bio_basic_01 science_biology_04 science_shonan_104_bio_body_01 science_shonan_104_bio_body_02 science_shonan_104_bio_terms_02
-science.biology.body.nerve.hormone science_bio_basic_01 science_biology_04 science_shonan_104_bio_hormone_01 science_shonan_104_bio_terms_02
-science.biology.body.nerve.feedback science_shonan_104_bio_hormone_01 science_shonan_104_bio_terms_02 science_v4_02
+science.biology.body.nerve.autonomic science_bio_basic_01 science_biology_04 science_gd_bio_body science_shonan_104_bio_body_01 science_shonan_104_bio_body_02 science_shonan_104_bio_terms_02
+science.biology.body.nerve.hormone science_bio_basic_01 science_biology_04 science_gd_bio_body science_shonan_104_bio_hormone_01 science_shonan_104_bio_terms_02
+science.biology.body.nerve.feedback science_gd_bio_body science_shonan_104_bio_hormone_01 science_shonan_104_bio_terms_02 science_v4_02
 science.biology.body.homeostasis science_biology_05 science_shonan_104_bio_terms_01
-science.biology.body.homeostasis.fluid science_bio_basic_01 science_biology_05 science_shonan_104_bio_body_01 science_shonan_104_bio_terms_01 science_shonan_104_bio_terms_02
-science.biology.body.homeostasis.glucose science_biology_05 science_shonan_104_bio_hormone_01 science_shonan_104_bio_terms_02 science_v4_01
+science.biology.body.homeostasis.fluid science_bio_basic_01 science_biology_05 science_gd_bio_body science_shonan_104_bio_body_01 science_shonan_104_bio_terms_01 science_shonan_104_bio_terms_02
+science.biology.body.homeostasis.glucose science_biology_05 science_gd_bio_body science_shonan_104_bio_hormone_01 science_shonan_104_bio_terms_02 science_v4_01
 science.biology.body.homeostasis.temperature science_biology_05 science_shonan_104_bio_hormone_01 science_shonan_104_bio_terms_01 science_shonan_104_bio_terms_02
-science.biology.body.homeostasis.organ science_biology_05 science_shonan_104_bio_body_01 science_shonan_104_bio_terms_01
+science.biology.body.homeostasis.organ science_biology_05 science_gd_bio_body science_shonan_104_bio_body_01 science_shonan_104_bio_terms_01
 science.biology.body.immunity science_bio_basic_01 science_biology_06 science_shonan_104_bio_terms_03
-science.biology.body.immunity.innate science_bio_basic_01 science_biology_06 science_shonan_104_bio_immune_01 science_shonan_104_bio_terms_03
-science.biology.body.immunity.adaptive science_biology_06 science_shonan_104_bio_immune_01 science_shonan_104_bio_immune_02 science_shonan_104_bio_terms_03
-science.biology.body.immunity.disease science_bio_basic_01 science_biology_06 science_shonan_104_bio_immune_01 science_shonan_104_bio_immune_02 science_shonan_104_bio_terms_03
+science.biology.body.immunity.innate science_bio_basic_01 science_biology_06 science_gd_bio_body science_shonan_104_bio_immune_01 science_shonan_104_bio_terms_03
+science.biology.body.immunity.adaptive science_biology_06 science_gd_bio_body science_shonan_104_bio_immune_01 science_shonan_104_bio_immune_02 science_shonan_104_bio_terms_03
+science.biology.body.immunity.disease science_bio_basic_01 science_biology_06 science_gd_bio_body science_shonan_104_bio_immune_01 science_shonan_104_bio_immune_02 science_shonan_104_bio_terms_03
 science.biology.ecology.vegetation science_biology_07 science_shonan_104_bio_terms_04
 science.biology.ecology.vegetation.vegetation science_biology_07 science_shonan_104_bio_terms_04 science_shonan_104_bio_veg_01
-science.biology.ecology.vegetation.succession science_bio_basic_01 science_biology_07 science_shonan_104_bio_terms_04 science_shonan_104_bio_veg_01 science_shonan_104_bio_veg_02
-science.biology.ecology.vegetation.biome science_bio_basic_01 science_biology_07 science_biology_16 science_shonan_104_bio_terms_04 science_shonan_104_bio_veg_02
+science.biology.ecology.vegetation.succession science_bio_basic_01 science_biology_07 science_gd_bio_body science_shonan_104_bio_terms_04 science_shonan_104_bio_veg_01 science_shonan_104_bio_veg_02
+science.biology.ecology.vegetation.biome science_bio_basic_01 science_biology_07 science_biology_16 science_gd_bio_body science_shonan_104_bio_terms_04 science_shonan_104_bio_veg_02
 science.biology.ecology.ecosystem science_biology_08 science_shonan_104_bio_terms_05
-science.biology.ecology.ecosystem.structure science_bio_basic_01 science_biology_08 science_biology_16 science_shonan_104_bio_eco_01 science_shonan_104_bio_terms_05
+science.biology.ecology.ecosystem.structure science_bio_basic_01 science_biology_08 science_biology_16 science_gd_bio_body science_shonan_104_bio_eco_01 science_shonan_104_bio_terms_05
 science.biology.ecology.ecosystem.cycle science_shonan_104_bio_eco_01 science_v4_02
-science.biology.ecology.ecosystem.conservation science_biology_08 science_biology_16 science_shonan_104_bio_eco_01 science_shonan_104_bio_terms_05
+science.biology.ecology.ecosystem.conservation science_biology_08 science_biology_16 science_gd_bio_body science_shonan_104_bio_eco_01 science_shonan_104_bio_terms_05
 science.biology.ecology.population science_biology_16
 science.biology.ecology.population.population science_biology_16
-science.biology.ecology.population.interaction science_biology_16 science_graph_01
+science.biology.ecology.population.interaction science_biology_16 science_gd_bio_body science_graph_01
 science.biology.ecology.population.production science_biology_16
 science.biology.evolution.origin science_biology_09
 science.biology.evolution.origin.origin science_biology_09
-science.biology.evolution.origin.mechanism science_biology_09
-science.biology.evolution.origin.meiosis science_v4_02
+science.biology.evolution.origin.mechanism science_biology_09 science_gd_bio_body
+science.biology.evolution.origin.meiosis science_gd_bio_cell science_v4_02
 science.biology.evolution.phylogeny science_biology_10
 science.biology.evolution.phylogeny.classification science_biology_10
-science.biology.evolution.phylogeny.domain science_biology_10
+science.biology.evolution.phylogeny.domain science_biology_10 science_gd_bio_body
 science.biology.evolution.phylogeny.human science_v4_02
 science.biology.molecule.protein science_biology_11
 science.biology.molecule.protein.protein science_biology_11
-science.biology.molecule.protein.membrane science_biology_11
+science.biology.molecule.protein.membrane science_biology_11 science_gd_bio_cell
 science.biology.molecule.protein.signal science_biology_11
 science.biology.molecule.metabolism science_biology_12
-science.biology.molecule.metabolism.respiration science_biology_12
-science.biology.molecule.metabolism.fermentation science_biology_12
-science.biology.molecule.metabolism.photosynthesis science_biology_12
-science.biology.molecule.metabolism.chemosynthesis science_biology_12
+science.biology.molecule.metabolism.respiration science_biology_12 science_gd_bio_cell
+science.biology.molecule.metabolism.fermentation science_biology_12 science_gd_bio_cell
+science.biology.molecule.metabolism.photosynthesis science_biology_12 science_gd_bio_cell
+science.biology.molecule.metabolism.chemosynthesis science_biology_12 science_gd_bio_cell
 science.biology.gene.expression science_biology_13
-science.biology.gene.expression.replication science_biology_13
-science.biology.gene.expression.transcription science_biology_13
+science.biology.gene.expression.replication science_biology_13 science_gd_bio_cell
+science.biology.gene.expression.transcription science_biology_13 science_gd_bio_cell
 science.biology.gene.expression.regulation science_biology_13
 science.biology.gene.development science_biology_14
-science.biology.gene.development.inheritance science_biology_14
+science.biology.gene.development.inheritance science_biology_14 science_gd_genetics
 science.biology.gene.development.animal science_bio_basic_01 science_biology_14
 science.biology.gene.development.plant science_v4_02
-science.biology.gene.development.technology science_biology_14
+science.biology.gene.development.technology science_biology_14 science_gd_bio_cell
 science.biology.response.animal science_biology_15
 science.biology.response.animal.receptor science_biology_15
-science.biology.response.animal.neuron science_biology_15
-science.biology.response.animal.brain science_biology_15
+science.biology.response.animal.neuron science_biology_15 science_gd_bio_body
+science.biology.response.animal.brain science_biology_15 science_gd_bio_body
 science.biology.response.animal.effector science_biology_15
-science.biology.response.animal.behavior science_biology_15
-science.biology.response.plant.hormone science_biology_15
-science.biology.response.plant.light science_biology_15
+science.biology.response.animal.behavior science_biology_15 science_gd_bio_body
+science.biology.response.plant.hormone science_biology_15 science_gd_bio_body
+science.biology.response.plant.light science_biology_15 science_gd_bio_body
 science.biology.response.plant.tropism science_biology_15
 science.earth.solid.shape science_earth_01 science_earth_basic_01
-science.earth.solid.shape.shape science_earth_01
-science.earth.solid.shape.interior science_earth_01 science_earth_09 science_earth_basic_01
+science.earth.solid.shape.shape science_earth_01 science_gd_earth_term
+science.earth.solid.shape.interior science_earth_01 science_earth_09 science_earth_basic_01 science_gd_earth_term
 science.earth.solid.plate science_earth_02
-science.earth.solid.plate.plate science_earth_02 science_earth_09 science_earth_basic_01
-science.earth.solid.plate.history science_earth_02
-science.earth.solid.plate.hotspot science_earth_09
+science.earth.solid.plate.plate science_earth_02 science_earth_09 science_earth_basic_01 science_gd_earth_term
+science.earth.solid.plate.history science_earth_02 science_gd_earth_term
+science.earth.solid.plate.hotspot science_earth_09 science_gd_earth_term
 science.earth.solid.quake science_earth_03 science_earth_09
-science.earth.solid.quake.mechanism science_earth_03 science_earth_basic_01 science_graph_01
-science.earth.solid.quake.scale science_earth_03 science_earth_basic_01
-science.earth.solid.quake.wave science_earth_03 science_earth_basic_01 science_formats_01
-science.earth.solid.quake.disaster science_earth_03
+science.earth.solid.quake.mechanism science_earth_03 science_earth_basic_01 science_gd_earth_term science_graph_01
+science.earth.solid.quake.scale science_earth_03 science_earth_basic_01 science_gd_earth_term
+science.earth.solid.quake.wave science_earth_03 science_earth_basic_01 science_formats_01 science_gd_earth_term science_gd_quakedist
+science.earth.solid.quake.disaster science_earth_03 science_gd_earth_term
 science.earth.solid.volcano science_earth_04
-science.earth.solid.volcano.magma science_earth_04 science_earth_basic_01
-science.earth.solid.volcano.rock science_earth_04 science_earth_basic_01
-science.earth.solid.volcano.mineral science_earth_04
+science.earth.solid.volcano.magma science_earth_04 science_earth_basic_01 science_gd_earth_term
+science.earth.solid.volcano.rock science_earth_04 science_earth_basic_01 science_gd_earth_term
+science.earth.solid.volcano.mineral science_earth_04 science_gd_earth_term
 science.earth.solid.deform science_earth_09 science_earth_10
-science.earth.solid.deform.orogeny science_earth_09 science_earth_10
-science.earth.solid.deform.metamorphic science_earth_10
+science.earth.solid.deform.orogeny science_earth_09 science_earth_10 science_gd_earth_term
+science.earth.solid.deform.metamorphic science_earth_10 science_gd_earth_term
 science.earth.solid.deform.heat science_earth_09
 science.earth.history.strata science_earth_05
-science.earth.history.strata.stratum science_earth_05 science_earth_basic_01
-science.earth.history.strata.sediment science_earth_05 science_earth_basic_01
-science.earth.history.strata.fossil science_earth_05 science_earth_basic_01
-science.earth.history.strata.age science_earth_05
+science.earth.history.strata.stratum science_earth_05 science_earth_basic_01 science_gd_earth_term
+science.earth.history.strata.sediment science_earth_05 science_earth_basic_01 science_gd_earth_term
+science.earth.history.strata.fossil science_earth_05 science_earth_basic_01 science_gd_earth_term
+science.earth.history.strata.age science_earth_05 science_gd_earth_term
 science.earth.history.life science_earth_11
-science.earth.history.life.early science_earth_11
-science.earth.history.life.paleozoic science_earth_11 science_earth_basic_01
-science.earth.history.life.mesozoic science_earth_11 science_earth_basic_01
-science.earth.history.life.extinction science_earth_11
-science.earth.history.life.japan science_v4_02
+science.earth.history.life.early science_earth_11 science_gd_earth_term
+science.earth.history.life.paleozoic science_earth_11 science_earth_basic_01 science_gd_earth_term
+science.earth.history.life.mesozoic science_earth_11 science_earth_basic_01 science_gd_earth_term
+science.earth.history.life.extinction science_earth_11 science_gd_earth_term
+science.earth.history.life.japan science_gd_earth_term science_v4_02
 science.earth.atmos.structure science_earth_12
-science.earth.atmos.structure.layer science_earth_06 science_earth_basic_01
-science.earth.atmos.structure.radiation science_earth_12 science_earth_basic_01
-science.earth.atmos.structure.water science_earth_06 science_earth_12 science_graph_01
+science.earth.atmos.structure.layer science_earth_06 science_earth_basic_01 science_gd_earth_term
+science.earth.atmos.structure.radiation science_earth_12 science_earth_basic_01 science_gd_earth_term
+science.earth.atmos.structure.water science_earth_06 science_earth_12 science_gd_earth_term science_gd_humidity science_graph_01
 science.earth.atmos.circulation science_earth_06 science_earth_13
-science.earth.atmos.circulation.atmos science_earth_06 science_earth_12
-science.earth.atmos.circulation.ocean science_earth_06 science_earth_13
-science.earth.atmos.circulation.interaction science_earth_13
+science.earth.atmos.circulation.atmos science_earth_06 science_earth_12 science_gd_earth_term
+science.earth.atmos.circulation.ocean science_earth_06 science_earth_13 science_gd_earth_term
+science.earth.atmos.circulation.interaction science_earth_13 science_gd_earth_term
 science.earth.atmos.weather science_earth_14
-science.earth.atmos.weather.wind science_earth_12 science_earth_14
-science.earth.atmos.weather.front science_earth_14 science_earth_basic_01
-science.earth.atmos.weather.typhoon science_earth_14 science_earth_basic_01
-science.earth.atmos.weather.japan science_earth_12
+science.earth.atmos.weather.wind science_earth_12 science_earth_14 science_gd_earth_term
+science.earth.atmos.weather.front science_earth_14 science_earth_basic_01 science_gd_earth_term
+science.earth.atmos.weather.typhoon science_earth_14 science_earth_basic_01 science_gd_earth_term
+science.earth.atmos.weather.japan science_earth_12 science_gd_earth_term
 science.earth.atmos.environment science_earth_07
 science.earth.atmos.environment.climate science_earth_06 science_earth_07 science_earth_basic_01
-science.earth.atmos.environment.ozone science_earth_06 science_earth_07
+science.earth.atmos.environment.ozone science_earth_06 science_earth_07 science_gd_earth_term
 science.earth.atmos.environment.disaster science_earth_07 science_earth_basic_01
 science.earth.space.solar science_earth_08
-science.earth.space.solar.sun science_earth_08 science_earth_15 science_earth_basic_01
-science.earth.space.solar.planet science_earth_08 science_earth_15 science_earth_basic_01 science_graph_01
-science.earth.space.solar.origin science_v4_02
-science.earth.space.solar.motion science_earth_08
+science.earth.space.solar.sun science_earth_08 science_earth_15 science_earth_basic_01 science_gd_earth_term
+science.earth.space.solar.planet science_earth_08 science_earth_15 science_earth_basic_01 science_gd_earth_term science_graph_01
+science.earth.space.solar.origin science_gd_earth_term science_v4_02
+science.earth.space.solar.motion science_earth_08 science_gd_earth_term
 science.earth.space.star science_earth_15
-science.earth.space.star.brightness science_earth_08 science_earth_15 science_formats_01
-science.earth.space.star.hr science_earth_15
-science.earth.space.star.evolution science_earth_15
+science.earth.space.star.brightness science_earth_08 science_earth_15 science_formats_01 science_gd_mag
+science.earth.space.star.hr science_earth_15 science_gd_earth_term
+science.earth.space.star.evolution science_earth_15 science_gd_earth_term
 science.earth.space.universe science_earth_16
-science.earth.space.universe.galaxy science_earth_16
-science.earth.space.universe.expansion science_earth_08 science_earth_16 science_earth_basic_01
+science.earth.space.universe.galaxy science_earth_16 science_gd_earth_term
+science.earth.space.universe.expansion science_earth_08 science_earth_16 science_earth_basic_01 science_gd_earth_term
 social.geo.map.position social_geo_01
 social.geo.map.position.latlon social_chirisogo_01 social_geo_01
 social.geo.map.position.time social_chirisogo_01 social_formats_01 social_geo_01
@@ -2521,70 +2521,70 @@ japanese.kanbun.text.history.koji japanese_kanbun_08 japanese_shonan_104_gengo_b
 japanese.kanbun.text.history.synthesis japanese_kanbun_08 japanese_shonan_104_gengo_bunka_history_01
 math.m1.numexpr.poly math_input_01 math_m1_01 math_m1_03
 math.m1.numexpr.poly.arrange math_input_01 math_m1_01
-math.m1.numexpr.poly.expand math_m1_01 math_m1_02
-math.m1.numexpr.poly.factor math_m1_01 math_m1_02 math_m1_03
+math.m1.numexpr.poly.expand math_gd_expand math_m1_01 math_m1_02
+math.m1.numexpr.poly.factor math_gd_factor math_m1_01 math_m1_02 math_m1_03
 math.m1.numexpr.poly.factor_adv math_v4_02
 math.m1.numexpr.poly.symmetric math_m1_03
 math.m1.numexpr.real.numbers math_m1_04 math_m1_06
-math.m1.numexpr.real.absolute math_input_01 math_m1_04
-math.m1.numexpr.real.sqrt math_m1_04 math_m1_05 math_m1_06
+math.m1.numexpr.real.absolute math_gd_abs math_input_01 math_m1_04
+math.m1.numexpr.real.sqrt math_gd_sqrt math_m1_04 math_m1_05 math_m1_06
 math.m1.numexpr.real.nested math_v4_02
 math.m1.numexpr.real.intpart math_v4_02
 math.m1.numexpr.ineq1 math_m1_04 math_m1_05 math_m1_06
 math.m1.numexpr.ineq1.property math_m1_04 math_m1_06
-math.m1.numexpr.ineq1.solve math_v4_02
+math.m1.numexpr.ineq1.solve math_gd_ineq1 math_v4_02
 math.m1.numexpr.ineq1.system math_m1_05 math_m1_06
-math.m1.numexpr.ineq1.absineq math_m1_05 math_m1_06
+math.m1.numexpr.ineq1.absineq math_gd_absineq math_m1_05 math_m1_06
 math.m1.numexpr.ineq1.apply math_m1_05 math_m1_06
 math.m1.logic.set.notation math_v4_01
-math.m1.logic.set.operation math_m1_logic_01 math_v4_01
+math.m1.logic.set.operation math_gd_setcount math_m1_logic_01 math_v4_01
 math.m1.logic.prop.condition math_m1_logic_01 math_v4_01
 math.m1.logic.prop.necessary math_formats_01 math_v4_01
 math.m1.logic.prop.converse math_v4_01
 math.m1.logic.prop.contradiction math_formats_01 math_v4_01
 math.m1.quad.graph.function math_input_01
-math.m1.quad.graph.vertex math_m1_10 math_m1_11 math_m1_12 math_quadratic_app_01
+math.m1.quad.graph.vertex math_gd_vertex math_m1_10 math_m1_11 math_m1_12 math_quadratic_app_01
 math.m1.quad.graph.move math_m1_10 math_m1_11
 math.m1.quad.graph.determine math_input_01 math_m1_11 math_m1_12
 math.m1.quad.maxmin math_m1_10 math_m1_12 math_quadratic_app_01
-math.m1.quad.maxmin.basic math_formats_01 math_input_01 math_m1_11 math_m1_12 math_quadratic_app_01
+math.m1.quad.maxmin.basic math_formats_01 math_gd_quadmin math_input_01 math_m1_11 math_m1_12 math_quadratic_app_01
 math.m1.quad.maxmin.param math_formats_01 math_v4_01
 math.m1.quad.maxmin.apply math_m1_11 math_m1_12 math_quadratic_app_01
 math.m1.quad.eqineq math_m1_13 math_m1_14 math_m1_15
-math.m1.quad.eqineq.equation math_m1_12 math_m1_13 math_m1_14 math_m1_15 math_quadratic_app_01
-math.m1.quad.eqineq.discriminant math_m1_13 math_m1_14 math_m1_15
+math.m1.quad.eqineq.equation math_gd_quadeq math_m1_12 math_m1_13 math_m1_14 math_m1_15 math_quadratic_app_01
+math.m1.quad.eqineq.discriminant math_gd_disc math_m1_13 math_m1_14 math_m1_15
 math.m1.quad.eqineq.intersect math_m1_14 math_m1_15 math_quadratic_app_01
-math.m1.quad.eqineq.inequality math_m1_12 math_m1_13 math_m1_14 math_m1_15 math_quadratic_app_01
+math.m1.quad.eqineq.inequality math_gd_quadineq math_m1_12 math_m1_13 math_m1_14 math_m1_15 math_quadratic_app_01
 math.m1.quad.eqineq.always math_m1_14 math_m1_15 math_quadratic_app_01
 math.m1.quad.eqineq.distribution math_m1_15
 math.m1.trig.ratio math_m1_07
-math.m1.trig.ratio.define math_m1_07 math_m1_08 math_trig_figure_01
+math.m1.trig.ratio.define math_gd_trigval math_m1_07 math_m1_08 math_trig_figure_01
 math.m1.trig.ratio.relation math_input_01 math_m1_07 math_m1_08 math_m1_09 math_trig_figure_01
 math.m1.trig.ratio.obtuse math_m1_08 math_trig_figure_01
 math.m1.trig.ratio.equation math_v4_02
 math.m1.trig.solve math_m1_08 math_m1_09 math_trig_figure_01
 math.m1.trig.solve.sine math_m1_08 math_m1_09 math_trig_figure_01
-math.m1.trig.solve.cosine math_m1_08 math_m1_09 math_trig_figure_01
-math.m1.trig.solve.area math_m1_08 math_m1_09 math_trig_figure_01
+math.m1.trig.solve.cosine math_gd_cosrule math_m1_08 math_m1_09 math_trig_figure_01
+math.m1.trig.solve.area math_gd_triarea math_m1_08 math_m1_09 math_trig_figure_01
 math.m1.trig.solve.incircle math_m1_09 math_trig_figure_01
 math.m1.trig.solve.solid math_m1_07 math_m1_09 math_trig_figure_01
 math.m1.data.stats math_m1_16 math_m1_17 math_m1_18 math_m1_stat_01
-math.m1.data.stats.center math_m1_16 math_m1_17 math_m1_18 math_m1_stat_01 math_shonan_104_m1_data_01 math_shonan_104_m1_data_02 math_shonan_104_m1_data_03 math_shonan_104_m1_data_04
+math.m1.data.stats.center math_gd_mean math_m1_16 math_m1_17 math_m1_18 math_m1_stat_01 math_shonan_104_m1_data_01 math_shonan_104_m1_data_02 math_shonan_104_m1_data_03 math_shonan_104_m1_data_04
 math.m1.data.stats.spread math_m1_16 math_m1_17 math_m1_18 math_m1_stat_01 math_shonan_104_m1_data_01 math_shonan_104_m1_data_02 math_shonan_104_m1_data_03 math_shonan_104_m1_data_04
-math.m1.data.stats.variance math_m1_16 math_m1_17 math_m1_18 math_m1_stat_01 math_shonan_104_m1_data_01 math_shonan_104_m1_data_02 math_shonan_104_m1_data_03 math_shonan_104_m1_data_04
+math.m1.data.stats.variance math_gd_variance math_m1_16 math_m1_17 math_m1_18 math_m1_stat_01 math_shonan_104_m1_data_01 math_shonan_104_m1_data_02 math_shonan_104_m1_data_03 math_shonan_104_m1_data_04
 math.m1.data.stats.correlation math_m1_17 math_m1_18 math_m1_stat_01 math_shonan_104_m1_data_01 math_shonan_104_m1_data_02 math_shonan_104_m1_data_03 math_shonan_104_m1_data_04
 math.m1.data.stats.transform math_m1_17
 math.m1.data.stats.hypothesis math_m1_18 math_shonan_104_m1_data_03
 math.ma.prob.count math_ma_01 math_ma_02 math_ma_03
 math.ma.prob.count.principle math_ma_01
-math.ma.prob.count.permutation math_ma_01 math_ma_02 math_ma_03
-math.ma.prob.count.circular math_ma_02
-math.ma.prob.count.combination math_ma_01 math_ma_02 math_ma_03
+math.ma.prob.count.permutation math_gd_perm math_ma_01 math_ma_02 math_ma_03
+math.ma.prob.count.circular math_gd_circular math_ma_02
+math.ma.prob.count.combination math_gd_comb math_ma_01 math_ma_02 math_ma_03
 math.ma.prob.count.same math_ma_02
 math.ma.prob.count.divide math_ma_02 math_ma_03
 math.ma.prob.probability math_ma_05
-math.ma.prob.probability.basic math_ma_04 math_ma_05 math_ma_06
-math.ma.prob.probability.complement math_formats_01 math_ma_04 math_ma_06
+math.ma.prob.probability.basic math_gd_dice math_ma_04 math_ma_05 math_ma_06
+math.ma.prob.probability.complement math_formats_01 math_gd_complement math_ma_04 math_ma_06
 math.ma.prob.probability.independent math_v4_02
 math.ma.prob.probability.repeated math_ma_05 math_ma_06
 math.ma.prob.probability.conditional math_ma_06 math_v4_01
@@ -2594,7 +2594,7 @@ math.ma.geometry.triangle.bisector math_figure_01 math_ma_07 math_ma_09
 math.ma.geometry.triangle.centers math_figure_01 math_ma_07 math_ma_09
 math.ma.geometry.triangle.ceva math_figure_01 math_ma_08 math_ma_09
 math.ma.geometry.triangle.sides math_figure_01
-math.ma.geometry.circle.inscribed math_figure_01 math_ma_07 math_ma_08 math_ma_09
+math.ma.geometry.circle.inscribed math_figure_01 math_gd_inscribed math_ma_07 math_ma_08 math_ma_09
 math.ma.geometry.circle.tangent math_figure_01 math_ma_07 math_ma_08 math_ma_09
 math.ma.geometry.circle.power math_figure_01 math_ma_07
 math.ma.geometry.circle.two math_ma_08
@@ -2602,13 +2602,13 @@ math.ma.geometry.construct.construction math_ma_08 math_v4_01
 math.ma.geometry.construct.space math_v4_01
 math.ma.geometry.construct.polyhedron math_figure_01 math_ma_08 math_ma_09 math_v4_01
 math.ma.integer.divisor math_ma_10 math_ma_11 math_ma_12
-math.ma.integer.divisor.divisor math_ma_10 math_ma_11 math_ma_12 math_shonan_104_ma_integer_01 math_shonan_104_ma_integer_02 math_shonan_104_ma_integer_03 math_shonan_104_ma_integer_04 math_shonan_104_ma_integer_05
-math.ma.integer.divisor.gcd math_v4_02
+math.ma.integer.divisor.divisor math_gd_divcount math_ma_10 math_ma_11 math_ma_12 math_shonan_104_ma_integer_01 math_shonan_104_ma_integer_02 math_shonan_104_ma_integer_03 math_shonan_104_ma_integer_04 math_shonan_104_ma_integer_05
+math.ma.integer.divisor.gcd math_gd_gcd math_v4_02
 math.ma.integer.divisor.remainder math_ma_10 math_ma_11 math_ma_12 math_shonan_104_ma_integer_01 math_shonan_104_ma_integer_02 math_shonan_104_ma_integer_03 math_shonan_104_ma_integer_04 math_shonan_104_ma_integer_05
 math.ma.integer.euclid.euclid math_shonan_104_ma_integer_02 math_v4_01
 math.ma.integer.euclid.diophantine math_ma_11 math_shonan_104_ma_integer_01 math_shonan_104_ma_integer_02 math_shonan_104_ma_integer_03 math_shonan_104_ma_integer_04 math_shonan_104_ma_integer_05 math_v4_01
 math.ma.integer.euclid.nonlinear math_v4_01
-math.ma.integer.base.nary math_ma_10 math_ma_11 math_ma_12 math_shonan_104_ma_integer_01 math_shonan_104_ma_integer_02 math_shonan_104_ma_integer_03 math_shonan_104_ma_integer_04 math_shonan_104_ma_integer_05
+math.ma.integer.base.nary math_gd_nary math_ma_10 math_ma_11 math_ma_12 math_shonan_104_ma_integer_01 math_shonan_104_ma_integer_02 math_shonan_104_ma_integer_03 math_shonan_104_ma_integer_04 math_shonan_104_ma_integer_05
 math.ma.integer.base.activity math_v4_02
 math.m2.expr.proof math_m2_01 math_m2_02 math_m2_03 math_shonan_104_m1_proof_01 math_shonan_104_m1_proof_02 math_shonan_104_m1_proof_03
 math.m2.expr.proof.binomial math_m2_01 math_m2_02 math_m2_03 math_shonan_104_m1_proof_01 math_shonan_104_m1_proof_02 math_shonan_104_m1_proof_03
@@ -2617,24 +2617,24 @@ math.m2.expr.proof.identity math_m2_01 math_m2_02 math_m2_03 math_shonan_104_m1_
 math.m2.expr.proof.equality math_m2_01 math_m2_02 math_shonan_104_m1_proof_03
 math.m2.expr.proof.inequality math_formats_01 math_m2_01 math_m2_02 math_m2_03 math_shonan_104_m1_proof_01 math_shonan_104_m1_proof_02 math_shonan_104_m1_proof_03 math_v4_01
 math.m2.expr.complex math_m2_04 math_m2_05 math_m2_06 math_shonan_104_m1_complex_01 math_shonan_104_m1_complex_02 math_shonan_104_m1_complex_03 math_shonan_104_m1_complex_04
-math.m2.expr.complex.complex math_m2_04 math_m2_05 math_shonan_104_m1_complex_01 math_shonan_104_m1_complex_02 math_shonan_104_m1_complex_03 math_shonan_104_m1_complex_04
+math.m2.expr.complex.complex math_gd_complexmul math_m2_04 math_m2_05 math_shonan_104_m1_complex_01 math_shonan_104_m1_complex_02 math_shonan_104_m1_complex_03 math_shonan_104_m1_complex_04
 math.m2.expr.complex.discriminant math_m2_04 math_shonan_104_m1_complex_01 math_shonan_104_m1_complex_02 math_shonan_104_m1_complex_03 math_shonan_104_m1_complex_04
 math.m2.expr.complex.vieta math_m2_04 math_m2_05 math_m2_06 math_shonan_104_m1_complex_01 math_shonan_104_m1_complex_02 math_shonan_104_m1_complex_03 math_shonan_104_m1_complex_04
-math.m2.expr.complex.remainder math_m2_05 math_m2_06 math_shonan_104_m1_complex_01 math_shonan_104_m1_complex_02 math_shonan_104_m1_complex_03 math_shonan_104_m1_complex_04
+math.m2.expr.complex.remainder math_gd_remainder math_m2_05 math_m2_06 math_shonan_104_m1_complex_01 math_shonan_104_m1_complex_02 math_shonan_104_m1_complex_03 math_shonan_104_m1_complex_04
 math.m2.expr.complex.higher math_m2_05 math_m2_06 math_shonan_104_m1_complex_02 math_shonan_104_m1_complex_03
 math.m2.coord.lines math_m2_07 math_m2_08 math_m2_09
-math.m2.coord.lines.point math_m2_07 math_m2_08
+math.m2.coord.lines.point math_gd_midpoint math_m2_07 math_m2_08
 math.m2.coord.lines.line math_m2_07 math_m2_09
 math.m2.coord.lines.relation math_m2_07
-math.m2.coord.lines.distance math_v4_02
-math.m2.coord.circles.equation math_m2_07 math_m2_08 math_m2_09
+math.m2.coord.lines.distance math_gd_distance math_v4_02
+math.m2.coord.circles.equation math_gd_circle math_m2_07 math_m2_08 math_m2_09
 math.m2.coord.circles.line math_m2_08 math_m2_09
 math.m2.coord.circles.two math_m2_08
 math.m2.coord.locus.locus math_m2_08 math_m2_09
 math.m2.coord.locus.region math_m2_08 math_m2_09
 math.m2.coord.locus.linear math_m2_09
 math.m2.trigfunc.general math_m2_10
-math.m2.trigfunc.general.radian math_m2_10 math_m2_11 math_m2_12
+math.m2.trigfunc.general.radian math_gd_radian math_m2_10 math_m2_11 math_m2_12
 math.m2.trigfunc.general.graph math_m2_10 math_m2_11
 math.m2.trigfunc.general.equation math_m2_12
 math.m2.trigfunc.addition math_m2_11 math_m2_12
@@ -2645,28 +2645,28 @@ math.m2.trigfunc.addition.maxmin math_m2_10 math_m2_11 math_m2_12
 math.m2.explog.exp math_m2_13
 math.m2.explog.exp.rational math_input_01 math_m2_13
 math.m2.explog.exp.function math_m2_14
-math.m2.explog.exp.equation math_m2_14 math_m2_15
+math.m2.explog.exp.equation math_gd_expeq math_m2_14 math_m2_15
 math.m2.explog.log math_m2_14 math_m2_15
-math.m2.explog.log.property math_formats_01 math_input_01 math_m2_13 math_m2_14 math_m2_15
+math.m2.explog.log.property math_formats_01 math_gd_logval math_input_01 math_m2_13 math_m2_14 math_m2_15
 math.m2.explog.log.base math_v4_02
 math.m2.explog.log.function math_m2_14
 math.m2.explog.log.common math_m2_14 math_m2_15
 math.m2.calculus.diff math_m2_17
 math.m2.calculus.diff.limit math_m2_16
-math.m2.calculus.diff.derivative math_m2_16 math_m2_18
-math.m2.calculus.diff.tangent math_m2_16 math_m2_17 math_m2_18
+math.m2.calculus.diff.derivative math_gd_deriv math_m2_16 math_m2_18
+math.m2.calculus.diff.tangent math_gd_tangent math_m2_16 math_m2_17 math_m2_18
 math.m2.calculus.apply.extremum math_m2_16 math_m2_17 math_m2_18
 math.m2.calculus.apply.maxmin math_m2_16 math_m2_17 math_m2_18
 math.m2.calculus.apply.equation math_m2_17 math_v4_01
 math.m2.calculus.integ.indefinite math_input_01 math_m2_16 math_m2_17 math_m2_18
-math.m2.calculus.integ.definite math_v4_02
+math.m2.calculus.integ.definite math_gd_definite math_v4_02
 math.m2.calculus.integ.area math_m2_17 math_m2_18
 math.m2.calculus.integ.function math_v4_02
 math.mb.seq.arith math_mb_01 math_mb_02 math_mb_03
-math.mb.seq.arith.arithmetic math_input_01 math_mb_01 math_mb_02 math_mb_03
-math.mb.seq.arith.geometric math_input_01 math_mb_01 math_mb_02 math_mb_03
+math.mb.seq.arith.arithmetic math_gd_arith math_input_01 math_mb_01 math_mb_02 math_mb_03
+math.mb.seq.arith.geometric math_gd_geom math_input_01 math_mb_01 math_mb_02 math_mb_03
 math.mb.seq.arith.mean math_v4_02
-math.mb.seq.sum.sigma math_mb_01 math_mb_02 math_mb_03
+math.mb.seq.sum.sigma math_gd_sigma math_mb_01 math_mb_02 math_mb_03
 math.mb.seq.sum.difference math_mb_02
 math.mb.seq.sum.telescoping math_v4_02
 math.mb.seq.sum.group math_mb_03
@@ -2677,7 +2677,7 @@ math.mb.seq.recur.induction math_formats_01 math_mb_04 math_mb_05 math_mb_06
 math.mb.stat.random math_mb_08 math_mb_09
 math.mb.stat.random.variable math_mb_07 math_mb_08 math_mb_09
 math.mb.stat.random.linear math_v4_02
-math.mb.stat.random.binomial math_mb_07 math_mb_08
+math.mb.stat.random.binomial math_gd_binom math_mb_07 math_mb_08
 math.mb.stat.random.normal math_mb_08
 math.mb.stat.infer.sample math_mb_07 math_mb_08 math_mb_09
 math.mb.stat.infer.estimate math_mb_08 math_mb_09
@@ -2688,12 +2688,12 @@ math.mb.society.model.finance math_mb_10 math_mb_11 math_mb_12
 math.mb.society.model.ranking math_mb_11
 math.mc.vector.plane math_mc_01 math_mc_02 math_mc_03 math_vector_figure_01
 math.mc.vector.plane.operation math_mc_01 math_mc_02 math_mc_03 math_vector_figure_01
-math.mc.vector.plane.inner math_mc_01 math_mc_02 math_vector_figure_01
+math.mc.vector.plane.inner math_gd_inner math_mc_01 math_mc_02 math_vector_figure_01
 math.mc.vector.plane.position math_mc_02 math_mc_03 math_vector_figure_01
 math.mc.vector.plane.figure math_mc_02 math_mc_03 math_vector_figure_01
 math.mc.vector.plane.equation math_mc_02 math_mc_03 math_vector_figure_01
 math.mc.vector.space math_mc_04 math_mc_05 math_mc_06
-math.mc.vector.space.coord math_mc_04 math_mc_06
+math.mc.vector.space.coord math_gd_vlen math_mc_04 math_mc_06
 math.mc.vector.space.vector math_mc_04 math_mc_05
 math.mc.vector.space.figure math_mc_04 math_mc_05 math_mc_06
 math.mc.vector.space.sphere math_mc_04
@@ -2715,7 +2715,7 @@ math.mc.express.express.matrix math_mc_13 math_mc_14 math_mc_15
 math.mc.express.express.network math_mc_13 math_mc_14 math_mc_15
 math.m3.limit.seq math_m3_02 math_m3_03
 math.m3.limit.seq.limit math_m3_01 math_m3_02 math_m3_03
-math.m3.limit.seq.geometric math_v4_02
+math.m3.limit.seq.geometric math_gd_infgeom math_v4_02
 math.m3.limit.seq.series math_m3_01 math_m3_03
 math.m3.limit.func.function math_m3_01 math_m3_02 math_m3_03
 math.m3.limit.func.trig math_v4_02
@@ -2735,7 +2735,7 @@ math.m3.diff.apply.graph math_m3_07 math_m3_08 math_m3_09
 math.m3.diff.apply.inequality math_m3_09
 math.m3.diff.apply.velocity math_m3_07 math_m3_08
 math.m3.integ.method math_m3_10 math_m3_11 math_m3_12
-math.m3.integ.method.basic math_m3_10
+math.m3.integ.method.basic math_gd_integbasic math_m3_10
 math.m3.integ.method.substitution math_m3_11
 math.m3.integ.method.parts math_m3_11 math_m3_12
 math.m3.integ.method.definite math_m3_10

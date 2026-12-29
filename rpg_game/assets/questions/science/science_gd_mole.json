@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_mole",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "CO₂ 88 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 88 ÷ 44 = 2。",
+      "id": "science_gd_mole_001",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "MgO 0.1 mol の質量は何 g か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "g"
+      },
+      "explanation": "0.1 × 40 = 4。",
+      "id": "science_gd_mole_002",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NH₃ 17 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 17 ÷ 17 = 1。",
+      "id": "science_gd_mole_003",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "標準状態（0℃、1.013×10⁵ Pa）で、気体 0.5 mol の体積は何 L か（1 mol = 22.4 L）。",
+      "numeric": {
+        "value": 11.2,
+        "tolerance": 0.11200000099999999,
+        "unit": "L"
+      },
+      "explanation": "22.4 × 0.5 = 11.2。",
+      "id": "science_gd_mole_004",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "H₂SO₄ 49 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 0.5,
+        "tolerance": 0.0050000010000000004,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 49 ÷ 98 = 0.5。",
+      "id": "science_gd_mole_005",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CO₂ 4.4 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 4.4 ÷ 44 = 0.1。",
+      "id": "science_gd_mole_006",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "標準状態（0℃、1.013×10⁵ Pa）で、気体 2 mol の体積は何 L か（1 mol = 22.4 L）。",
+      "numeric": {
+        "value": 44.8,
+        "tolerance": 0.448000001,
+        "unit": "L"
+      },
+      "explanation": "22.4 × 2 = 44.8。",
+      "id": "science_gd_mole_007",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "KCl 37.25 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 0.5,
+        "tolerance": 0.0050000010000000004,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 37.25 ÷ 74.5 = 0.5。",
+      "id": "science_gd_mole_008",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NaOH 4 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 4 ÷ 40 = 0.1。",
+      "id": "science_gd_mole_009",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "N₂ 28 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 28 ÷ 28 = 1。",
+      "id": "science_gd_mole_010",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NaCl 1.5 mol の質量は何 g か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 87.75,
+        "tolerance": 0.877500001,
+        "unit": "g"
+      },
+      "explanation": "1.5 × 58.5 = 87.75。",
+      "id": "science_gd_mole_011",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "CH₄ 3.2 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 0.2,
+        "tolerance": 0.002000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 3.2 ÷ 16 = 0.2。",
+      "id": "science_gd_mole_012",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "標準状態（0℃、1.013×10⁵ Pa）で、気体 0.2 mol の体積は何 L か（1 mol = 22.4 L）。",
+      "numeric": {
+        "value": 4.48,
+        "tolerance": 0.044800001000000006,
+        "unit": "L"
+      },
+      "explanation": "22.4 × 0.2 = 4.48。",
+      "id": "science_gd_mole_013",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "H₂O 18 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 18 ÷ 18 = 1。",
+      "id": "science_gd_mole_014",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "SO₂ 12.8 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 0.2,
+        "tolerance": 0.002000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 12.8 ÷ 64 = 0.2。",
+      "id": "science_gd_mole_015",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "標準状態（0℃、1.013×10⁵ Pa）で、気体 0.1 mol の体積は何 L か（1 mol = 22.4 L）。",
+      "numeric": {
+        "value": 2.24,
+        "tolerance": 0.022400001000000003,
+        "unit": "L"
+      },
+      "explanation": "22.4 × 0.1 = 2.24。",
+      "id": "science_gd_mole_016",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "標準状態（0℃、1.013×10⁵ Pa）で、気体 1 mol の体積は何 L か（1 mol = 22.4 L）。",
+      "numeric": {
+        "value": 22.4,
+        "tolerance": 0.22400000099999998,
+        "unit": "L"
+      },
+      "explanation": "22.4 × 1 = 22.4。",
+      "id": "science_gd_mole_017",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "O₂ 96 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 96 ÷ 32 = 3。",
+      "id": "science_gd_mole_018",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "SO₂ 192 g の物質量は何 mol か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "mol"
+      },
+      "explanation": "n = 質量 ÷ モル質量 = 192 ÷ 64 = 3。",
+      "id": "science_gd_mole_019",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "O₂ 1 mol の質量は何 g か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 32.0,
+        "tolerance": 0.32000000100000003,
+        "unit": "g"
+      },
+      "explanation": "1 × 32 = 32。",
+      "id": "science_gd_mole_020",
+      "unit": "science.chemistry.change.mole.mole",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

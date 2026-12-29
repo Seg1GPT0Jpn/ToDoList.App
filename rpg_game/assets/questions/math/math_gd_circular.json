@@ -1,0 +1,68 @@
+{
+  "setId": "math_gd_circular",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "6人が円形のテーブルに座る方法は何通りか（回して同じになるものは同じとする）。",
+      "numeric": {
+        "value": 120.0
+      },
+      "explanation": "1人を固定して残りを並べる：(6−1)! = 120。",
+      "id": "math_gd_circular_001",
+      "unit": "math.ma.prob.count.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "5人が円形のテーブルに座る方法は何通りか（回して同じになるものは同じとする）。",
+      "numeric": {
+        "value": 24.0
+      },
+      "explanation": "1人を固定して残りを並べる：(5−1)! = 24。",
+      "id": "math_gd_circular_002",
+      "unit": "math.ma.prob.count.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "8人が円形のテーブルに座る方法は何通りか（回して同じになるものは同じとする）。",
+      "numeric": {
+        "value": 5040.0
+      },
+      "explanation": "1人を固定して残りを並べる：(8−1)! = 5040。",
+      "id": "math_gd_circular_003",
+      "unit": "math.ma.prob.count.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "4人が円形のテーブルに座る方法は何通りか（回して同じになるものは同じとする）。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "1人を固定して残りを並べる：(4−1)! = 6。",
+      "id": "math_gd_circular_004",
+      "unit": "math.ma.prob.count.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "7人が円形のテーブルに座る方法は何通りか（回して同じになるものは同じとする）。",
+      "numeric": {
+        "value": 720.0
+      },
+      "explanation": "1人を固定して残りを並べる：(7−1)! = 720。",
+      "id": "math_gd_circular_005",
+      "unit": "math.ma.prob.count.circular",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "setId": "science_gd_photon",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "振動数 5×10¹⁴ Hz の光子1個のエネルギーは何 J か（h = 6.6×10⁻³⁴ J·s）。",
+      "numeric": {
+        "value": 0.0,
+        "tolerance": 1e-09,
+        "unit": "J"
+      },
+      "explanation": "E = hν = 6.6×10⁻³⁴×5×10¹⁴ = 3.3e-19。",
+      "id": "science_gd_photon_001",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 6×10¹⁴ Hz の光子1個のエネルギーは何 J か（h = 6.6×10⁻³⁴ J·s）。",
+      "numeric": {
+        "value": 0.0,
+        "tolerance": 1e-09,
+        "unit": "J"
+      },
+      "explanation": "E = hν = 6.6×10⁻³⁴×6×10¹⁴ = 3.96e-19。",
+      "id": "science_gd_photon_002",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 10×10¹⁴ Hz の光子1個のエネルギーは何 J か（h = 6.6×10⁻³⁴ J·s）。",
+      "numeric": {
+        "value": 0.0,
+        "tolerance": 1e-09,
+        "unit": "J"
+      },
+      "explanation": "E = hν = 6.6×10⁻³⁴×10×10¹⁴ = 6.6e-19。",
+      "id": "science_gd_photon_003",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 4×10¹⁴ Hz の光子1個のエネルギーは何 J か（h = 6.6×10⁻³⁴ J·s）。",
+      "numeric": {
+        "value": 0.0,
+        "tolerance": 1e-09,
+        "unit": "J"
+      },
+      "explanation": "E = hν = 6.6×10⁻³⁴×4×10¹⁴ = 2.64e-19。",
+      "id": "science_gd_photon_004",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 7.5×10¹⁴ Hz の光子1個のエネルギーは何 J か（h = 6.6×10⁻³⁴ J·s）。",
+      "numeric": {
+        "value": 0.0,
+        "tolerance": 1e-09,
+        "unit": "J"
+      },
+      "explanation": "E = hν = 6.6×10⁻³⁴×7.5×10¹⁴ = 4.95e-19。",
+      "id": "science_gd_photon_005",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 8×10¹⁴ Hz の光子1個のエネルギーは何 J か（h = 6.6×10⁻³⁴ J·s）。",
+      "numeric": {
+        "value": 0.0,
+        "tolerance": 1e-09,
+        "unit": "J"
+      },
+      "explanation": "E = hν = 6.6×10⁻³⁴×8×10¹⁴ = 5.28e-19。",
+      "id": "science_gd_photon_006",
+      "unit": "science.physics.atom.quantum.photo",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

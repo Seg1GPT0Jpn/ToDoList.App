@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_midpoint",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "2点 (0, -10)、(-12, -4) を結ぶ線分の中点は？",
+      "choices": [
+        "(-7, -6)",
+        "(-6, 3)",
+        "(-12, -14)",
+        "(-6, -7)"
+      ],
+      "answerIndex": 3,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_001",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-16, 4)、(-12, -10) を結ぶ線分の中点は？",
+      "choices": [
+        "(-28, -6)",
+        "(-14, -3)",
+        "(-3, -14)",
+        "(2, -7)"
+      ],
+      "answerIndex": 1,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_002",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (16, 0)、(16, -4) を結ぶ線分の中点は？",
+      "choices": [
+        "(0, -2)",
+        "(-2, 16)",
+        "(32, -4)",
+        "(16, -2)"
+      ],
+      "answerIndex": 3,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_003",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (8, 2)、(-8, 4) を結ぶ線分の中点は？",
+      "choices": [
+        "(0, 3)",
+        "(0, 6)",
+        "(-8, 1)",
+        "(3, 0)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_004",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (0, 12)、(-10, 12) を結ぶ線分の中点は？",
+      "choices": [
+        "(-5, 12)",
+        "(-10, 24)",
+        "(12, -5)",
+        "(-5, 0)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_005",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-12, 0)、(-8, 8) を結ぶ線分の中点は？",
+      "choices": [
+        "(2, 4)",
+        "(-10, 4)",
+        "(-20, 8)",
+        "(4, -10)"
+      ],
+      "answerIndex": 1,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_006",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-14, 4)、(6, 12) を結ぶ線分の中点は？",
+      "choices": [
+        "(-8, 16)",
+        "(-4, 8)",
+        "(8, -4)",
+        "(10, 4)"
+      ],
+      "answerIndex": 1,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_007",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (16, 0)、(-2, -2) を結ぶ線分の中点は？",
+      "choices": [
+        "(7, -1)",
+        "(-9, -1)",
+        "(-1, 7)",
+        "(14, -2)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_008",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-14, 12)、(12, -6) を結ぶ線分の中点は？",
+      "choices": [
+        "(-1, 3)",
+        "(-2, 6)",
+        "(3, -1)",
+        "(13, -9)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_009",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-8, -2)、(-2, -14) を結ぶ線分の中点は？",
+      "choices": [
+        "(-8, -5)",
+        "(-10, -16)",
+        "(-5, -8)",
+        "(3, -6)"
+      ],
+      "answerIndex": 2,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_010",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-6, -6)、(2, -2) を結ぶ線分の中点は？",
+      "choices": [
+        "(-4, -2)",
+        "(-2, -4)",
+        "(-4, -8)",
+        "(4, 2)"
+      ],
+      "answerIndex": 1,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_011",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (0, 4)、(-2, -10) を結ぶ線分の中点は？",
+      "choices": [
+        "(-1, -7)",
+        "(-2, -6)",
+        "(-3, -1)",
+        "(-1, -3)"
+      ],
+      "answerIndex": 3,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_012",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-2, 2)、(-2, 14) を結ぶ線分の中点は？",
+      "choices": [
+        "(-4, 16)",
+        "(8, -2)",
+        "(-2, 8)",
+        "(0, 6)"
+      ],
+      "answerIndex": 2,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_013",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-4, -6)、(-12, -4) を結ぶ線分の中点は？",
+      "choices": [
+        "(-5, -8)",
+        "(-8, -5)",
+        "(-4, 1)",
+        "(-16, -10)"
+      ],
+      "answerIndex": 1,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_014",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-14, -6)、(0, -12) を結ぶ線分の中点は？",
+      "choices": [
+        "(-7, -9)",
+        "(7, -3)",
+        "(-14, -18)",
+        "(-9, -7)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_015",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (14, 10)、(-6, 2) を結ぶ線分の中点は？",
+      "choices": [
+        "(6, 4)",
+        "(-10, -4)",
+        "(8, 12)",
+        "(4, 6)"
+      ],
+      "answerIndex": 3,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_016",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (2, 4)、(0, 8) を結ぶ線分の中点は？",
+      "choices": [
+        "(1, 6)",
+        "(6, 1)",
+        "(2, 12)",
+        "(-1, 2)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_017",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-4, -14)、(16, 14) を結ぶ線分の中点は？",
+      "choices": [
+        "(0, 6)",
+        "(6, 0)",
+        "(10, 14)",
+        "(12, 0)"
+      ],
+      "answerIndex": 1,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_018",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (12, -2)、(-10, -2) を結ぶ線分の中点は？",
+      "choices": [
+        "(-11, 0)",
+        "(1, -2)",
+        "(-2, 1)",
+        "(2, -4)"
+      ],
+      "answerIndex": 1,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_019",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (6, 8)、(-4, 8) を結ぶ線分の中点は？",
+      "choices": [
+        "(-5, 0)",
+        "(1, 8)",
+        "(2, 16)",
+        "(8, 1)"
+      ],
+      "answerIndex": 1,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_020",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-6, -14)、(16, 4) を結ぶ線分の中点は？",
+      "choices": [
+        "(5, -5)",
+        "(-5, 5)",
+        "(10, -10)",
+        "(11, 9)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_021",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (2, 2)、(0, -6) を結ぶ線分の中点は？",
+      "choices": [
+        "(1, -2)",
+        "(-2, 1)",
+        "(2, -4)",
+        "(-1, -4)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_022",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-6, -14)、(4, 4) を結ぶ線分の中点は？",
+      "choices": [
+        "(-1, -5)",
+        "(-2, -10)",
+        "(5, 9)",
+        "(-5, -1)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_023",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "2点 (-10, 2)、(10, -6) を結ぶ線分の中点は？",
+      "choices": [
+        "(0, -2)",
+        "(0, -4)",
+        "(-2, 0)",
+        "(10, -4)"
+      ],
+      "answerIndex": 0,
+      "explanation": "中点は (x₁+x₂)/2, (y₁+y₂)/2。",
+      "id": "math_gd_midpoint_024",
+      "unit": "math.m2.coord.lines.point",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

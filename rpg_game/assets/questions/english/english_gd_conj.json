@@ -1,0 +1,4387 @@
+{
+  "setId": "english_gd_conj",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私は明日時間があれば、ケーキを作るだろう。）",
+      "sentence": "I will make a cake (   ) I have time tomorrow.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_001",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私は明日時間があれば、ケーキを作るだろう。）",
+      "sentence": "I will make a cake (   ) I have time tomorrow.",
+      "choices": [
+        "if",
+        "when",
+        "but",
+        "because"
+      ],
+      "answerIndex": 0,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_002",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は明日時間があれば、ケーキを作るだろう。",
+      "cloze": {
+        "text": "I will make a cake [1] I have time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_003",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は明日時間があれば、ケーキを作るだろう。",
+      "order": {
+        "items": [
+          "I",
+          "will",
+          "make",
+          "a cake",
+          "if I",
+          "have",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "I will make a cake if I have time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_004",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は明日時間があれば、ケーキを作るだろう。",
+      "choices": [
+        "I will make a cake if I have time tomorrow.",
+        "I will make a cake when I have time tomorrow.",
+        "I will make a cake because I have time tomorrow.",
+        "I will make a cake but I have time tomorrow."
+      ],
+      "answerIndex": 0,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_005",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女は若いとき、よく夕食を作った。）",
+      "sentence": "She often cooked dinner (   ) she was young.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_006",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女は若いとき、よく夕食を作った。）",
+      "sentence": "She often cooked dinner (   ) she was young.",
+      "choices": [
+        "because",
+        "if",
+        "but",
+        "when"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_007",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は若いとき、よく夕食を作った。",
+      "cloze": {
+        "text": "She often cooked dinner [1] she was young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_008",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は若いとき、よく夕食を作った。",
+      "order": {
+        "items": [
+          "She",
+          "often",
+          "cooked",
+          "dinner",
+          "when",
+          "she",
+          "was",
+          "young"
+        ]
+      },
+      "explanation": "She often cooked dinner when she was young.　「〜とき」は when。",
+      "id": "english_gd_conj_009",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は若いとき、よく夕食を作った。",
+      "choices": [
+        "She often cooked dinner when she was young.",
+        "She often cooked dinner but she was young.",
+        "She often cooked dinner because she was young.",
+        "She often cooked dinner if she was young."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_010",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼は若いとき、よく手紙を書いた。）",
+      "sentence": "He often wrote a letter (   ) he was young.",
+      "choices": [
+        "if",
+        "when"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_011",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼は若いとき、よく手紙を書いた。）",
+      "sentence": "He often wrote a letter (   ) he was young.",
+      "choices": [
+        "when",
+        "if",
+        "but",
+        "because"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_012",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は若いとき、よく手紙を書いた。",
+      "cloze": {
+        "text": "He often wrote a letter [1] he was young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_013",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は若いとき、よく手紙を書いた。",
+      "order": {
+        "items": [
+          "He",
+          "often",
+          "wrote",
+          "a letter",
+          "when",
+          "he",
+          "was",
+          "young"
+        ]
+      },
+      "explanation": "He often wrote a letter when he was young.　「〜とき」は when。",
+      "id": "english_gd_conj_014",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は若いとき、よく手紙を書いた。",
+      "choices": [
+        "He often wrote a letter but he was young.",
+        "He often wrote a letter because he was young.",
+        "He often wrote a letter when he was young.",
+        "He often wrote a letter if he was young."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_015",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはいそがしかったので、手紙を書かなかった。）",
+      "sentence": "We didn't write a letter (   ) we were busy.",
+      "choices": [
+        "when",
+        "because"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_016",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはいそがしかったので、手紙を書かなかった。）",
+      "sentence": "We didn't write a letter (   ) we were busy.",
+      "choices": [
+        "because",
+        "if",
+        "when",
+        "but"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_017",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはいそがしかったので、手紙を書かなかった。",
+      "cloze": {
+        "text": "We didn't write a letter [1] we were busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_018",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはいそがしかったので、手紙を書かなかった。",
+      "order": {
+        "items": [
+          "We",
+          "didn't",
+          "write",
+          "a letter",
+          "because",
+          "we",
+          "were",
+          "busy"
+        ]
+      },
+      "explanation": "We didn't write a letter because we were busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_019",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはいそがしかったので、手紙を書かなかった。",
+      "choices": [
+        "We didn't write a letter but we were busy.",
+        "We didn't write a letter when we were busy.",
+        "We didn't write a letter because we were busy.",
+        "We didn't write a letter if we were busy."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_020",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキは英語を勉強すりたかったが、できなかった。）",
+      "sentence": "Yuki wanted to study English, (   ) Yuki couldn't.",
+      "choices": [
+        "but",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_021",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキは英語を勉強すりたかったが、できなかった。）",
+      "sentence": "Yuki wanted to study English, (   ) Yuki couldn't.",
+      "choices": [
+        "because",
+        "but",
+        "when",
+        "if"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_022",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは英語を勉強すりたかったが、できなかった。",
+      "cloze": {
+        "text": "Yuki wanted to study English, [1] Yuki couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_023",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは英語を勉強すりたかったが、できなかった。",
+      "order": {
+        "items": [
+          "Yuki wanted",
+          "to study",
+          "English,",
+          "but",
+          "Yuki",
+          "couldn't"
+        ]
+      },
+      "explanation": "Yuki wanted to study English, but Yuki couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_024",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは英語を勉強すりたかったが、できなかった。",
+      "choices": [
+        "Yuki wanted to study English, but Yuki couldn't.",
+        "Yuki wanted to study English, if Yuki couldn't.",
+        "Yuki wanted to study English, because Yuki couldn't.",
+        "Yuki wanted to study English, when Yuki couldn't."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_025",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはいそがしかったので、写真をとらなかった。）",
+      "sentence": "We didn't take pictures (   ) we were busy.",
+      "choices": [
+        "when",
+        "because"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_026",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはいそがしかったので、写真をとらなかった。）",
+      "sentence": "We didn't take pictures (   ) we were busy.",
+      "choices": [
+        "but",
+        "when",
+        "because",
+        "if"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_027",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはいそがしかったので、写真をとらなかった。",
+      "cloze": {
+        "text": "We didn't take pictures [1] we were busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_028",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはいそがしかったので、写真をとらなかった。",
+      "order": {
+        "items": [
+          "We",
+          "didn't",
+          "take",
+          "pictures",
+          "because",
+          "we",
+          "were",
+          "busy"
+        ]
+      },
+      "explanation": "We didn't take pictures because we were busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_029",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはいそがしかったので、写真をとらなかった。",
+      "choices": [
+        "We didn't take pictures if we were busy.",
+        "We didn't take pictures because we were busy.",
+        "We didn't take pictures but we were busy.",
+        "We didn't take pictures when we were busy."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_030",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼らは公園で走りたかったが、できなかった。）",
+      "sentence": "They wanted to run in the park, (   ) they couldn't.",
+      "choices": [
+        "when",
+        "but"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_031",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼らは公園で走りたかったが、できなかった。）",
+      "sentence": "They wanted to run in the park, (   ) they couldn't.",
+      "choices": [
+        "but",
+        "when",
+        "if",
+        "because"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_032",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは公園で走りたかったが、できなかった。",
+      "cloze": {
+        "text": "They wanted to run in the park, [1] they couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_033",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは公園で走りたかったが、できなかった。",
+      "order": {
+        "items": [
+          "They",
+          "wanted",
+          "to run",
+          "in",
+          "the park,",
+          "but",
+          "they",
+          "couldn't"
+        ]
+      },
+      "explanation": "They wanted to run in the park, but they couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_034",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは公園で走りたかったが、できなかった。",
+      "choices": [
+        "They wanted to run in the park, but they couldn't.",
+        "They wanted to run in the park, when they couldn't.",
+        "They wanted to run in the park, because they couldn't.",
+        "They wanted to run in the park, if they couldn't."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_035",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私はいそがしかったので、テニスをしなかった。）",
+      "sentence": "I didn't play tennis (   ) I was busy.",
+      "choices": [
+        "when",
+        "because"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_036",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私はいそがしかったので、テニスをしなかった。）",
+      "sentence": "I didn't play tennis (   ) I was busy.",
+      "choices": [
+        "if",
+        "because",
+        "when",
+        "but"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_037",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私はいそがしかったので、テニスをしなかった。",
+      "cloze": {
+        "text": "I didn't play tennis [1] I was busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_038",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私はいそがしかったので、テニスをしなかった。",
+      "order": {
+        "items": [
+          "I didn't",
+          "play",
+          "tennis",
+          "because",
+          "I",
+          "was",
+          "busy"
+        ]
+      },
+      "explanation": "I didn't play tennis because I was busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_039",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私はいそがしかったので、テニスをしなかった。",
+      "choices": [
+        "I didn't play tennis when I was busy.",
+        "I didn't play tennis but I was busy.",
+        "I didn't play tennis because I was busy.",
+        "I didn't play tennis if I was busy."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_040",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（あなたはいそがしかったので、かばんを買わなかった。）",
+      "sentence": "You didn't buy a bag (   ) you were busy.",
+      "choices": [
+        "because",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_041",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（あなたはいそがしかったので、かばんを買わなかった。）",
+      "sentence": "You didn't buy a bag (   ) you were busy.",
+      "choices": [
+        "if",
+        "because",
+        "when",
+        "but"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_042",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたはいそがしかったので、かばんを買わなかった。",
+      "cloze": {
+        "text": "You didn't buy a bag [1] you were busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_043",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはいそがしかったので、かばんを買わなかった。",
+      "order": {
+        "items": [
+          "You",
+          "didn't",
+          "buy",
+          "a bag",
+          "because",
+          "you",
+          "were",
+          "busy"
+        ]
+      },
+      "explanation": "You didn't buy a bag because you were busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_044",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはいそがしかったので、かばんを買わなかった。",
+      "choices": [
+        "You didn't buy a bag when you were busy.",
+        "You didn't buy a bag if you were busy.",
+        "You didn't buy a bag because you were busy.",
+        "You didn't buy a bag but you were busy."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_045",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私はテレビを見りたかったが、できなかった。）",
+      "sentence": "I wanted to watch TV, (   ) I couldn't.",
+      "choices": [
+        "but",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_046",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私はテレビを見りたかったが、できなかった。）",
+      "sentence": "I wanted to watch TV, (   ) I couldn't.",
+      "choices": [
+        "but",
+        "because",
+        "if",
+        "when"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_047",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私はテレビを見りたかったが、できなかった。",
+      "cloze": {
+        "text": "I wanted to watch TV, [1] I couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_048",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私はテレビを見りたかったが、できなかった。",
+      "order": {
+        "items": [
+          "I wanted",
+          "to watch",
+          "TV,",
+          "but",
+          "I",
+          "couldn't"
+        ]
+      },
+      "explanation": "I wanted to watch TV, but I couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_049",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私はテレビを見りたかったが、できなかった。",
+      "choices": [
+        "I wanted to watch TV, but I couldn't.",
+        "I wanted to watch TV, because I couldn't.",
+        "I wanted to watch TV, if I couldn't.",
+        "I wanted to watch TV, when I couldn't."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_050",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私は明日時間があれば、ピアノを練習するだろう。）",
+      "sentence": "I will practice the piano (   ) I have time tomorrow.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_051",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私は明日時間があれば、ピアノを練習するだろう。）",
+      "sentence": "I will practice the piano (   ) I have time tomorrow.",
+      "choices": [
+        "if",
+        "because",
+        "but",
+        "when"
+      ],
+      "answerIndex": 0,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_052",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は明日時間があれば、ピアノを練習するだろう。",
+      "cloze": {
+        "text": "I will practice the piano [1] I have time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_053",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は明日時間があれば、ピアノを練習するだろう。",
+      "order": {
+        "items": [
+          "I",
+          "will",
+          "practice",
+          "the piano",
+          "if I",
+          "have",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "I will practice the piano if I have time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_054",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は明日時間があれば、ピアノを練習するだろう。",
+      "choices": [
+        "I will practice the piano when I have time tomorrow.",
+        "I will practice the piano if I have time tomorrow.",
+        "I will practice the piano but I have time tomorrow.",
+        "I will practice the piano because I have time tomorrow."
+      ],
+      "answerIndex": 1,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_055",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女は音楽を聞くたかったが、できなかった。）",
+      "sentence": "She wanted to listen to music, (   ) she couldn't.",
+      "choices": [
+        "but",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_056",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女は音楽を聞くたかったが、できなかった。）",
+      "sentence": "She wanted to listen to music, (   ) she couldn't.",
+      "choices": [
+        "because",
+        "if",
+        "but",
+        "when"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_057",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は音楽を聞くたかったが、できなかった。",
+      "cloze": {
+        "text": "She wanted to listen to music, [1] she couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_058",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は音楽を聞くたかったが、できなかった。",
+      "order": {
+        "items": [
+          "She",
+          "wanted",
+          "to listen",
+          "to music,",
+          "but",
+          "she",
+          "couldn't"
+        ]
+      },
+      "explanation": "She wanted to listen to music, but she couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_059",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は音楽を聞くたかったが、できなかった。",
+      "choices": [
+        "She wanted to listen to music, because she couldn't.",
+        "She wanted to listen to music, if she couldn't.",
+        "She wanted to listen to music, but she couldn't.",
+        "She wanted to listen to music, when she couldn't."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_060",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンは明日時間があれば、歌を歌うだろう。）",
+      "sentence": "Ken will sing a song (   ) Ken has time tomorrow.",
+      "choices": [
+        "if",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_061",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンは明日時間があれば、歌を歌うだろう。）",
+      "sentence": "Ken will sing a song (   ) Ken has time tomorrow.",
+      "choices": [
+        "but",
+        "if",
+        "when",
+        "because"
+      ],
+      "answerIndex": 1,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_062",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは明日時間があれば、歌を歌うだろう。",
+      "cloze": {
+        "text": "Ken will sing a song [1] Ken has time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_063",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは明日時間があれば、歌を歌うだろう。",
+      "order": {
+        "items": [
+          "Ken",
+          "will",
+          "sing",
+          "a song",
+          "if Ken",
+          "has",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "Ken will sing a song if Ken has time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_064",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは明日時間があれば、歌を歌うだろう。",
+      "choices": [
+        "Ken will sing a song because Ken has time tomorrow.",
+        "Ken will sing a song but Ken has time tomorrow.",
+        "Ken will sing a song when Ken has time tomorrow.",
+        "Ken will sing a song if Ken has time tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_065",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキはいそがしかったので、テレビを見なかった。）",
+      "sentence": "Yuki didn't watch TV (   ) Yuki was busy.",
+      "choices": [
+        "when",
+        "because"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_066",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキはいそがしかったので、テレビを見なかった。）",
+      "sentence": "Yuki didn't watch TV (   ) Yuki was busy.",
+      "choices": [
+        "but",
+        "when",
+        "because",
+        "if"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_067",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキはいそがしかったので、テレビを見なかった。",
+      "cloze": {
+        "text": "Yuki didn't watch TV [1] Yuki was busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_068",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはいそがしかったので、テレビを見なかった。",
+      "order": {
+        "items": [
+          "Yuki didn't",
+          "watch",
+          "TV",
+          "because",
+          "Yuki",
+          "was",
+          "busy"
+        ]
+      },
+      "explanation": "Yuki didn't watch TV because Yuki was busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_069",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはいそがしかったので、テレビを見なかった。",
+      "choices": [
+        "Yuki didn't watch TV if Yuki was busy.",
+        "Yuki didn't watch TV but Yuki was busy.",
+        "Yuki didn't watch TV because Yuki was busy.",
+        "Yuki didn't watch TV when Yuki was busy."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_070",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼らは明日時間があれば、先生を手伝うだろう。）",
+      "sentence": "They will help the teacher (   ) they have time tomorrow.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_071",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼らは明日時間があれば、先生を手伝うだろう。）",
+      "sentence": "They will help the teacher (   ) they have time tomorrow.",
+      "choices": [
+        "but",
+        "when",
+        "because",
+        "if"
+      ],
+      "answerIndex": 3,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_072",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは明日時間があれば、先生を手伝うだろう。",
+      "cloze": {
+        "text": "They will help the teacher [1] they have time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_073",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは明日時間があれば、先生を手伝うだろう。",
+      "order": {
+        "items": [
+          "They",
+          "will",
+          "help",
+          "the teacher",
+          "if they",
+          "have",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "They will help the teacher if they have time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_074",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは明日時間があれば、先生を手伝うだろう。",
+      "choices": [
+        "They will help the teacher because they have time tomorrow.",
+        "They will help the teacher but they have time tomorrow.",
+        "They will help the teacher when they have time tomorrow.",
+        "They will help the teacher if they have time tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_075",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちは英語を話すたかったが、できなかった。）",
+      "sentence": "We wanted to speak English, (   ) we couldn't.",
+      "choices": [
+        "but",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_076",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちは英語を話すたかったが、できなかった。）",
+      "sentence": "We wanted to speak English, (   ) we couldn't.",
+      "choices": [
+        "when",
+        "but",
+        "if",
+        "because"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_077",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは英語を話すたかったが、できなかった。",
+      "cloze": {
+        "text": "We wanted to speak English, [1] we couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_078",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは英語を話すたかったが、できなかった。",
+      "order": {
+        "items": [
+          "We",
+          "wanted",
+          "to speak",
+          "English,",
+          "but",
+          "we",
+          "couldn't"
+        ]
+      },
+      "explanation": "We wanted to speak English, but we couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_079",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは英語を話すたかったが、できなかった。",
+      "choices": [
+        "We wanted to speak English, when we couldn't.",
+        "We wanted to speak English, but we couldn't.",
+        "We wanted to speak English, if we couldn't.",
+        "We wanted to speak English, because we couldn't."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_080",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンは本を読むたかったが、できなかった。）",
+      "sentence": "Ken wanted to read a book, (   ) Ken couldn't.",
+      "choices": [
+        "but",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_081",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンは本を読むたかったが、できなかった。）",
+      "sentence": "Ken wanted to read a book, (   ) Ken couldn't.",
+      "choices": [
+        "because",
+        "but",
+        "if",
+        "when"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_082",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは本を読むたかったが、できなかった。",
+      "cloze": {
+        "text": "Ken wanted to read a book, [1] Ken couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_083",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは本を読むたかったが、できなかった。",
+      "order": {
+        "items": [
+          "Ken wanted",
+          "to read",
+          "a book,",
+          "but",
+          "Ken",
+          "couldn't"
+        ]
+      },
+      "explanation": "Ken wanted to read a book, but Ken couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_084",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは本を読むたかったが、できなかった。",
+      "choices": [
+        "Ken wanted to read a book, but Ken couldn't.",
+        "Ken wanted to read a book, if Ken couldn't.",
+        "Ken wanted to read a book, when Ken couldn't.",
+        "Ken wanted to read a book, because Ken couldn't."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_085",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は明日時間があれば、歌を歌うだろう。）",
+      "sentence": "My brother will sing a song (   ) my brother has time tomorrow.",
+      "choices": [
+        "if",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_086",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は明日時間があれば、歌を歌うだろう。）",
+      "sentence": "My brother will sing a song (   ) my brother has time tomorrow.",
+      "choices": [
+        "because",
+        "but",
+        "when",
+        "if"
+      ],
+      "answerIndex": 3,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_087",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は明日時間があれば、歌を歌うだろう。",
+      "cloze": {
+        "text": "My brother will sing a song [1] my brother has time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_088",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は明日時間があれば、歌を歌うだろう。",
+      "order": {
+        "items": [
+          "My brother",
+          "will",
+          "sing",
+          "a song",
+          "if",
+          "my brother",
+          "has time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "My brother will sing a song if my brother has time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_089",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は明日時間があれば、歌を歌うだろう。",
+      "choices": [
+        "My brother will sing a song if my brother has time tomorrow.",
+        "My brother will sing a song but my brother has time tomorrow.",
+        "My brother will sing a song because my brother has time tomorrow.",
+        "My brother will sing a song when my brother has time tomorrow."
+      ],
+      "answerIndex": 0,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_090",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンは図書館に行くたかったが、できなかった。）",
+      "sentence": "Tom and Ken wanted to go to the library, (   ) Tom and Ken couldn't.",
+      "choices": [
+        "when",
+        "but"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_091",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンは図書館に行くたかったが、できなかった。）",
+      "sentence": "Tom and Ken wanted to go to the library, (   ) Tom and Ken couldn't.",
+      "choices": [
+        "but",
+        "when",
+        "if",
+        "because"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_092",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは図書館に行くたかったが、できなかった。",
+      "cloze": {
+        "text": "Tom and Ken wanted to go to the library, [1] Tom and Ken couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_093",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは図書館に行くたかったが、できなかった。",
+      "order": {
+        "items": [
+          "Tom and",
+          "Ken wanted",
+          "to go",
+          "to the",
+          "library,",
+          "but Tom",
+          "and Ken",
+          "couldn't"
+        ]
+      },
+      "explanation": "Tom and Ken wanted to go to the library, but Tom and Ken couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_094",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは図書館に行くたかったが、できなかった。",
+      "choices": [
+        "Tom and Ken wanted to go to the library, but Tom and Ken couldn't.",
+        "Tom and Ken wanted to go to the library, when Tom and Ken couldn't.",
+        "Tom and Ken wanted to go to the library, if Tom and Ken couldn't.",
+        "Tom and Ken wanted to go to the library, because Tom and Ken couldn't."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_095",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキは明日時間があれば、音楽を聞くだろう。）",
+      "sentence": "Yuki will listen to music (   ) Yuki has time tomorrow.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_096",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキは明日時間があれば、音楽を聞くだろう。）",
+      "sentence": "Yuki will listen to music (   ) Yuki has time tomorrow.",
+      "choices": [
+        "if",
+        "because",
+        "when",
+        "but"
+      ],
+      "answerIndex": 0,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_097",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは明日時間があれば、音楽を聞くだろう。",
+      "cloze": {
+        "text": "Yuki will listen to music [1] Yuki has time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_098",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは明日時間があれば、音楽を聞くだろう。",
+      "order": {
+        "items": [
+          "Yuki",
+          "will",
+          "listen",
+          "to music",
+          "if Yuki",
+          "has",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "Yuki will listen to music if Yuki has time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_099",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは明日時間があれば、音楽を聞くだろう。",
+      "choices": [
+        "Yuki will listen to music when Yuki has time tomorrow.",
+        "Yuki will listen to music but Yuki has time tomorrow.",
+        "Yuki will listen to music if Yuki has time tomorrow.",
+        "Yuki will listen to music because Yuki has time tomorrow."
+      ],
+      "answerIndex": 2,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_100",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女は若いとき、よく部屋をそうじした。）",
+      "sentence": "She often cleaned the room (   ) she was young.",
+      "choices": [
+        "if",
+        "when"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_101",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女は若いとき、よく部屋をそうじした。）",
+      "sentence": "She often cleaned the room (   ) she was young.",
+      "choices": [
+        "when",
+        "because",
+        "if",
+        "but"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_102",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は若いとき、よく部屋をそうじした。",
+      "cloze": {
+        "text": "She often cleaned the room [1] she was young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_103",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は若いとき、よく部屋をそうじした。",
+      "order": {
+        "items": [
+          "She",
+          "often",
+          "cleaned",
+          "the room",
+          "when",
+          "she",
+          "was",
+          "young"
+        ]
+      },
+      "explanation": "She often cleaned the room when she was young.　「〜とき」は when。",
+      "id": "english_gd_conj_104",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は若いとき、よく部屋をそうじした。",
+      "choices": [
+        "She often cleaned the room because she was young.",
+        "She often cleaned the room but she was young.",
+        "She often cleaned the room if she was young.",
+        "She often cleaned the room when she was young."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_105",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は若いとき、よく先生を手伝った。）",
+      "sentence": "My brother often helped the teacher (   ) my brother was young.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_106",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は若いとき、よく先生を手伝った。）",
+      "sentence": "My brother often helped the teacher (   ) my brother was young.",
+      "choices": [
+        "if",
+        "but",
+        "because",
+        "when"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_107",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は若いとき、よく先生を手伝った。",
+      "cloze": {
+        "text": "My brother often helped the teacher [1] my brother was young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_108",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は若いとき、よく先生を手伝った。",
+      "order": {
+        "items": [
+          "My brother",
+          "often",
+          "helped",
+          "the teacher",
+          "when",
+          "my brother",
+          "was",
+          "young"
+        ]
+      },
+      "explanation": "My brother often helped the teacher when my brother was young.　「〜とき」は when。",
+      "id": "english_gd_conj_109",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は若いとき、よく先生を手伝った。",
+      "choices": [
+        "My brother often helped the teacher if my brother was young.",
+        "My brother often helped the teacher but my brother was young.",
+        "My brother often helped the teacher because my brother was young.",
+        "My brother often helped the teacher when my brother was young."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_110",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンは本を読むたかったが、できなかった。）",
+      "sentence": "Tom and Ken wanted to read a book, (   ) Tom and Ken couldn't.",
+      "choices": [
+        "but",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_111",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンは本を読むたかったが、できなかった。）",
+      "sentence": "Tom and Ken wanted to read a book, (   ) Tom and Ken couldn't.",
+      "choices": [
+        "if",
+        "when",
+        "because",
+        "but"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_112",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは本を読むたかったが、できなかった。",
+      "cloze": {
+        "text": "Tom and Ken wanted to read a book, [1] Tom and Ken couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_113",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは本を読むたかったが、できなかった。",
+      "order": {
+        "items": [
+          "Tom and",
+          "Ken",
+          "wanted",
+          "to read",
+          "a book,",
+          "but Tom",
+          "and Ken",
+          "couldn't"
+        ]
+      },
+      "explanation": "Tom and Ken wanted to read a book, but Tom and Ken couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_114",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは本を読むたかったが、できなかった。",
+      "choices": [
+        "Tom and Ken wanted to read a book, if Tom and Ken couldn't.",
+        "Tom and Ken wanted to read a book, but Tom and Ken couldn't.",
+        "Tom and Ken wanted to read a book, when Tom and Ken couldn't.",
+        "Tom and Ken wanted to read a book, because Tom and Ken couldn't."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_115",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンはいそがしかったので、牛乳を飲まなかった。）",
+      "sentence": "Tom and Ken didn't drink milk (   ) Tom and Ken were busy.",
+      "choices": [
+        "because",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_116",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンはいそがしかったので、牛乳を飲まなかった。）",
+      "sentence": "Tom and Ken didn't drink milk (   ) Tom and Ken were busy.",
+      "choices": [
+        "but",
+        "when",
+        "if",
+        "because"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_117",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはいそがしかったので、牛乳を飲まなかった。",
+      "cloze": {
+        "text": "Tom and Ken didn't drink milk [1] Tom and Ken were busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_118",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはいそがしかったので、牛乳を飲まなかった。",
+      "order": {
+        "items": [
+          "Tom and Ken didn't",
+          "drink",
+          "milk",
+          "because",
+          "Tom and",
+          "Ken were",
+          "busy"
+        ]
+      },
+      "explanation": "Tom and Ken didn't drink milk because Tom and Ken were busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_119",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはいそがしかったので、牛乳を飲まなかった。",
+      "choices": [
+        "Tom and Ken didn't drink milk because Tom and Ken were busy.",
+        "Tom and Ken didn't drink milk if Tom and Ken were busy.",
+        "Tom and Ken didn't drink milk when Tom and Ken were busy.",
+        "Tom and Ken didn't drink milk but Tom and Ken were busy."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_120",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女は図書館に行くたかったが、できなかった。）",
+      "sentence": "She wanted to go to the library, (   ) she couldn't.",
+      "choices": [
+        "when",
+        "but"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_121",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女は図書館に行くたかったが、できなかった。）",
+      "sentence": "She wanted to go to the library, (   ) she couldn't.",
+      "choices": [
+        "when",
+        "but",
+        "if",
+        "because"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_122",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は図書館に行くたかったが、できなかった。",
+      "cloze": {
+        "text": "She wanted to go to the library, [1] she couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_123",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は図書館に行くたかったが、できなかった。",
+      "order": {
+        "items": [
+          "She",
+          "wanted",
+          "to go",
+          "to the",
+          "library,",
+          "but",
+          "she",
+          "couldn't"
+        ]
+      },
+      "explanation": "She wanted to go to the library, but she couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_124",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は図書館に行くたかったが、できなかった。",
+      "choices": [
+        "She wanted to go to the library, when she couldn't.",
+        "She wanted to go to the library, because she couldn't.",
+        "She wanted to go to the library, if she couldn't.",
+        "She wanted to go to the library, but she couldn't."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_125",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は英語を話すたかったが、できなかった。）",
+      "sentence": "My brother wanted to speak English, (   ) my brother couldn't.",
+      "choices": [
+        "when",
+        "but"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_126",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は英語を話すたかったが、できなかった。）",
+      "sentence": "My brother wanted to speak English, (   ) my brother couldn't.",
+      "choices": [
+        "because",
+        "when",
+        "but",
+        "if"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_127",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は英語を話すたかったが、できなかった。",
+      "cloze": {
+        "text": "My brother wanted to speak English, [1] my brother couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_128",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は英語を話すたかったが、できなかった。",
+      "order": {
+        "items": [
+          "My brother",
+          "wanted",
+          "to speak",
+          "English,",
+          "but",
+          "my brother",
+          "couldn't"
+        ]
+      },
+      "explanation": "My brother wanted to speak English, but my brother couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_129",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は英語を話すたかったが、できなかった。",
+      "choices": [
+        "My brother wanted to speak English, but my brother couldn't.",
+        "My brother wanted to speak English, when my brother couldn't.",
+        "My brother wanted to speak English, if my brother couldn't.",
+        "My brother wanted to speak English, because my brother couldn't."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_130",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女は明日時間があれば、川で泳ぐだろう。）",
+      "sentence": "She will swim in the river (   ) she has time tomorrow.",
+      "choices": [
+        "if",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_131",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女は明日時間があれば、川で泳ぐだろう。）",
+      "sentence": "She will swim in the river (   ) she has time tomorrow.",
+      "choices": [
+        "if",
+        "when",
+        "because",
+        "but"
+      ],
+      "answerIndex": 0,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_132",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は明日時間があれば、川で泳ぐだろう。",
+      "cloze": {
+        "text": "She will swim in the river [1] she has time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_133",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は明日時間があれば、川で泳ぐだろう。",
+      "order": {
+        "items": [
+          "She",
+          "will",
+          "swim in",
+          "the river",
+          "if she",
+          "has",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "She will swim in the river if she has time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_134",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は明日時間があれば、川で泳ぐだろう。",
+      "choices": [
+        "She will swim in the river because she has time tomorrow.",
+        "She will swim in the river if she has time tomorrow.",
+        "She will swim in the river when she has time tomorrow.",
+        "She will swim in the river but she has time tomorrow."
+      ],
+      "answerIndex": 1,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_135",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンは若いとき、よくかばんを買った。）",
+      "sentence": "Ken often bought a bag (   ) Ken was young.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_136",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンは若いとき、よくかばんを買った。）",
+      "sentence": "Ken often bought a bag (   ) Ken was young.",
+      "choices": [
+        "when",
+        "if",
+        "but",
+        "because"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_137",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは若いとき、よくかばんを買った。",
+      "cloze": {
+        "text": "Ken often bought a bag [1] Ken was young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_138",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは若いとき、よくかばんを買った。",
+      "order": {
+        "items": [
+          "Ken often",
+          "bought",
+          "a bag",
+          "when",
+          "Ken",
+          "was",
+          "young"
+        ]
+      },
+      "explanation": "Ken often bought a bag when Ken was young.　「〜とき」は when。",
+      "id": "english_gd_conj_139",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは若いとき、よくかばんを買った。",
+      "choices": [
+        "Ken often bought a bag if Ken was young.",
+        "Ken often bought a bag because Ken was young.",
+        "Ken often bought a bag when Ken was young.",
+        "Ken often bought a bag but Ken was young."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_140",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンはピアノを練習すりたかったが、できなかった。）",
+      "sentence": "Tom and Ken wanted to practice the piano, (   ) Tom and Ken couldn't.",
+      "choices": [
+        "but",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_141",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンはピアノを練習すりたかったが、できなかった。）",
+      "sentence": "Tom and Ken wanted to practice the piano, (   ) Tom and Ken couldn't.",
+      "choices": [
+        "if",
+        "when",
+        "because",
+        "but"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_142",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはピアノを練習すりたかったが、できなかった。",
+      "cloze": {
+        "text": "Tom and Ken wanted to practice the piano, [1] Tom and Ken couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_143",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはピアノを練習すりたかったが、できなかった。",
+      "order": {
+        "items": [
+          "Tom and",
+          "Ken",
+          "wanted",
+          "to practice",
+          "the piano,",
+          "but Tom",
+          "and Ken",
+          "couldn't"
+        ]
+      },
+      "explanation": "Tom and Ken wanted to practice the piano, but Tom and Ken couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_144",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはピアノを練習すりたかったが、できなかった。",
+      "choices": [
+        "Tom and Ken wanted to practice the piano, but Tom and Ken couldn't.",
+        "Tom and Ken wanted to practice the piano, because Tom and Ken couldn't.",
+        "Tom and Ken wanted to practice the piano, when Tom and Ken couldn't.",
+        "Tom and Ken wanted to practice the piano, if Tom and Ken couldn't."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_145",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼らはいそがしかったので、英語を勉強しなかった。）",
+      "sentence": "They didn't study English (   ) they were busy.",
+      "choices": [
+        "because",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_146",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼らはいそがしかったので、英語を勉強しなかった。）",
+      "sentence": "They didn't study English (   ) they were busy.",
+      "choices": [
+        "if",
+        "when",
+        "because",
+        "but"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_147",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らはいそがしかったので、英語を勉強しなかった。",
+      "cloze": {
+        "text": "They didn't study English [1] they were busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_148",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはいそがしかったので、英語を勉強しなかった。",
+      "order": {
+        "items": [
+          "They",
+          "didn't",
+          "study",
+          "English",
+          "because",
+          "they",
+          "were",
+          "busy"
+        ]
+      },
+      "explanation": "They didn't study English because they were busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_149",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはいそがしかったので、英語を勉強しなかった。",
+      "choices": [
+        "They didn't study English but they were busy.",
+        "They didn't study English if they were busy.",
+        "They didn't study English when they were busy.",
+        "They didn't study English because they were busy."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_150",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはいそがしかったので、テニスをしなかった。）",
+      "sentence": "Ken didn't play tennis (   ) Ken was busy.",
+      "choices": [
+        "when",
+        "because"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_151",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはいそがしかったので、テニスをしなかった。）",
+      "sentence": "Ken didn't play tennis (   ) Ken was busy.",
+      "choices": [
+        "when",
+        "but",
+        "because",
+        "if"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_152",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはいそがしかったので、テニスをしなかった。",
+      "cloze": {
+        "text": "Ken didn't play tennis [1] Ken was busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_153",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはいそがしかったので、テニスをしなかった。",
+      "order": {
+        "items": [
+          "Ken didn't",
+          "play",
+          "tennis",
+          "because",
+          "Ken",
+          "was",
+          "busy"
+        ]
+      },
+      "explanation": "Ken didn't play tennis because Ken was busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_154",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはいそがしかったので、テニスをしなかった。",
+      "choices": [
+        "Ken didn't play tennis if Ken was busy.",
+        "Ken didn't play tennis but Ken was busy.",
+        "Ken didn't play tennis when Ken was busy.",
+        "Ken didn't play tennis because Ken was busy."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_155",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンは明日時間があれば、かばんを買うだろう。）",
+      "sentence": "Tom and Ken will buy a bag (   ) Tom and Ken have time tomorrow.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_156",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンは明日時間があれば、かばんを買うだろう。）",
+      "sentence": "Tom and Ken will buy a bag (   ) Tom and Ken have time tomorrow.",
+      "choices": [
+        "but",
+        "when",
+        "because",
+        "if"
+      ],
+      "answerIndex": 3,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_157",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは明日時間があれば、かばんを買うだろう。",
+      "cloze": {
+        "text": "Tom and Ken will buy a bag [1] Tom and Ken have time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_158",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは明日時間があれば、かばんを買うだろう。",
+      "order": {
+        "items": [
+          "Tom and",
+          "Ken will",
+          "buy a bag",
+          "if Tom",
+          "and Ken",
+          "have",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "Tom and Ken will buy a bag if Tom and Ken have time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_159",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは明日時間があれば、かばんを買うだろう。",
+      "choices": [
+        "Tom and Ken will buy a bag when Tom and Ken have time tomorrow.",
+        "Tom and Ken will buy a bag because Tom and Ken have time tomorrow.",
+        "Tom and Ken will buy a bag if Tom and Ken have time tomorrow.",
+        "Tom and Ken will buy a bag but Tom and Ken have time tomorrow."
+      ],
+      "answerIndex": 2,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_160",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちは若いとき、よく図書館に行った。）",
+      "sentence": "We often went to the library (   ) we were young.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_161",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちは若いとき、よく図書館に行った。）",
+      "sentence": "We often went to the library (   ) we were young.",
+      "choices": [
+        "but",
+        "when",
+        "if",
+        "because"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_162",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは若いとき、よく図書館に行った。",
+      "cloze": {
+        "text": "We often went to the library [1] we were young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_163",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは若いとき、よく図書館に行った。",
+      "order": {
+        "items": [
+          "We",
+          "often",
+          "went",
+          "to the",
+          "library",
+          "when we",
+          "were",
+          "young"
+        ]
+      },
+      "explanation": "We often went to the library when we were young.　「〜とき」は when。",
+      "id": "english_gd_conj_164",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは若いとき、よく図書館に行った。",
+      "choices": [
+        "We often went to the library when we were young.",
+        "We often went to the library because we were young.",
+        "We often went to the library if we were young.",
+        "We often went to the library but we were young."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_165",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は本を読むたかったが、できなかった。）",
+      "sentence": "My brother wanted to read a book, (   ) my brother couldn't.",
+      "choices": [
+        "when",
+        "but"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_166",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は本を読むたかったが、できなかった。）",
+      "sentence": "My brother wanted to read a book, (   ) my brother couldn't.",
+      "choices": [
+        "but",
+        "if",
+        "because",
+        "when"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_167",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は本を読むたかったが、できなかった。",
+      "cloze": {
+        "text": "My brother wanted to read a book, [1] my brother couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_168",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は本を読むたかったが、できなかった。",
+      "order": {
+        "items": [
+          "My brother",
+          "wanted",
+          "to read",
+          "a book,",
+          "but",
+          "my brother",
+          "couldn't"
+        ]
+      },
+      "explanation": "My brother wanted to read a book, but my brother couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_169",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は本を読むたかったが、できなかった。",
+      "choices": [
+        "My brother wanted to read a book, when my brother couldn't.",
+        "My brother wanted to read a book, but my brother couldn't.",
+        "My brother wanted to read a book, because my brother couldn't.",
+        "My brother wanted to read a book, if my brother couldn't."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_170",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（あなたは若いとき、よく部屋をそうじした。）",
+      "sentence": "You often cleaned the room (   ) you were young.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_171",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（あなたは若いとき、よく部屋をそうじした。）",
+      "sentence": "You often cleaned the room (   ) you were young.",
+      "choices": [
+        "but",
+        "if",
+        "when",
+        "because"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_172",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは若いとき、よく部屋をそうじした。",
+      "cloze": {
+        "text": "You often cleaned the room [1] you were young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_173",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは若いとき、よく部屋をそうじした。",
+      "order": {
+        "items": [
+          "You",
+          "often",
+          "cleaned",
+          "the room",
+          "when",
+          "you",
+          "were",
+          "young"
+        ]
+      },
+      "explanation": "You often cleaned the room when you were young.　「〜とき」は when。",
+      "id": "english_gd_conj_174",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは若いとき、よく部屋をそうじした。",
+      "choices": [
+        "You often cleaned the room because you were young.",
+        "You often cleaned the room but you were young.",
+        "You often cleaned the room when you were young.",
+        "You often cleaned the room if you were young."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_175",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキは若いとき、よく本を読んだ。）",
+      "sentence": "Yuki often read a book (   ) Yuki was young.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_176",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキは若いとき、よく本を読んだ。）",
+      "sentence": "Yuki often read a book (   ) Yuki was young.",
+      "choices": [
+        "because",
+        "but",
+        "when",
+        "if"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_177",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは若いとき、よく本を読んだ。",
+      "cloze": {
+        "text": "Yuki often read a book [1] Yuki was young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_178",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは若いとき、よく本を読んだ。",
+      "order": {
+        "items": [
+          "Yuki often",
+          "read",
+          "a book",
+          "when",
+          "Yuki",
+          "was",
+          "young"
+        ]
+      },
+      "explanation": "Yuki often read a book when Yuki was young.　「〜とき」は when。",
+      "id": "english_gd_conj_179",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは若いとき、よく本を読んだ。",
+      "choices": [
+        "Yuki often read a book when Yuki was young.",
+        "Yuki often read a book if Yuki was young.",
+        "Yuki often read a book because Yuki was young.",
+        "Yuki often read a book but Yuki was young."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_180",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼はいそがしかったので、川で泳がなかった。）",
+      "sentence": "He didn't swim in the river (   ) he was busy.",
+      "choices": [
+        "when",
+        "because"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_181",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼はいそがしかったので、川で泳がなかった。）",
+      "sentence": "He didn't swim in the river (   ) he was busy.",
+      "choices": [
+        "but",
+        "because",
+        "if",
+        "when"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_182",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はいそがしかったので、川で泳がなかった。",
+      "cloze": {
+        "text": "He didn't swim in the river [1] he was busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_183",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はいそがしかったので、川で泳がなかった。",
+      "order": {
+        "items": [
+          "He",
+          "didn't",
+          "swim",
+          "in",
+          "the river",
+          "because",
+          "he was",
+          "busy"
+        ]
+      },
+      "explanation": "He didn't swim in the river because he was busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_184",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はいそがしかったので、川で泳がなかった。",
+      "choices": [
+        "He didn't swim in the river because he was busy.",
+        "He didn't swim in the river when he was busy.",
+        "He didn't swim in the river but he was busy.",
+        "He didn't swim in the river if he was busy."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_185",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼らは明日時間があれば、テニスをするだろう。）",
+      "sentence": "They will play tennis (   ) they have time tomorrow.",
+      "choices": [
+        "if",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_186",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼らは明日時間があれば、テニスをするだろう。）",
+      "sentence": "They will play tennis (   ) they have time tomorrow.",
+      "choices": [
+        "when",
+        "but",
+        "if",
+        "because"
+      ],
+      "answerIndex": 2,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_187",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは明日時間があれば、テニスをするだろう。",
+      "cloze": {
+        "text": "They will play tennis [1] they have time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_188",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは明日時間があれば、テニスをするだろう。",
+      "order": {
+        "items": [
+          "They",
+          "will",
+          "play",
+          "tennis",
+          "if they",
+          "have",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "They will play tennis if they have time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_189",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは明日時間があれば、テニスをするだろう。",
+      "choices": [
+        "They will play tennis when they have time tomorrow.",
+        "They will play tennis if they have time tomorrow.",
+        "They will play tennis but they have time tomorrow.",
+        "They will play tennis because they have time tomorrow."
+      ],
+      "answerIndex": 1,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_190",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄はいそがしかったので、手紙を書かなかった。）",
+      "sentence": "My brother didn't write a letter (   ) my brother was busy.",
+      "choices": [
+        "when",
+        "because"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_191",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄はいそがしかったので、手紙を書かなかった。）",
+      "sentence": "My brother didn't write a letter (   ) my brother was busy.",
+      "choices": [
+        "if",
+        "because",
+        "when",
+        "but"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_192",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄はいそがしかったので、手紙を書かなかった。",
+      "cloze": {
+        "text": "My brother didn't write a letter [1] my brother was busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_193",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はいそがしかったので、手紙を書かなかった。",
+      "order": {
+        "items": [
+          "My brother",
+          "didn't",
+          "write",
+          "a letter",
+          "because",
+          "my brother",
+          "was",
+          "busy"
+        ]
+      },
+      "explanation": "My brother didn't write a letter because my brother was busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_194",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はいそがしかったので、手紙を書かなかった。",
+      "choices": [
+        "My brother didn't write a letter if my brother was busy.",
+        "My brother didn't write a letter because my brother was busy.",
+        "My brother didn't write a letter when my brother was busy.",
+        "My brother didn't write a letter but my brother was busy."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_195",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私は若いとき、よく昼ごはんを食べた。）",
+      "sentence": "I often ate lunch (   ) I was young.",
+      "choices": [
+        "if",
+        "when"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_196",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私は若いとき、よく昼ごはんを食べた。）",
+      "sentence": "I often ate lunch (   ) I was young.",
+      "choices": [
+        "but",
+        "when",
+        "if",
+        "because"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_197",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は若いとき、よく昼ごはんを食べた。",
+      "cloze": {
+        "text": "I often ate lunch [1] I was young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_198",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は若いとき、よく昼ごはんを食べた。",
+      "order": {
+        "items": [
+          "I often",
+          "ate",
+          "lunch",
+          "when",
+          "I",
+          "was",
+          "young"
+        ]
+      },
+      "explanation": "I often ate lunch when I was young.　「〜とき」は when。",
+      "id": "english_gd_conj_199",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は若いとき、よく昼ごはんを食べた。",
+      "choices": [
+        "I often ate lunch when I was young.",
+        "I often ate lunch but I was young.",
+        "I often ate lunch if I was young.",
+        "I often ate lunch because I was young."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_200",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は明日時間があれば、絵をかくだろう。）",
+      "sentence": "My brother will draw a picture (   ) my brother has time tomorrow.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_201",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は明日時間があれば、絵をかくだろう。）",
+      "sentence": "My brother will draw a picture (   ) my brother has time tomorrow.",
+      "choices": [
+        "because",
+        "if",
+        "but",
+        "when"
+      ],
+      "answerIndex": 1,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_202",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は明日時間があれば、絵をかくだろう。",
+      "cloze": {
+        "text": "My brother will draw a picture [1] my brother has time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_203",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は明日時間があれば、絵をかくだろう。",
+      "order": {
+        "items": [
+          "My brother",
+          "will",
+          "draw",
+          "a picture",
+          "if",
+          "my brother",
+          "has time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "My brother will draw a picture if my brother has time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_204",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は明日時間があれば、絵をかくだろう。",
+      "choices": [
+        "My brother will draw a picture if my brother has time tomorrow.",
+        "My brother will draw a picture when my brother has time tomorrow.",
+        "My brother will draw a picture but my brother has time tomorrow.",
+        "My brother will draw a picture because my brother has time tomorrow."
+      ],
+      "answerIndex": 0,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_205",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちは明日時間があれば、本を読むだろう。）",
+      "sentence": "We will read a book (   ) we have time tomorrow.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_206",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちは明日時間があれば、本を読むだろう。）",
+      "sentence": "We will read a book (   ) we have time tomorrow.",
+      "choices": [
+        "but",
+        "because",
+        "if",
+        "when"
+      ],
+      "answerIndex": 2,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_207",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは明日時間があれば、本を読むだろう。",
+      "cloze": {
+        "text": "We will read a book [1] we have time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_208",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは明日時間があれば、本を読むだろう。",
+      "order": {
+        "items": [
+          "We",
+          "will",
+          "read",
+          "a book",
+          "if we",
+          "have",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "We will read a book if we have time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_209",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは明日時間があれば、本を読むだろう。",
+      "choices": [
+        "We will read a book because we have time tomorrow.",
+        "We will read a book but we have time tomorrow.",
+        "We will read a book when we have time tomorrow.",
+        "We will read a book if we have time tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_210",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはケーキを作りたかったが、できなかった。）",
+      "sentence": "We wanted to make a cake, (   ) we couldn't.",
+      "choices": [
+        "when",
+        "but"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_211",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはケーキを作りたかったが、できなかった。）",
+      "sentence": "We wanted to make a cake, (   ) we couldn't.",
+      "choices": [
+        "because",
+        "if",
+        "but",
+        "when"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_212",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはケーキを作りたかったが、できなかった。",
+      "cloze": {
+        "text": "We wanted to make a cake, [1] we couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_213",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはケーキを作りたかったが、できなかった。",
+      "order": {
+        "items": [
+          "We",
+          "wanted",
+          "to make",
+          "a cake,",
+          "but",
+          "we",
+          "couldn't"
+        ]
+      },
+      "explanation": "We wanted to make a cake, but we couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_214",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはケーキを作りたかったが、できなかった。",
+      "choices": [
+        "We wanted to make a cake, when we couldn't.",
+        "We wanted to make a cake, but we couldn't.",
+        "We wanted to make a cake, if we couldn't.",
+        "We wanted to make a cake, because we couldn't."
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_215",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私はいそがしかったので、本を読まなかった。）",
+      "sentence": "I didn't read a book (   ) I was busy.",
+      "choices": [
+        "when",
+        "because"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_216",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私はいそがしかったので、本を読まなかった。）",
+      "sentence": "I didn't read a book (   ) I was busy.",
+      "choices": [
+        "because",
+        "when",
+        "but",
+        "if"
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_217",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私はいそがしかったので、本を読まなかった。",
+      "cloze": {
+        "text": "I didn't read a book [1] I was busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_218",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私はいそがしかったので、本を読まなかった。",
+      "order": {
+        "items": [
+          "I didn't",
+          "read",
+          "a book",
+          "because",
+          "I",
+          "was",
+          "busy"
+        ]
+      },
+      "explanation": "I didn't read a book because I was busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_219",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私はいそがしかったので、本を読まなかった。",
+      "choices": [
+        "I didn't read a book if I was busy.",
+        "I didn't read a book when I was busy.",
+        "I didn't read a book but I was busy.",
+        "I didn't read a book because I was busy."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_220",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄は若いとき、よく皿を洗った。）",
+      "sentence": "My brother often washed the dishes (   ) my brother was young.",
+      "choices": [
+        "if",
+        "when"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_221",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄は若いとき、よく皿を洗った。）",
+      "sentence": "My brother often washed the dishes (   ) my brother was young.",
+      "choices": [
+        "because",
+        "if",
+        "when",
+        "but"
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_222",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は若いとき、よく皿を洗った。",
+      "cloze": {
+        "text": "My brother often washed the dishes [1] my brother was young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_223",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は若いとき、よく皿を洗った。",
+      "order": {
+        "items": [
+          "My brother",
+          "often",
+          "washed",
+          "the dishes",
+          "when",
+          "my brother",
+          "was",
+          "young"
+        ]
+      },
+      "explanation": "My brother often washed the dishes when my brother was young.　「〜とき」は when。",
+      "id": "english_gd_conj_224",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は若いとき、よく皿を洗った。",
+      "choices": [
+        "My brother often washed the dishes because my brother was young.",
+        "My brother often washed the dishes if my brother was young.",
+        "My brother often washed the dishes but my brother was young.",
+        "My brother often washed the dishes when my brother was young."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_225",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女は歌を歌うたかったが、できなかった。）",
+      "sentence": "She wanted to sing a song, (   ) she couldn't.",
+      "choices": [
+        "but",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_226",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女は歌を歌うたかったが、できなかった。）",
+      "sentence": "She wanted to sing a song, (   ) she couldn't.",
+      "choices": [
+        "if",
+        "because",
+        "when",
+        "but"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_227",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は歌を歌うたかったが、できなかった。",
+      "cloze": {
+        "text": "She wanted to sing a song, [1] she couldn't.",
+        "blanks": [
+          [
+            "but",
+            "But"
+          ]
+        ]
+      },
+      "explanation": "答え：but。「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_228",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は歌を歌うたかったが、できなかった。",
+      "order": {
+        "items": [
+          "She",
+          "wanted",
+          "to sing",
+          "a song,",
+          "but",
+          "she",
+          "couldn't"
+        ]
+      },
+      "explanation": "She wanted to sing a song, but she couldn't.　「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_229",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は歌を歌うたかったが、できなかった。",
+      "choices": [
+        "She wanted to sing a song, but she couldn't.",
+        "She wanted to sing a song, because she couldn't.",
+        "She wanted to sing a song, when she couldn't.",
+        "She wanted to sing a song, if she couldn't."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜だが、しかし」は but。前と反対の内容をつなぐ。",
+      "id": "english_gd_conj_230",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はいそがしかったので、英語を話さなかった。）",
+      "sentence": "She didn't speak English (   ) she was busy.",
+      "choices": [
+        "because",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_231",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はいそがしかったので、英語を話さなかった。）",
+      "sentence": "She didn't speak English (   ) she was busy.",
+      "choices": [
+        "if",
+        "but",
+        "when",
+        "because"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_232",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はいそがしかったので、英語を話さなかった。",
+      "cloze": {
+        "text": "She didn't speak English [1] she was busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_233",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はいそがしかったので、英語を話さなかった。",
+      "order": {
+        "items": [
+          "She",
+          "didn't",
+          "speak",
+          "English",
+          "because",
+          "she",
+          "was",
+          "busy"
+        ]
+      },
+      "explanation": "She didn't speak English because she was busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_234",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はいそがしかったので、英語を話さなかった。",
+      "choices": [
+        "She didn't speak English if she was busy.",
+        "She didn't speak English when she was busy.",
+        "She didn't speak English because she was busy.",
+        "She didn't speak English but she was busy."
+      ],
+      "answerIndex": 2,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_235",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンは若いとき、よく絵をかいた。）",
+      "sentence": "Tom and Ken often drew a picture (   ) Tom and Ken were young.",
+      "choices": [
+        "when",
+        "if"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_236",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンは若いとき、よく絵をかいた。）",
+      "sentence": "Tom and Ken often drew a picture (   ) Tom and Ken were young.",
+      "choices": [
+        "if",
+        "when",
+        "but",
+        "because"
+      ],
+      "answerIndex": 1,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_237",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは若いとき、よく絵をかいた。",
+      "cloze": {
+        "text": "Tom and Ken often drew a picture [1] Tom and Ken were young.",
+        "blanks": [
+          [
+            "when",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：when。「〜とき」は when。",
+      "id": "english_gd_conj_238",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは若いとき、よく絵をかいた。",
+      "order": {
+        "items": [
+          "Tom and Ken often",
+          "drew",
+          "a picture",
+          "when",
+          "Tom and",
+          "Ken were",
+          "young"
+        ]
+      },
+      "explanation": "Tom and Ken often drew a picture when Tom and Ken were young.　「〜とき」は when。",
+      "id": "english_gd_conj_239",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは若いとき、よく絵をかいた。",
+      "choices": [
+        "Tom and Ken often drew a picture when Tom and Ken were young.",
+        "Tom and Ken often drew a picture if Tom and Ken were young.",
+        "Tom and Ken often drew a picture because Tom and Ken were young.",
+        "Tom and Ken often drew a picture but Tom and Ken were young."
+      ],
+      "answerIndex": 0,
+      "explanation": "「〜とき」は when。",
+      "id": "english_gd_conj_240",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（あなたは明日時間があれば、絵をかくだろう。）",
+      "sentence": "You will draw a picture (   ) you have time tomorrow.",
+      "choices": [
+        "if",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_241",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（あなたは明日時間があれば、絵をかくだろう。）",
+      "sentence": "You will draw a picture (   ) you have time tomorrow.",
+      "choices": [
+        "but",
+        "when",
+        "if",
+        "because"
+      ],
+      "answerIndex": 2,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_242",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは明日時間があれば、絵をかくだろう。",
+      "cloze": {
+        "text": "You will draw a picture [1] you have time tomorrow.",
+        "blanks": [
+          [
+            "if",
+            "If"
+          ]
+        ]
+      },
+      "explanation": "答え：if。「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_243",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは明日時間があれば、絵をかくだろう。",
+      "order": {
+        "items": [
+          "You",
+          "will",
+          "draw",
+          "a picture",
+          "if you",
+          "have",
+          "time",
+          "tomorrow"
+        ]
+      },
+      "explanation": "You will draw a picture if you have time tomorrow.　「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_244",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは明日時間があれば、絵をかくだろう。",
+      "choices": [
+        "You will draw a picture but you have time tomorrow.",
+        "You will draw a picture because you have time tomorrow.",
+        "You will draw a picture when you have time tomorrow.",
+        "You will draw a picture if you have time tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "「もし〜なら」は if。if の中は未来のことでも現在形。",
+      "id": "english_gd_conj_245",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄はいそがしかったので、図書館に行かなかった。）",
+      "sentence": "My brother didn't go to the library (   ) my brother was busy.",
+      "choices": [
+        "because",
+        "when"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_246",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄はいそがしかったので、図書館に行かなかった。）",
+      "sentence": "My brother didn't go to the library (   ) my brother was busy.",
+      "choices": [
+        "if",
+        "but",
+        "when",
+        "because"
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_247",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄はいそがしかったので、図書館に行かなかった。",
+      "cloze": {
+        "text": "My brother didn't go to the library [1] my brother was busy.",
+        "blanks": [
+          [
+            "because",
+            "Because"
+          ]
+        ]
+      },
+      "explanation": "答え：because。「〜なので（理由）」は because。",
+      "id": "english_gd_conj_248",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はいそがしかったので、図書館に行かなかった。",
+      "order": {
+        "items": [
+          "My brother",
+          "didn't",
+          "go",
+          "to the",
+          "library",
+          "because",
+          "my brother",
+          "was busy"
+        ]
+      },
+      "explanation": "My brother didn't go to the library because my brother was busy.　「〜なので（理由）」は because。",
+      "id": "english_gd_conj_249",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はいそがしかったので、図書館に行かなかった。",
+      "choices": [
+        "My brother didn't go to the library but my brother was busy.",
+        "My brother didn't go to the library when my brother was busy.",
+        "My brother didn't go to the library if my brother was busy.",
+        "My brother didn't go to the library because my brother was busy."
+      ],
+      "answerIndex": 3,
+      "explanation": "「〜なので（理由）」は because。",
+      "id": "english_gd_conj_250",
+      "unit": "english.eng.grammar.conj.subordinate",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

@@ -1,0 +1,2763 @@
+{
+  "setId": "science_gd_earth_term",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "平均海水面を陸地まで延長して地球全体をおおうと考えた面",
+      "choices": [
+        "露点",
+        "地球型惑星",
+        "ストロマトライト",
+        "ジオイド"
+      ],
+      "answerIndex": 3,
+      "explanation": "ジオイド：平均海水面を陸地まで延長して地球全体をおおうと考えた面。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_001",
+      "unit": "science.earth.solid.shape.shape",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ジオイド」の説明として正しいものは？",
+      "choices": [
+        "初夏にオホーツク海気団と小笠原気団の間にできる停滞前線",
+        "北西太平洋で発達した熱帯低気圧のうち、最大風速が約17 m/s以上のもの",
+        "平均海水面を陸地まで延長して地球全体をおおうと考えた面",
+        "地震で最初に届くP波によるゆれ"
+      ],
+      "answerIndex": 2,
+      "explanation": "ジオイド：平均海水面を陸地まで延長して地球全体をおおうと考えた面。 ほかの選択肢は 梅雨前線、初期微動、台風 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_002",
+      "unit": "science.earth.solid.shape.shape",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "平均海水面を陸地まで延長して地球全体をおおうと考えた面",
+      "written": {
+        "modelAnswer": "ジオイド",
+        "rubric": [
+          {
+            "point": "「ジオイド」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ジオイド：平均海水面を陸地まで延長して地球全体をおおうと考えた面。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_003",
+      "unit": "science.earth.solid.shape.shape",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地殻とマントルの境界",
+      "choices": [
+        "地層累重の法則",
+        "モホロビチッチ不連続面",
+        "活断層",
+        "不整合"
+      ],
+      "answerIndex": 1,
+      "explanation": "モホロビチッチ不連続面：地殻とマントルの境界。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_004",
+      "unit": "science.earth.solid.shape.interior",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「モホロビチッチ不連続面」の説明として正しいものは？",
+      "choices": [
+        "北西太平洋で発達した熱帯低気圧のうち、最大風速が約17 m/s以上のもの",
+        "地殻とマントルの境界",
+        "大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき",
+        "中生代の代表的な示準化石となる頭足類"
+      ],
+      "answerIndex": 1,
+      "explanation": "モホロビチッチ不連続面：地殻とマントルの境界。 ほかの選択肢は 温室効果、アンモナイト、台風 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_005",
+      "unit": "science.earth.solid.shape.interior",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地殻とマントルの境界",
+      "written": {
+        "modelAnswer": "モホロビチッチ不連続面",
+        "rubric": [
+          {
+            "point": "「モホロビチッチ不連続面」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "モホロビチッチ不連続面：地殻とマントルの境界。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_006",
+      "unit": "science.earth.solid.shape.interior",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "主に液体の鉄からなる、地球の核の外側の部分",
+      "choices": [
+        "外核",
+        "震源",
+        "示相化石",
+        "温室効果"
+      ],
+      "answerIndex": 0,
+      "explanation": "外核：主に液体の鉄からなる、地球の核の外側の部分。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_007",
+      "unit": "science.earth.solid.shape.interior",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「外核」の説明として正しいものは？",
+      "choices": [
+        "地震の規模（放出されたエネルギー）を表す尺度",
+        "主に液体の鉄からなる、地球の核の外側の部分",
+        "大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき",
+        "太陽系を含む、約2000億個の恒星からなる銀河"
+      ],
+      "answerIndex": 1,
+      "explanation": "外核：主に液体の鉄からなる、地球の核の外側の部分。 ほかの選択肢は 銀河系、温室効果、マグニチュード の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_008",
+      "unit": "science.earth.solid.shape.interior",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "主に液体の鉄からなる、地球の核の外側の部分",
+      "written": {
+        "modelAnswer": "外核",
+        "rubric": [
+          {
+            "point": "「外核」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "外核：主に液体の鉄からなる、地球の核の外側の部分。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_009",
+      "unit": "science.earth.solid.shape.interior",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地球の表面をおおう、厚さ100 km程度のかたい岩盤",
+      "choices": [
+        "プレート",
+        "海嶺",
+        "梅雨前線",
+        "マグニチュード"
+      ],
+      "answerIndex": 0,
+      "explanation": "プレート：地球の表面をおおう、厚さ100 km程度のかたい岩盤。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_010",
+      "unit": "science.earth.solid.plate.plate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「プレート」の説明として正しいものは？",
+      "choices": [
+        "太陽の光球に見える、周囲より温度の低い暗い部分",
+        "地層の堆積が一時中断したことを示す上下の地層の関係",
+        "地球の公転によって恒星の見える方向が変わる角度の半分",
+        "地球の表面をおおう、厚さ100 km程度のかたい岩盤"
+      ],
+      "answerIndex": 3,
+      "explanation": "プレート：地球の表面をおおう、厚さ100 km程度のかたい岩盤。 ほかの選択肢は 不整合、黒点、年周視差 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_011",
+      "unit": "science.earth.solid.plate.plate",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地球の表面をおおう、厚さ100 km程度のかたい岩盤",
+      "written": {
+        "modelAnswer": "プレート",
+        "rubric": [
+          {
+            "point": "「プレート」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "プレート：地球の表面をおおう、厚さ100 km程度のかたい岩盤。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_012",
+      "unit": "science.earth.solid.plate.plate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "海洋プレートが沈み込む場所にできる深い溝",
+      "choices": [
+        "温暖前線",
+        "海溝",
+        "黒潮",
+        "マグニチュード"
+      ],
+      "answerIndex": 1,
+      "explanation": "海溝：海洋プレートが沈み込む場所にできる深い溝。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_013",
+      "unit": "science.earth.solid.plate.plate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「海溝」の説明として正しいものは？",
+      "choices": [
+        "北西太平洋で発達した熱帯低気圧のうち、最大風速が約17 m/s以上のもの",
+        "地震の規模（放出されたエネルギー）を表す尺度",
+        "海洋プレートが沈み込む場所にできる深い溝",
+        "大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき"
+      ],
+      "answerIndex": 2,
+      "explanation": "海溝：海洋プレートが沈み込む場所にできる深い溝。 ほかの選択肢は 温室効果、台風、マグニチュード の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_014",
+      "unit": "science.earth.solid.plate.plate",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "海洋プレートが沈み込む場所にできる深い溝",
+      "written": {
+        "modelAnswer": "海溝",
+        "rubric": [
+          {
+            "point": "「海溝」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "海溝：海洋プレートが沈み込む場所にできる深い溝。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_015",
+      "unit": "science.earth.solid.plate.plate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "プレートが生まれる、海底の大山脈",
+      "choices": [
+        "偏西風",
+        "造岩鉱物",
+        "震度",
+        "海嶺"
+      ],
+      "answerIndex": 3,
+      "explanation": "海嶺：プレートが生まれる、海底の大山脈。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_016",
+      "unit": "science.earth.solid.plate.plate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「海嶺」の説明として正しいものは？",
+      "choices": [
+        "東太平洋赤道域の海面水温が平年より高くなる現象",
+        "大規模な地殻変動によって山脈ができる運動",
+        "ウェゲナーが唱えた、大陸が移動するという説",
+        "プレートが生まれる、海底の大山脈"
+      ],
+      "answerIndex": 3,
+      "explanation": "海嶺：プレートが生まれる、海底の大山脈。 ほかの選択肢は 大陸移動説、エルニーニョ現象、造山運動 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_017",
+      "unit": "science.earth.solid.plate.plate",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "プレートが生まれる、海底の大山脈",
+      "written": {
+        "modelAnswer": "海嶺",
+        "rubric": [
+          {
+            "point": "「海嶺」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "海嶺：プレートが生まれる、海底の大山脈。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_018",
+      "unit": "science.earth.solid.plate.plate",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ウェゲナーが唱えた、大陸が移動するという説",
+      "choices": [
+        "活断層",
+        "対流圏",
+        "大陸移動説",
+        "原始太陽系円盤"
+      ],
+      "answerIndex": 2,
+      "explanation": "大陸移動説：ウェゲナーが唱えた、大陸が移動するという説。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_019",
+      "unit": "science.earth.solid.plate.history",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「大陸移動説」の説明として正しいものは？",
+      "choices": [
+        "地震の規模（放出されたエネルギー）を表す尺度",
+        "宇宙が高温・高密度の状態から始まったとする考え",
+        "ウェゲナーが唱えた、大陸が移動するという説",
+        "太陽系を含む、約2000億個の恒星からなる銀河"
+      ],
+      "answerIndex": 2,
+      "explanation": "大陸移動説：ウェゲナーが唱えた、大陸が移動するという説。 ほかの選択肢は ビッグバン、銀河系、マグニチュード の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_020",
+      "unit": "science.earth.solid.plate.history",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ウェゲナーが唱えた、大陸が移動するという説",
+      "written": {
+        "modelAnswer": "大陸移動説",
+        "rubric": [
+          {
+            "point": "「大陸移動説」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "大陸移動説：ウェゲナーが唱えた、大陸が移動するという説。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_021",
+      "unit": "science.earth.solid.plate.history",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "プレートの下から上昇するマントルによって火山ができる場所",
+      "choices": [
+        "マグマ",
+        "不整合",
+        "放射年代",
+        "ホットスポット"
+      ],
+      "answerIndex": 3,
+      "explanation": "ホットスポット：プレートの下から上昇するマントルによって火山ができる場所。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_022",
+      "unit": "science.earth.solid.plate.hotspot",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ホットスポット」の説明として正しいものは？",
+      "choices": [
+        "プレートの下から上昇するマントルによって火山ができる場所",
+        "シアノバクテリアがつくった層状の岩石",
+        "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石",
+        "中心部で水素の核融合を行っている恒星"
+      ],
+      "answerIndex": 0,
+      "explanation": "ホットスポット：プレートの下から上昇するマントルによって火山ができる場所。 ほかの選択肢は ストロマトライト、主系列星、深成岩 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_023",
+      "unit": "science.earth.solid.plate.hotspot",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "プレートの下から上昇するマントルによって火山ができる場所",
+      "written": {
+        "modelAnswer": "ホットスポット",
+        "rubric": [
+          {
+            "point": "「ホットスポット」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ホットスポット：プレートの下から上昇するマントルによって火山ができる場所。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_024",
+      "unit": "science.earth.solid.plate.hotspot",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地下で地震の岩盤の破壊が始まった点",
+      "choices": [
+        "偏西風",
+        "震源",
+        "対流圏",
+        "エルニーニョ現象"
+      ],
+      "answerIndex": 1,
+      "explanation": "震源：地下で地震の岩盤の破壊が始まった点。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_025",
+      "unit": "science.earth.solid.quake.mechanism",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「震源」の説明として正しいものは？",
+      "choices": [
+        "地球の表面をおおう、厚さ100 km程度のかたい岩盤",
+        "ある地点での地震のゆれの強さ",
+        "暖気が寒気の上をはい上がって進む前線",
+        "地下で地震の岩盤の破壊が始まった点"
+      ],
+      "answerIndex": 3,
+      "explanation": "震源：地下で地震の岩盤の破壊が始まった点。 ほかの選択肢は プレート、温暖前線、震度 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_026",
+      "unit": "science.earth.solid.quake.mechanism",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地下で地震の岩盤の破壊が始まった点",
+      "written": {
+        "modelAnswer": "震源",
+        "rubric": [
+          {
+            "point": "「震源」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "震源：地下で地震の岩盤の破壊が始まった点。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_027",
+      "unit": "science.earth.solid.quake.mechanism",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "最近の地質時代にくり返し活動し、今後も活動する可能性のある断層",
+      "choices": [
+        "活断層",
+        "黒潮",
+        "主系列星",
+        "アンモナイト"
+      ],
+      "answerIndex": 0,
+      "explanation": "活断層：最近の地質時代にくり返し活動し、今後も活動する可能性のある断層。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_028",
+      "unit": "science.earth.solid.quake.mechanism",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「活断層」の説明として正しいものは？",
+      "choices": [
+        "地球の表面をおおう、厚さ100 km程度のかたい岩盤",
+        "地層は下にあるものほど古いという法則",
+        "最近の地質時代にくり返し活動し、今後も活動する可能性のある断層",
+        "プレートが生まれる、海底の大山脈"
+      ],
+      "answerIndex": 2,
+      "explanation": "活断層：最近の地質時代にくり返し活動し、今後も活動する可能性のある断層。 ほかの選択肢は プレート、海嶺、地層累重の法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_029",
+      "unit": "science.earth.solid.quake.mechanism",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "最近の地質時代にくり返し活動し、今後も活動する可能性のある断層",
+      "written": {
+        "modelAnswer": "活断層",
+        "rubric": [
+          {
+            "point": "「活断層」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "活断層：最近の地質時代にくり返し活動し、今後も活動する可能性のある断層。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_030",
+      "unit": "science.earth.solid.quake.mechanism",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地震の規模（放出されたエネルギー）を表す尺度",
+      "choices": [
+        "海溝",
+        "対流圏",
+        "マグニチュード",
+        "付加体"
+      ],
+      "answerIndex": 2,
+      "explanation": "マグニチュード：地震の規模（放出されたエネルギー）を表す尺度。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_031",
+      "unit": "science.earth.solid.quake.scale",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「マグニチュード」の説明として正しいものは？",
+      "choices": [
+        "ウェゲナーが唱えた、大陸が移動するという説",
+        "地震の規模（放出されたエネルギー）を表す尺度",
+        "地表から高度約11 kmまでの、天気の変化が起こる大気の層",
+        "岩石をつくる鉱物"
+      ],
+      "answerIndex": 1,
+      "explanation": "マグニチュード：地震の規模（放出されたエネルギー）を表す尺度。 ほかの選択肢は 対流圏、大陸移動説、造岩鉱物 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_032",
+      "unit": "science.earth.solid.quake.scale",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地震の規模（放出されたエネルギー）を表す尺度",
+      "written": {
+        "modelAnswer": "マグニチュード",
+        "rubric": [
+          {
+            "point": "「マグニチュード」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "マグニチュード：地震の規模（放出されたエネルギー）を表す尺度。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_033",
+      "unit": "science.earth.solid.quake.scale",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "ある地点での地震のゆれの強さ",
+      "choices": [
+        "付加体",
+        "梅雨前線",
+        "マグマ",
+        "震度"
+      ],
+      "answerIndex": 3,
+      "explanation": "震度：ある地点での地震のゆれの強さ。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_034",
+      "unit": "science.earth.solid.quake.scale",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「震度」の説明として正しいものは？",
+      "choices": [
+        "ある地点での地震のゆれの強さ",
+        "地下で地震の岩盤の破壊が始まった点",
+        "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石",
+        "中生代の代表的な示準化石となる頭足類"
+      ],
+      "answerIndex": 0,
+      "explanation": "震度：ある地点での地震のゆれの強さ。 ほかの選択肢は 深成岩、アンモナイト、震源 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_035",
+      "unit": "science.earth.solid.quake.scale",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "ある地点での地震のゆれの強さ",
+      "written": {
+        "modelAnswer": "震度",
+        "rubric": [
+          {
+            "point": "「震度」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "震度：ある地点での地震のゆれの強さ。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_036",
+      "unit": "science.earth.solid.quake.scale",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地震で最初に届くP波によるゆれ",
+      "choices": [
+        "初期微動",
+        "海溝",
+        "示相化石",
+        "液状化"
+      ],
+      "answerIndex": 0,
+      "explanation": "初期微動：地震で最初に届くP波によるゆれ。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_037",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「初期微動」の説明として正しいものは？",
+      "choices": [
+        "地震で最初に届くP波によるゆれ",
+        "低緯度で東から西へふく風",
+        "堆積物が長い時間をかけて固まり、堆積岩になる作用",
+        "地層が堆積した時代を知る手がかりとなる化石"
+      ],
+      "answerIndex": 0,
+      "explanation": "初期微動：地震で最初に届くP波によるゆれ。 ほかの選択肢は 続成作用、示準化石、貿易風 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_038",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地震で最初に届くP波によるゆれ",
+      "written": {
+        "modelAnswer": "初期微動",
+        "rubric": [
+          {
+            "point": "「初期微動」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "初期微動：地震で最初に届くP波によるゆれ。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_039",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地震のゆれで砂の地盤が液体のようになる現象",
+      "choices": [
+        "台風",
+        "液状化",
+        "海溝",
+        "ビッグバン"
+      ],
+      "answerIndex": 1,
+      "explanation": "液状化：地震のゆれで砂の地盤が液体のようになる現象。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_040",
+      "unit": "science.earth.solid.quake.disaster",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「液状化」の説明として正しいものは？",
+      "choices": [
+        "宇宙が高温・高密度の状態から始まったとする考え",
+        "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石",
+        "地震のゆれで砂の地盤が液体のようになる現象",
+        "中心部で水素の核融合を行っている恒星"
+      ],
+      "answerIndex": 2,
+      "explanation": "液状化：地震のゆれで砂の地盤が液体のようになる現象。 ほかの選択肢は 深成岩、ビッグバン、主系列星 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_041",
+      "unit": "science.earth.solid.quake.disaster",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地震のゆれで砂の地盤が液体のようになる現象",
+      "written": {
+        "modelAnswer": "液状化",
+        "rubric": [
+          {
+            "point": "「液状化」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "液状化：地震のゆれで砂の地盤が液体のようになる現象。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_042",
+      "unit": "science.earth.solid.quake.disaster",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地下の岩石がとけてできた高温の物質",
+      "choices": [
+        "アンモナイト",
+        "銀河系",
+        "梅雨前線",
+        "マグマ"
+      ],
+      "answerIndex": 3,
+      "explanation": "マグマ：地下の岩石がとけてできた高温の物質。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_043",
+      "unit": "science.earth.solid.volcano.magma",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「マグマ」の説明として正しいものは？",
+      "choices": [
+        "地球の自転によって運動する物体にはたらく見かけの力（コリオリの力）",
+        "地下の岩石がとけてできた高温の物質",
+        "短い期間に多くの生物種が絶滅したできごと",
+        "大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき"
+      ],
+      "answerIndex": 1,
+      "explanation": "マグマ：地下の岩石がとけてできた高温の物質。 ほかの選択肢は 大量絶滅、転向力、温室効果 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_044",
+      "unit": "science.earth.solid.volcano.magma",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地下の岩石がとけてできた高温の物質",
+      "written": {
+        "modelAnswer": "マグマ",
+        "rubric": [
+          {
+            "point": "「マグマ」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "マグマ：地下の岩石がとけてできた高温の物質。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_045",
+      "unit": "science.earth.solid.volcano.magma",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "マグマが地表付近で急に冷えてできた、斑状組織の岩石",
+      "choices": [
+        "火山岩",
+        "モホロビチッチ不連続面",
+        "温暖前線",
+        "台風"
+      ],
+      "answerIndex": 0,
+      "explanation": "火山岩：マグマが地表付近で急に冷えてできた、斑状組織の岩石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_046",
+      "unit": "science.earth.solid.volcano.rock",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「火山岩」の説明として正しいものは？",
+      "choices": [
+        "マグマが地表付近で急に冷えてできた、斑状組織の岩石",
+        "太陽の光球に見える、周囲より温度の低い暗い部分",
+        "原始太陽のまわりにできた、ガスと塵の円盤",
+        "南極上空のオゾン量が極端に少なくなる現象"
+      ],
+      "answerIndex": 0,
+      "explanation": "火山岩：マグマが地表付近で急に冷えてできた、斑状組織の岩石。 ほかの選択肢は 原始太陽系円盤、オゾンホール、黒点 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_047",
+      "unit": "science.earth.solid.volcano.rock",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "マグマが地表付近で急に冷えてできた、斑状組織の岩石",
+      "written": {
+        "modelAnswer": "火山岩",
+        "rubric": [
+          {
+            "point": "「火山岩」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "火山岩：マグマが地表付近で急に冷えてできた、斑状組織の岩石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_048",
+      "unit": "science.earth.solid.volcano.rock",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石",
+      "choices": [
+        "貿易風",
+        "深成岩",
+        "オゾンホール",
+        "示準化石"
+      ],
+      "answerIndex": 1,
+      "explanation": "深成岩：マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_049",
+      "unit": "science.earth.solid.volcano.rock",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「深成岩」の説明として正しいものは？",
+      "choices": [
+        "最近の地質時代にくり返し活動し、今後も活動する可能性のある断層",
+        "放射性同位体の崩壊を利用して求めた岩石の年代",
+        "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石",
+        "主に水素やヘリウムからなり、大きくて密度の小さい惑星"
+      ],
+      "answerIndex": 2,
+      "explanation": "深成岩：マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石。 ほかの選択肢は 木星型惑星、放射年代、活断層 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_050",
+      "unit": "science.earth.solid.volcano.rock",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石",
+      "written": {
+        "modelAnswer": "深成岩",
+        "rubric": [
+          {
+            "point": "「深成岩」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "深成岩：マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_051",
+      "unit": "science.earth.solid.volcano.rock",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "岩石をつくる鉱物",
+      "choices": [
+        "地層累重の法則",
+        "造山運動",
+        "造岩鉱物",
+        "活断層"
+      ],
+      "answerIndex": 2,
+      "explanation": "造岩鉱物：岩石をつくる鉱物。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_052",
+      "unit": "science.earth.solid.volcano.mineral",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「造岩鉱物」の説明として正しいものは？",
+      "choices": [
+        "中心部で水素の核融合を行っている恒星",
+        "岩石をつくる鉱物",
+        "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石",
+        "恒星の表面温度と絶対等級の関係を示した図"
+      ],
+      "answerIndex": 1,
+      "explanation": "造岩鉱物：岩石をつくる鉱物。 ほかの選択肢は HR図、深成岩、主系列星 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_053",
+      "unit": "science.earth.solid.volcano.mineral",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "岩石をつくる鉱物",
+      "written": {
+        "modelAnswer": "造岩鉱物",
+        "rubric": [
+          {
+            "point": "「造岩鉱物」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "造岩鉱物：岩石をつくる鉱物。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_054",
+      "unit": "science.earth.solid.volcano.mineral",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "大規模な地殻変動によって山脈ができる運動",
+      "choices": [
+        "対流圏",
+        "造山運動",
+        "海嶺",
+        "海溝"
+      ],
+      "answerIndex": 1,
+      "explanation": "造山運動：大規模な地殻変動によって山脈ができる運動。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_055",
+      "unit": "science.earth.solid.deform.orogeny",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「造山運動」の説明として正しいものは？",
+      "choices": [
+        "太陽程度の質量の恒星が最後に残る、小さく高密度の天体",
+        "地球の公転によって恒星の見える方向が変わる角度の半分",
+        "大規模な地殻変動によって山脈ができる運動",
+        "地層が堆積した時代を知る手がかりとなる化石"
+      ],
+      "answerIndex": 2,
+      "explanation": "造山運動：大規模な地殻変動によって山脈ができる運動。 ほかの選択肢は 白色矮星、年周視差、示準化石 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_056",
+      "unit": "science.earth.solid.deform.orogeny",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "大規模な地殻変動によって山脈ができる運動",
+      "written": {
+        "modelAnswer": "造山運動",
+        "rubric": [
+          {
+            "point": "「造山運動」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "造山運動：大規模な地殻変動によって山脈ができる運動。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_057",
+      "unit": "science.earth.solid.deform.orogeny",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "既存の岩石が熱や圧力で別の岩石に変わったもの",
+      "choices": [
+        "原始太陽系円盤",
+        "プレート",
+        "変成岩",
+        "寒冷前線"
+      ],
+      "answerIndex": 2,
+      "explanation": "変成岩：既存の岩石が熱や圧力で別の岩石に変わったもの。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_058",
+      "unit": "science.earth.solid.deform.metamorphic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「変成岩」の説明として正しいものは？",
+      "choices": [
+        "宇宙が高温・高密度の状態から始まったとする考え",
+        "太陽の光球に見える、周囲より温度の低い暗い部分",
+        "シアノバクテリアがつくった層状の岩石",
+        "既存の岩石が熱や圧力で別の岩石に変わったもの"
+      ],
+      "answerIndex": 3,
+      "explanation": "変成岩：既存の岩石が熱や圧力で別の岩石に変わったもの。 ほかの選択肢は 黒点、ストロマトライト、ビッグバン の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_059",
+      "unit": "science.earth.solid.deform.metamorphic",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "既存の岩石が熱や圧力で別の岩石に変わったもの",
+      "written": {
+        "modelAnswer": "変成岩",
+        "rubric": [
+          {
+            "point": "「変成岩」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "変成岩：既存の岩石が熱や圧力で別の岩石に変わったもの。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_060",
+      "unit": "science.earth.solid.deform.metamorphic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地層は下にあるものほど古いという法則",
+      "choices": [
+        "寒冷前線",
+        "年周視差",
+        "ホットスポット",
+        "地層累重の法則"
+      ],
+      "answerIndex": 3,
+      "explanation": "地層累重の法則：地層は下にあるものほど古いという法則。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_061",
+      "unit": "science.earth.history.strata.stratum",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「地層累重の法則」の説明として正しいものは？",
+      "choices": [
+        "中生代の代表的な示準化石となる頭足類",
+        "堆積物が長い時間をかけて固まり、堆積岩になる作用",
+        "地層は下にあるものほど古いという法則",
+        "中心部で水素の核融合を行っている恒星"
+      ],
+      "answerIndex": 2,
+      "explanation": "地層累重の法則：地層は下にあるものほど古いという法則。 ほかの選択肢は 主系列星、続成作用、アンモナイト の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_062",
+      "unit": "science.earth.history.strata.stratum",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地層は下にあるものほど古いという法則",
+      "written": {
+        "modelAnswer": "地層累重の法則",
+        "rubric": [
+          {
+            "point": "「地層累重の法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "地層累重の法則：地層は下にあるものほど古いという法則。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_063",
+      "unit": "science.earth.history.strata.stratum",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地層の堆積が一時中断したことを示す上下の地層の関係",
+      "choices": [
+        "不整合",
+        "ホットスポット",
+        "HR図",
+        "モホロビチッチ不連続面"
+      ],
+      "answerIndex": 0,
+      "explanation": "不整合：地層の堆積が一時中断したことを示す上下の地層の関係。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_064",
+      "unit": "science.earth.history.strata.stratum",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「不整合」の説明として正しいものは？",
+      "choices": [
+        "地層の堆積が一時中断したことを示す上下の地層の関係",
+        "中生代の代表的な示準化石となる頭足類",
+        "初夏にオホーツク海気団と小笠原気団の間にできる停滞前線",
+        "プレートが生まれる、海底の大山脈"
+      ],
+      "answerIndex": 0,
+      "explanation": "不整合：地層の堆積が一時中断したことを示す上下の地層の関係。 ほかの選択肢は 梅雨前線、海嶺、アンモナイト の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_065",
+      "unit": "science.earth.history.strata.stratum",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地層の堆積が一時中断したことを示す上下の地層の関係",
+      "written": {
+        "modelAnswer": "不整合",
+        "rubric": [
+          {
+            "point": "「不整合」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "不整合：地層の堆積が一時中断したことを示す上下の地層の関係。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_066",
+      "unit": "science.earth.history.strata.stratum",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "堆積物が長い時間をかけて固まり、堆積岩になる作用",
+      "choices": [
+        "続成作用",
+        "マグマ",
+        "放射年代",
+        "変成岩"
+      ],
+      "answerIndex": 0,
+      "explanation": "続成作用：堆積物が長い時間をかけて固まり、堆積岩になる作用。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_067",
+      "unit": "science.earth.history.strata.sediment",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「続成作用」の説明として正しいものは？",
+      "choices": [
+        "堆積物が長い時間をかけて固まり、堆積岩になる作用",
+        "地下の岩石がとけてできた高温の物質",
+        "初夏にオホーツク海気団と小笠原気団の間にできる停滞前線",
+        "プレートが生まれる、海底の大山脈"
+      ],
+      "answerIndex": 0,
+      "explanation": "続成作用：堆積物が長い時間をかけて固まり、堆積岩になる作用。 ほかの選択肢は 海嶺、マグマ、梅雨前線 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_068",
+      "unit": "science.earth.history.strata.sediment",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "堆積物が長い時間をかけて固まり、堆積岩になる作用",
+      "written": {
+        "modelAnswer": "続成作用",
+        "rubric": [
+          {
+            "point": "「続成作用」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "続成作用：堆積物が長い時間をかけて固まり、堆積岩になる作用。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_069",
+      "unit": "science.earth.history.strata.sediment",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地層が堆積した時代を知る手がかりとなる化石",
+      "choices": [
+        "示準化石",
+        "マグマ",
+        "黒潮",
+        "ハッブル・ルメートルの法則"
+      ],
+      "answerIndex": 0,
+      "explanation": "示準化石：地層が堆積した時代を知る手がかりとなる化石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_070",
+      "unit": "science.earth.history.strata.fossil",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「示準化石」の説明として正しいものは？",
+      "choices": [
+        "地球の公転によって恒星の見える方向が変わる角度の半分",
+        "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石",
+        "プレートが生まれる、海底の大山脈",
+        "地層が堆積した時代を知る手がかりとなる化石"
+      ],
+      "answerIndex": 3,
+      "explanation": "示準化石：地層が堆積した時代を知る手がかりとなる化石。 ほかの選択肢は 年周視差、深成岩、海嶺 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_071",
+      "unit": "science.earth.history.strata.fossil",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地層が堆積した時代を知る手がかりとなる化石",
+      "written": {
+        "modelAnswer": "示準化石",
+        "rubric": [
+          {
+            "point": "「示準化石」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "示準化石：地層が堆積した時代を知る手がかりとなる化石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_072",
+      "unit": "science.earth.history.strata.fossil",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地層が堆積した当時の環境を知る手がかりとなる化石",
+      "choices": [
+        "ハッブル・ルメートルの法則",
+        "示相化石",
+        "対流圏",
+        "木星型惑星"
+      ],
+      "answerIndex": 1,
+      "explanation": "示相化石：地層が堆積した当時の環境を知る手がかりとなる化石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_073",
+      "unit": "science.earth.history.strata.fossil",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「示相化石」の説明として正しいものは？",
+      "choices": [
+        "地震のゆれで砂の地盤が液体のようになる現象",
+        "マグマが地表付近で急に冷えてできた、斑状組織の岩石",
+        "空気中の水蒸気が凝結しはじめる温度",
+        "地層が堆積した当時の環境を知る手がかりとなる化石"
+      ],
+      "answerIndex": 3,
+      "explanation": "示相化石：地層が堆積した当時の環境を知る手がかりとなる化石。 ほかの選択肢は 露点、液状化、火山岩 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_074",
+      "unit": "science.earth.history.strata.fossil",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地層が堆積した当時の環境を知る手がかりとなる化石",
+      "written": {
+        "modelAnswer": "示相化石",
+        "rubric": [
+          {
+            "point": "「示相化石」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "示相化石：地層が堆積した当時の環境を知る手がかりとなる化石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_075",
+      "unit": "science.earth.history.strata.fossil",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "放射性同位体の崩壊を利用して求めた岩石の年代",
+      "choices": [
+        "偏西風",
+        "放射年代",
+        "不整合",
+        "深成岩"
+      ],
+      "answerIndex": 1,
+      "explanation": "放射年代：放射性同位体の崩壊を利用して求めた岩石の年代。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_076",
+      "unit": "science.earth.history.strata.age",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「放射年代」の説明として正しいものは？",
+      "choices": [
+        "対流圏の上にあり、オゾン層を含む大気の層",
+        "大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき",
+        "放射性同位体の崩壊を利用して求めた岩石の年代",
+        "地球の公転によって恒星の見える方向が変わる角度の半分"
+      ],
+      "answerIndex": 2,
+      "explanation": "放射年代：放射性同位体の崩壊を利用して求めた岩石の年代。 ほかの選択肢は 年周視差、温室効果、成層圏 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_077",
+      "unit": "science.earth.history.strata.age",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "放射性同位体の崩壊を利用して求めた岩石の年代",
+      "written": {
+        "modelAnswer": "放射年代",
+        "rubric": [
+          {
+            "point": "「放射年代」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "放射年代：放射性同位体の崩壊を利用して求めた岩石の年代。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_078",
+      "unit": "science.earth.history.strata.age",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "シアノバクテリアがつくった層状の岩石",
+      "choices": [
+        "プレート",
+        "ストロマトライト",
+        "年周視差",
+        "ハッブル・ルメートルの法則"
+      ],
+      "answerIndex": 1,
+      "explanation": "ストロマトライト：シアノバクテリアがつくった層状の岩石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_079",
+      "unit": "science.earth.history.life.early",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ストロマトライト」の説明として正しいものは？",
+      "choices": [
+        "大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき",
+        "原始太陽のまわりにできた、ガスと塵の円盤",
+        "日本の太平洋側を北上する暖流",
+        "シアノバクテリアがつくった層状の岩石"
+      ],
+      "answerIndex": 3,
+      "explanation": "ストロマトライト：シアノバクテリアがつくった層状の岩石。 ほかの選択肢は 温室効果、黒潮、原始太陽系円盤 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_080",
+      "unit": "science.earth.history.life.early",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "シアノバクテリアがつくった層状の岩石",
+      "written": {
+        "modelAnswer": "ストロマトライト",
+        "rubric": [
+          {
+            "point": "「ストロマトライト」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ストロマトライト：シアノバクテリアがつくった層状の岩石。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_081",
+      "unit": "science.earth.history.life.early",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "古生代のはじめに多様な動物が急に出現したこと",
+      "choices": [
+        "ホットスポット",
+        "温室効果",
+        "カンブリア紀の爆発",
+        "露点"
+      ],
+      "answerIndex": 2,
+      "explanation": "カンブリア紀の爆発：古生代のはじめに多様な動物が急に出現したこと。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_082",
+      "unit": "science.earth.history.life.paleozoic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「カンブリア紀の爆発」の説明として正しいものは？",
+      "choices": [
+        "太陽の光球に見える、周囲より温度の低い暗い部分",
+        "遠い銀河ほど速い速さで遠ざかっているという法則",
+        "古生代のはじめに多様な動物が急に出現したこと",
+        "空気中の水蒸気が凝結しはじめる温度"
+      ],
+      "answerIndex": 2,
+      "explanation": "カンブリア紀の爆発：古生代のはじめに多様な動物が急に出現したこと。 ほかの選択肢は 黒点、ハッブル・ルメートルの法則、露点 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_083",
+      "unit": "science.earth.history.life.paleozoic",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "古生代のはじめに多様な動物が急に出現したこと",
+      "written": {
+        "modelAnswer": "カンブリア紀の爆発",
+        "rubric": [
+          {
+            "point": "「カンブリア紀の爆発」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "カンブリア紀の爆発：古生代のはじめに多様な動物が急に出現したこと。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_084",
+      "unit": "science.earth.history.life.paleozoic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "中生代の代表的な示準化石となる頭足類",
+      "choices": [
+        "不整合",
+        "アンモナイト",
+        "黒点",
+        "震源"
+      ],
+      "answerIndex": 1,
+      "explanation": "アンモナイト：中生代の代表的な示準化石となる頭足類。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_085",
+      "unit": "science.earth.history.life.mesozoic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「アンモナイト」の説明として正しいものは？",
+      "choices": [
+        "既存の岩石が熱や圧力で別の岩石に変わったもの",
+        "中生代の代表的な示準化石となる頭足類",
+        "地下で地震の岩盤の破壊が始まった点",
+        "放射性同位体の崩壊を利用して求めた岩石の年代"
+      ],
+      "answerIndex": 1,
+      "explanation": "アンモナイト：中生代の代表的な示準化石となる頭足類。 ほかの選択肢は 震源、放射年代、変成岩 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_086",
+      "unit": "science.earth.history.life.mesozoic",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "中生代の代表的な示準化石となる頭足類",
+      "written": {
+        "modelAnswer": "アンモナイト",
+        "rubric": [
+          {
+            "point": "「アンモナイト」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "アンモナイト：中生代の代表的な示準化石となる頭足類。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_087",
+      "unit": "science.earth.history.life.mesozoic",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "短い期間に多くの生物種が絶滅したできごと",
+      "choices": [
+        "活断層",
+        "火山岩",
+        "大量絶滅",
+        "偏西風"
+      ],
+      "answerIndex": 2,
+      "explanation": "大量絶滅：短い期間に多くの生物種が絶滅したできごと。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_088",
+      "unit": "science.earth.history.life.extinction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「大量絶滅」の説明として正しいものは？",
+      "choices": [
+        "地下で地震の岩盤の破壊が始まった点",
+        "対流圏の上にあり、オゾン層を含む大気の層",
+        "短い期間に多くの生物種が絶滅したできごと",
+        "初夏にオホーツク海気団と小笠原気団の間にできる停滞前線"
+      ],
+      "answerIndex": 2,
+      "explanation": "大量絶滅：短い期間に多くの生物種が絶滅したできごと。 ほかの選択肢は 梅雨前線、震源、成層圏 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_089",
+      "unit": "science.earth.history.life.extinction",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "短い期間に多くの生物種が絶滅したできごと",
+      "written": {
+        "modelAnswer": "大量絶滅",
+        "rubric": [
+          {
+            "point": "「大量絶滅」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "大量絶滅：短い期間に多くの生物種が絶滅したできごと。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_090",
+      "unit": "science.earth.history.life.extinction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "海洋プレートの沈み込みで、海溝で陸側にはぎ取られて付け加わった地質体",
+      "choices": [
+        "震源",
+        "付加体",
+        "木星型惑星",
+        "台風"
+      ],
+      "answerIndex": 1,
+      "explanation": "付加体：海洋プレートの沈み込みで、海溝で陸側にはぎ取られて付け加わった地質体。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_091",
+      "unit": "science.earth.history.life.japan",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「付加体」の説明として正しいものは？",
+      "choices": [
+        "海洋プレートの沈み込みで、海溝で陸側にはぎ取られて付け加わった地質体",
+        "堆積物が長い時間をかけて固まり、堆積岩になる作用",
+        "地層の堆積が一時中断したことを示す上下の地層の関係",
+        "地震で最初に届くP波によるゆれ"
+      ],
+      "answerIndex": 0,
+      "explanation": "付加体：海洋プレートの沈み込みで、海溝で陸側にはぎ取られて付け加わった地質体。 ほかの選択肢は 初期微動、続成作用、不整合 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_092",
+      "unit": "science.earth.history.life.japan",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "海洋プレートの沈み込みで、海溝で陸側にはぎ取られて付け加わった地質体",
+      "written": {
+        "modelAnswer": "付加体",
+        "rubric": [
+          {
+            "point": "「付加体」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "付加体：海洋プレートの沈み込みで、海溝で陸側にはぎ取られて付け加わった地質体。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_093",
+      "unit": "science.earth.history.life.japan",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地表から高度約11 kmまでの、天気の変化が起こる大気の層",
+      "choices": [
+        "銀河系",
+        "エルニーニョ現象",
+        "深成岩",
+        "対流圏"
+      ],
+      "answerIndex": 3,
+      "explanation": "対流圏：地表から高度約11 kmまでの、天気の変化が起こる大気の層。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_094",
+      "unit": "science.earth.atmos.structure.layer",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「対流圏」の説明として正しいものは？",
+      "choices": [
+        "地下の岩石がとけてできた高温の物質",
+        "岩石をつくる鉱物",
+        "暖気が寒気の上をはい上がって進む前線",
+        "地表から高度約11 kmまでの、天気の変化が起こる大気の層"
+      ],
+      "answerIndex": 3,
+      "explanation": "対流圏：地表から高度約11 kmまでの、天気の変化が起こる大気の層。 ほかの選択肢は 造岩鉱物、マグマ、温暖前線 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_095",
+      "unit": "science.earth.atmos.structure.layer",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地表から高度約11 kmまでの、天気の変化が起こる大気の層",
+      "written": {
+        "modelAnswer": "対流圏",
+        "rubric": [
+          {
+            "point": "「対流圏」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "対流圏：地表から高度約11 kmまでの、天気の変化が起こる大気の層。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_096",
+      "unit": "science.earth.atmos.structure.layer",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "対流圏の上にあり、オゾン層を含む大気の層",
+      "choices": [
+        "成層圏",
+        "活断層",
+        "震源",
+        "地層累重の法則"
+      ],
+      "answerIndex": 0,
+      "explanation": "成層圏：対流圏の上にあり、オゾン層を含む大気の層。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_097",
+      "unit": "science.earth.atmos.structure.layer",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「成層圏」の説明として正しいものは？",
+      "choices": [
+        "地層は下にあるものほど古いという法則",
+        "太陽系を含む、約2000億個の恒星からなる銀河",
+        "東太平洋赤道域の海面水温が平年より高くなる現象",
+        "対流圏の上にあり、オゾン層を含む大気の層"
+      ],
+      "answerIndex": 3,
+      "explanation": "成層圏：対流圏の上にあり、オゾン層を含む大気の層。 ほかの選択肢は 地層累重の法則、銀河系、エルニーニョ現象 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_098",
+      "unit": "science.earth.atmos.structure.layer",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "対流圏の上にあり、オゾン層を含む大気の層",
+      "written": {
+        "modelAnswer": "成層圏",
+        "rubric": [
+          {
+            "point": "「成層圏」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "成層圏：対流圏の上にあり、オゾン層を含む大気の層。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_099",
+      "unit": "science.earth.atmos.structure.layer",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき",
+      "choices": [
+        "温室効果",
+        "黒点",
+        "大陸移動説",
+        "アンモナイト"
+      ],
+      "answerIndex": 0,
+      "explanation": "温室効果：大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_100",
+      "unit": "science.earth.atmos.structure.radiation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「温室効果」の説明として正しいものは？",
+      "choices": [
+        "大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき",
+        "海洋プレートの沈み込みで、海溝で陸側にはぎ取られて付け加わった地質体",
+        "地層が堆積した時代を知る手がかりとなる化石",
+        "地下で地震の岩盤の破壊が始まった点"
+      ],
+      "answerIndex": 0,
+      "explanation": "温室効果：大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき。 ほかの選択肢は 付加体、示準化石、震源 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_101",
+      "unit": "science.earth.atmos.structure.radiation",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき",
+      "written": {
+        "modelAnswer": "温室効果",
+        "rubric": [
+          {
+            "point": "「温室効果」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "温室効果：大気中の気体が地表からの赤外線を吸収し、地表をあたためるはたらき。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_102",
+      "unit": "science.earth.atmos.structure.radiation",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "空気中の水蒸気が凝結しはじめる温度",
+      "choices": [
+        "主系列星",
+        "HR図",
+        "露点",
+        "成層圏"
+      ],
+      "answerIndex": 2,
+      "explanation": "露点：空気中の水蒸気が凝結しはじめる温度。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_103",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「露点」の説明として正しいものは？",
+      "choices": [
+        "空気中の水蒸気が凝結しはじめる温度",
+        "地震のゆれで砂の地盤が液体のようになる現象",
+        "日本の太平洋側を北上する暖流",
+        "東太平洋赤道域の海面水温が平年より高くなる現象"
+      ],
+      "answerIndex": 0,
+      "explanation": "露点：空気中の水蒸気が凝結しはじめる温度。 ほかの選択肢は エルニーニョ現象、液状化、黒潮 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_104",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "空気中の水蒸気が凝結しはじめる温度",
+      "written": {
+        "modelAnswer": "露点",
+        "rubric": [
+          {
+            "point": "「露点」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "露点：空気中の水蒸気が凝結しはじめる温度。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_105",
+      "unit": "science.earth.atmos.structure.water",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "中緯度の上空を西から東へふく風",
+      "choices": [
+        "偏西風",
+        "造岩鉱物",
+        "不整合",
+        "木星型惑星"
+      ],
+      "answerIndex": 0,
+      "explanation": "偏西風：中緯度の上空を西から東へふく風。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_106",
+      "unit": "science.earth.atmos.circulation.atmos",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "中緯度の上空を西から東へふく風",
+      "written": {
+        "modelAnswer": "偏西風",
+        "rubric": [
+          {
+            "point": "「偏西風」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "偏西風：中緯度の上空を西から東へふく風。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_108",
+      "unit": "science.earth.atmos.circulation.atmos",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "低緯度で東から西へふく風",
+      "choices": [
+        "ストロマトライト",
+        "火山岩",
+        "貿易風",
+        "黒潮"
+      ],
+      "answerIndex": 2,
+      "explanation": "貿易風：低緯度で東から西へふく風。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_109",
+      "unit": "science.earth.atmos.circulation.atmos",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "低緯度で東から西へふく風",
+      "written": {
+        "modelAnswer": "貿易風",
+        "rubric": [
+          {
+            "point": "「貿易風」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "貿易風：低緯度で東から西へふく風。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_111",
+      "unit": "science.earth.atmos.circulation.atmos",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "日本の太平洋側を北上する暖流",
+      "choices": [
+        "カンブリア紀の爆発",
+        "黒潮",
+        "成層圏",
+        "偏西風"
+      ],
+      "answerIndex": 1,
+      "explanation": "黒潮：日本の太平洋側を北上する暖流。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_112",
+      "unit": "science.earth.atmos.circulation.ocean",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「黒潮」の説明として正しいものは？",
+      "choices": [
+        "海洋プレートが沈み込む場所にできる深い溝",
+        "太陽の光球に見える、周囲より温度の低い暗い部分",
+        "日本の太平洋側を北上する暖流",
+        "シアノバクテリアがつくった層状の岩石"
+      ],
+      "answerIndex": 2,
+      "explanation": "黒潮：日本の太平洋側を北上する暖流。 ほかの選択肢は 黒点、ストロマトライト、海溝 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_113",
+      "unit": "science.earth.atmos.circulation.ocean",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "日本の太平洋側を北上する暖流",
+      "written": {
+        "modelAnswer": "黒潮",
+        "rubric": [
+          {
+            "point": "「黒潮」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "黒潮：日本の太平洋側を北上する暖流。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_114",
+      "unit": "science.earth.atmos.circulation.ocean",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "東太平洋赤道域の海面水温が平年より高くなる現象",
+      "choices": [
+        "白色矮星",
+        "エルニーニョ現象",
+        "対流圏",
+        "転向力"
+      ],
+      "answerIndex": 1,
+      "explanation": "エルニーニョ現象：東太平洋赤道域の海面水温が平年より高くなる現象。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_115",
+      "unit": "science.earth.atmos.circulation.interaction",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "東太平洋赤道域の海面水温が平年より高くなる現象",
+      "written": {
+        "modelAnswer": "エルニーニョ現象",
+        "rubric": [
+          {
+            "point": "「エルニーニョ現象」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "エルニーニョ現象：東太平洋赤道域の海面水温が平年より高くなる現象。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_117",
+      "unit": "science.earth.atmos.circulation.interaction",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地球の自転によって運動する物体にはたらく見かけの力（コリオリの力）",
+      "choices": [
+        "ビッグバン",
+        "ホットスポット",
+        "転向力",
+        "カンブリア紀の爆発"
+      ],
+      "answerIndex": 2,
+      "explanation": "転向力：地球の自転によって運動する物体にはたらく見かけの力（コリオリの力）。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_118",
+      "unit": "science.earth.atmos.weather.wind",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「転向力」の説明として正しいものは？",
+      "choices": [
+        "太陽程度の質量の恒星が最後に残る、小さく高密度の天体",
+        "太陽の光球に見える、周囲より温度の低い暗い部分",
+        "既存の岩石が熱や圧力で別の岩石に変わったもの",
+        "地球の自転によって運動する物体にはたらく見かけの力（コリオリの力）"
+      ],
+      "answerIndex": 3,
+      "explanation": "転向力：地球の自転によって運動する物体にはたらく見かけの力（コリオリの力）。 ほかの選択肢は 変成岩、白色矮星、黒点 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_119",
+      "unit": "science.earth.atmos.weather.wind",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地球の自転によって運動する物体にはたらく見かけの力（コリオリの力）",
+      "written": {
+        "modelAnswer": "転向力",
+        "rubric": [
+          {
+            "point": "「転向力」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "転向力：地球の自転によって運動する物体にはたらく見かけの力（コリオリの力）。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_120",
+      "unit": "science.earth.atmos.weather.wind",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "寒気が暖気の下にもぐり込んで進む前線",
+      "choices": [
+        "オゾンホール",
+        "カンブリア紀の爆発",
+        "寒冷前線",
+        "示相化石"
+      ],
+      "answerIndex": 2,
+      "explanation": "寒冷前線：寒気が暖気の下にもぐり込んで進む前線。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_121",
+      "unit": "science.earth.atmos.weather.front",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「寒冷前線」の説明として正しいものは？",
+      "choices": [
+        "太陽の光球に見える、周囲より温度の低い暗い部分",
+        "寒気が暖気の下にもぐり込んで進む前線",
+        "南極上空のオゾン量が極端に少なくなる現象",
+        "低緯度で東から西へふく風"
+      ],
+      "answerIndex": 1,
+      "explanation": "寒冷前線：寒気が暖気の下にもぐり込んで進む前線。 ほかの選択肢は オゾンホール、貿易風、黒点 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_122",
+      "unit": "science.earth.atmos.weather.front",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "寒気が暖気の下にもぐり込んで進む前線",
+      "written": {
+        "modelAnswer": "寒冷前線",
+        "rubric": [
+          {
+            "point": "「寒冷前線」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "寒冷前線：寒気が暖気の下にもぐり込んで進む前線。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_123",
+      "unit": "science.earth.atmos.weather.front",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "暖気が寒気の上をはい上がって進む前線",
+      "choices": [
+        "温暖前線",
+        "マグマ",
+        "深成岩",
+        "プレート"
+      ],
+      "answerIndex": 0,
+      "explanation": "温暖前線：暖気が寒気の上をはい上がって進む前線。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_124",
+      "unit": "science.earth.atmos.weather.front",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「温暖前線」の説明として正しいものは？",
+      "choices": [
+        "地震で最初に届くP波によるゆれ",
+        "地層が堆積した当時の環境を知る手がかりとなる化石",
+        "暖気が寒気の上をはい上がって進む前線",
+        "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石"
+      ],
+      "answerIndex": 2,
+      "explanation": "温暖前線：暖気が寒気の上をはい上がって進む前線。 ほかの選択肢は 深成岩、初期微動、示相化石 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_125",
+      "unit": "science.earth.atmos.weather.front",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "暖気が寒気の上をはい上がって進む前線",
+      "written": {
+        "modelAnswer": "温暖前線",
+        "rubric": [
+          {
+            "point": "「温暖前線」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "温暖前線：暖気が寒気の上をはい上がって進む前線。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_126",
+      "unit": "science.earth.atmos.weather.front",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "北西太平洋で発達した熱帯低気圧のうち、最大風速が約17 m/s以上のもの",
+      "choices": [
+        "外核",
+        "地球型惑星",
+        "台風",
+        "続成作用"
+      ],
+      "answerIndex": 2,
+      "explanation": "台風：北西太平洋で発達した熱帯低気圧のうち、最大風速が約17 m/s以上のもの。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_127",
+      "unit": "science.earth.atmos.weather.typhoon",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「台風」の説明として正しいものは？",
+      "choices": [
+        "北西太平洋で発達した熱帯低気圧のうち、最大風速が約17 m/s以上のもの",
+        "寒気が暖気の下にもぐり込んで進む前線",
+        "地球の自転によって運動する物体にはたらく見かけの力（コリオリの力）",
+        "宇宙が高温・高密度の状態から始まったとする考え"
+      ],
+      "answerIndex": 0,
+      "explanation": "台風：北西太平洋で発達した熱帯低気圧のうち、最大風速が約17 m/s以上のもの。 ほかの選択肢は ビッグバン、寒冷前線、転向力 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_128",
+      "unit": "science.earth.atmos.weather.typhoon",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "北西太平洋で発達した熱帯低気圧のうち、最大風速が約17 m/s以上のもの",
+      "written": {
+        "modelAnswer": "台風",
+        "rubric": [
+          {
+            "point": "「台風」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "台風：北西太平洋で発達した熱帯低気圧のうち、最大風速が約17 m/s以上のもの。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_129",
+      "unit": "science.earth.atmos.weather.typhoon",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "初夏にオホーツク海気団と小笠原気団の間にできる停滞前線",
+      "choices": [
+        "梅雨前線",
+        "ホットスポット",
+        "ビッグバン",
+        "銀河系"
+      ],
+      "answerIndex": 0,
+      "explanation": "梅雨前線：初夏にオホーツク海気団と小笠原気団の間にできる停滞前線。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_130",
+      "unit": "science.earth.atmos.weather.japan",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「梅雨前線」の説明として正しいものは？",
+      "choices": [
+        "暖気が寒気の上をはい上がって進む前線",
+        "地震の規模（放出されたエネルギー）を表す尺度",
+        "地球の公転によって恒星の見える方向が変わる角度の半分",
+        "初夏にオホーツク海気団と小笠原気団の間にできる停滞前線"
+      ],
+      "answerIndex": 3,
+      "explanation": "梅雨前線：初夏にオホーツク海気団と小笠原気団の間にできる停滞前線。 ほかの選択肢は 年周視差、温暖前線、マグニチュード の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_131",
+      "unit": "science.earth.atmos.weather.japan",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "初夏にオホーツク海気団と小笠原気団の間にできる停滞前線",
+      "written": {
+        "modelAnswer": "梅雨前線",
+        "rubric": [
+          {
+            "point": "「梅雨前線」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "梅雨前線：初夏にオホーツク海気団と小笠原気団の間にできる停滞前線。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_132",
+      "unit": "science.earth.atmos.weather.japan",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "南極上空のオゾン量が極端に少なくなる現象",
+      "choices": [
+        "オゾンホール",
+        "震度",
+        "貿易風",
+        "マグマ"
+      ],
+      "answerIndex": 0,
+      "explanation": "オゾンホール：南極上空のオゾン量が極端に少なくなる現象。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_133",
+      "unit": "science.earth.atmos.environment.ozone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「オゾンホール」の説明として正しいものは？",
+      "choices": [
+        "地球の公転によって恒星の見える方向が変わる角度の半分",
+        "大規模な地殻変動によって山脈ができる運動",
+        "海洋プレートの沈み込みで、海溝で陸側にはぎ取られて付け加わった地質体",
+        "南極上空のオゾン量が極端に少なくなる現象"
+      ],
+      "answerIndex": 3,
+      "explanation": "オゾンホール：南極上空のオゾン量が極端に少なくなる現象。 ほかの選択肢は 付加体、造山運動、年周視差 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_134",
+      "unit": "science.earth.atmos.environment.ozone",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "南極上空のオゾン量が極端に少なくなる現象",
+      "written": {
+        "modelAnswer": "オゾンホール",
+        "rubric": [
+          {
+            "point": "「オゾンホール」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "オゾンホール：南極上空のオゾン量が極端に少なくなる現象。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_135",
+      "unit": "science.earth.atmos.environment.ozone",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "太陽の光球に見える、周囲より温度の低い暗い部分",
+      "choices": [
+        "白色矮星",
+        "転向力",
+        "黒点",
+        "ストロマトライト"
+      ],
+      "answerIndex": 2,
+      "explanation": "黒点：太陽の光球に見える、周囲より温度の低い暗い部分。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_136",
+      "unit": "science.earth.space.solar.sun",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「黒点」の説明として正しいものは？",
+      "choices": [
+        "太陽の光球に見える、周囲より温度の低い暗い部分",
+        "対流圏の上にあり、オゾン層を含む大気の層",
+        "地下で地震の岩盤の破壊が始まった点",
+        "南極上空のオゾン量が極端に少なくなる現象"
+      ],
+      "answerIndex": 0,
+      "explanation": "黒点：太陽の光球に見える、周囲より温度の低い暗い部分。 ほかの選択肢は 震源、オゾンホール、成層圏 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_137",
+      "unit": "science.earth.space.solar.sun",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "太陽の光球に見える、周囲より温度の低い暗い部分",
+      "written": {
+        "modelAnswer": "黒点",
+        "rubric": [
+          {
+            "point": "「黒点」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "黒点：太陽の光球に見える、周囲より温度の低い暗い部分。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_138",
+      "unit": "science.earth.space.solar.sun",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "岩石と金属からなり、密度の大きい惑星",
+      "choices": [
+        "地球型惑星",
+        "成層圏",
+        "木星型惑星",
+        "火山岩"
+      ],
+      "answerIndex": 0,
+      "explanation": "地球型惑星：岩石と金属からなり、密度の大きい惑星。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_139",
+      "unit": "science.earth.space.solar.planet",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「地球型惑星」の説明として正しいものは？",
+      "choices": [
+        "岩石と金属からなり、密度の大きい惑星",
+        "プレートが生まれる、海底の大山脈",
+        "古生代のはじめに多様な動物が急に出現したこと",
+        "原始太陽のまわりにできた、ガスと塵の円盤"
+      ],
+      "answerIndex": 0,
+      "explanation": "地球型惑星：岩石と金属からなり、密度の大きい惑星。 ほかの選択肢は カンブリア紀の爆発、原始太陽系円盤、海嶺 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_140",
+      "unit": "science.earth.space.solar.planet",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "岩石と金属からなり、密度の大きい惑星",
+      "written": {
+        "modelAnswer": "地球型惑星",
+        "rubric": [
+          {
+            "point": "「地球型惑星」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "地球型惑星：岩石と金属からなり、密度の大きい惑星。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_141",
+      "unit": "science.earth.space.solar.planet",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "主に水素やヘリウムからなり、大きくて密度の小さい惑星",
+      "choices": [
+        "木星型惑星",
+        "造山運動",
+        "マグマ",
+        "年周視差"
+      ],
+      "answerIndex": 0,
+      "explanation": "木星型惑星：主に水素やヘリウムからなり、大きくて密度の小さい惑星。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_142",
+      "unit": "science.earth.space.solar.planet",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「木星型惑星」の説明として正しいものは？",
+      "choices": [
+        "地下の岩石がとけてできた高温の物質",
+        "放射性同位体の崩壊を利用して求めた岩石の年代",
+        "主に水素やヘリウムからなり、大きくて密度の小さい惑星",
+        "太陽程度の質量の恒星が最後に残る、小さく高密度の天体"
+      ],
+      "answerIndex": 2,
+      "explanation": "木星型惑星：主に水素やヘリウムからなり、大きくて密度の小さい惑星。 ほかの選択肢は 白色矮星、放射年代、マグマ の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_143",
+      "unit": "science.earth.space.solar.planet",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "主に水素やヘリウムからなり、大きくて密度の小さい惑星",
+      "written": {
+        "modelAnswer": "木星型惑星",
+        "rubric": [
+          {
+            "point": "「木星型惑星」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "木星型惑星：主に水素やヘリウムからなり、大きくて密度の小さい惑星。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_144",
+      "unit": "science.earth.space.solar.planet",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "原始太陽のまわりにできた、ガスと塵の円盤",
+      "choices": [
+        "転向力",
+        "原始太陽系円盤",
+        "HR図",
+        "示相化石"
+      ],
+      "answerIndex": 1,
+      "explanation": "原始太陽系円盤：原始太陽のまわりにできた、ガスと塵の円盤。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_145",
+      "unit": "science.earth.space.solar.origin",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「原始太陽系円盤」の説明として正しいものは？",
+      "choices": [
+        "原始太陽のまわりにできた、ガスと塵の円盤",
+        "マグマが地表付近で急に冷えてできた、斑状組織の岩石",
+        "中心部で水素の核融合を行っている恒星",
+        "地層は下にあるものほど古いという法則"
+      ],
+      "answerIndex": 0,
+      "explanation": "原始太陽系円盤：原始太陽のまわりにできた、ガスと塵の円盤。 ほかの選択肢は 主系列星、火山岩、地層累重の法則 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_146",
+      "unit": "science.earth.space.solar.origin",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "原始太陽のまわりにできた、ガスと塵の円盤",
+      "written": {
+        "modelAnswer": "原始太陽系円盤",
+        "rubric": [
+          {
+            "point": "「原始太陽系円盤」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "原始太陽系円盤：原始太陽のまわりにできた、ガスと塵の円盤。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_147",
+      "unit": "science.earth.space.solar.origin",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "地球の公転によって恒星の見える方向が変わる角度の半分",
+      "choices": [
+        "プレート",
+        "海嶺",
+        "活断層",
+        "年周視差"
+      ],
+      "answerIndex": 3,
+      "explanation": "年周視差：地球の公転によって恒星の見える方向が変わる角度の半分。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_148",
+      "unit": "science.earth.space.solar.motion",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「年周視差」の説明として正しいものは？",
+      "choices": [
+        "平均海水面を陸地まで延長して地球全体をおおうと考えた面",
+        "地下の岩石がとけてできた高温の物質",
+        "地球の公転によって恒星の見える方向が変わる角度の半分",
+        "岩石をつくる鉱物"
+      ],
+      "answerIndex": 2,
+      "explanation": "年周視差：地球の公転によって恒星の見える方向が変わる角度の半分。 ほかの選択肢は ジオイド、マグマ、造岩鉱物 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_149",
+      "unit": "science.earth.space.solar.motion",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "地球の公転によって恒星の見える方向が変わる角度の半分",
+      "written": {
+        "modelAnswer": "年周視差",
+        "rubric": [
+          {
+            "point": "「年周視差」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "年周視差：地球の公転によって恒星の見える方向が変わる角度の半分。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_150",
+      "unit": "science.earth.space.solar.motion",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "恒星の表面温度と絶対等級の関係を示した図",
+      "choices": [
+        "温暖前線",
+        "HR図",
+        "示相化石",
+        "成層圏"
+      ],
+      "answerIndex": 1,
+      "explanation": "HR図：恒星の表面温度と絶対等級の関係を示した図。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_151",
+      "unit": "science.earth.space.star.hr",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「HR図」の説明として正しいものは？",
+      "choices": [
+        "プレートの下から上昇するマントルによって火山ができる場所",
+        "恒星の表面温度と絶対等級の関係を示した図",
+        "日本の太平洋側を北上する暖流",
+        "シアノバクテリアがつくった層状の岩石"
+      ],
+      "answerIndex": 1,
+      "explanation": "HR図：恒星の表面温度と絶対等級の関係を示した図。 ほかの選択肢は ストロマトライト、ホットスポット、黒潮 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_152",
+      "unit": "science.earth.space.star.hr",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "恒星の表面温度と絶対等級の関係を示した図",
+      "written": {
+        "modelAnswer": "HR図",
+        "rubric": [
+          {
+            "point": "「HR図」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "HR図：恒星の表面温度と絶対等級の関係を示した図。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_153",
+      "unit": "science.earth.space.star.hr",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "中心部で水素の核融合を行っている恒星",
+      "choices": [
+        "主系列星",
+        "台風",
+        "原始太陽系円盤",
+        "転向力"
+      ],
+      "answerIndex": 0,
+      "explanation": "主系列星：中心部で水素の核融合を行っている恒星。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_154",
+      "unit": "science.earth.space.star.hr",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「主系列星」の説明として正しいものは？",
+      "choices": [
+        "中心部で水素の核融合を行っている恒星",
+        "平均海水面を陸地まで延長して地球全体をおおうと考えた面",
+        "地層が堆積した時代を知る手がかりとなる化石",
+        "東太平洋赤道域の海面水温が平年より高くなる現象"
+      ],
+      "answerIndex": 0,
+      "explanation": "主系列星：中心部で水素の核融合を行っている恒星。 ほかの選択肢は エルニーニョ現象、示準化石、ジオイド の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_155",
+      "unit": "science.earth.space.star.hr",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "中心部で水素の核融合を行っている恒星",
+      "written": {
+        "modelAnswer": "主系列星",
+        "rubric": [
+          {
+            "point": "「主系列星」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "主系列星：中心部で水素の核融合を行っている恒星。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_156",
+      "unit": "science.earth.space.star.hr",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "太陽程度の質量の恒星が最後に残る、小さく高密度の天体",
+      "choices": [
+        "白色矮星",
+        "主系列星",
+        "震度",
+        "梅雨前線"
+      ],
+      "answerIndex": 0,
+      "explanation": "白色矮星：太陽程度の質量の恒星が最後に残る、小さく高密度の天体。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_157",
+      "unit": "science.earth.space.star.evolution",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「白色矮星」の説明として正しいものは？",
+      "choices": [
+        "中生代の代表的な示準化石となる頭足類",
+        "初夏にオホーツク海気団と小笠原気団の間にできる停滞前線",
+        "太陽程度の質量の恒星が最後に残る、小さく高密度の天体",
+        "マグマが地下深くでゆっくり冷えてできた、等粒状組織の岩石"
+      ],
+      "answerIndex": 2,
+      "explanation": "白色矮星：太陽程度の質量の恒星が最後に残る、小さく高密度の天体。 ほかの選択肢は 梅雨前線、深成岩、アンモナイト の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_158",
+      "unit": "science.earth.space.star.evolution",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "太陽程度の質量の恒星が最後に残る、小さく高密度の天体",
+      "written": {
+        "modelAnswer": "白色矮星",
+        "rubric": [
+          {
+            "point": "「白色矮星」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "白色矮星：太陽程度の質量の恒星が最後に残る、小さく高密度の天体。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_159",
+      "unit": "science.earth.space.star.evolution",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "太陽系を含む、約2000億個の恒星からなる銀河",
+      "choices": [
+        "年周視差",
+        "温室効果",
+        "放射年代",
+        "銀河系"
+      ],
+      "answerIndex": 3,
+      "explanation": "銀河系：太陽系を含む、約2000億個の恒星からなる銀河。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_160",
+      "unit": "science.earth.space.universe.galaxy",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「銀河系」の説明として正しいものは？",
+      "choices": [
+        "中緯度の上空を西から東へふく風",
+        "太陽系を含む、約2000億個の恒星からなる銀河",
+        "宇宙が高温・高密度の状態から始まったとする考え",
+        "空気中の水蒸気が凝結しはじめる温度"
+      ],
+      "answerIndex": 1,
+      "explanation": "銀河系：太陽系を含む、約2000億個の恒星からなる銀河。 ほかの選択肢は 偏西風、ビッグバン、露点 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_161",
+      "unit": "science.earth.space.universe.galaxy",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "太陽系を含む、約2000億個の恒星からなる銀河",
+      "written": {
+        "modelAnswer": "銀河系",
+        "rubric": [
+          {
+            "point": "「銀河系」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "銀河系：太陽系を含む、約2000億個の恒星からなる銀河。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_162",
+      "unit": "science.earth.space.universe.galaxy",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "遠い銀河ほど速い速さで遠ざかっているという法則",
+      "choices": [
+        "露点",
+        "黒潮",
+        "転向力",
+        "ハッブル・ルメートルの法則"
+      ],
+      "answerIndex": 3,
+      "explanation": "ハッブル・ルメートルの法則：遠い銀河ほど速い速さで遠ざかっているという法則。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_163",
+      "unit": "science.earth.space.universe.expansion",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ハッブル・ルメートルの法則」の説明として正しいものは？",
+      "choices": [
+        "既存の岩石が熱や圧力で別の岩石に変わったもの",
+        "遠い銀河ほど速い速さで遠ざかっているという法則",
+        "地層の堆積が一時中断したことを示す上下の地層の関係",
+        "地震の規模（放出されたエネルギー）を表す尺度"
+      ],
+      "answerIndex": 1,
+      "explanation": "ハッブル・ルメートルの法則：遠い銀河ほど速い速さで遠ざかっているという法則。 ほかの選択肢は マグニチュード、不整合、変成岩 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_164",
+      "unit": "science.earth.space.universe.expansion",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "遠い銀河ほど速い速さで遠ざかっているという法則",
+      "written": {
+        "modelAnswer": "ハッブル・ルメートルの法則",
+        "rubric": [
+          {
+            "point": "「ハッブル・ルメートルの法則」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ハッブル・ルメートルの法則：遠い銀河ほど速い速さで遠ざかっているという法則。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_165",
+      "unit": "science.earth.space.universe.expansion",
+      "unitLocked": true
+    },
+    {
+      "prompt": "次の説明にあてはまる用語は？",
+      "sentence": "宇宙が高温・高密度の状態から始まったとする考え",
+      "choices": [
+        "プレート",
+        "深成岩",
+        "ビッグバン",
+        "台風"
+      ],
+      "answerIndex": 2,
+      "explanation": "ビッグバン：宇宙が高温・高密度の状態から始まったとする考え。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_166",
+      "unit": "science.earth.space.universe.expansion",
+      "unitLocked": true
+    },
+    {
+      "prompt": "「ビッグバン」の説明として正しいものは？",
+      "choices": [
+        "海洋プレートの沈み込みで、海溝で陸側にはぎ取られて付け加わった地質体",
+        "東太平洋赤道域の海面水温が平年より高くなる現象",
+        "地層が堆積した当時の環境を知る手がかりとなる化石",
+        "宇宙が高温・高密度の状態から始まったとする考え"
+      ],
+      "answerIndex": 3,
+      "explanation": "ビッグバン：宇宙が高温・高密度の状態から始まったとする考え。 ほかの選択肢は エルニーニョ現象、付加体、示相化石 の説明。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_167",
+      "unit": "science.earth.space.universe.expansion",
+      "unitLocked": true
+    },
+    {
+      "format": "written",
+      "prompt": "次の説明にあてはまる用語を書きなさい。",
+      "sentence": "宇宙が高温・高密度の状態から始まったとする考え",
+      "written": {
+        "modelAnswer": "ビッグバン",
+        "rubric": [
+          {
+            "point": "「ビッグバン」と書けている",
+            "score": 1
+          }
+        ]
+      },
+      "explanation": "ビッグバン：宇宙が高温・高密度の状態から始まったとする考え。",
+      "category": "knowledge",
+      "id": "science_gd_earth_term_168",
+      "unit": "science.earth.space.universe.expansion",
+      "unitLocked": true
+    }
+  ]
+}

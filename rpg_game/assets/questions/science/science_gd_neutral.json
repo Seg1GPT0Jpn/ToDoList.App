@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_neutral",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol/L の塩酸 25 mL を中和するのに必要な 0.1 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 50.0,
+        "tolerance": 0.500000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：1×0.2×25 = 1×0.1×V。V = 50。",
+      "id": "science_gd_neutral_001",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol/L の塩酸 20 mL を中和するのに必要な 0.1 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：1×0.5×20 = 1×0.1×V。V = 100。",
+      "id": "science_gd_neutral_002",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol/L の硫酸 25 mL を中和するのに必要な 0.5 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 20.0,
+        "tolerance": 0.200000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.2×25 = 1×0.5×V。V = 20。",
+      "id": "science_gd_neutral_003",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol/L の塩酸 50 mL を中和するのに必要な 0.5 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：1×0.1×50 = 1×0.5×V。V = 10。",
+      "id": "science_gd_neutral_004",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol/L の硫酸 10 mL を中和するのに必要な 0.1 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 40.0,
+        "tolerance": 0.40000000100000005,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.2×10 = 1×0.1×V。V = 40。",
+      "id": "science_gd_neutral_005",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol/L の硫酸 10 mL を中和するのに必要な 0.2 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 50.0,
+        "tolerance": 0.500000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.5×10 = 1×0.2×V。V = 50。",
+      "id": "science_gd_neutral_006",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol/L の硫酸 50 mL を中和するのに必要な 0.2 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 250.0,
+        "tolerance": 2.500000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.5×50 = 1×0.2×V。V = 250。",
+      "id": "science_gd_neutral_007",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol/L の硫酸 50 mL を中和するのに必要な 0.2 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 50.0,
+        "tolerance": 0.500000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.1×50 = 1×0.2×V。V = 50。",
+      "id": "science_gd_neutral_008",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol/L の硫酸 10 mL を中和するのに必要な 0.5 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.1×10 = 1×0.5×V。V = 4。",
+      "id": "science_gd_neutral_009",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol/L の塩酸 20 mL を中和するのに必要な 0.2 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 50.0,
+        "tolerance": 0.500000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：1×0.5×20 = 1×0.2×V。V = 50。",
+      "id": "science_gd_neutral_010",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol/L の硫酸 10 mL を中和するのに必要な 0.25 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.1×10 = 1×0.25×V。V = 8。",
+      "id": "science_gd_neutral_011",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol/L の硫酸 10 mL を中和するのに必要な 0.1 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.5×10 = 1×0.1×V。V = 100。",
+      "id": "science_gd_neutral_012",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol/L の硫酸 20 mL を中和するのに必要な 0.2 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.5×20 = 1×0.2×V。V = 100。",
+      "id": "science_gd_neutral_013",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol/L の塩酸 20 mL を中和するのに必要な 0.1 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 40.0,
+        "tolerance": 0.40000000100000005,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：1×0.2×20 = 1×0.1×V。V = 40。",
+      "id": "science_gd_neutral_014",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol/L の塩酸 10 mL を中和するのに必要な 0.5 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：1×0.5×10 = 1×0.5×V。V = 10。",
+      "id": "science_gd_neutral_015",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol/L の塩酸 50 mL を中和するのに必要な 0.1 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 100.0,
+        "tolerance": 1.000000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：1×0.2×50 = 1×0.1×V。V = 100。",
+      "id": "science_gd_neutral_016",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol/L の硫酸 20 mL を中和するのに必要な 0.2 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 40.0,
+        "tolerance": 0.40000000100000005,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.2×20 = 1×0.2×V。V = 40。",
+      "id": "science_gd_neutral_017",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol/L の硫酸 10 mL を中和するのに必要な 0.25 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 40.0,
+        "tolerance": 0.40000000100000005,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：2×0.5×10 = 1×0.25×V。V = 40。",
+      "id": "science_gd_neutral_018",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol/L の塩酸 50 mL を中和するのに必要な 0.25 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 20.0,
+        "tolerance": 0.200000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：1×0.1×50 = 1×0.25×V。V = 20。",
+      "id": "science_gd_neutral_019",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol/L の塩酸 25 mL を中和するのに必要な 0.1 mol/L の水酸化ナトリウム水溶液は何 mL か。",
+      "numeric": {
+        "value": 25.0,
+        "tolerance": 0.250000001,
+        "unit": "mL"
+      },
+      "explanation": "酸の価数×濃度×体積 = 塩基の価数×濃度×体積：1×0.1×25 = 1×0.1×V。V = 25。",
+      "id": "science_gd_neutral_020",
+      "unit": "science.chemistry.change.acid.neutral",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

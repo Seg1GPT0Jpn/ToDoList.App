@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_gcd",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "24 と 96 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 24.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 24。",
+      "id": "math_gd_gcd_001",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "60 と 36 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 180.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 180。",
+      "id": "math_gd_gcd_002",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "54 と 18 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 18.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 18。",
+      "id": "math_gd_gcd_003",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "6 と 18 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 6。",
+      "id": "math_gd_gcd_004",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "14 と 8 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 2。",
+      "id": "math_gd_gcd_005",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "35 と 20 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 5。",
+      "id": "math_gd_gcd_006",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "90 と 80 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 720.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 720。",
+      "id": "math_gd_gcd_007",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "10 と 30 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 30.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 30。",
+      "id": "math_gd_gcd_008",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "4 と 12 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 12.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 12。",
+      "id": "math_gd_gcd_009",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "40 と 90 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 360.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 360。",
+      "id": "math_gd_gcd_010",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "77 と 22 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 154.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 154。",
+      "id": "math_gd_gcd_011",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "28 と 32 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 4.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 4。",
+      "id": "math_gd_gcd_012",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "10 と 18 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 90.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 90。",
+      "id": "math_gd_gcd_013",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "24 と 72 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 72.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 72。",
+      "id": "math_gd_gcd_014",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "55 と 55 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 55.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 55。",
+      "id": "math_gd_gcd_015",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "44 と 99 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 396.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 396。",
+      "id": "math_gd_gcd_016",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "90 と 70 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 10.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 10。",
+      "id": "math_gd_gcd_017",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "88 と 22 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 22.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 22。",
+      "id": "math_gd_gcd_018",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "18 と 18 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 18.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 18。",
+      "id": "math_gd_gcd_019",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "42 と 21 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 42.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 42。",
+      "id": "math_gd_gcd_020",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "36 と 63 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 252.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 252。",
+      "id": "math_gd_gcd_021",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "24 と 24 の最小公倍数を求めよ。",
+      "numeric": {
+        "value": 24.0
+      },
+      "explanation": "a × b ÷ 最大公約数 = 24。",
+      "id": "math_gd_gcd_022",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "72 と 63 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 9.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 9。",
+      "id": "math_gd_gcd_023",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "77 と 33 の最大公約数を求めよ。",
+      "numeric": {
+        "value": 11.0
+      },
+      "explanation": "素因数分解して共通の部分をかける。答えは 11。",
+      "id": "math_gd_gcd_024",
+      "unit": "math.ma.integer.divisor.gcd",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

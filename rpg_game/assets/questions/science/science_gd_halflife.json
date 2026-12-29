@@ -1,0 +1,268 @@
+{
+  "setId": "science_gd_halflife",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "半減期 5 年の放射性原子核は、10 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "2 回半減するので (1/2)^2 = 1/4。",
+      "id": "science_gd_halflife_001",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 8 年の放射性原子核は、24 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001
+      },
+      "explanation": "3 回半減するので (1/2)^3 = 1/8。",
+      "id": "science_gd_halflife_002",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 5730 年の放射性原子核は、17190 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001
+      },
+      "explanation": "3 回半減するので (1/2)^3 = 1/8。",
+      "id": "science_gd_halflife_003",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 30 年の放射性原子核は、90 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001
+      },
+      "explanation": "3 回半減するので (1/2)^3 = 1/8。",
+      "id": "science_gd_halflife_004",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 30 年の放射性原子核は、30 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001
+      },
+      "explanation": "1 回半減するので (1/2)^1 = 1/2。",
+      "id": "science_gd_halflife_005",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 5 年の放射性原子核は、20 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001
+      },
+      "explanation": "4 回半減するので (1/2)^4 = 1/16。",
+      "id": "science_gd_halflife_006",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 10 年の放射性原子核は、40 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001
+      },
+      "explanation": "4 回半減するので (1/2)^4 = 1/16。",
+      "id": "science_gd_halflife_007",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 5730 年の放射性原子核は、11460 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "2 回半減するので (1/2)^2 = 1/4。",
+      "id": "science_gd_halflife_008",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 5730 年の放射性原子核は、5730 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001
+      },
+      "explanation": "1 回半減するので (1/2)^1 = 1/2。",
+      "id": "science_gd_halflife_009",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 10 年の放射性原子核は、10 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001
+      },
+      "explanation": "1 回半減するので (1/2)^1 = 1/2。",
+      "id": "science_gd_halflife_010",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 8 年の放射性原子核は、8 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001
+      },
+      "explanation": "1 回半減するので (1/2)^1 = 1/2。",
+      "id": "science_gd_halflife_011",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 30 年の放射性原子核は、120 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001
+      },
+      "explanation": "4 回半減するので (1/2)^4 = 1/16。",
+      "id": "science_gd_halflife_012",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 10 年の放射性原子核は、20 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "2 回半減するので (1/2)^2 = 1/4。",
+      "id": "science_gd_halflife_013",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 5 年の放射性原子核は、15 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001
+      },
+      "explanation": "3 回半減するので (1/2)^3 = 1/8。",
+      "id": "science_gd_halflife_014",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 30 年の放射性原子核は、60 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "2 回半減するので (1/2)^2 = 1/4。",
+      "id": "science_gd_halflife_015",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 10 年の放射性原子核は、30 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001
+      },
+      "explanation": "3 回半減するので (1/2)^3 = 1/8。",
+      "id": "science_gd_halflife_016",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 8 年の放射性原子核は、32 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001
+      },
+      "explanation": "4 回半減するので (1/2)^4 = 1/16。",
+      "id": "science_gd_halflife_017",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 5730 年の放射性原子核は、22920 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001
+      },
+      "explanation": "4 回半減するので (1/2)^4 = 1/16。",
+      "id": "science_gd_halflife_018",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 8 年の放射性原子核は、16 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001
+      },
+      "explanation": "2 回半減するので (1/2)^2 = 1/4。",
+      "id": "science_gd_halflife_019",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "半減期 5 年の放射性原子核は、5 年後にはじめの何分の1になるか（分母の数を答えよ）。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001
+      },
+      "explanation": "1 回半減するので (1/2)^1 = 1/2。",
+      "id": "science_gd_halflife_020",
+      "unit": "science.physics.atom.nucleus.decay",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

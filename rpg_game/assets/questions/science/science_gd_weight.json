@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_weight",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.4 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 3.92,
+        "tolerance": 0.039200001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.4×1×9.8 = 3.92。",
+      "id": "science_gd_weight_001",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.2 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 7.84,
+        "tolerance": 0.078400001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.2×4×9.8 = 7.84。",
+      "id": "science_gd_weight_002",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.5 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 4.9,
+        "tolerance": 0.049000001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.5×1×9.8 = 4.9。",
+      "id": "science_gd_weight_003",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 7 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.25 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 17.15,
+        "tolerance": 0.17150000099999999,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.25×7×9.8 = 17.15。",
+      "id": "science_gd_weight_004",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.2 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 1.96,
+        "tolerance": 0.019600001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.2×1×9.8 = 1.96。",
+      "id": "science_gd_weight_005",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 6 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.25 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 14.7,
+        "tolerance": 0.147000001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.25×6×9.8 = 14.7。",
+      "id": "science_gd_weight_006",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 4 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.4 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 15.68,
+        "tolerance": 0.156800001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.4×4×9.8 = 15.68。",
+      "id": "science_gd_weight_007",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 8 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.4 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 31.36,
+        "tolerance": 0.313600001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.4×8×9.8 = 31.36。",
+      "id": "science_gd_weight_008",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 9 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.25 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 22.05,
+        "tolerance": 0.220500001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.25×9×9.8 = 22.05。",
+      "id": "science_gd_weight_009",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 7 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.2 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 13.72,
+        "tolerance": 0.13720000100000002,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.2×7×9.8 = 13.72。",
+      "id": "science_gd_weight_010",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 9 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.2 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 17.64,
+        "tolerance": 0.176400001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.2×9×9.8 = 17.64。",
+      "id": "science_gd_weight_011",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 10 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.4 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 39.2,
+        "tolerance": 0.39200000100000004,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.4×10×9.8 = 39.2。",
+      "id": "science_gd_weight_012",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 8 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.5 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 39.2,
+        "tolerance": 0.39200000100000004,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.5×8×9.8 = 39.2。",
+      "id": "science_gd_weight_013",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 9 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.5 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 44.1,
+        "tolerance": 0.44100000100000003,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.5×9×9.8 = 44.1。",
+      "id": "science_gd_weight_014",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 5 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.2 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 9.8,
+        "tolerance": 0.098000001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.2×5×9.8 = 9.8。",
+      "id": "science_gd_weight_015",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 1 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.25 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 2.45,
+        "tolerance": 0.024500001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.25×1×9.8 = 2.45。",
+      "id": "science_gd_weight_016",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 8 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.2 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 15.68,
+        "tolerance": 0.156800001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.2×8×9.8 = 15.68。",
+      "id": "science_gd_weight_017",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 2 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.25 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 4.9,
+        "tolerance": 0.049000001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.25×2×9.8 = 4.9。",
+      "id": "science_gd_weight_018",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 7 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.4 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 27.44,
+        "tolerance": 0.27440000100000006,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.4×7×9.8 = 27.44。",
+      "id": "science_gd_weight_019",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "質量 8 kg の物体が水平な床の上をすべっている。動摩擦係数が 0.25 のとき、動摩擦力は何 N か（g = 9.8 m/s²）。",
+      "numeric": {
+        "value": 19.6,
+        "tolerance": 0.196000001,
+        "unit": "N"
+      },
+      "explanation": "F = μN = 0.25×8×9.8 = 19.6。",
+      "id": "science_gd_weight_020",
+      "unit": "science.physics.mechanics.force.friction",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

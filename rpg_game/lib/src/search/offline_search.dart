@@ -736,10 +736,12 @@ class OfflineIndex {
       var where = SearchHitWhere.title;
       String? alias;
       if (f.length > 1 && f[1].startsWith('@')) {
-        // 別名・読み → 題名の行を探す
-        final title = f[1].substring(1);
-        if (_wikiExact.containsKey(SearchText.norm(title))) continue;
-        e = await moreByTitle(title);
+        // 別名・読み → 題名の行を探す（「題名#節」なら、その項目の中の節）
+        final target = f[1].substring(1);
+        final hash = target.indexOf('#');
+        final title = hash < 0 ? target : target.substring(0, hash);
+        final ci = _wikiExact[SearchText.norm(title)];
+        e = ci != null ? wikiAt(ci) : await moreByTitle(title);
         where = SearchHitWhere.alias;
       } else {
         e = WikiEntry.parseShort(f.sublist(1), 1 << 20);

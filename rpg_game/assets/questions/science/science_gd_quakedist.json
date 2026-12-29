@@ -1,0 +1,274 @@
+{
+  "setId": "science_gd_quakedist",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 16 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 96.0,
+        "tolerance": 0.9600000009999999,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 16 より d = 96。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_001",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 14 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 84.0,
+        "tolerance": 0.8400000009999999,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 14 より d = 84。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_002",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 6 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 36.0,
+        "tolerance": 0.360000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 6 より d = 36。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_003",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 2 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 12.0,
+        "tolerance": 0.120000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 2 より d = 12。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_004",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 12 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 72.0,
+        "tolerance": 0.720000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 12 より d = 72。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_005",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 10 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 60.0,
+        "tolerance": 0.600000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 10 より d = 60。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_006",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 13 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 78.0,
+        "tolerance": 0.780000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 13 より d = 78。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_007",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 3 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 18.0,
+        "tolerance": 0.180000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 3 より d = 18。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_008",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 11 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 66.0,
+        "tolerance": 0.660000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 11 より d = 66。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_009",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 17 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 102.0,
+        "tolerance": 1.020000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 17 より d = 102。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_010",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 7 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 42.0,
+        "tolerance": 0.420000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 7 より d = 42。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_011",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 19 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 114.0,
+        "tolerance": 1.1400000010000002,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 19 より d = 114。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_012",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 20 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 120.0,
+        "tolerance": 1.200000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 20 より d = 120。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_013",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 9 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 54.0,
+        "tolerance": 0.540000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 9 より d = 54。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_014",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 15 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 90.0,
+        "tolerance": 0.900000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 15 より d = 90。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_015",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 5 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 30.0,
+        "tolerance": 0.300000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 5 より d = 30。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_016",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 4 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 24.0,
+        "tolerance": 0.240000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 4 より d = 24。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_017",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 18 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 108.0,
+        "tolerance": 1.0800000010000002,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 18 より d = 108。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_018",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "P波の速さ 6 km/s、S波の速さ 3 km/s とする。初期微動継続時間が 8 s のとき、震源距離は何 km か。",
+      "numeric": {
+        "value": 48.0,
+        "tolerance": 0.480000001,
+        "unit": "km"
+      },
+      "explanation": "d/3 − d/6 = 8 より d = 48。（大森公式 d = kT、k = 6 km/s）",
+      "id": "science_gd_quakedist_019",
+      "unit": "science.earth.solid.quake.wave",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

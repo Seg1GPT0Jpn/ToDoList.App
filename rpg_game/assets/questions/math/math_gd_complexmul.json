@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_complexmul",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(1 + 1i)(-3 + 3i) を計算せよ。",
+      "choices": [
+        "-6 + 0i",
+        "-6 + 6i",
+        "-3 + 3i",
+        "0 + 0i"
+      ],
+      "answerIndex": 0,
+      "explanation": "i² = −1 を使う。実部 -3 − (3) = -6、虚部 0。",
+      "id": "math_gd_complexmul_001",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(1 − 1i)(5 − 5i) を計算せよ。",
+      "choices": [
+        "0 − 10i",
+        "0 + 0i",
+        "5 + 5i",
+        "10 − 10i"
+      ],
+      "answerIndex": 0,
+      "explanation": "i² = −1 を使う。実部 5 − (5) = 0、虚部 -10。",
+      "id": "math_gd_complexmul_002",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(1 + 1i)(1 + 3i) を計算せよ。",
+      "choices": [
+        "-2 + 2i",
+        "1 + 3i",
+        "-2 + 4i",
+        "4 + 4i"
+      ],
+      "answerIndex": 2,
+      "explanation": "i² = −1 を使う。実部 1 − (3) = -2、虚部 4。",
+      "id": "math_gd_complexmul_003",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-4 + 4i)(4 + 1i) を計算せよ。",
+      "choices": [
+        "-16 + 4i",
+        "-12 + 12i",
+        "-20 + 12i",
+        "-20 − 20i"
+      ],
+      "answerIndex": 2,
+      "explanation": "i² = −1 を使う。実部 -16 − (4) = -20、虚部 12。",
+      "id": "math_gd_complexmul_004",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-4 − 1i)(2 − 1i) を計算せよ。",
+      "choices": [
+        "-9 + 6i",
+        "-7 + 2i",
+        "-8 + 1i",
+        "-9 + 2i"
+      ],
+      "answerIndex": 3,
+      "explanation": "i² = −1 を使う。実部 -8 − (1) = -9、虚部 2。",
+      "id": "math_gd_complexmul_005",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-4 + 1i)(5 − 4i) を計算せよ。",
+      "choices": [
+        "-24 + 21i",
+        "-16 + 21i",
+        "-20 − 4i",
+        "-16 + 11i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 -20 − (-4) = -16、虚部 21。",
+      "id": "math_gd_complexmul_006",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(3 + 3i)(-1 + 1i) を計算せよ。",
+      "choices": [
+        "0 + 0i",
+        "-6 + 6i",
+        "-6 + 0i",
+        "-3 + 3i"
+      ],
+      "answerIndex": 2,
+      "explanation": "i² = −1 を使う。実部 -3 − (3) = -6、虚部 0。",
+      "id": "math_gd_complexmul_007",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-5 − 2i)(-5 + 4i) を計算せよ。",
+      "choices": [
+        "33 − 30i",
+        "33 − 10i",
+        "25 − 8i",
+        "17 − 10i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 25 − (-8) = 33、虚部 -10。",
+      "id": "math_gd_complexmul_008",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-2 − 5i)(-1 − 4i) を計算せよ。",
+      "choices": [
+        "2 + 20i",
+        "-18 + 13i",
+        "-18 + 3i",
+        "22 + 13i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 2 − (20) = -18、虚部 13。",
+      "id": "math_gd_complexmul_009",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(2 − 5i)(3 − 1i) を計算せよ。",
+      "choices": [
+        "11 − 17i",
+        "1 − 17i",
+        "6 + 5i",
+        "1 + 13i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 6 − (5) = 1、虚部 -17。",
+      "id": "math_gd_complexmul_010",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(1 + 3i)(-2 − 2i) を計算せよ。",
+      "choices": [
+        "-2 − 6i",
+        "4 + 4i",
+        "-8 − 8i",
+        "4 − 8i"
+      ],
+      "answerIndex": 3,
+      "explanation": "i² = −1 を使う。実部 -2 − (-6) = 4、虚部 -8。",
+      "id": "math_gd_complexmul_011",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(5 + 4i)(-3 − 1i) を計算せよ。",
+      "choices": [
+        "-15 − 4i",
+        "-11 + 7i",
+        "-11 − 17i",
+        "-19 − 17i"
+      ],
+      "answerIndex": 2,
+      "explanation": "i² = −1 を使う。実部 -15 − (-4) = -11、虚部 -17。",
+      "id": "math_gd_complexmul_012",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(5 + 1i)(1 − 5i) を計算せよ。",
+      "choices": [
+        "10 − 26i",
+        "10 − 24i",
+        "5 − 5i",
+        "0 − 24i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 5 − (-5) = 10、虚部 -24。",
+      "id": "math_gd_complexmul_013",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(5 − 1i)(-1 − 3i) を計算せよ。",
+      "choices": [
+        "-2 − 14i",
+        "-8 − 14i",
+        "-8 − 16i",
+        "-5 + 3i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 -5 − (3) = -8、虚部 -14。",
+      "id": "math_gd_complexmul_014",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(3 − 3i)(-4 − 4i) を計算せよ。",
+      "choices": [
+        "-24 − 24i",
+        "-24 + 0i",
+        "-12 + 12i",
+        "0 + 0i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 -12 − (12) = -24、虚部 0。",
+      "id": "math_gd_complexmul_015",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(3 − 4i)(-3 − 5i) を計算せよ。",
+      "choices": [
+        "-9 + 20i",
+        "-29 − 3i",
+        "-29 − 27i",
+        "11 − 3i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 -9 − (20) = -29、虚部 -3。",
+      "id": "math_gd_complexmul_016",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-4 − 1i)(4 − 1i) を計算せよ。",
+      "choices": [
+        "-16 + 1i",
+        "-17 + 8i",
+        "-15 + 0i",
+        "-17 + 0i"
+      ],
+      "answerIndex": 3,
+      "explanation": "i² = −1 を使う。実部 -16 − (1) = -17、虚部 0。",
+      "id": "math_gd_complexmul_017",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(5 − 2i)(1 + 4i) を計算せよ。",
+      "choices": [
+        "13 + 18i",
+        "5 − 8i",
+        "13 + 22i",
+        "-3 + 18i"
+      ],
+      "answerIndex": 0,
+      "explanation": "i² = −1 を使う。実部 5 − (-8) = 13、虚部 18。",
+      "id": "math_gd_complexmul_018",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(4 + 5i)(-5 + 2i) を計算せよ。",
+      "choices": [
+        "-10 − 17i",
+        "-30 + 33i",
+        "-30 − 17i",
+        "-20 + 10i"
+      ],
+      "answerIndex": 2,
+      "explanation": "i² = −1 を使う。実部 -20 − (10) = -30、虚部 -17。",
+      "id": "math_gd_complexmul_019",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(3 + 2i)(-4 + 2i) を計算せよ。",
+      "choices": [
+        "-8 − 2i",
+        "-12 + 4i",
+        "-16 + 14i",
+        "-16 − 2i"
+      ],
+      "answerIndex": 3,
+      "explanation": "i² = −1 を使う。実部 -12 − (4) = -16、虚部 -2。",
+      "id": "math_gd_complexmul_020",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-4 − 2i)(-1 − 2i) を計算せよ。",
+      "choices": [
+        "4 + 4i",
+        "0 + 10i",
+        "0 + 6i",
+        "8 + 10i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 4 − (4) = 0、虚部 10。",
+      "id": "math_gd_complexmul_021",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-3 − 3i)(5 + 1i) を計算せよ。",
+      "choices": [
+        "-15 − 3i",
+        "-18 − 18i",
+        "-12 + 12i",
+        "-12 − 18i"
+      ],
+      "answerIndex": 3,
+      "explanation": "i² = −1 を使う。実部 -15 − (-3) = -12、虚部 -18。",
+      "id": "math_gd_complexmul_022",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-2 + 1i)(-1 − 2i) を計算せよ。",
+      "choices": [
+        "2 − 2i",
+        "4 + 3i",
+        "4 + 5i",
+        "0 + 3i"
+      ],
+      "answerIndex": 1,
+      "explanation": "i² = −1 を使う。実部 2 − (-2) = 4、虚部 3。",
+      "id": "math_gd_complexmul_023",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "(-3 + 5i)(-4 − 4i) を計算せよ。",
+      "choices": [
+        "32 + 32i",
+        "12 − 20i",
+        "32 − 8i",
+        "-8 − 8i"
+      ],
+      "answerIndex": 2,
+      "explanation": "i² = −1 を使う。実部 12 − (-20) = 32、虚部 -8。",
+      "id": "math_gd_complexmul_024",
+      "unit": "math.m2.expr.complex.complex",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

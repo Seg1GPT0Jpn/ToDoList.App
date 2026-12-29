@@ -1,0 +1,4466 @@
+{
+  "setId": "english_gd_prog",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) practicing the piano now.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_001",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) practicing the piano now.",
+      "choices": [
+        "is",
+        "am",
+        "do",
+        "are"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_002",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは今ピアノを練習している。",
+      "cloze": {
+        "text": "Yuki [1] practicing the piano now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_003",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは今ピアノを練習している。",
+      "order": {
+        "items": [
+          "Yuki",
+          "is",
+          "practicing",
+          "the piano",
+          "now"
+        ]
+      },
+      "explanation": "Yuki is practicing the piano now.　現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_004",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは今ピアノを練習している。",
+      "choices": [
+        "Yuki do practicing the piano now.",
+        "Yuki are practicing the piano now.",
+        "Yuki is practicing the piano now.",
+        "Yuki am practicing the piano now."
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_005",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki is practicing the piano now.",
+      "choices": [
+        "ユキはその時ピアノを練習していた。",
+        "ユキは毎日ピアノを練習する。",
+        "ユキは今ピアノを練習している。",
+        "ユキは昨日ピアノを練習した。"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_006",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She was (   ) dinner at that time.",
+      "choices": [
+        "cook",
+        "cooking"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_007",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was (   ) dinner at that time.",
+      "choices": [
+        "cooking",
+        "cooked",
+        "cooks",
+        "cook"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_008",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はその時夕食を作っていた。",
+      "order": {
+        "items": [
+          "She",
+          "was",
+          "cooking",
+          "dinner",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "She was cooking dinner at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_010",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はその時夕食を作っていた。",
+      "choices": [
+        "She was cooks dinner at that time.",
+        "She was cooked dinner at that time.",
+        "She was cooking dinner at that time.",
+        "She was cook dinner at that time."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_011",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She was cooking dinner at that time.",
+      "choices": [
+        "彼女はその時夕食を作るだろう。",
+        "彼女はその時夕食を作っていた。",
+        "彼女はその時夕食を作った。",
+        "彼女は今夕食を作っている。"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_012",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken were (   ) the room at that time.",
+      "choices": [
+        "cleaning",
+        "clean"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_013",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken were (   ) the room at that time.",
+      "choices": [
+        "cleaned",
+        "clean",
+        "cleans",
+        "cleaning"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_014",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはその時部屋をそうじしていた。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "were",
+          "cleaning",
+          "the room",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "Tom and Ken were cleaning the room at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_016",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはその時部屋をそうじしていた。",
+      "choices": [
+        "Tom and Ken were clean the room at that time.",
+        "Tom and Ken were cleans the room at that time.",
+        "Tom and Ken were cleaning the room at that time.",
+        "Tom and Ken were cleaned the room at that time."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_017",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken were cleaning the room at that time.",
+      "choices": [
+        "トムとケンは今部屋をそうじしている。",
+        "トムとケンはその時部屋をそうじするだろう。",
+        "トムとケンはその時部屋をそうじしていた。",
+        "トムとケンはその時部屋をそうじした。"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_018",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) cleaning the room now.",
+      "choices": [
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_019",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) cleaning the room now.",
+      "choices": [
+        "do",
+        "is",
+        "are",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_020",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは今部屋をそうじしている。",
+      "cloze": {
+        "text": "Tom and Ken [1] cleaning the room now.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_021",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは今部屋をそうじしている。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "are",
+          "cleaning",
+          "the room",
+          "now"
+        ]
+      },
+      "explanation": "Tom and Ken are cleaning the room now.　現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_022",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは今部屋をそうじしている。",
+      "choices": [
+        "Tom and Ken is cleaning the room now.",
+        "Tom and Ken are cleaning the room now.",
+        "Tom and Ken am cleaning the room now.",
+        "Tom and Ken do cleaning the room now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_023",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken are cleaning the room now.",
+      "choices": [
+        "トムとケンは毎日部屋をそうじする。",
+        "トムとケンはその時部屋をそうじしていた。",
+        "トムとケンは昨日部屋をそうじした。",
+        "トムとケンは今部屋をそうじしている。"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_024",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) taking pictures now.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_025",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) taking pictures now.",
+      "choices": [
+        "are",
+        "is",
+        "am",
+        "do"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_026",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は今写真をとっている。",
+      "cloze": {
+        "text": "I [1] taking pictures now.",
+        "blanks": [
+          [
+            "am",
+            "Am"
+          ]
+        ]
+      },
+      "explanation": "答え：am。現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_027",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は今写真をとっている。",
+      "order": {
+        "items": [
+          "I",
+          "am",
+          "taking",
+          "pictures",
+          "now"
+        ]
+      },
+      "explanation": "I am taking pictures now.　現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_028",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は今写真をとっている。",
+      "choices": [
+        "I are taking pictures now.",
+        "I am taking pictures now.",
+        "I is taking pictures now.",
+        "I do taking pictures now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_029",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I am taking pictures now.",
+      "choices": [
+        "私は今写真をとっている。",
+        "私は毎日写真をとる。",
+        "私はその時写真をとっていた。",
+        "私は昨日写真をとった。"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_030",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken were (   ) a computer at that time.",
+      "choices": [
+        "use",
+        "using"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_031",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken were (   ) a computer at that time.",
+      "choices": [
+        "used",
+        "uses",
+        "use",
+        "using"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_032",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはその時コンピューターを使っていた。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "were",
+          "using",
+          "a computer",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "Tom and Ken were using a computer at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_034",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはその時コンピューターを使っていた。",
+      "choices": [
+        "Tom and Ken were using a computer at that time.",
+        "Tom and Ken were uses a computer at that time.",
+        "Tom and Ken were used a computer at that time.",
+        "Tom and Ken were use a computer at that time."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_035",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken were using a computer at that time.",
+      "choices": [
+        "トムとケンは今コンピューターを使っている。",
+        "トムとケンはその時コンピューターを使っていた。",
+        "トムとケンはその時コンピューターを使った。",
+        "トムとケンはその時コンピューターを使うだろう。"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_036",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) practicing the piano now.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_037",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) practicing the piano now.",
+      "choices": [
+        "am",
+        "are",
+        "do",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_038",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は今ピアノを練習している。",
+      "cloze": {
+        "text": "She [1] practicing the piano now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_039",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は今ピアノを練習している。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "practicing",
+          "the piano",
+          "now"
+        ]
+      },
+      "explanation": "She is practicing the piano now.　現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_040",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は今ピアノを練習している。",
+      "choices": [
+        "She is practicing the piano now.",
+        "She am practicing the piano now.",
+        "She do practicing the piano now.",
+        "She are practicing the piano now."
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_041",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She is practicing the piano now.",
+      "choices": [
+        "彼女は今ピアノを練習している。",
+        "彼女は毎日ピアノを練習する。",
+        "彼女は昨日ピアノを練習した。",
+        "彼女はその時ピアノを練習していた。"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_042",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We were (   ) a picture at that time.",
+      "choices": [
+        "draw",
+        "drawing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_043",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We were (   ) a picture at that time.",
+      "choices": [
+        "draws",
+        "drawing",
+        "drew",
+        "draw"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_044",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはその時絵をかいていた。",
+      "order": {
+        "items": [
+          "We",
+          "were",
+          "drawing",
+          "a picture",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "We were drawing a picture at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_046",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはその時絵をかいていた。",
+      "choices": [
+        "We were drawing a picture at that time.",
+        "We were draw a picture at that time.",
+        "We were draws a picture at that time.",
+        "We were drew a picture at that time."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_047",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We were drawing a picture at that time.",
+      "choices": [
+        "私たちはその時絵をかくだろう。",
+        "私たちはその時絵をかいていた。",
+        "私たちはその時絵をかいた。",
+        "私たちは今絵をかいている。"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_048",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) going to the library now.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_049",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) going to the library now.",
+      "choices": [
+        "are",
+        "am",
+        "is",
+        "do"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_050",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は今図書館に行っている。",
+      "cloze": {
+        "text": "My brother [1] going to the library now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_051",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は今図書館に行っている。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "going",
+          "to the",
+          "library",
+          "now"
+        ]
+      },
+      "explanation": "My brother is going to the library now.　現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_052",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は今図書館に行っている。",
+      "choices": [
+        "My brother am going to the library now.",
+        "My brother are going to the library now.",
+        "My brother do going to the library now.",
+        "My brother is going to the library now."
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_053",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother is going to the library now.",
+      "choices": [
+        "私の兄は昨日図書館に行った。",
+        "私の兄はその時図書館に行っていた。",
+        "私の兄は今図書館に行っている。",
+        "私の兄は毎日図書館に行く。"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_054",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You were (   ) the room at that time.",
+      "choices": [
+        "clean",
+        "cleaning"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_055",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You were (   ) the room at that time.",
+      "choices": [
+        "cleaned",
+        "clean",
+        "cleaning",
+        "cleans"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_056",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはその時部屋をそうじしていた。",
+      "order": {
+        "items": [
+          "You",
+          "were",
+          "cleaning",
+          "the room",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "You were cleaning the room at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_058",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはその時部屋をそうじしていた。",
+      "choices": [
+        "You were clean the room at that time.",
+        "You were cleaned the room at that time.",
+        "You were cleaning the room at that time.",
+        "You were cleans the room at that time."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_059",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You were cleaning the room at that time.",
+      "choices": [
+        "あなたはその時部屋をそうじした。",
+        "あなたはその時部屋をそうじしていた。",
+        "あなたは今部屋をそうじしている。",
+        "あなたはその時部屋をそうじするだろう。"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_060",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They were (   ) a movie at that time.",
+      "choices": [
+        "see",
+        "seeing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_061",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They were (   ) a movie at that time.",
+      "choices": [
+        "seeing",
+        "saw",
+        "see",
+        "sees"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_062",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはその時映画を見ていた。",
+      "order": {
+        "items": [
+          "They",
+          "were",
+          "seeing",
+          "a movie",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "They were seeing a movie at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_064",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはその時映画を見ていた。",
+      "choices": [
+        "They were seeing a movie at that time.",
+        "They were saw a movie at that time.",
+        "They were see a movie at that time.",
+        "They were sees a movie at that time."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_065",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They were seeing a movie at that time.",
+      "choices": [
+        "彼らは今映画を見ている。",
+        "彼らはその時映画を見ていた。",
+        "彼らはその時映画を見た。",
+        "彼らはその時映画を見るだろう。"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_066",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He was (   ) in the river at that time.",
+      "choices": [
+        "swimming",
+        "swim"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_067",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was (   ) in the river at that time.",
+      "choices": [
+        "swims",
+        "swam",
+        "swimming",
+        "swim"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_068",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はその時川で泳いでいた。",
+      "order": {
+        "items": [
+          "He",
+          "was",
+          "swimming",
+          "in",
+          "the river",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "He was swimming in the river at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_070",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はその時川で泳いでいた。",
+      "choices": [
+        "He was swam in the river at that time.",
+        "He was swim in the river at that time.",
+        "He was swimming in the river at that time.",
+        "He was swims in the river at that time."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_071",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He was swimming in the river at that time.",
+      "choices": [
+        "彼は今川で泳いでいる。",
+        "彼はその時川で泳いでいた。",
+        "彼はその時川で泳いだ。",
+        "彼はその時川で泳ぐだろう。"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_072",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) singing a song now.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_073",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) singing a song now.",
+      "choices": [
+        "are",
+        "am",
+        "is",
+        "do"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_074",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は今歌を歌っている。",
+      "cloze": {
+        "text": "My brother [1] singing a song now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_075",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は今歌を歌っている。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "singing",
+          "a song",
+          "now"
+        ]
+      },
+      "explanation": "My brother is singing a song now.　現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_076",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は今歌を歌っている。",
+      "choices": [
+        "My brother are singing a song now.",
+        "My brother do singing a song now.",
+        "My brother is singing a song now.",
+        "My brother am singing a song now."
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_077",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother is singing a song now.",
+      "choices": [
+        "私の兄はその時歌を歌っていた。",
+        "私の兄は毎日歌を歌う。",
+        "私の兄は今歌を歌っている。",
+        "私の兄は昨日歌を歌った。"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_078",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They were (   ) a cake at that time.",
+      "choices": [
+        "making",
+        "make"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_079",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They were (   ) a cake at that time.",
+      "choices": [
+        "make",
+        "making",
+        "made",
+        "makes"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_080",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはその時ケーキを作っていた。",
+      "order": {
+        "items": [
+          "They",
+          "were",
+          "making",
+          "a cake",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "They were making a cake at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_082",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはその時ケーキを作っていた。",
+      "choices": [
+        "They were making a cake at that time.",
+        "They were make a cake at that time.",
+        "They were made a cake at that time.",
+        "They were makes a cake at that time."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_083",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They were making a cake at that time.",
+      "choices": [
+        "彼らはその時ケーキを作った。",
+        "彼らはその時ケーキを作るだろう。",
+        "彼らはその時ケーキを作っていた。",
+        "彼らは今ケーキを作っている。"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_084",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) singing a song now.",
+      "choices": [
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_085",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) singing a song now.",
+      "choices": [
+        "are",
+        "is",
+        "am",
+        "do"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_086",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは今歌を歌っている。",
+      "cloze": {
+        "text": "You [1] singing a song now.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_087",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは今歌を歌っている。",
+      "order": {
+        "items": [
+          "You",
+          "are",
+          "singing",
+          "a song",
+          "now"
+        ]
+      },
+      "explanation": "You are singing a song now.　現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_088",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは今歌を歌っている。",
+      "choices": [
+        "You am singing a song now.",
+        "You are singing a song now.",
+        "You is singing a song now.",
+        "You do singing a song now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_089",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You are singing a song now.",
+      "choices": [
+        "あなたはその時歌を歌っていた。",
+        "あなたは今歌を歌っている。",
+        "あなたは毎日歌を歌う。",
+        "あなたは昨日歌を歌った。"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_090",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) playing tennis now.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_091",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) playing tennis now.",
+      "choices": [
+        "is",
+        "am",
+        "do",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_092",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは今テニスをしている。",
+      "cloze": {
+        "text": "Tom and Ken [1] playing tennis now.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_093",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは今テニスをしている。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "are",
+          "playing",
+          "tennis",
+          "now"
+        ]
+      },
+      "explanation": "Tom and Ken are playing tennis now.　現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_094",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは今テニスをしている。",
+      "choices": [
+        "Tom and Ken do playing tennis now.",
+        "Tom and Ken are playing tennis now.",
+        "Tom and Ken is playing tennis now.",
+        "Tom and Ken am playing tennis now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_095",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken are playing tennis now.",
+      "choices": [
+        "トムとケンは今テニスをしている。",
+        "トムとケンは毎日テニスをする。",
+        "トムとケンは昨日テニスをした。",
+        "トムとケンはその時テニスをしていた。"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_096",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She was (   ) pictures at that time.",
+      "choices": [
+        "taking",
+        "take"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_097",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was (   ) pictures at that time.",
+      "choices": [
+        "taking",
+        "takes",
+        "take",
+        "took"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_098",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はその時写真をとっていた。",
+      "order": {
+        "items": [
+          "She",
+          "was",
+          "taking",
+          "pictures",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "She was taking pictures at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_100",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はその時写真をとっていた。",
+      "choices": [
+        "She was taking pictures at that time.",
+        "She was takes pictures at that time.",
+        "She was take pictures at that time.",
+        "She was took pictures at that time."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_101",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She was taking pictures at that time.",
+      "choices": [
+        "彼女はその時写真をとった。",
+        "彼女は今写真をとっている。",
+        "彼女はその時写真をとっていた。",
+        "彼女はその時写真をとるだろう。"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_102",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken was (   ) a movie at that time.",
+      "choices": [
+        "seeing",
+        "see"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_103",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken was (   ) a movie at that time.",
+      "choices": [
+        "see",
+        "sees",
+        "seeing",
+        "saw"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_104",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはその時映画を見ていた。",
+      "order": {
+        "items": [
+          "Ken",
+          "was",
+          "seeing",
+          "a movie",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "Ken was seeing a movie at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_106",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはその時映画を見ていた。",
+      "choices": [
+        "Ken was seeing a movie at that time.",
+        "Ken was sees a movie at that time.",
+        "Ken was saw a movie at that time.",
+        "Ken was see a movie at that time."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_107",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken was seeing a movie at that time.",
+      "choices": [
+        "ケンは今映画を見ている。",
+        "ケンはその時映画を見た。",
+        "ケンはその時映画を見るだろう。",
+        "ケンはその時映画を見ていた。"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_108",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) buying a bag now.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_109",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) buying a bag now.",
+      "choices": [
+        "is",
+        "are",
+        "am",
+        "do"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_110",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は今かばんを買っている。",
+      "cloze": {
+        "text": "My brother [1] buying a bag now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_111",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は今かばんを買っている。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "buying",
+          "a bag",
+          "now"
+        ]
+      },
+      "explanation": "My brother is buying a bag now.　現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_112",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は今かばんを買っている。",
+      "choices": [
+        "My brother am buying a bag now.",
+        "My brother is buying a bag now.",
+        "My brother do buying a bag now.",
+        "My brother are buying a bag now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_113",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother is buying a bag now.",
+      "choices": [
+        "私の兄は今かばんを買っている。",
+        "私の兄はその時かばんを買っていた。",
+        "私の兄は毎日かばんを買う。",
+        "私の兄は昨日かばんを買った。"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_114",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken were (   ) English at that time.",
+      "choices": [
+        "speak",
+        "speaking"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_115",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken were (   ) English at that time.",
+      "choices": [
+        "spoke",
+        "speak",
+        "speaks",
+        "speaking"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_116",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはその時英語を話していた。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "were",
+          "speaking",
+          "English",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "Tom and Ken were speaking English at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_118",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはその時英語を話していた。",
+      "choices": [
+        "Tom and Ken were speak English at that time.",
+        "Tom and Ken were spoke English at that time.",
+        "Tom and Ken were speaks English at that time.",
+        "Tom and Ken were speaking English at that time."
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_119",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken were speaking English at that time.",
+      "choices": [
+        "トムとケンはその時英語を話した。",
+        "トムとケンは今英語を話している。",
+        "トムとケンはその時英語を話すだろう。",
+        "トムとケンはその時英語を話していた。"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_120",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) seeing a movie now.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_121",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) seeing a movie now.",
+      "choices": [
+        "am",
+        "are",
+        "is",
+        "do"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_122",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は今映画を見ている。",
+      "cloze": {
+        "text": "He [1] seeing a movie now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_123",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は今映画を見ている。",
+      "order": {
+        "items": [
+          "He",
+          "is",
+          "seeing",
+          "a movie",
+          "now"
+        ]
+      },
+      "explanation": "He is seeing a movie now.　現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_124",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は今映画を見ている。",
+      "choices": [
+        "He is seeing a movie now.",
+        "He do seeing a movie now.",
+        "He am seeing a movie now.",
+        "He are seeing a movie now."
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_125",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He is seeing a movie now.",
+      "choices": [
+        "彼はその時映画を見ていた。",
+        "彼は今映画を見ている。",
+        "彼は昨日映画を見た。",
+        "彼は毎日映画を見る。"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_126",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother was (   ) a computer at that time.",
+      "choices": [
+        "using",
+        "use"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_127",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother was (   ) a computer at that time.",
+      "choices": [
+        "used",
+        "uses",
+        "use",
+        "using"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_128",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はその時コンピューターを使っていた。",
+      "order": {
+        "items": [
+          "My brother",
+          "was",
+          "using",
+          "a computer",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "My brother was using a computer at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_130",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はその時コンピューターを使っていた。",
+      "choices": [
+        "My brother was used a computer at that time.",
+        "My brother was using a computer at that time.",
+        "My brother was use a computer at that time.",
+        "My brother was uses a computer at that time."
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_131",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother was using a computer at that time.",
+      "choices": [
+        "私の兄は今コンピューターを使っている。",
+        "私の兄はその時コンピューターを使っていた。",
+        "私の兄はその時コンピューターを使った。",
+        "私の兄はその時コンピューターを使うだろう。"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_132",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) taking pictures now.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_133",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) taking pictures now.",
+      "choices": [
+        "is",
+        "do",
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_134",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は今写真をとっている。",
+      "cloze": {
+        "text": "He [1] taking pictures now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_135",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は今写真をとっている。",
+      "order": {
+        "items": [
+          "He",
+          "is",
+          "taking",
+          "pictures",
+          "now"
+        ]
+      },
+      "explanation": "He is taking pictures now.　現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_136",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は今写真をとっている。",
+      "choices": [
+        "He are taking pictures now.",
+        "He do taking pictures now.",
+        "He am taking pictures now.",
+        "He is taking pictures now."
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_137",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He is taking pictures now.",
+      "choices": [
+        "彼はその時写真をとっていた。",
+        "彼は今写真をとっている。",
+        "彼は毎日写真をとる。",
+        "彼は昨日写真をとった。"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_138",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She was (   ) English at that time.",
+      "choices": [
+        "study",
+        "studying"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_139",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was (   ) English at that time.",
+      "choices": [
+        "studying",
+        "studied",
+        "study",
+        "studies"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_140",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はその時英語を勉強していた。",
+      "order": {
+        "items": [
+          "She",
+          "was",
+          "studying",
+          "English",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "She was studying English at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_142",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はその時英語を勉強していた。",
+      "choices": [
+        "She was study English at that time.",
+        "She was studying English at that time.",
+        "She was studies English at that time.",
+        "She was studied English at that time."
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_143",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She was studying English at that time.",
+      "choices": [
+        "彼女はその時英語を勉強した。",
+        "彼女はその時英語を勉強するだろう。",
+        "彼女は今英語を勉強している。",
+        "彼女はその時英語を勉強していた。"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_144",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We were (   ) the dishes at that time.",
+      "choices": [
+        "washing",
+        "wash"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_145",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We were (   ) the dishes at that time.",
+      "choices": [
+        "washed",
+        "wash",
+        "washes",
+        "washing"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_146",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはその時皿を洗っていた。",
+      "order": {
+        "items": [
+          "We",
+          "were",
+          "washing",
+          "the dishes",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "We were washing the dishes at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_148",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはその時皿を洗っていた。",
+      "choices": [
+        "We were washing the dishes at that time.",
+        "We were washes the dishes at that time.",
+        "We were wash the dishes at that time.",
+        "We were washed the dishes at that time."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_149",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We were washing the dishes at that time.",
+      "choices": [
+        "私たちはその時皿を洗った。",
+        "私たちは今皿を洗っている。",
+        "私たちはその時皿を洗うだろう。",
+        "私たちはその時皿を洗っていた。"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_150",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I was (   ) a movie at that time.",
+      "choices": [
+        "seeing",
+        "see"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_151",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I was (   ) a movie at that time.",
+      "choices": [
+        "saw",
+        "sees",
+        "seeing",
+        "see"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_152",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私はその時映画を見ていた。",
+      "order": {
+        "items": [
+          "I",
+          "was",
+          "seeing",
+          "a movie",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "I was seeing a movie at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_154",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私はその時映画を見ていた。",
+      "choices": [
+        "I was sees a movie at that time.",
+        "I was see a movie at that time.",
+        "I was seeing a movie at that time.",
+        "I was saw a movie at that time."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_155",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I was seeing a movie at that time.",
+      "choices": [
+        "私はその時映画を見るだろう。",
+        "私はその時映画を見た。",
+        "私はその時映画を見ていた。",
+        "私は今映画を見ている。"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_156",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She was (   ) the room at that time.",
+      "choices": [
+        "clean",
+        "cleaning"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_157",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was (   ) the room at that time.",
+      "choices": [
+        "clean",
+        "cleans",
+        "cleaned",
+        "cleaning"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_158",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はその時部屋をそうじしていた。",
+      "order": {
+        "items": [
+          "She",
+          "was",
+          "cleaning",
+          "the room",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "She was cleaning the room at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_160",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はその時部屋をそうじしていた。",
+      "choices": [
+        "She was cleans the room at that time.",
+        "She was clean the room at that time.",
+        "She was cleaning the room at that time.",
+        "She was cleaned the room at that time."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_161",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She was cleaning the room at that time.",
+      "choices": [
+        "彼女はその時部屋をそうじした。",
+        "彼女は今部屋をそうじしている。",
+        "彼女はその時部屋をそうじするだろう。",
+        "彼女はその時部屋をそうじしていた。"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_162",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) swimming in the river now.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_163",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) swimming in the river now.",
+      "choices": [
+        "do",
+        "are",
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_164",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは今川で泳いでいる。",
+      "cloze": {
+        "text": "You [1] swimming in the river now.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_165",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは今川で泳いでいる。",
+      "order": {
+        "items": [
+          "You",
+          "are",
+          "swimming",
+          "in",
+          "the river",
+          "now"
+        ]
+      },
+      "explanation": "You are swimming in the river now.　現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_166",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは今川で泳いでいる。",
+      "choices": [
+        "You am swimming in the river now.",
+        "You are swimming in the river now.",
+        "You do swimming in the river now.",
+        "You is swimming in the river now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_167",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You are swimming in the river now.",
+      "choices": [
+        "あなたは毎日川で泳ぐ。",
+        "あなたは昨日川で泳いだ。",
+        "あなたはその時川で泳いでいた。",
+        "あなたは今川で泳いでいる。"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_168",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) reading a book now.",
+      "choices": [
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_169",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) reading a book now.",
+      "choices": [
+        "are",
+        "do",
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_170",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは今本を読んでいる。",
+      "cloze": {
+        "text": "They [1] reading a book now.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_171",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは今本を読んでいる。",
+      "order": {
+        "items": [
+          "They",
+          "are",
+          "reading",
+          "a book",
+          "now"
+        ]
+      },
+      "explanation": "They are reading a book now.　現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_172",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは今本を読んでいる。",
+      "choices": [
+        "They do reading a book now.",
+        "They am reading a book now.",
+        "They are reading a book now.",
+        "They is reading a book now."
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_173",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They are reading a book now.",
+      "choices": [
+        "彼らは昨日本を読んだ。",
+        "彼らはその時本を読んでいた。",
+        "彼らは毎日本を読む。",
+        "彼らは今本を読んでいる。"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_174",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) buying a bag now.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_175",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) buying a bag now.",
+      "choices": [
+        "am",
+        "are",
+        "do",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_176",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は今かばんを買っている。",
+      "cloze": {
+        "text": "He [1] buying a bag now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_177",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は今かばんを買っている。",
+      "order": {
+        "items": [
+          "He",
+          "is",
+          "buying",
+          "a bag",
+          "now"
+        ]
+      },
+      "explanation": "He is buying a bag now.　現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_178",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は今かばんを買っている。",
+      "choices": [
+        "He is buying a bag now.",
+        "He am buying a bag now.",
+        "He are buying a bag now.",
+        "He do buying a bag now."
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_179",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He is buying a bag now.",
+      "choices": [
+        "彼は毎日かばんを買う。",
+        "彼は今かばんを買っている。",
+        "彼は昨日かばんを買った。",
+        "彼はその時かばんを買っていた。"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が He なので is。",
+      "id": "english_gd_prog_180",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) helping the teacher now.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_181",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) helping the teacher now.",
+      "choices": [
+        "do",
+        "is",
+        "are",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_182",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは今先生を手伝っている。",
+      "cloze": {
+        "text": "They [1] helping the teacher now.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_183",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは今先生を手伝っている。",
+      "order": {
+        "items": [
+          "They",
+          "are",
+          "helping",
+          "the teacher",
+          "now"
+        ]
+      },
+      "explanation": "They are helping the teacher now.　現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_184",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは今先生を手伝っている。",
+      "choices": [
+        "They are helping the teacher now.",
+        "They is helping the teacher now.",
+        "They do helping the teacher now.",
+        "They am helping the teacher now."
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_185",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They are helping the teacher now.",
+      "choices": [
+        "彼らは毎日先生を手伝う。",
+        "彼らは昨日先生を手伝った。",
+        "彼らは今先生を手伝っている。",
+        "彼らはその時先生を手伝っていた。"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が They なので are。",
+      "id": "english_gd_prog_186",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki was (   ) a song at that time.",
+      "choices": [
+        "singing",
+        "sing"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_187",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki was (   ) a song at that time.",
+      "choices": [
+        "sings",
+        "singing",
+        "sing",
+        "sang"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_188",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはその時歌を歌っていた。",
+      "order": {
+        "items": [
+          "Yuki",
+          "was",
+          "singing",
+          "a song",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "Yuki was singing a song at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_190",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはその時歌を歌っていた。",
+      "choices": [
+        "Yuki was singing a song at that time.",
+        "Yuki was sang a song at that time.",
+        "Yuki was sing a song at that time.",
+        "Yuki was sings a song at that time."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_191",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki was singing a song at that time.",
+      "choices": [
+        "ユキはその時歌を歌っていた。",
+        "ユキはその時歌を歌った。",
+        "ユキはその時歌を歌うだろう。",
+        "ユキは今歌を歌っている。"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_192",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) reading a book now.",
+      "choices": [
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_193",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) reading a book now.",
+      "choices": [
+        "are",
+        "is",
+        "am",
+        "do"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_194",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは今本を読んでいる。",
+      "cloze": {
+        "text": "You [1] reading a book now.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_195",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは今本を読んでいる。",
+      "order": {
+        "items": [
+          "You",
+          "are",
+          "reading",
+          "a book",
+          "now"
+        ]
+      },
+      "explanation": "You are reading a book now.　現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_196",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは今本を読んでいる。",
+      "choices": [
+        "You do reading a book now.",
+        "You are reading a book now.",
+        "You is reading a book now.",
+        "You am reading a book now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_197",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You are reading a book now.",
+      "choices": [
+        "あなたはその時本を読んでいた。",
+        "あなたは昨日本を読んだ。",
+        "あなたは今本を読んでいる。",
+        "あなたは毎日本を読む。"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が You なので are。",
+      "id": "english_gd_prog_198",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He was (   ) a letter at that time.",
+      "choices": [
+        "write",
+        "writing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_199",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was (   ) a letter at that time.",
+      "choices": [
+        "writes",
+        "writing",
+        "wrote",
+        "write"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_200",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はその時手紙を書いていた。",
+      "order": {
+        "items": [
+          "He",
+          "was",
+          "writing",
+          "a letter",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "He was writing a letter at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_202",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はその時手紙を書いていた。",
+      "choices": [
+        "He was writing a letter at that time.",
+        "He was wrote a letter at that time.",
+        "He was write a letter at that time.",
+        "He was writes a letter at that time."
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_203",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He was writing a letter at that time.",
+      "choices": [
+        "彼はその時手紙を書くだろう。",
+        "彼はその時手紙を書いていた。",
+        "彼は今手紙を書いている。",
+        "彼はその時手紙を書いた。"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_204",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She was (   ) a bag at that time.",
+      "choices": [
+        "buying",
+        "buy"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_205",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She was (   ) a bag at that time.",
+      "choices": [
+        "buy",
+        "bought",
+        "buys",
+        "buying"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_206",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はその時かばんを買っていた。",
+      "order": {
+        "items": [
+          "She",
+          "was",
+          "buying",
+          "a bag",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "She was buying a bag at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_208",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はその時かばんを買っていた。",
+      "choices": [
+        "She was buy a bag at that time.",
+        "She was buys a bag at that time.",
+        "She was buying a bag at that time.",
+        "She was bought a bag at that time."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_209",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She was buying a bag at that time.",
+      "choices": [
+        "彼女は今かばんを買っている。",
+        "彼女はその時かばんを買った。",
+        "彼女はその時かばんを買っていた。",
+        "彼女はその時かばんを買うだろう。"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_210",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We were (   ) a letter at that time.",
+      "choices": [
+        "write",
+        "writing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_211",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We were (   ) a letter at that time.",
+      "choices": [
+        "wrote",
+        "writing",
+        "write",
+        "writes"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_212",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはその時手紙を書いていた。",
+      "order": {
+        "items": [
+          "We",
+          "were",
+          "writing",
+          "a letter",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "We were writing a letter at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_214",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはその時手紙を書いていた。",
+      "choices": [
+        "We were write a letter at that time.",
+        "We were writes a letter at that time.",
+        "We were writing a letter at that time.",
+        "We were wrote a letter at that time."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_215",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We were writing a letter at that time.",
+      "choices": [
+        "私たちは今手紙を書いている。",
+        "私たちはその時手紙を書くだろう。",
+        "私たちはその時手紙を書いていた。",
+        "私たちはその時手紙を書いた。"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_216",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He was (   ) a movie at that time.",
+      "choices": [
+        "seeing",
+        "see"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_217",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He was (   ) a movie at that time.",
+      "choices": [
+        "seeing",
+        "sees",
+        "saw",
+        "see"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_218",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はその時映画を見ていた。",
+      "order": {
+        "items": [
+          "He",
+          "was",
+          "seeing",
+          "a movie",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "He was seeing a movie at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_220",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はその時映画を見ていた。",
+      "choices": [
+        "He was sees a movie at that time.",
+        "He was saw a movie at that time.",
+        "He was see a movie at that time.",
+        "He was seeing a movie at that time."
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_221",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He was seeing a movie at that time.",
+      "choices": [
+        "彼はその時映画を見た。",
+        "彼はその時映画を見るだろう。",
+        "彼はその時映画を見ていた。",
+        "彼は今映画を見ている。"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_222",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) going to the library now.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_223",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) going to the library now.",
+      "choices": [
+        "are",
+        "am",
+        "is",
+        "do"
+      ],
+      "answerIndex": 0,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_224",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは今図書館に行っている。",
+      "cloze": {
+        "text": "Tom and Ken [1] going to the library now.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_225",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは今図書館に行っている。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "are",
+          "going",
+          "to the",
+          "library",
+          "now"
+        ]
+      },
+      "explanation": "Tom and Ken are going to the library now.　現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_226",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは今図書館に行っている。",
+      "choices": [
+        "Tom and Ken am going to the library now.",
+        "Tom and Ken is going to the library now.",
+        "Tom and Ken are going to the library now.",
+        "Tom and Ken do going to the library now."
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_227",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken are going to the library now.",
+      "choices": [
+        "トムとケンはその時図書館に行っていた。",
+        "トムとケンは毎日図書館に行く。",
+        "トムとケンは昨日図書館に行った。",
+        "トムとケンは今図書館に行っている。"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Tom and Ken なので are。",
+      "id": "english_gd_prog_228",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) making a cake now.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_229",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) making a cake now.",
+      "choices": [
+        "are",
+        "do",
+        "is",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_230",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は今ケーキを作っている。",
+      "cloze": {
+        "text": "She [1] making a cake now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_231",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は今ケーキを作っている。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "making",
+          "a cake",
+          "now"
+        ]
+      },
+      "explanation": "She is making a cake now.　現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_232",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は今ケーキを作っている。",
+      "choices": [
+        "She are making a cake now.",
+        "She am making a cake now.",
+        "She do making a cake now.",
+        "She is making a cake now."
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_233",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She is making a cake now.",
+      "choices": [
+        "彼女は昨日ケーキを作った。",
+        "彼女は毎日ケーキを作る。",
+        "彼女は今ケーキを作っている。",
+        "彼女はその時ケーキを作っていた。"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_234",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You were (   ) in the park at that time.",
+      "choices": [
+        "running",
+        "run"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_235",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You were (   ) in the park at that time.",
+      "choices": [
+        "runs",
+        "running",
+        "run",
+        "ran"
+      ],
+      "answerIndex": 1,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_236",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはその時公園で走っていた。",
+      "order": {
+        "items": [
+          "You",
+          "were",
+          "running",
+          "in",
+          "the park",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "You were running in the park at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_238",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはその時公園で走っていた。",
+      "choices": [
+        "You were ran in the park at that time.",
+        "You were runs in the park at that time.",
+        "You were run in the park at that time.",
+        "You were running in the park at that time."
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_239",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You were running in the park at that time.",
+      "choices": [
+        "あなたはその時公園で走るだろう。",
+        "あなたは今公園で走っている。",
+        "あなたはその時公園で走った。",
+        "あなたはその時公園で走っていた。"
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_240",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) drinking milk now.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_241",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) drinking milk now.",
+      "choices": [
+        "am",
+        "are",
+        "is",
+        "do"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_242",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは今牛乳を飲んでいる。",
+      "cloze": {
+        "text": "Yuki [1] drinking milk now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_243",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは今牛乳を飲んでいる。",
+      "order": {
+        "items": [
+          "Yuki",
+          "is",
+          "drinking",
+          "milk",
+          "now"
+        ]
+      },
+      "explanation": "Yuki is drinking milk now.　現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_244",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは今牛乳を飲んでいる。",
+      "choices": [
+        "Yuki are drinking milk now.",
+        "Yuki is drinking milk now.",
+        "Yuki am drinking milk now.",
+        "Yuki do drinking milk now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_245",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki is drinking milk now.",
+      "choices": [
+        "ユキは昨日牛乳を飲んだ。",
+        "ユキは毎日牛乳を飲む。",
+        "ユキは今牛乳を飲んでいる。",
+        "ユキはその時牛乳を飲んでいた。"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Yuki なので is。",
+      "id": "english_gd_prog_246",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) drawing a picture now.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_247",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) drawing a picture now.",
+      "choices": [
+        "are",
+        "do",
+        "is",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_248",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは今絵をかいている。",
+      "cloze": {
+        "text": "Ken [1] drawing a picture now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_249",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは今絵をかいている。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "drawing",
+          "a picture",
+          "now"
+        ]
+      },
+      "explanation": "Ken is drawing a picture now.　現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_250",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは今絵をかいている。",
+      "choices": [
+        "Ken are drawing a picture now.",
+        "Ken am drawing a picture now.",
+        "Ken do drawing a picture now.",
+        "Ken is drawing a picture now."
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_251",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken is drawing a picture now.",
+      "choices": [
+        "ケンは昨日絵をかいた。",
+        "ケンは今絵をかいている。",
+        "ケンは毎日絵をかく。",
+        "ケンはその時絵をかいていた。"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_252",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) practicing the piano now.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_253",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) practicing the piano now.",
+      "choices": [
+        "are",
+        "am",
+        "is",
+        "do"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_254",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は今ピアノを練習している。",
+      "cloze": {
+        "text": "My brother [1] practicing the piano now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_255",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は今ピアノを練習している。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "practicing",
+          "the piano",
+          "now"
+        ]
+      },
+      "explanation": "My brother is practicing the piano now.　現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_256",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は今ピアノを練習している。",
+      "choices": [
+        "My brother are practicing the piano now.",
+        "My brother is practicing the piano now.",
+        "My brother do practicing the piano now.",
+        "My brother am practicing the piano now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_257",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother is practicing the piano now.",
+      "choices": [
+        "私の兄は毎日ピアノを練習する。",
+        "私の兄はその時ピアノを練習していた。",
+        "私の兄は昨日ピアノを練習した。",
+        "私の兄は今ピアノを練習している。"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が My brother なので is。",
+      "id": "english_gd_prog_258",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) watching TV now.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_259",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) watching TV now.",
+      "choices": [
+        "are",
+        "is",
+        "do",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_260",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは今テレビを見ている。",
+      "cloze": {
+        "text": "Ken [1] watching TV now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_261",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは今テレビを見ている。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "watching",
+          "TV",
+          "now"
+        ]
+      },
+      "explanation": "Ken is watching TV now.　現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_262",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは今テレビを見ている。",
+      "choices": [
+        "Ken do watching TV now.",
+        "Ken is watching TV now.",
+        "Ken am watching TV now.",
+        "Ken are watching TV now."
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_263",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken is watching TV now.",
+      "choices": [
+        "ケンは毎日テレビを見る。",
+        "ケンはその時テレビを見ていた。",
+        "ケンは今テレビを見ている。",
+        "ケンは昨日テレビを見た。"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が Ken なので is。",
+      "id": "english_gd_prog_264",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) going to the library now.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_265",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) going to the library now.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "do"
+      ],
+      "answerIndex": 1,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_266",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は今図書館に行っている。",
+      "cloze": {
+        "text": "She [1] going to the library now.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_267",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は今図書館に行っている。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "going",
+          "to the",
+          "library",
+          "now"
+        ]
+      },
+      "explanation": "She is going to the library now.　現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_268",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は今図書館に行っている。",
+      "choices": [
+        "She are going to the library now.",
+        "She am going to the library now.",
+        "She do going to the library now.",
+        "She is going to the library now."
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_269",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She is going to the library now.",
+      "choices": [
+        "彼女はその時図書館に行っていた。",
+        "彼女は毎日図書館に行く。",
+        "彼女は今図書館に行っている。",
+        "彼女は昨日図書館に行った。"
+      ],
+      "answerIndex": 2,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が She なので is。",
+      "id": "english_gd_prog_270",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) playing tennis now.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_271",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) playing tennis now.",
+      "choices": [
+        "do",
+        "is",
+        "are",
+        "am"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_272",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は今テニスをしている。",
+      "cloze": {
+        "text": "I [1] playing tennis now.",
+        "blanks": [
+          [
+            "am",
+            "Am"
+          ]
+        ]
+      },
+      "explanation": "答え：am。現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_273",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は今テニスをしている。",
+      "order": {
+        "items": [
+          "I",
+          "am",
+          "playing",
+          "tennis",
+          "now"
+        ]
+      },
+      "explanation": "I am playing tennis now.　現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_274",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は今テニスをしている。",
+      "choices": [
+        "I are playing tennis now.",
+        "I is playing tennis now.",
+        "I do playing tennis now.",
+        "I am playing tennis now."
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_275",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I am playing tennis now.",
+      "choices": [
+        "私はその時テニスをしていた。",
+        "私は昨日テニスをした。",
+        "私は毎日テニスをする。",
+        "私は今テニスをしている。"
+      ],
+      "answerIndex": 3,
+      "explanation": "現在進行形は be動詞（am / is / are）+ -ing。主語が I なので am。",
+      "id": "english_gd_prog_276",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken was (   ) a bag at that time.",
+      "choices": [
+        "buy",
+        "buying"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_277",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken was (   ) a bag at that time.",
+      "choices": [
+        "buy",
+        "buys",
+        "buying",
+        "bought"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_278",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはその時かばんを買っていた。",
+      "order": {
+        "items": [
+          "Ken",
+          "was",
+          "buying",
+          "a bag",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "Ken was buying a bag at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_280",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはその時かばんを買っていた。",
+      "choices": [
+        "Ken was buy a bag at that time.",
+        "Ken was bought a bag at that time.",
+        "Ken was buys a bag at that time.",
+        "Ken was buying a bag at that time."
+      ],
+      "answerIndex": 3,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_281",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken was buying a bag at that time.",
+      "choices": [
+        "ケンはその時かばんを買っていた。",
+        "ケンはその時かばんを買うだろう。",
+        "ケンはその時かばんを買った。",
+        "ケンは今かばんを買っている。"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_282",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I was (   ) a computer at that time.",
+      "choices": [
+        "using",
+        "use"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_283",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I was (   ) a computer at that time.",
+      "choices": [
+        "using",
+        "uses",
+        "used",
+        "use"
+      ],
+      "answerIndex": 0,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_284",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私はその時コンピューターを使っていた。",
+      "order": {
+        "items": [
+          "I",
+          "was",
+          "using",
+          "a computer",
+          "at",
+          "that time"
+        ]
+      },
+      "explanation": "I was using a computer at that time.　過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_286",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私はその時コンピューターを使っていた。",
+      "choices": [
+        "I was uses a computer at that time.",
+        "I was used a computer at that time.",
+        "I was using a computer at that time.",
+        "I was use a computer at that time."
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_287",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I was using a computer at that time.",
+      "choices": [
+        "私はその時コンピューターを使った。",
+        "私は今コンピューターを使っている。",
+        "私はその時コンピューターを使っていた。",
+        "私はその時コンピューターを使うだろう。"
+      ],
+      "answerIndex": 2,
+      "explanation": "過去進行形は was / were + -ing。「〜していた」。",
+      "id": "english_gd_prog_288",
+      "unit": "english.eng.grammar.tense.progressive",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

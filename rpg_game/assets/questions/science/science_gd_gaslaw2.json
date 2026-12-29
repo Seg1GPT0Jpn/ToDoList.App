@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_gaslaw2",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol の気体が 300 K、2 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 622500.0,
+        "tolerance": 6225.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.5×8.3×10³×300/2 = 6.22e+05。",
+      "id": "science_gd_gaslaw2_001",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol の気体が 400 K、5 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 132800.0,
+        "tolerance": 1328.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.2×8.3×10³×400/5 = 1.33e+05。",
+      "id": "science_gd_gaslaw2_002",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 mol の気体が 300 K、1 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 2490000.0,
+        "tolerance": 24900.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 1×8.3×10³×300/1 = 2.49e+06。",
+      "id": "science_gd_gaslaw2_003",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol の気体が 300 K、2 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 249000.0,
+        "tolerance": 2490.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.2×8.3×10³×300/2 = 2.49e+05。",
+      "id": "science_gd_gaslaw2_004",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol の気体が 300 K、1 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 498000.0,
+        "tolerance": 4980.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.2×8.3×10³×300/1 = 4.98e+05。",
+      "id": "science_gd_gaslaw2_005",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol の気体が 300 K、1 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 249000.0,
+        "tolerance": 2490.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.1×8.3×10³×300/1 = 2.49e+05。",
+      "id": "science_gd_gaslaw2_006",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol の気体が 300 K、10 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 124500.0,
+        "tolerance": 1245.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.5×8.3×10³×300/10 = 1.24e+05。",
+      "id": "science_gd_gaslaw2_007",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol の気体が 300 K、2 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 124500.0,
+        "tolerance": 1245.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.1×8.3×10³×300/2 = 1.24e+05。",
+      "id": "science_gd_gaslaw2_008",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 mol の気体が 300 K、5 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 498000.0,
+        "tolerance": 4980.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 1×8.3×10³×300/5 = 4.98e+05。",
+      "id": "science_gd_gaslaw2_009",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol の気体が 400 K、1 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 664000.0,
+        "tolerance": 6640.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.2×8.3×10³×400/1 = 6.64e+05。",
+      "id": "science_gd_gaslaw2_010",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol の気体が 600 K、10 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 49800.0,
+        "tolerance": 498.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.1×8.3×10³×600/10 = 4.98e+04。",
+      "id": "science_gd_gaslaw2_011",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol の気体が 400 K、10 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 33200.0,
+        "tolerance": 332.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.1×8.3×10³×400/10 = 3.32e+04。",
+      "id": "science_gd_gaslaw2_012",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol の気体が 600 K、2 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 498000.0,
+        "tolerance": 4980.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.2×8.3×10³×600/2 = 4.98e+05。",
+      "id": "science_gd_gaslaw2_013",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 mol の気体が 400 K、5 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 664000.0,
+        "tolerance": 6640.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 1×8.3×10³×400/5 = 6.64e+05。",
+      "id": "science_gd_gaslaw2_014",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 mol の気体が 600 K、5 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 996000.0,
+        "tolerance": 9960.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 1×8.3×10³×600/5 = 9.96e+05。",
+      "id": "science_gd_gaslaw2_015",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 mol の気体が 400 K、1 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 3320000.0,
+        "tolerance": 33200.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 1×8.3×10³×400/1 = 3.32e+06。",
+      "id": "science_gd_gaslaw2_016",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol の気体が 300 K、10 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 49800.0,
+        "tolerance": 498.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.2×8.3×10³×300/10 = 4.98e+04。",
+      "id": "science_gd_gaslaw2_017",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 mol の気体が 300 K、10 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 249000.0,
+        "tolerance": 2490.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 1×8.3×10³×300/10 = 2.49e+05。",
+      "id": "science_gd_gaslaw2_018",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol の気体が 400 K、1 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 332000.0,
+        "tolerance": 3320.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.1×8.3×10³×400/1 = 3.32e+05。",
+      "id": "science_gd_gaslaw2_019",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol の気体が 400 K、2 L の容器に入っている。圧力は何 Pa か（R = 8.3×10³ Pa·L/(K·mol)）。",
+      "numeric": {
+        "value": 332000.0,
+        "tolerance": 3320.000000001,
+        "unit": "Pa"
+      },
+      "explanation": "pV = nRT より p = 0.2×8.3×10³×400/2 = 3.32e+05。",
+      "id": "science_gd_gaslaw2_020",
+      "unit": "science.chemistry.state.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

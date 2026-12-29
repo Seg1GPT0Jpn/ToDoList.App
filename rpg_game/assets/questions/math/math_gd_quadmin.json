@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_quadmin",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² + 24x + 39 の最小値を求めよ。",
+      "numeric": {
+        "value": -9.0
+      },
+      "explanation": "y = 3(x + 4)² − 9。x = -4 のとき最小値 -9。",
+      "id": "math_gd_quadmin_001",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² − 6x + 9 の最小値を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "y = 3(x − 1)² + 6。x = 1 のとき最小値 6。",
+      "id": "math_gd_quadmin_002",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² − 18x + 31 の最小値を求めよ。",
+      "numeric": {
+        "value": 4.0
+      },
+      "explanation": "y = 3(x − 3)² + 4。x = 3 のとき最小値 4。",
+      "id": "math_gd_quadmin_003",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² − 12x + 6 の最小値を求めよ。",
+      "numeric": {
+        "value": -6.0
+      },
+      "explanation": "y = 3(x − 2)² − 6。x = 2 のとき最小値 -6。",
+      "id": "math_gd_quadmin_004",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 2x² + 4x − 3 の最小値を求めよ。",
+      "numeric": {
+        "value": -5.0
+      },
+      "explanation": "y = 2(x + 1)² − 5。x = -1 のとき最小値 -5。",
+      "id": "math_gd_quadmin_005",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 2x² + 4x + 8 の最小値を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "y = 2(x + 1)² + 6。x = -1 のとき最小値 6。",
+      "id": "math_gd_quadmin_006",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² − 3 の最小値を求めよ。",
+      "numeric": {
+        "value": -3.0
+      },
+      "explanation": "y = 3(x + 0)² − 3。x = 0 のとき最小値 -3。",
+      "id": "math_gd_quadmin_007",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 2x² − 1 の最小値を求めよ。",
+      "numeric": {
+        "value": -1.0
+      },
+      "explanation": "y = 2(x + 0)² − 1。x = 0 のとき最小値 -1。",
+      "id": "math_gd_quadmin_008",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = x² − 2x + 4 の最小値を求めよ。",
+      "numeric": {
+        "value": 3.0
+      },
+      "explanation": "y = (x − 1)² + 3。x = 1 のとき最小値 3。",
+      "id": "math_gd_quadmin_009",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = x² + 4x + 2 の最小値を求めよ。",
+      "numeric": {
+        "value": -2.0
+      },
+      "explanation": "y = (x + 2)² − 2。x = -2 のとき最小値 -2。",
+      "id": "math_gd_quadmin_010",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = x² − 8x + 12 の最小値を求めよ。",
+      "numeric": {
+        "value": -4.0
+      },
+      "explanation": "y = (x − 4)² − 4。x = 4 のとき最小値 -4。",
+      "id": "math_gd_quadmin_011",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² + 6x + 8 の最小値を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "y = 3(x + 1)² + 5。x = -1 のとき最小値 5。",
+      "id": "math_gd_quadmin_012",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = x² + 2x + 5 の最小値を求めよ。",
+      "numeric": {
+        "value": 4.0
+      },
+      "explanation": "y = (x + 1)² + 4。x = -1 のとき最小値 4。",
+      "id": "math_gd_quadmin_013",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 2x² + 4x − 6 の最小値を求めよ。",
+      "numeric": {
+        "value": -8.0
+      },
+      "explanation": "y = 2(x + 1)² − 8。x = -1 のとき最小値 -8。",
+      "id": "math_gd_quadmin_014",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² − 6x + 12 の最小値を求めよ。",
+      "numeric": {
+        "value": 9.0
+      },
+      "explanation": "y = 3(x − 1)² + 9。x = 1 のとき最小値 9。",
+      "id": "math_gd_quadmin_015",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² + 24x + 48 の最小値を求めよ。",
+      "numeric": {
+        "value": 0.0
+      },
+      "explanation": "y = 3(x + 4)² + 0。x = -4 のとき最小値 0。",
+      "id": "math_gd_quadmin_016",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = x² + 4x + 11 の最小値を求めよ。",
+      "numeric": {
+        "value": 7.0
+      },
+      "explanation": "y = (x + 2)² + 7。x = -2 のとき最小値 7。",
+      "id": "math_gd_quadmin_017",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² + 24x + 40 の最小値を求めよ。",
+      "numeric": {
+        "value": -8.0
+      },
+      "explanation": "y = 3(x + 4)² − 8。x = -4 のとき最小値 -8。",
+      "id": "math_gd_quadmin_018",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = x² + 2x − 1 の最小値を求めよ。",
+      "numeric": {
+        "value": -2.0
+      },
+      "explanation": "y = (x + 1)² − 2。x = -1 のとき最小値 -2。",
+      "id": "math_gd_quadmin_019",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 2x² − 16x + 26 の最小値を求めよ。",
+      "numeric": {
+        "value": -6.0
+      },
+      "explanation": "y = 2(x − 4)² − 6。x = 4 のとき最小値 -6。",
+      "id": "math_gd_quadmin_020",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² − 18x + 27 の最小値を求めよ。",
+      "numeric": {
+        "value": 0.0
+      },
+      "explanation": "y = 3(x − 3)² + 0。x = 3 のとき最小値 0。",
+      "id": "math_gd_quadmin_021",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 2x² − 12x + 14 の最小値を求めよ。",
+      "numeric": {
+        "value": -4.0
+      },
+      "explanation": "y = 2(x − 3)² − 4。x = 3 のとき最小値 -4。",
+      "id": "math_gd_quadmin_022",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² + 24x + 46 の最小値を求めよ。",
+      "numeric": {
+        "value": -2.0
+      },
+      "explanation": "y = 3(x + 4)² − 2。x = -4 のとき最小値 -2。",
+      "id": "math_gd_quadmin_023",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "y = 3x² − 12x + 11 の最小値を求めよ。",
+      "numeric": {
+        "value": -1.0
+      },
+      "explanation": "y = 3(x − 2)² − 1。x = 2 のとき最小値 -1。",
+      "id": "math_gd_quadmin_024",
+      "unit": "math.m1.quad.maxmin.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

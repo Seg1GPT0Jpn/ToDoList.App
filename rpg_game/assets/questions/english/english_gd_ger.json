@@ -1,0 +1,3527 @@
+{
+  "setId": "english_gd_ger",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You finished (   ) Kyoto.",
+      "choices": [
+        "visiting",
+        "to visit"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_001",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You finished (   ) Kyoto.",
+      "choices": [
+        "visit",
+        "visiting",
+        "to visit",
+        "visited"
+      ],
+      "answerIndex": 1,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_002",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは京都を訪れるのを終えた。",
+      "order": {
+        "items": [
+          "You",
+          "finished",
+          "visiting",
+          "Kyoto"
+        ]
+      },
+      "explanation": "You finished visiting Kyoto.　finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_004",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは京都を訪れるのを終えた。",
+      "choices": [
+        "You finished visit Kyoto.",
+        "You finished to visit Kyoto.",
+        "You finished visited Kyoto.",
+        "You finished visiting Kyoto."
+      ],
+      "answerIndex": 3,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_005",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We are good at (   ) dinner.",
+      "choices": [
+        "to cook",
+        "cooking"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_006",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We are good at (   ) dinner.",
+      "choices": [
+        "cooking",
+        "cooked",
+        "to cook",
+        "cook"
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_007",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（cook）",
+      "cloze": {
+        "text": "We are good at [1] dinner.",
+        "blanks": [
+          [
+            "cooking",
+            "Cooking"
+          ]
+        ]
+      },
+      "explanation": "答え：cooking。前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_008",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは夕食を作るのが得意だ。",
+      "order": {
+        "items": [
+          "We",
+          "are",
+          "good",
+          "at",
+          "cooking",
+          "dinner"
+        ]
+      },
+      "explanation": "We are good at cooking dinner.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_009",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは夕食を作るのが得意だ。",
+      "choices": [
+        "We are good at cooking dinner.",
+        "We are good at cook dinner.",
+        "We are good at to cook dinner.",
+        "We are good at cooked dinner."
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_010",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother is good at (   ) a computer.",
+      "choices": [
+        "using",
+        "to use"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_011",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother is good at (   ) a computer.",
+      "choices": [
+        "used",
+        "to use",
+        "use",
+        "using"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_012",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はコンピューターを使うのが得意だ。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "good",
+          "at",
+          "using",
+          "a computer"
+        ]
+      },
+      "explanation": "My brother is good at using a computer.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_014",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はコンピューターを使うのが得意だ。",
+      "choices": [
+        "My brother is good at using a computer.",
+        "My brother is good at use a computer.",
+        "My brother is good at to use a computer.",
+        "My brother is good at used a computer."
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_015",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She is good at (   ) pictures.",
+      "choices": [
+        "taking",
+        "to take"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_016",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（take）",
+      "cloze": {
+        "text": "She is good at [1] pictures.",
+        "blanks": [
+          [
+            "taking",
+            "Taking"
+          ]
+        ]
+      },
+      "explanation": "答え：taking。前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_018",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は写真をとるのが得意だ。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "good",
+          "at",
+          "taking",
+          "pictures"
+        ]
+      },
+      "explanation": "She is good at taking pictures.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_019",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は写真をとるのが得意だ。",
+      "choices": [
+        "She is good at to take pictures.",
+        "She is good at took pictures.",
+        "She is good at taking pictures.",
+        "She is good at take pictures."
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_020",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She is good at (   ) a book.",
+      "choices": [
+        "to read",
+        "reading"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_021",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is good at (   ) a book.",
+      "choices": [
+        "reads",
+        "reading",
+        "to read",
+        "read"
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_022",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（read）",
+      "cloze": {
+        "text": "She is good at [1] a book.",
+        "blanks": [
+          [
+            "reading",
+            "Reading"
+          ]
+        ]
+      },
+      "explanation": "答え：reading。前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_023",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は本を読むのが得意だ。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "good",
+          "at",
+          "reading",
+          "a book"
+        ]
+      },
+      "explanation": "She is good at reading a book.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_024",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は本を読むのが得意だ。",
+      "choices": [
+        "She is good at reads a book.",
+        "She is good at read a book.",
+        "She is good at to read a book.",
+        "She is good at reading a book."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_025",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki enjoyed (   ) dinner.",
+      "choices": [
+        "cooking",
+        "to cook"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_026",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki enjoyed (   ) dinner.",
+      "choices": [
+        "to cook",
+        "cook",
+        "cooked",
+        "cooking"
+      ],
+      "answerIndex": 3,
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_027",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは夕食を作るのを楽しんだ。",
+      "order": {
+        "items": [
+          "Yuki",
+          "enjoyed",
+          "cooking",
+          "dinner"
+        ]
+      },
+      "explanation": "Yuki enjoyed cooking dinner.　enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_029",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは夕食を作るのを楽しんだ。",
+      "choices": [
+        "Yuki enjoyed to cook dinner.",
+        "Yuki enjoyed cooked dinner.",
+        "Yuki enjoyed cook dinner.",
+        "Yuki enjoyed cooking dinner."
+      ],
+      "answerIndex": 3,
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_030",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You finished (   ) in the river.",
+      "choices": [
+        "to swim",
+        "swimming"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_031",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You finished (   ) in the river.",
+      "choices": [
+        "to swim",
+        "swam",
+        "swimming",
+        "swim"
+      ],
+      "answerIndex": 2,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_032",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは川で泳ぐのを終えた。",
+      "order": {
+        "items": [
+          "You",
+          "finished",
+          "swimming",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "You finished swimming in the river.　finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_034",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは川で泳ぐのを終えた。",
+      "choices": [
+        "You finished swim in the river.",
+        "You finished swimming in the river.",
+        "You finished to swim in the river.",
+        "You finished swam in the river."
+      ],
+      "answerIndex": 1,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_035",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They are good at (   ) a cake.",
+      "choices": [
+        "to make",
+        "making"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_036",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They are good at (   ) a cake.",
+      "choices": [
+        "making",
+        "to make",
+        "made",
+        "make"
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_037",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（make）",
+      "cloze": {
+        "text": "They are good at [1] a cake.",
+        "blanks": [
+          [
+            "making",
+            "Making"
+          ]
+        ]
+      },
+      "explanation": "答え：making。前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_038",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはケーキを作るのが得意だ。",
+      "order": {
+        "items": [
+          "They",
+          "are",
+          "good",
+          "at",
+          "making",
+          "a cake"
+        ]
+      },
+      "explanation": "They are good at making a cake.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_039",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはケーキを作るのが得意だ。",
+      "choices": [
+        "They are good at making a cake.",
+        "They are good at made a cake.",
+        "They are good at to make a cake.",
+        "They are good at make a cake."
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_040",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He is good at (   ) a bag.",
+      "choices": [
+        "to buy",
+        "buying"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_041",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is good at (   ) a bag.",
+      "choices": [
+        "buying",
+        "to buy",
+        "buy",
+        "bought"
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_042",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（buy）",
+      "cloze": {
+        "text": "He is good at [1] a bag.",
+        "blanks": [
+          [
+            "buying",
+            "Buying"
+          ]
+        ]
+      },
+      "explanation": "答え：buying。前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_043",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はかばんを買うのが得意だ。",
+      "order": {
+        "items": [
+          "He",
+          "is",
+          "good",
+          "at",
+          "buying",
+          "a bag"
+        ]
+      },
+      "explanation": "He is good at buying a bag.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_044",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はかばんを買うのが得意だ。",
+      "choices": [
+        "He is good at bought a bag.",
+        "He is good at to buy a bag.",
+        "He is good at buy a bag.",
+        "He is good at buying a bag."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_045",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She is good at (   ) English.",
+      "choices": [
+        "to study",
+        "studying"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_046",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is good at (   ) English.",
+      "choices": [
+        "study",
+        "studying",
+        "to study",
+        "studied"
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_047",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は英語を勉強するのが得意だ。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "good",
+          "at",
+          "studying",
+          "English"
+        ]
+      },
+      "explanation": "She is good at studying English.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_049",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は英語を勉強するのが得意だ。",
+      "choices": [
+        "She is good at to study English.",
+        "She is good at studied English.",
+        "She is good at studying English.",
+        "She is good at study English."
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_050",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I am good at (   ) a book.",
+      "choices": [
+        "reading",
+        "to read"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_051",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I am good at (   ) a book.",
+      "choices": [
+        "read",
+        "reading",
+        "to read",
+        "reads"
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_052",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は本を読むのが得意だ。",
+      "order": {
+        "items": [
+          "I",
+          "am",
+          "good",
+          "at",
+          "reading",
+          "a book"
+        ]
+      },
+      "explanation": "I am good at reading a book.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_054",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は本を読むのが得意だ。",
+      "choices": [
+        "I am good at to read a book.",
+        "I am good at reads a book.",
+        "I am good at read a book.",
+        "I am good at reading a book."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_055",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki is good at (   ) a bag.",
+      "choices": [
+        "buying",
+        "to buy"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_056",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki is good at (   ) a bag.",
+      "choices": [
+        "bought",
+        "to buy",
+        "buying",
+        "buy"
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_057",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはかばんを買うのが得意だ。",
+      "order": {
+        "items": [
+          "Yuki",
+          "is",
+          "good",
+          "at",
+          "buying",
+          "a bag"
+        ]
+      },
+      "explanation": "Yuki is good at buying a bag.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_059",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはかばんを買うのが得意だ。",
+      "choices": [
+        "Yuki is good at buy a bag.",
+        "Yuki is good at bought a bag.",
+        "Yuki is good at to buy a bag.",
+        "Yuki is good at buying a bag."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_060",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother is good at (   ) English.",
+      "choices": [
+        "speaking",
+        "to speak"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_061",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother is good at (   ) English.",
+      "choices": [
+        "spoke",
+        "to speak",
+        "speak",
+        "speaking"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_062",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は英語を話すのが得意だ。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "good",
+          "at",
+          "speaking",
+          "English"
+        ]
+      },
+      "explanation": "My brother is good at speaking English.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_064",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は英語を話すのが得意だ。",
+      "choices": [
+        "My brother is good at spoke English.",
+        "My brother is good at speaking English.",
+        "My brother is good at to speak English.",
+        "My brother is good at speak English."
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_065",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I finished (   ) a bag.",
+      "choices": [
+        "to buy",
+        "buying"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_066",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I finished (   ) a bag.",
+      "choices": [
+        "bought",
+        "buying",
+        "buy",
+        "to buy"
+      ],
+      "answerIndex": 1,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_067",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私はかばんを買うのを終えた。",
+      "order": {
+        "items": [
+          "I",
+          "finished",
+          "buying",
+          "a bag"
+        ]
+      },
+      "explanation": "I finished buying a bag.　finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_069",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私はかばんを買うのを終えた。",
+      "choices": [
+        "I finished to buy a bag.",
+        "I finished bought a bag.",
+        "I finished buying a bag.",
+        "I finished buy a bag."
+      ],
+      "answerIndex": 2,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_070",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We are good at (   ) the teacher.",
+      "choices": [
+        "to help",
+        "helping"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_071",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We are good at (   ) the teacher.",
+      "choices": [
+        "helping",
+        "helped",
+        "help",
+        "to help"
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_072",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（help）",
+      "cloze": {
+        "text": "We are good at [1] the teacher.",
+        "blanks": [
+          [
+            "helping",
+            "Helping"
+          ]
+        ]
+      },
+      "explanation": "答え：helping。前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_073",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは先生を手伝うのが得意だ。",
+      "order": {
+        "items": [
+          "We",
+          "are",
+          "good",
+          "at",
+          "helping",
+          "the teacher"
+        ]
+      },
+      "explanation": "We are good at helping the teacher.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_074",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは先生を手伝うのが得意だ。",
+      "choices": [
+        "We are good at to help the teacher.",
+        "We are good at help the teacher.",
+        "We are good at helped the teacher.",
+        "We are good at helping the teacher."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_075",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We finished (   ) in the river.",
+      "choices": [
+        "swimming",
+        "to swim"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_076",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We finished (   ) in the river.",
+      "choices": [
+        "swam",
+        "to swim",
+        "swimming",
+        "swim"
+      ],
+      "answerIndex": 2,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_077",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは川で泳ぐのを終えた。",
+      "order": {
+        "items": [
+          "We",
+          "finished",
+          "swimming",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "We finished swimming in the river.　finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_079",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは川で泳ぐのを終えた。",
+      "choices": [
+        "We finished swimming in the river.",
+        "We finished to swim in the river.",
+        "We finished swim in the river.",
+        "We finished swam in the river."
+      ],
+      "answerIndex": 0,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_080",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken is good at (   ) lunch.",
+      "choices": [
+        "eating",
+        "to eat"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_081",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken is good at (   ) lunch.",
+      "choices": [
+        "eat",
+        "to eat",
+        "eating",
+        "ate"
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_082",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（eat）",
+      "cloze": {
+        "text": "Ken is good at [1] lunch.",
+        "blanks": [
+          [
+            "eating",
+            "Eating"
+          ]
+        ]
+      },
+      "explanation": "答え：eating。前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_083",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは昼ごはんを食べるのが得意だ。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "good",
+          "at",
+          "eating",
+          "lunch"
+        ]
+      },
+      "explanation": "Ken is good at eating lunch.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_084",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは昼ごはんを食べるのが得意だ。",
+      "choices": [
+        "Ken is good at eat lunch.",
+        "Ken is good at eating lunch.",
+        "Ken is good at to eat lunch.",
+        "Ken is good at ate lunch."
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_085",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They stopped (   ) to music.",
+      "choices": [
+        "to listen",
+        "listening"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_086",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They stopped (   ) to music.",
+      "choices": [
+        "listened",
+        "listen",
+        "listening",
+        "to listen"
+      ],
+      "answerIndex": 2,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_087",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは音楽を聞くのをやめた。",
+      "order": {
+        "items": [
+          "They",
+          "stopped",
+          "listening",
+          "to music"
+        ]
+      },
+      "explanation": "They stopped listening to music.　stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_089",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは音楽を聞くのをやめた。",
+      "choices": [
+        "They stopped listened to music.",
+        "They stopped listening to music.",
+        "They stopped to listen to music.",
+        "They stopped listen to music."
+      ],
+      "answerIndex": 1,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_090",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken finished (   ) in the river.",
+      "choices": [
+        "to swim",
+        "swimming"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_091",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken finished (   ) in the river.",
+      "choices": [
+        "swam",
+        "swim",
+        "swimming",
+        "to swim"
+      ],
+      "answerIndex": 2,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_092",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは川で泳ぐのを終えた。",
+      "order": {
+        "items": [
+          "Ken",
+          "finished",
+          "swimming",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "Ken finished swimming in the river.　finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_094",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは川で泳ぐのを終えた。",
+      "choices": [
+        "Ken finished swim in the river.",
+        "Ken finished to swim in the river.",
+        "Ken finished swimming in the river.",
+        "Ken finished swam in the river."
+      ],
+      "answerIndex": 2,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_095",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She finished (   ) the dishes.",
+      "choices": [
+        "washing",
+        "to wash"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_096",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She finished (   ) the dishes.",
+      "choices": [
+        "washing",
+        "washed",
+        "to wash",
+        "wash"
+      ],
+      "answerIndex": 0,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_097",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は皿を洗うのを終えた。",
+      "order": {
+        "items": [
+          "She",
+          "finished",
+          "washing",
+          "the dishes"
+        ]
+      },
+      "explanation": "She finished washing the dishes.　finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_099",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は皿を洗うのを終えた。",
+      "choices": [
+        "She finished wash the dishes.",
+        "She finished to wash the dishes.",
+        "She finished washed the dishes.",
+        "She finished washing the dishes."
+      ],
+      "answerIndex": 3,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_100",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You stopped (   ) a movie.",
+      "choices": [
+        "to see",
+        "seeing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_101",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You stopped (   ) a movie.",
+      "choices": [
+        "seeing",
+        "to see",
+        "saw",
+        "see"
+      ],
+      "answerIndex": 0,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_102",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは映画を見るのをやめた。",
+      "order": {
+        "items": [
+          "You",
+          "stopped",
+          "seeing",
+          "a movie"
+        ]
+      },
+      "explanation": "You stopped seeing a movie.　stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_104",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは映画を見るのをやめた。",
+      "choices": [
+        "You stopped see a movie.",
+        "You stopped to see a movie.",
+        "You stopped seeing a movie.",
+        "You stopped saw a movie."
+      ],
+      "answerIndex": 2,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_105",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki finished (   ) in the park.",
+      "choices": [
+        "running",
+        "to run"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_106",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki finished (   ) in the park.",
+      "choices": [
+        "running",
+        "to run",
+        "ran",
+        "run"
+      ],
+      "answerIndex": 0,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_107",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（run）",
+      "cloze": {
+        "text": "Yuki finished [1] in the park.",
+        "blanks": [
+          [
+            "running",
+            "Running"
+          ]
+        ]
+      },
+      "explanation": "答え：running。finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_108",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは公園で走るのを終えた。",
+      "order": {
+        "items": [
+          "Yuki",
+          "finished",
+          "running",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "Yuki finished running in the park.　finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_109",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは公園で走るのを終えた。",
+      "choices": [
+        "Yuki finished run in the park.",
+        "Yuki finished running in the park.",
+        "Yuki finished ran in the park.",
+        "Yuki finished to run in the park."
+      ],
+      "answerIndex": 1,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_110",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I am good at (   ) a letter.",
+      "choices": [
+        "writing",
+        "to write"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_111",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I am good at (   ) a letter.",
+      "choices": [
+        "to write",
+        "wrote",
+        "write",
+        "writing"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_112",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は手紙を書くのが得意だ。",
+      "order": {
+        "items": [
+          "I",
+          "am",
+          "good",
+          "at",
+          "writing",
+          "a letter"
+        ]
+      },
+      "explanation": "I am good at writing a letter.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_114",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は手紙を書くのが得意だ。",
+      "choices": [
+        "I am good at to write a letter.",
+        "I am good at writing a letter.",
+        "I am good at write a letter.",
+        "I am good at wrote a letter."
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_115",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She stopped (   ) the room.",
+      "choices": [
+        "to clean",
+        "cleaning"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_116",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She stopped (   ) the room.",
+      "choices": [
+        "clean",
+        "cleaning",
+        "to clean",
+        "cleaned"
+      ],
+      "answerIndex": 1,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_117",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は部屋をそうじするのをやめた。",
+      "order": {
+        "items": [
+          "She",
+          "stopped",
+          "cleaning",
+          "the room"
+        ]
+      },
+      "explanation": "She stopped cleaning the room.　stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_119",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は部屋をそうじするのをやめた。",
+      "choices": [
+        "She stopped to clean the room.",
+        "She stopped cleaned the room.",
+        "She stopped clean the room.",
+        "She stopped cleaning the room."
+      ],
+      "answerIndex": 3,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_120",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You are good at (   ) a bag.",
+      "choices": [
+        "to buy",
+        "buying"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_121",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You are good at (   ) a bag.",
+      "choices": [
+        "to buy",
+        "bought",
+        "buying",
+        "buy"
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_122",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはかばんを買うのが得意だ。",
+      "order": {
+        "items": [
+          "You",
+          "are",
+          "good",
+          "at",
+          "buying",
+          "a bag"
+        ]
+      },
+      "explanation": "You are good at buying a bag.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_124",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはかばんを買うのが得意だ。",
+      "choices": [
+        "You are good at buy a bag.",
+        "You are good at to buy a bag.",
+        "You are good at bought a bag.",
+        "You are good at buying a bag."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_125",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You enjoyed (   ) a bag.",
+      "choices": [
+        "to buy",
+        "buying"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_126",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You enjoyed (   ) a bag.",
+      "choices": [
+        "bought",
+        "to buy",
+        "buying",
+        "buy"
+      ],
+      "answerIndex": 2,
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_127",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはかばんを買うのを楽しんだ。",
+      "order": {
+        "items": [
+          "You",
+          "enjoyed",
+          "buying",
+          "a bag"
+        ]
+      },
+      "explanation": "You enjoyed buying a bag.　enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_129",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはかばんを買うのを楽しんだ。",
+      "choices": [
+        "You enjoyed to buy a bag.",
+        "You enjoyed bought a bag.",
+        "You enjoyed buy a bag.",
+        "You enjoyed buying a bag."
+      ],
+      "answerIndex": 3,
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_130",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken are good at (   ) Kyoto.",
+      "choices": [
+        "to visit",
+        "visiting"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_131",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken are good at (   ) Kyoto.",
+      "choices": [
+        "visited",
+        "visit",
+        "visiting",
+        "to visit"
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_132",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは京都を訪れるのが得意だ。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "are",
+          "good",
+          "at",
+          "visiting",
+          "Kyoto"
+        ]
+      },
+      "explanation": "Tom and Ken are good at visiting Kyoto.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_134",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは京都を訪れるのが得意だ。",
+      "choices": [
+        "Tom and Ken are good at visiting Kyoto.",
+        "Tom and Ken are good at to visit Kyoto.",
+        "Tom and Ken are good at visited Kyoto.",
+        "Tom and Ken are good at visit Kyoto."
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_135",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken is good at (   ) a computer.",
+      "choices": [
+        "to use",
+        "using"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_136",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken is good at (   ) a computer.",
+      "choices": [
+        "used",
+        "use",
+        "using",
+        "to use"
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_137",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはコンピューターを使うのが得意だ。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "good",
+          "at",
+          "using",
+          "a computer"
+        ]
+      },
+      "explanation": "Ken is good at using a computer.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_139",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはコンピューターを使うのが得意だ。",
+      "choices": [
+        "Ken is good at using a computer.",
+        "Ken is good at use a computer.",
+        "Ken is good at used a computer.",
+        "Ken is good at to use a computer."
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_140",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We stopped (   ) milk.",
+      "choices": [
+        "to drink",
+        "drinking"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_141",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We stopped (   ) milk.",
+      "choices": [
+        "drinking",
+        "to drink",
+        "drank",
+        "drink"
+      ],
+      "answerIndex": 0,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_142",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは牛乳を飲むのをやめた。",
+      "order": {
+        "items": [
+          "We",
+          "stopped",
+          "drinking",
+          "milk"
+        ]
+      },
+      "explanation": "We stopped drinking milk.　stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_144",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは牛乳を飲むのをやめた。",
+      "choices": [
+        "We stopped drinking milk.",
+        "We stopped drink milk.",
+        "We stopped drank milk.",
+        "We stopped to drink milk."
+      ],
+      "answerIndex": 0,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_145",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken enjoyed (   ) the dishes.",
+      "choices": [
+        "to wash",
+        "washing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_146",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken enjoyed (   ) the dishes.",
+      "choices": [
+        "wash",
+        "to wash",
+        "washed",
+        "washing"
+      ],
+      "answerIndex": 3,
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_147",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは皿を洗うのを楽しんだ。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "enjoyed",
+          "washing",
+          "the dishes"
+        ]
+      },
+      "explanation": "Tom and Ken enjoyed washing the dishes.　enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_149",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは皿を洗うのを楽しんだ。",
+      "choices": [
+        "Tom and Ken enjoyed washing the dishes.",
+        "Tom and Ken enjoyed to wash the dishes.",
+        "Tom and Ken enjoyed washed the dishes.",
+        "Tom and Ken enjoyed wash the dishes."
+      ],
+      "answerIndex": 0,
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_150",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother is good at (   ) lunch.",
+      "choices": [
+        "eating",
+        "to eat"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_151",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother is good at (   ) lunch.",
+      "choices": [
+        "to eat",
+        "eat",
+        "eating",
+        "ate"
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_152",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は昼ごはんを食べるのが得意だ。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "good",
+          "at",
+          "eating",
+          "lunch"
+        ]
+      },
+      "explanation": "My brother is good at eating lunch.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_154",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は昼ごはんを食べるのが得意だ。",
+      "choices": [
+        "My brother is good at to eat lunch.",
+        "My brother is good at eating lunch.",
+        "My brother is good at ate lunch.",
+        "My brother is good at eat lunch."
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_155",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They are good at (   ) TV.",
+      "choices": [
+        "to watch",
+        "watching"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_156",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They are good at (   ) TV.",
+      "choices": [
+        "watch",
+        "watched",
+        "to watch",
+        "watching"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_157",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはテレビを見るのが得意だ。",
+      "order": {
+        "items": [
+          "They",
+          "are",
+          "good",
+          "at",
+          "watching",
+          "TV"
+        ]
+      },
+      "explanation": "They are good at watching TV.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_159",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはテレビを見るのが得意だ。",
+      "choices": [
+        "They are good at to watch TV.",
+        "They are good at watched TV.",
+        "They are good at watch TV.",
+        "They are good at watching TV."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_160",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother is good at (   ) Kyoto.",
+      "choices": [
+        "to visit",
+        "visiting"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_161",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother is good at (   ) Kyoto.",
+      "choices": [
+        "to visit",
+        "visited",
+        "visit",
+        "visiting"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_162",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は京都を訪れるのが得意だ。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "good",
+          "at",
+          "visiting",
+          "Kyoto"
+        ]
+      },
+      "explanation": "My brother is good at visiting Kyoto.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_164",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は京都を訪れるのが得意だ。",
+      "choices": [
+        "My brother is good at to visit Kyoto.",
+        "My brother is good at visiting Kyoto.",
+        "My brother is good at visited Kyoto.",
+        "My brother is good at visit Kyoto."
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_165",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They enjoyed (   ) in the river.",
+      "choices": [
+        "to swim",
+        "swimming"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_166",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They enjoyed (   ) in the river.",
+      "choices": [
+        "swim",
+        "swam",
+        "to swim",
+        "swimming"
+      ],
+      "answerIndex": 3,
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_167",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは川で泳ぐのを楽しんだ。",
+      "order": {
+        "items": [
+          "They",
+          "enjoyed",
+          "swimming",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "They enjoyed swimming in the river.　enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_169",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは川で泳ぐのを楽しんだ。",
+      "choices": [
+        "They enjoyed swam in the river.",
+        "They enjoyed to swim in the river.",
+        "They enjoyed swimming in the river.",
+        "They enjoyed swim in the river."
+      ],
+      "answerIndex": 2,
+      "explanation": "enjoy は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_170",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken stopped (   ) the room.",
+      "choices": [
+        "cleaning",
+        "to clean"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_171",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken stopped (   ) the room.",
+      "choices": [
+        "clean",
+        "cleaned",
+        "to clean",
+        "cleaning"
+      ],
+      "answerIndex": 3,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_172",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは部屋をそうじするのをやめた。",
+      "order": {
+        "items": [
+          "Ken",
+          "stopped",
+          "cleaning",
+          "the room"
+        ]
+      },
+      "explanation": "Ken stopped cleaning the room.　stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_174",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは部屋をそうじするのをやめた。",
+      "choices": [
+        "Ken stopped cleaned the room.",
+        "Ken stopped cleaning the room.",
+        "Ken stopped to clean the room.",
+        "Ken stopped clean the room."
+      ],
+      "answerIndex": 1,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_175",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They stopped (   ) pictures.",
+      "choices": [
+        "taking",
+        "to take"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_176",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They stopped (   ) pictures.",
+      "choices": [
+        "to take",
+        "taking",
+        "take",
+        "took"
+      ],
+      "answerIndex": 1,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_177",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは写真をとるのをやめた。",
+      "order": {
+        "items": [
+          "They",
+          "stopped",
+          "taking",
+          "pictures"
+        ]
+      },
+      "explanation": "They stopped taking pictures.　stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_179",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは写真をとるのをやめた。",
+      "choices": [
+        "They stopped to take pictures.",
+        "They stopped taking pictures.",
+        "They stopped take pictures.",
+        "They stopped took pictures."
+      ],
+      "answerIndex": 1,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_180",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She is good at (   ) a song.",
+      "choices": [
+        "to sing",
+        "singing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_181",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is good at (   ) a song.",
+      "choices": [
+        "singing",
+        "sing",
+        "to sing",
+        "sang"
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_182",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（sing）",
+      "cloze": {
+        "text": "She is good at [1] a song.",
+        "blanks": [
+          [
+            "singing",
+            "Singing"
+          ]
+        ]
+      },
+      "explanation": "答え：singing。前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_183",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は歌を歌うのが得意だ。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "good",
+          "at",
+          "singing",
+          "a song"
+        ]
+      },
+      "explanation": "She is good at singing a song.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_184",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は歌を歌うのが得意だ。",
+      "choices": [
+        "She is good at sang a song.",
+        "She is good at sing a song.",
+        "She is good at to sing a song.",
+        "She is good at singing a song."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_185",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She is good at (   ) Kyoto.",
+      "choices": [
+        "to visit",
+        "visiting"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_186",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is good at (   ) Kyoto.",
+      "choices": [
+        "visited",
+        "visit",
+        "to visit",
+        "visiting"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_187",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は京都を訪れるのが得意だ。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "good",
+          "at",
+          "visiting",
+          "Kyoto"
+        ]
+      },
+      "explanation": "She is good at visiting Kyoto.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_189",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は京都を訪れるのが得意だ。",
+      "choices": [
+        "She is good at visiting Kyoto.",
+        "She is good at to visit Kyoto.",
+        "She is good at visit Kyoto.",
+        "She is good at visited Kyoto."
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_190",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki is good at (   ) milk.",
+      "choices": [
+        "drinking",
+        "to drink"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_191",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki is good at (   ) milk.",
+      "choices": [
+        "to drink",
+        "drank",
+        "drink",
+        "drinking"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_192",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは牛乳を飲むのが得意だ。",
+      "order": {
+        "items": [
+          "Yuki",
+          "is",
+          "good",
+          "at",
+          "drinking",
+          "milk"
+        ]
+      },
+      "explanation": "Yuki is good at drinking milk.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_194",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは牛乳を飲むのが得意だ。",
+      "choices": [
+        "Yuki is good at to drink milk.",
+        "Yuki is good at drank milk.",
+        "Yuki is good at drink milk.",
+        "Yuki is good at drinking milk."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_195",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother stopped (   ) to music.",
+      "choices": [
+        "to listen",
+        "listening"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_196",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother stopped (   ) to music.",
+      "choices": [
+        "to listen",
+        "listening",
+        "listened",
+        "listen"
+      ],
+      "answerIndex": 1,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_197",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は音楽を聞くのをやめた。",
+      "order": {
+        "items": [
+          "My brother",
+          "stopped",
+          "listening",
+          "to music"
+        ]
+      },
+      "explanation": "My brother stopped listening to music.　stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_199",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は音楽を聞くのをやめた。",
+      "choices": [
+        "My brother stopped listen to music.",
+        "My brother stopped listening to music.",
+        "My brother stopped to listen to music.",
+        "My brother stopped listened to music."
+      ],
+      "answerIndex": 1,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_200",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He is good at (   ) a cake.",
+      "choices": [
+        "making",
+        "to make"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_201",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is good at (   ) a cake.",
+      "choices": [
+        "make",
+        "to make",
+        "making",
+        "made"
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_202",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はケーキを作るのが得意だ。",
+      "order": {
+        "items": [
+          "He",
+          "is",
+          "good",
+          "at",
+          "making",
+          "a cake"
+        ]
+      },
+      "explanation": "He is good at making a cake.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_204",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はケーキを作るのが得意だ。",
+      "choices": [
+        "He is good at to make a cake.",
+        "He is good at made a cake.",
+        "He is good at make a cake.",
+        "He is good at making a cake."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_205",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He stopped (   ) the room.",
+      "choices": [
+        "cleaning",
+        "to clean"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_206",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He stopped (   ) the room.",
+      "choices": [
+        "to clean",
+        "cleaned",
+        "cleaning",
+        "clean"
+      ],
+      "answerIndex": 2,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_207",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は部屋をそうじするのをやめた。",
+      "order": {
+        "items": [
+          "He",
+          "stopped",
+          "cleaning",
+          "the room"
+        ]
+      },
+      "explanation": "He stopped cleaning the room.　stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_209",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は部屋をそうじするのをやめた。",
+      "choices": [
+        "He stopped clean the room.",
+        "He stopped cleaning the room.",
+        "He stopped cleaned the room.",
+        "He stopped to clean the room."
+      ],
+      "answerIndex": 1,
+      "explanation": "stop は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_210",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You are good at (   ) lunch.",
+      "choices": [
+        "eating",
+        "to eat"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_211",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You are good at (   ) lunch.",
+      "choices": [
+        "to eat",
+        "ate",
+        "eat",
+        "eating"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_212",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは昼ごはんを食べるのが得意だ。",
+      "order": {
+        "items": [
+          "You",
+          "are",
+          "good",
+          "at",
+          "eating",
+          "lunch"
+        ]
+      },
+      "explanation": "You are good at eating lunch.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_214",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは昼ごはんを食べるのが得意だ。",
+      "choices": [
+        "You are good at eating lunch.",
+        "You are good at ate lunch.",
+        "You are good at to eat lunch.",
+        "You are good at eat lunch."
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_215",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You finished (   ) the teacher.",
+      "choices": [
+        "helping",
+        "to help"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_216",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You finished (   ) the teacher.",
+      "choices": [
+        "helping",
+        "helped",
+        "help",
+        "to help"
+      ],
+      "answerIndex": 0,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_217",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは先生を手伝うのを終えた。",
+      "order": {
+        "items": [
+          "You",
+          "finished",
+          "helping",
+          "the teacher"
+        ]
+      },
+      "explanation": "You finished helping the teacher.　finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_219",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは先生を手伝うのを終えた。",
+      "choices": [
+        "You finished helped the teacher.",
+        "You finished to help the teacher.",
+        "You finished help the teacher.",
+        "You finished helping the teacher."
+      ],
+      "answerIndex": 3,
+      "explanation": "finish は目的語に動名詞（-ing）をとる。to 不定詞は使わない。",
+      "id": "english_gd_ger_220",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He is good at (   ) a letter.",
+      "choices": [
+        "to write",
+        "writing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_221",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He is good at (   ) a letter.",
+      "choices": [
+        "write",
+        "to write",
+        "wrote",
+        "writing"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_222",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は手紙を書くのが得意だ。",
+      "order": {
+        "items": [
+          "He",
+          "is",
+          "good",
+          "at",
+          "writing",
+          "a letter"
+        ]
+      },
+      "explanation": "He is good at writing a letter.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_224",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は手紙を書くのが得意だ。",
+      "choices": [
+        "He is good at wrote a letter.",
+        "He is good at to write a letter.",
+        "He is good at writing a letter.",
+        "He is good at write a letter."
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_225",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken is good at (   ) the room.",
+      "choices": [
+        "cleaning",
+        "to clean"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_226",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken is good at (   ) the room.",
+      "choices": [
+        "clean",
+        "to clean",
+        "cleaned",
+        "cleaning"
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_227",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは部屋をそうじするのが得意だ。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "good",
+          "at",
+          "cleaning",
+          "the room"
+        ]
+      },
+      "explanation": "Ken is good at cleaning the room.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_229",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは部屋をそうじするのが得意だ。",
+      "choices": [
+        "Ken is good at cleaning the room.",
+        "Ken is good at clean the room.",
+        "Ken is good at to clean the room.",
+        "Ken is good at cleaned the room."
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_230",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She is good at (   ) the teacher.",
+      "choices": [
+        "helping",
+        "to help"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_231",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She is good at (   ) the teacher.",
+      "choices": [
+        "helping",
+        "helped",
+        "help",
+        "to help"
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_232",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は先生を手伝うのが得意だ。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "good",
+          "at",
+          "helping",
+          "the teacher"
+        ]
+      },
+      "explanation": "She is good at helping the teacher.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_234",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は先生を手伝うのが得意だ。",
+      "choices": [
+        "She is good at help the teacher.",
+        "She is good at to help the teacher.",
+        "She is good at helped the teacher.",
+        "She is good at helping the teacher."
+      ],
+      "answerIndex": 3,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_235",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother is good at (   ) TV.",
+      "choices": [
+        "to watch",
+        "watching"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_236",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother is good at (   ) TV.",
+      "choices": [
+        "watch",
+        "watched",
+        "watching",
+        "to watch"
+      ],
+      "answerIndex": 2,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_237",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はテレビを見るのが得意だ。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "good",
+          "at",
+          "watching",
+          "TV"
+        ]
+      },
+      "explanation": "My brother is good at watching TV.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_239",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はテレビを見るのが得意だ。",
+      "choices": [
+        "My brother is good at watching TV.",
+        "My brother is good at watch TV.",
+        "My brother is good at to watch TV.",
+        "My brother is good at watched TV."
+      ],
+      "answerIndex": 0,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_240",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken are good at (   ) a computer.",
+      "choices": [
+        "using",
+        "to use"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_241",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken are good at (   ) a computer.",
+      "choices": [
+        "use",
+        "using",
+        "to use",
+        "used"
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_242",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはコンピューターを使うのが得意だ。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "are",
+          "good",
+          "at",
+          "using",
+          "a computer"
+        ]
+      },
+      "explanation": "Tom and Ken are good at using a computer.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_244",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはコンピューターを使うのが得意だ。",
+      "choices": [
+        "Tom and Ken are good at used a computer.",
+        "Tom and Ken are good at using a computer.",
+        "Tom and Ken are good at use a computer.",
+        "Tom and Ken are good at to use a computer."
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_245",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken are good at (   ) the room.",
+      "choices": [
+        "cleaning",
+        "to clean"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_246",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken are good at (   ) the room.",
+      "choices": [
+        "clean",
+        "cleaning",
+        "to clean",
+        "cleaned"
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_247",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは部屋をそうじするのが得意だ。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "are",
+          "good",
+          "at",
+          "cleaning",
+          "the room"
+        ]
+      },
+      "explanation": "Tom and Ken are good at cleaning the room.　前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_249",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは部屋をそうじするのが得意だ。",
+      "choices": [
+        "Tom and Ken are good at cleaned the room.",
+        "Tom and Ken are good at cleaning the room.",
+        "Tom and Ken are good at to clean the room.",
+        "Tom and Ken are good at clean the room."
+      ],
+      "answerIndex": 1,
+      "explanation": "前置詞（at / of / in など）のあとに動詞を置くときは動名詞（-ing）。",
+      "id": "english_gd_ger_250",
+      "unit": "english.eng.grammar.gerund.usage",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

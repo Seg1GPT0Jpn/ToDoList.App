@@ -1,0 +1,4334 @@
+{
+  "setId": "english_gd_future",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) going to make a cake next week.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_001",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) going to make a cake next week.",
+      "choices": [
+        "am",
+        "is",
+        "will",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_002",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は来週ケーキを作るつもりだ。",
+      "cloze": {
+        "text": "My brother [1] going to make a cake next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_003",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は来週ケーキを作るつもりだ。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "going",
+          "to make",
+          "a cake",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "My brother is going to make a cake next week.　be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_004",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は来週ケーキを作るつもりだ。",
+      "choices": [
+        "My brother will going to make a cake next week.",
+        "My brother are going to make a cake next week.",
+        "My brother am going to make a cake next week.",
+        "My brother is going to make a cake next week."
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_005",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) going to sing a song next week.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_006",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) going to sing a song next week.",
+      "choices": [
+        "are",
+        "is",
+        "will",
+        "am"
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_007",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は来週歌を歌うつもりだ。",
+      "cloze": {
+        "text": "She [1] going to sing a song next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_008",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は来週歌を歌うつもりだ。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "going",
+          "to sing",
+          "a song",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "She is going to sing a song next week.　be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_009",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は来週歌を歌うつもりだ。",
+      "choices": [
+        "She is going to sing a song next week.",
+        "She will going to sing a song next week.",
+        "She are going to sing a song next week.",
+        "She am going to sing a song next week."
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_010",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You will (   ) milk tomorrow.",
+      "choices": [
+        "drink",
+        "drinks"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_011",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You will (   ) milk tomorrow.",
+      "choices": [
+        "drink",
+        "drinks",
+        "drinking",
+        "drank"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_012",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（drink）",
+      "cloze": {
+        "text": "You will [1] milk tomorrow.",
+        "blanks": [
+          [
+            "drink",
+            "Drink"
+          ]
+        ]
+      },
+      "explanation": "答え：drink。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_013",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは明日牛乳を飲むだろう。",
+      "order": {
+        "items": [
+          "You",
+          "will",
+          "drink",
+          "milk",
+          "tomorrow"
+        ]
+      },
+      "explanation": "You will drink milk tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_014",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは明日牛乳を飲むだろう。",
+      "choices": [
+        "You will drink milk tomorrow.",
+        "You will drinks milk tomorrow.",
+        "You will drinking milk tomorrow.",
+        "You will drank milk tomorrow."
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_015",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You will drink milk tomorrow.",
+      "choices": [
+        "あなたは昨日牛乳を飲んだ。",
+        "あなたは明日牛乳を飲むことができる。",
+        "あなたは明日牛乳を飲むだろう。",
+        "あなたは今牛乳を飲んでいる。"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_016",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) going to clean the room next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_017",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) going to clean the room next week.",
+      "choices": [
+        "are",
+        "am",
+        "will",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_018",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは来週部屋をそうじするつもりだ。",
+      "cloze": {
+        "text": "Ken [1] going to clean the room next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_019",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは来週部屋をそうじするつもりだ。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "going",
+          "to clean",
+          "the room",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "Ken is going to clean the room next week.　be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_020",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは来週部屋をそうじするつもりだ。",
+      "choices": [
+        "Ken are going to clean the room next week.",
+        "Ken is going to clean the room next week.",
+        "Ken will going to clean the room next week.",
+        "Ken am going to clean the room next week."
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_021",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) going to read a book next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_022",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) going to read a book next week.",
+      "choices": [
+        "am",
+        "are",
+        "will",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_023",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは来週本を読むつもりだ。",
+      "cloze": {
+        "text": "Ken [1] going to read a book next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_024",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは来週本を読むつもりだ。",
+      "order": {
+        "items": [
+          "Ken",
+          "is",
+          "going",
+          "to read",
+          "a book",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "Ken is going to read a book next week.　be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_025",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは来週本を読むつもりだ。",
+      "choices": [
+        "Ken are going to read a book next week.",
+        "Ken am going to read a book next week.",
+        "Ken is going to read a book next week.",
+        "Ken will going to read a book next week."
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Ken なので is。",
+      "id": "english_gd_future_026",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken will (   ) Kyoto tomorrow.",
+      "choices": [
+        "visits",
+        "visit"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_027",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken will (   ) Kyoto tomorrow.",
+      "choices": [
+        "visited",
+        "visits",
+        "visit",
+        "visiting"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_028",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（visit）",
+      "cloze": {
+        "text": "Tom and Ken will [1] Kyoto tomorrow.",
+        "blanks": [
+          [
+            "visit",
+            "Visit"
+          ]
+        ]
+      },
+      "explanation": "答え：visit。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_029",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは明日京都を訪れるだろう。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "will",
+          "visit",
+          "Kyoto",
+          "tomorrow"
+        ]
+      },
+      "explanation": "Tom and Ken will visit Kyoto tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_030",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは明日京都を訪れるだろう。",
+      "choices": [
+        "Tom and Ken will visited Kyoto tomorrow.",
+        "Tom and Ken will visiting Kyoto tomorrow.",
+        "Tom and Ken will visits Kyoto tomorrow.",
+        "Tom and Ken will visit Kyoto tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_031",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken will visit Kyoto tomorrow.",
+      "choices": [
+        "トムとケンは明日京都を訪れるだろう。",
+        "トムとケンは昨日京都を訪れた。",
+        "トムとケンは今京都を訪れている。",
+        "トムとケンは明日京都を訪れることができる。"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_032",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) going to write a letter next week.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_033",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) going to write a letter next week.",
+      "choices": [
+        "are",
+        "will",
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_034",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは来週手紙を書くつもりだ。",
+      "cloze": {
+        "text": "We [1] going to write a letter next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_035",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは来週手紙を書くつもりだ。",
+      "order": {
+        "items": [
+          "We",
+          "are",
+          "going",
+          "to write",
+          "a letter",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "We are going to write a letter next week.　be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_036",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは来週手紙を書くつもりだ。",
+      "choices": [
+        "We are going to write a letter next week.",
+        "We am going to write a letter next week.",
+        "We is going to write a letter next week.",
+        "We will going to write a letter next week."
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_037",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother will (   ) the dishes tomorrow.",
+      "choices": [
+        "wash",
+        "washes"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_038",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother will (   ) the dishes tomorrow.",
+      "choices": [
+        "washed",
+        "washes",
+        "wash",
+        "washing"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_039",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（wash）",
+      "cloze": {
+        "text": "My brother will [1] the dishes tomorrow.",
+        "blanks": [
+          [
+            "wash",
+            "Wash"
+          ]
+        ]
+      },
+      "explanation": "答え：wash。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_040",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は明日皿を洗うだろう。",
+      "order": {
+        "items": [
+          "My brother",
+          "will",
+          "wash",
+          "the dishes",
+          "tomorrow"
+        ]
+      },
+      "explanation": "My brother will wash the dishes tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_041",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は明日皿を洗うだろう。",
+      "choices": [
+        "My brother will washing the dishes tomorrow.",
+        "My brother will washes the dishes tomorrow.",
+        "My brother will washed the dishes tomorrow.",
+        "My brother will wash the dishes tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_042",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother will wash the dishes tomorrow.",
+      "choices": [
+        "私の兄は今皿を洗っている。",
+        "私の兄は昨日皿を洗った。",
+        "私の兄は明日皿を洗うだろう。",
+        "私の兄は明日皿を洗うことができる。"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_043",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken will (   ) the room tomorrow.",
+      "choices": [
+        "cleans",
+        "clean"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_044",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken will (   ) the room tomorrow.",
+      "choices": [
+        "clean",
+        "cleans",
+        "cleaned",
+        "cleaning"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_045",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（clean）",
+      "cloze": {
+        "text": "Ken will [1] the room tomorrow.",
+        "blanks": [
+          [
+            "clean",
+            "Clean"
+          ]
+        ]
+      },
+      "explanation": "答え：clean。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_046",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは明日部屋をそうじするだろう。",
+      "order": {
+        "items": [
+          "Ken",
+          "will",
+          "clean",
+          "the room",
+          "tomorrow"
+        ]
+      },
+      "explanation": "Ken will clean the room tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_047",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは明日部屋をそうじするだろう。",
+      "choices": [
+        "Ken will cleaning the room tomorrow.",
+        "Ken will cleaned the room tomorrow.",
+        "Ken will cleans the room tomorrow.",
+        "Ken will clean the room tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_048",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken will clean the room tomorrow.",
+      "choices": [
+        "ケンは明日部屋をそうじすることができる。",
+        "ケンは今部屋をそうじしている。",
+        "ケンは明日部屋をそうじするだろう。",
+        "ケンは昨日部屋をそうじした。"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_049",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) going to wash the dishes next week.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_050",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) going to wash the dishes next week.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "will"
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_051",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は来週皿を洗うつもりだ。",
+      "cloze": {
+        "text": "I [1] going to wash the dishes next week.",
+        "blanks": [
+          [
+            "am",
+            "Am"
+          ]
+        ]
+      },
+      "explanation": "答え：am。be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_052",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は来週皿を洗うつもりだ。",
+      "order": {
+        "items": [
+          "I",
+          "am",
+          "going",
+          "to wash",
+          "the dishes",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "I am going to wash the dishes next week.　be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_053",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は来週皿を洗うつもりだ。",
+      "choices": [
+        "I is going to wash the dishes next week.",
+        "I am going to wash the dishes next week.",
+        "I are going to wash the dishes next week.",
+        "I will going to wash the dishes next week."
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_054",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) going to cook dinner next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Yuki なので is。",
+      "id": "english_gd_future_055",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) going to cook dinner next week.",
+      "choices": [
+        "are",
+        "will",
+        "is",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Yuki なので is。",
+      "id": "english_gd_future_056",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは来週夕食を作るつもりだ。",
+      "cloze": {
+        "text": "Yuki [1] going to cook dinner next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が Yuki なので is。",
+      "id": "english_gd_future_057",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは来週夕食を作るつもりだ。",
+      "order": {
+        "items": [
+          "Yuki",
+          "is",
+          "going",
+          "to cook",
+          "dinner",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "Yuki is going to cook dinner next week.　be going to + 原形で「〜するつもりだ」。主語が Yuki なので is。",
+      "id": "english_gd_future_058",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは来週夕食を作るつもりだ。",
+      "choices": [
+        "Yuki are going to cook dinner next week.",
+        "Yuki will going to cook dinner next week.",
+        "Yuki am going to cook dinner next week.",
+        "Yuki is going to cook dinner next week."
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Yuki なので is。",
+      "id": "english_gd_future_059",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) going to read a book next week.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_060",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) going to read a book next week.",
+      "choices": [
+        "are",
+        "am",
+        "is",
+        "will"
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_061",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは来週本を読むつもりだ。",
+      "cloze": {
+        "text": "Tom and Ken [1] going to read a book next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_062",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは来週本を読むつもりだ。",
+      "order": {
+        "items": [
+          "Tom and",
+          "Ken",
+          "are",
+          "going",
+          "to read",
+          "a book",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "Tom and Ken are going to read a book next week.　be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_063",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは来週本を読むつもりだ。",
+      "choices": [
+        "Tom and Ken is going to read a book next week.",
+        "Tom and Ken are going to read a book next week.",
+        "Tom and Ken will going to read a book next week.",
+        "Tom and Ken am going to read a book next week."
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_064",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) going to study English next week.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_065",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) going to study English next week.",
+      "choices": [
+        "will",
+        "am",
+        "are",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_066",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は来週英語を勉強するつもりだ。",
+      "cloze": {
+        "text": "I [1] going to study English next week.",
+        "blanks": [
+          [
+            "am",
+            "Am"
+          ]
+        ]
+      },
+      "explanation": "答え：am。be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_067",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は来週英語を勉強するつもりだ。",
+      "order": {
+        "items": [
+          "I",
+          "am",
+          "going",
+          "to study",
+          "English",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "I am going to study English next week.　be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_068",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は来週英語を勉強するつもりだ。",
+      "choices": [
+        "I will going to study English next week.",
+        "I am going to study English next week.",
+        "I is going to study English next week.",
+        "I are going to study English next week."
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_069",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken will (   ) a movie tomorrow.",
+      "choices": [
+        "see",
+        "sees"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_070",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken will (   ) a movie tomorrow.",
+      "choices": [
+        "saw",
+        "sees",
+        "see",
+        "seeing"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_071",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（see）",
+      "cloze": {
+        "text": "Tom and Ken will [1] a movie tomorrow.",
+        "blanks": [
+          [
+            "see",
+            "See"
+          ]
+        ]
+      },
+      "explanation": "答え：see。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_072",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは明日映画を見るだろう。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "will",
+          "see",
+          "a movie",
+          "tomorrow"
+        ]
+      },
+      "explanation": "Tom and Ken will see a movie tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_073",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは明日映画を見るだろう。",
+      "choices": [
+        "Tom and Ken will sees a movie tomorrow.",
+        "Tom and Ken will see a movie tomorrow.",
+        "Tom and Ken will seeing a movie tomorrow.",
+        "Tom and Ken will saw a movie tomorrow."
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_074",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken will see a movie tomorrow.",
+      "choices": [
+        "トムとケンは昨日映画を見た。",
+        "トムとケンは明日映画を見るだろう。",
+        "トムとケンは明日映画を見ることができる。",
+        "トムとケンは今映画を見ている。"
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_075",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) going to see a movie next week.",
+      "choices": [
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_076",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) going to see a movie next week.",
+      "choices": [
+        "is",
+        "am",
+        "will",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_077",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは来週映画を見るつもりだ。",
+      "cloze": {
+        "text": "We [1] going to see a movie next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_078",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは来週映画を見るつもりだ。",
+      "order": {
+        "items": [
+          "We",
+          "are",
+          "going",
+          "to see",
+          "a movie",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "We are going to see a movie next week.　be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_079",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは来週映画を見るつもりだ。",
+      "choices": [
+        "We are going to see a movie next week.",
+        "We will going to see a movie next week.",
+        "We is going to see a movie next week.",
+        "We am going to see a movie next week."
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_080",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She will (   ) a computer tomorrow.",
+      "choices": [
+        "use",
+        "uses"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_081",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She will (   ) a computer tomorrow.",
+      "choices": [
+        "uses",
+        "use",
+        "used",
+        "using"
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_082",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（use）",
+      "cloze": {
+        "text": "She will [1] a computer tomorrow.",
+        "blanks": [
+          [
+            "use",
+            "Use"
+          ]
+        ]
+      },
+      "explanation": "答え：use。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_083",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は明日コンピューターを使うだろう。",
+      "order": {
+        "items": [
+          "She",
+          "will",
+          "use",
+          "a computer",
+          "tomorrow"
+        ]
+      },
+      "explanation": "She will use a computer tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_084",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は明日コンピューターを使うだろう。",
+      "choices": [
+        "She will used a computer tomorrow.",
+        "She will uses a computer tomorrow.",
+        "She will use a computer tomorrow.",
+        "She will using a computer tomorrow."
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_085",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She will use a computer tomorrow.",
+      "choices": [
+        "彼女は明日コンピューターを使うことができる。",
+        "彼女は今コンピューターを使っている。",
+        "彼女は明日コンピューターを使うだろう。",
+        "彼女は昨日コンピューターを使った。"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_086",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) going to run in the park next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_087",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) going to run in the park next week.",
+      "choices": [
+        "will",
+        "is",
+        "are",
+        "am"
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_088",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は来週公園で走るつもりだ。",
+      "cloze": {
+        "text": "I [1] going to run in the park next week.",
+        "blanks": [
+          [
+            "am",
+            "Am"
+          ]
+        ]
+      },
+      "explanation": "答え：am。be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_089",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は来週公園で走るつもりだ。",
+      "order": {
+        "items": [
+          "I",
+          "am",
+          "going",
+          "to run",
+          "in",
+          "the park",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "I am going to run in the park next week.　be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_090",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は来週公園で走るつもりだ。",
+      "choices": [
+        "I is going to run in the park next week.",
+        "I will going to run in the park next week.",
+        "I are going to run in the park next week.",
+        "I am going to run in the park next week."
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_091",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki will (   ) a movie tomorrow.",
+      "choices": [
+        "see",
+        "sees"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_092",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki will (   ) a movie tomorrow.",
+      "choices": [
+        "saw",
+        "sees",
+        "see",
+        "seeing"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_093",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは明日映画を見るだろう。",
+      "order": {
+        "items": [
+          "Yuki",
+          "will",
+          "see",
+          "a movie",
+          "tomorrow"
+        ]
+      },
+      "explanation": "Yuki will see a movie tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_095",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは明日映画を見るだろう。",
+      "choices": [
+        "Yuki will saw a movie tomorrow.",
+        "Yuki will sees a movie tomorrow.",
+        "Yuki will seeing a movie tomorrow.",
+        "Yuki will see a movie tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_096",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki will see a movie tomorrow.",
+      "choices": [
+        "ユキは今映画を見ている。",
+        "ユキは明日映画を見るだろう。",
+        "ユキは昨日映画を見た。",
+        "ユキは明日映画を見ることができる。"
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_097",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) going to help the teacher next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_098",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) going to help the teacher next week.",
+      "choices": [
+        "is",
+        "are",
+        "will",
+        "am"
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_099",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は来週先生を手伝うつもりだ。",
+      "cloze": {
+        "text": "I [1] going to help the teacher next week.",
+        "blanks": [
+          [
+            "am",
+            "Am"
+          ]
+        ]
+      },
+      "explanation": "答え：am。be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_100",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は来週先生を手伝うつもりだ。",
+      "order": {
+        "items": [
+          "I",
+          "am",
+          "going",
+          "to help",
+          "the teacher",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "I am going to help the teacher next week.　be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_101",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は来週先生を手伝うつもりだ。",
+      "choices": [
+        "I is going to help the teacher next week.",
+        "I are going to help the teacher next week.",
+        "I will going to help the teacher next week.",
+        "I am going to help the teacher next week."
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_102",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) going to practice the piano next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_103",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) going to practice the piano next week.",
+      "choices": [
+        "am",
+        "is",
+        "will",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_104",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は来週ピアノを練習するつもりだ。",
+      "cloze": {
+        "text": "He [1] going to practice the piano next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_105",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は来週ピアノを練習するつもりだ。",
+      "order": {
+        "items": [
+          "He",
+          "is",
+          "going",
+          "to practice",
+          "the piano",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "He is going to practice the piano next week.　be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_106",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は来週ピアノを練習するつもりだ。",
+      "choices": [
+        "He am going to practice the piano next week.",
+        "He will going to practice the piano next week.",
+        "He is going to practice the piano next week.",
+        "He are going to practice the piano next week."
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_107",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She will (   ) a letter tomorrow.",
+      "choices": [
+        "write",
+        "writes"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_108",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She will (   ) a letter tomorrow.",
+      "choices": [
+        "writing",
+        "wrote",
+        "write",
+        "writes"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_109",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（write）",
+      "cloze": {
+        "text": "She will [1] a letter tomorrow.",
+        "blanks": [
+          [
+            "write",
+            "Write"
+          ]
+        ]
+      },
+      "explanation": "答え：write。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_110",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は明日手紙を書くだろう。",
+      "order": {
+        "items": [
+          "She",
+          "will",
+          "write",
+          "a letter",
+          "tomorrow"
+        ]
+      },
+      "explanation": "She will write a letter tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_111",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は明日手紙を書くだろう。",
+      "choices": [
+        "She will writes a letter tomorrow.",
+        "She will wrote a letter tomorrow.",
+        "She will writing a letter tomorrow.",
+        "She will write a letter tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_112",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She will write a letter tomorrow.",
+      "choices": [
+        "彼女は今手紙を書いている。",
+        "彼女は明日手紙を書くことができる。",
+        "彼女は明日手紙を書くだろう。",
+        "彼女は昨日手紙を書いた。"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_113",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) going to watch TV next week.",
+      "choices": [
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_114",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) going to watch TV next week.",
+      "choices": [
+        "will",
+        "are",
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_115",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは来週テレビを見るつもりだ。",
+      "cloze": {
+        "text": "You [1] going to watch TV next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_116",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは来週テレビを見るつもりだ。",
+      "order": {
+        "items": [
+          "You",
+          "are",
+          "going",
+          "to watch",
+          "TV",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "You are going to watch TV next week.　be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_117",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは来週テレビを見るつもりだ。",
+      "choices": [
+        "You are going to watch TV next week.",
+        "You will going to watch TV next week.",
+        "You is going to watch TV next week.",
+        "You am going to watch TV next week."
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_118",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I will (   ) the room tomorrow.",
+      "choices": [
+        "clean",
+        "cleans"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_119",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I will (   ) the room tomorrow.",
+      "choices": [
+        "cleaning",
+        "cleaned",
+        "cleans",
+        "clean"
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_120",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は明日部屋をそうじするだろう。",
+      "order": {
+        "items": [
+          "I",
+          "will",
+          "clean",
+          "the room",
+          "tomorrow"
+        ]
+      },
+      "explanation": "I will clean the room tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_122",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は明日部屋をそうじするだろう。",
+      "choices": [
+        "I will cleaning the room tomorrow.",
+        "I will clean the room tomorrow.",
+        "I will cleans the room tomorrow.",
+        "I will cleaned the room tomorrow."
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_123",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I will clean the room tomorrow.",
+      "choices": [
+        "私は今部屋をそうじしている。",
+        "私は明日部屋をそうじすることができる。",
+        "私は明日部屋をそうじするだろう。",
+        "私は昨日部屋をそうじした。"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_124",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) going to play tennis next week.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_125",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) going to play tennis next week.",
+      "choices": [
+        "am",
+        "are",
+        "will",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_126",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは来週テニスをするつもりだ。",
+      "cloze": {
+        "text": "Tom and Ken [1] going to play tennis next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_127",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは来週テニスをするつもりだ。",
+      "order": {
+        "items": [
+          "Tom and",
+          "Ken",
+          "are",
+          "going",
+          "to play",
+          "tennis",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "Tom and Ken are going to play tennis next week.　be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_128",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは来週テニスをするつもりだ。",
+      "choices": [
+        "Tom and Ken is going to play tennis next week.",
+        "Tom and Ken are going to play tennis next week.",
+        "Tom and Ken will going to play tennis next week.",
+        "Tom and Ken am going to play tennis next week."
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_129",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) going to see a movie next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_130",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) going to see a movie next week.",
+      "choices": [
+        "is",
+        "will",
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_131",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は来週映画を見るつもりだ。",
+      "cloze": {
+        "text": "He [1] going to see a movie next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_132",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は来週映画を見るつもりだ。",
+      "order": {
+        "items": [
+          "He",
+          "is",
+          "going",
+          "to see",
+          "a movie",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "He is going to see a movie next week.　be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_133",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は来週映画を見るつもりだ。",
+      "choices": [
+        "He am going to see a movie next week.",
+        "He is going to see a movie next week.",
+        "He are going to see a movie next week.",
+        "He will going to see a movie next week."
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_134",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) going to draw a picture next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_135",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) going to draw a picture next week.",
+      "choices": [
+        "are",
+        "am",
+        "will",
+        "is"
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_136",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は来週絵をかくつもりだ。",
+      "cloze": {
+        "text": "My brother [1] going to draw a picture next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_137",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は来週絵をかくつもりだ。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "going",
+          "to draw",
+          "a picture",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "My brother is going to draw a picture next week.　be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_138",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は来週絵をかくつもりだ。",
+      "choices": [
+        "My brother is going to draw a picture next week.",
+        "My brother will going to draw a picture next week.",
+        "My brother am going to draw a picture next week.",
+        "My brother are going to draw a picture next week."
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_139",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) going to cook dinner next week.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_140",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) going to cook dinner next week.",
+      "choices": [
+        "are",
+        "will",
+        "am",
+        "is"
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_141",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは来週夕食を作るつもりだ。",
+      "cloze": {
+        "text": "We [1] going to cook dinner next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_142",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは来週夕食を作るつもりだ。",
+      "order": {
+        "items": [
+          "We",
+          "are",
+          "going",
+          "to cook",
+          "dinner",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "We are going to cook dinner next week.　be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_143",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは来週夕食を作るつもりだ。",
+      "choices": [
+        "We is going to cook dinner next week.",
+        "We are going to cook dinner next week.",
+        "We am going to cook dinner next week.",
+        "We will going to cook dinner next week."
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_144",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He will (   ) TV tomorrow.",
+      "choices": [
+        "watch",
+        "watches"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_145",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He will (   ) TV tomorrow.",
+      "choices": [
+        "watches",
+        "watch",
+        "watched",
+        "watching"
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_146",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（watch）",
+      "cloze": {
+        "text": "He will [1] TV tomorrow.",
+        "blanks": [
+          [
+            "watch",
+            "Watch"
+          ]
+        ]
+      },
+      "explanation": "答え：watch。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_147",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は明日テレビを見るだろう。",
+      "order": {
+        "items": [
+          "He",
+          "will",
+          "watch",
+          "TV",
+          "tomorrow"
+        ]
+      },
+      "explanation": "He will watch TV tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_148",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は明日テレビを見るだろう。",
+      "choices": [
+        "He will watching TV tomorrow.",
+        "He will watched TV tomorrow.",
+        "He will watch TV tomorrow.",
+        "He will watches TV tomorrow."
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_149",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He will watch TV tomorrow.",
+      "choices": [
+        "彼は明日テレビを見るだろう。",
+        "彼は昨日テレビを見た。",
+        "彼は明日テレビを見ることができる。",
+        "彼は今テレビを見ている。"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_150",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We will (   ) to music tomorrow.",
+      "choices": [
+        "listen",
+        "listens"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_151",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We will (   ) to music tomorrow.",
+      "choices": [
+        "listens",
+        "listened",
+        "listen",
+        "listening"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_152",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（listen）",
+      "cloze": {
+        "text": "We will [1] to music tomorrow.",
+        "blanks": [
+          [
+            "listen",
+            "Listen"
+          ]
+        ]
+      },
+      "explanation": "答え：listen。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_153",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは明日音楽を聞くだろう。",
+      "order": {
+        "items": [
+          "We",
+          "will",
+          "listen",
+          "to music",
+          "tomorrow"
+        ]
+      },
+      "explanation": "We will listen to music tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_154",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは明日音楽を聞くだろう。",
+      "choices": [
+        "We will listens to music tomorrow.",
+        "We will listening to music tomorrow.",
+        "We will listened to music tomorrow.",
+        "We will listen to music tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_155",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We will listen to music tomorrow.",
+      "choices": [
+        "私たちは今音楽を聞いている。",
+        "私たちは明日音楽を聞くことができる。",
+        "私たちは昨日音楽を聞いた。",
+        "私たちは明日音楽を聞くだろう。"
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_156",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You will (   ) tennis tomorrow.",
+      "choices": [
+        "plays",
+        "play"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_157",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You will (   ) tennis tomorrow.",
+      "choices": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_158",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（play）",
+      "cloze": {
+        "text": "You will [1] tennis tomorrow.",
+        "blanks": [
+          [
+            "play",
+            "Play"
+          ]
+        ]
+      },
+      "explanation": "答え：play。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_159",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは明日テニスをするだろう。",
+      "order": {
+        "items": [
+          "You",
+          "will",
+          "play",
+          "tennis",
+          "tomorrow"
+        ]
+      },
+      "explanation": "You will play tennis tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_160",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは明日テニスをするだろう。",
+      "choices": [
+        "You will playing tennis tomorrow.",
+        "You will played tennis tomorrow.",
+        "You will play tennis tomorrow.",
+        "You will plays tennis tomorrow."
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_161",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You will play tennis tomorrow.",
+      "choices": [
+        "あなたは明日テニスをすることができる。",
+        "あなたは今テニスをしている。",
+        "あなたは昨日テニスをした。",
+        "あなたは明日テニスをするだろう。"
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_162",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) going to play tennis next week.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_163",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) going to play tennis next week.",
+      "choices": [
+        "is",
+        "am",
+        "will",
+        "are"
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_164",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは来週テニスをするつもりだ。",
+      "cloze": {
+        "text": "We [1] going to play tennis next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_165",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは来週テニスをするつもりだ。",
+      "order": {
+        "items": [
+          "We",
+          "are",
+          "going",
+          "to play",
+          "tennis",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "We are going to play tennis next week.　be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_166",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは来週テニスをするつもりだ。",
+      "choices": [
+        "We am going to play tennis next week.",
+        "We will going to play tennis next week.",
+        "We is going to play tennis next week.",
+        "We are going to play tennis next week."
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が We なので are。",
+      "id": "english_gd_future_167",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He will (   ) English tomorrow.",
+      "choices": [
+        "speak",
+        "speaks"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_168",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He will (   ) English tomorrow.",
+      "choices": [
+        "spoke",
+        "speaking",
+        "speak",
+        "speaks"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_169",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（speak）",
+      "cloze": {
+        "text": "He will [1] English tomorrow.",
+        "blanks": [
+          [
+            "speak",
+            "Speak"
+          ]
+        ]
+      },
+      "explanation": "答え：speak。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_170",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は明日英語を話すだろう。",
+      "order": {
+        "items": [
+          "He",
+          "will",
+          "speak",
+          "English",
+          "tomorrow"
+        ]
+      },
+      "explanation": "He will speak English tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_171",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は明日英語を話すだろう。",
+      "choices": [
+        "He will spoke English tomorrow.",
+        "He will speaks English tomorrow.",
+        "He will speaking English tomorrow.",
+        "He will speak English tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_172",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He will speak English tomorrow.",
+      "choices": [
+        "彼は明日英語を話すことができる。",
+        "彼は昨日英語を話した。",
+        "彼は明日英語を話すだろう。",
+        "彼は今英語を話している。"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_173",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) going to practice the piano next week.",
+      "choices": [
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_174",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) going to practice the piano next week.",
+      "choices": [
+        "am",
+        "will",
+        "are",
+        "is"
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_175",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは来週ピアノを練習するつもりだ。",
+      "cloze": {
+        "text": "They [1] going to practice the piano next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_176",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは来週ピアノを練習するつもりだ。",
+      "order": {
+        "items": [
+          "They",
+          "are",
+          "going",
+          "to practice",
+          "the piano",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "They are going to practice the piano next week.　be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_177",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは来週ピアノを練習するつもりだ。",
+      "choices": [
+        "They will going to practice the piano next week.",
+        "They is going to practice the piano next week.",
+        "They are going to practice the piano next week.",
+        "They am going to practice the piano next week."
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_178",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) going to write a letter next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_179",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) going to write a letter next week.",
+      "choices": [
+        "is",
+        "are",
+        "am",
+        "will"
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_180",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は来週手紙を書くつもりだ。",
+      "cloze": {
+        "text": "He [1] going to write a letter next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_181",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は来週手紙を書くつもりだ。",
+      "order": {
+        "items": [
+          "He",
+          "is",
+          "going",
+          "to write",
+          "a letter",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "He is going to write a letter next week.　be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_182",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は来週手紙を書くつもりだ。",
+      "choices": [
+        "He are going to write a letter next week.",
+        "He will going to write a letter next week.",
+        "He am going to write a letter next week.",
+        "He is going to write a letter next week."
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が He なので is。",
+      "id": "english_gd_future_183",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She will (   ) Kyoto tomorrow.",
+      "choices": [
+        "visit",
+        "visits"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_184",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She will (   ) Kyoto tomorrow.",
+      "choices": [
+        "visit",
+        "visits",
+        "visited",
+        "visiting"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_185",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は明日京都を訪れるだろう。",
+      "order": {
+        "items": [
+          "She",
+          "will",
+          "visit",
+          "Kyoto",
+          "tomorrow"
+        ]
+      },
+      "explanation": "She will visit Kyoto tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_187",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は明日京都を訪れるだろう。",
+      "choices": [
+        "She will visits Kyoto tomorrow.",
+        "She will visited Kyoto tomorrow.",
+        "She will visiting Kyoto tomorrow.",
+        "She will visit Kyoto tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_188",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She will visit Kyoto tomorrow.",
+      "choices": [
+        "彼女は今京都を訪れている。",
+        "彼女は昨日京都を訪れた。",
+        "彼女は明日京都を訪れることができる。",
+        "彼女は明日京都を訪れるだろう。"
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_189",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) going to draw a picture next week.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_190",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) going to draw a picture next week.",
+      "choices": [
+        "will",
+        "is",
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_191",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は来週絵をかくつもりだ。",
+      "cloze": {
+        "text": "She [1] going to draw a picture next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_192",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は来週絵をかくつもりだ。",
+      "order": {
+        "items": [
+          "She",
+          "is",
+          "going",
+          "to draw",
+          "a picture",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "She is going to draw a picture next week.　be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_193",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は来週絵をかくつもりだ。",
+      "choices": [
+        "She will going to draw a picture next week.",
+        "She are going to draw a picture next week.",
+        "She am going to draw a picture next week.",
+        "She is going to draw a picture next week."
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が She なので is。",
+      "id": "english_gd_future_194",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You will (   ) to the library tomorrow.",
+      "choices": [
+        "go",
+        "goes"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_195",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You will (   ) to the library tomorrow.",
+      "choices": [
+        "going",
+        "went",
+        "go",
+        "goes"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_196",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（go）",
+      "cloze": {
+        "text": "You will [1] to the library tomorrow.",
+        "blanks": [
+          [
+            "go",
+            "Go"
+          ]
+        ]
+      },
+      "explanation": "答え：go。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_197",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは明日図書館に行くだろう。",
+      "order": {
+        "items": [
+          "You",
+          "will",
+          "go",
+          "to the",
+          "library",
+          "tomorrow"
+        ]
+      },
+      "explanation": "You will go to the library tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_198",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは明日図書館に行くだろう。",
+      "choices": [
+        "You will goes to the library tomorrow.",
+        "You will going to the library tomorrow.",
+        "You will go to the library tomorrow.",
+        "You will went to the library tomorrow."
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_199",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You will go to the library tomorrow.",
+      "choices": [
+        "あなたは今図書館に行っている。",
+        "あなたは明日図書館に行くだろう。",
+        "あなたは明日図書館に行くことができる。",
+        "あなたは昨日図書館に行った。"
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_200",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) going to write a letter next week.",
+      "choices": [
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_201",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) going to write a letter next week.",
+      "choices": [
+        "is",
+        "will",
+        "are",
+        "am"
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_202",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは来週手紙を書くつもりだ。",
+      "cloze": {
+        "text": "You [1] going to write a letter next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_203",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは来週手紙を書くつもりだ。",
+      "order": {
+        "items": [
+          "You",
+          "are",
+          "going",
+          "to write",
+          "a letter",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "You are going to write a letter next week.　be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_204",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは来週手紙を書くつもりだ。",
+      "choices": [
+        "You is going to write a letter next week.",
+        "You am going to write a letter next week.",
+        "You will going to write a letter next week.",
+        "You are going to write a letter next week."
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_205",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She will (   ) English tomorrow.",
+      "choices": [
+        "speaks",
+        "speak"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_206",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She will (   ) English tomorrow.",
+      "choices": [
+        "speaking",
+        "spoke",
+        "speaks",
+        "speak"
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_207",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は明日英語を話すだろう。",
+      "order": {
+        "items": [
+          "She",
+          "will",
+          "speak",
+          "English",
+          "tomorrow"
+        ]
+      },
+      "explanation": "She will speak English tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_209",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は明日英語を話すだろう。",
+      "choices": [
+        "She will spoke English tomorrow.",
+        "She will speaks English tomorrow.",
+        "She will speaking English tomorrow.",
+        "She will speak English tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_210",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She will speak English tomorrow.",
+      "choices": [
+        "彼女は明日英語を話すだろう。",
+        "彼女は明日英語を話すことができる。",
+        "彼女は昨日英語を話した。",
+        "彼女は今英語を話している。"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_211",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken will (   ) TV tomorrow.",
+      "choices": [
+        "watch",
+        "watches"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_212",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken will (   ) TV tomorrow.",
+      "choices": [
+        "watched",
+        "watch",
+        "watching",
+        "watches"
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_213",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは明日テレビを見るだろう。",
+      "order": {
+        "items": [
+          "Ken",
+          "will",
+          "watch",
+          "TV",
+          "tomorrow"
+        ]
+      },
+      "explanation": "Ken will watch TV tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_215",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは明日テレビを見るだろう。",
+      "choices": [
+        "Ken will watch TV tomorrow.",
+        "Ken will watched TV tomorrow.",
+        "Ken will watching TV tomorrow.",
+        "Ken will watches TV tomorrow."
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_216",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken will watch TV tomorrow.",
+      "choices": [
+        "ケンは明日テレビを見るだろう。",
+        "ケンは今テレビを見ている。",
+        "ケンは明日テレビを見ることができる。",
+        "ケンは昨日テレビを見た。"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_217",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) going to go to the library next week.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_218",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) going to go to the library next week.",
+      "choices": [
+        "are",
+        "am",
+        "is",
+        "will"
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_219",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは来週図書館に行くつもりだ。",
+      "cloze": {
+        "text": "You [1] going to go to the library next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_220",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは来週図書館に行くつもりだ。",
+      "order": {
+        "items": [
+          "You",
+          "are",
+          "going",
+          "to go",
+          "to the",
+          "library",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "You are going to go to the library next week.　be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_221",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは来週図書館に行くつもりだ。",
+      "choices": [
+        "You are going to go to the library next week.",
+        "You am going to go to the library next week.",
+        "You is going to go to the library next week.",
+        "You will going to go to the library next week."
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が You なので are。",
+      "id": "english_gd_future_222",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) going to use a computer next week.",
+      "choices": [
+        "are",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_223",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) going to use a computer next week.",
+      "choices": [
+        "am",
+        "are",
+        "will",
+        "is"
+      ],
+      "answerIndex": 1,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_224",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは来週コンピューターを使うつもりだ。",
+      "cloze": {
+        "text": "Tom and Ken [1] going to use a computer next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_225",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは来週コンピューターを使うつもりだ。",
+      "order": {
+        "items": [
+          "Tom and",
+          "Ken",
+          "are",
+          "going",
+          "to use",
+          "a computer",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "Tom and Ken are going to use a computer next week.　be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_226",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは来週コンピューターを使うつもりだ。",
+      "choices": [
+        "Tom and Ken am going to use a computer next week.",
+        "Tom and Ken will going to use a computer next week.",
+        "Tom and Ken is going to use a computer next week.",
+        "Tom and Ken are going to use a computer next week."
+      ],
+      "answerIndex": 3,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が Tom and Ken なので are。",
+      "id": "english_gd_future_227",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You will (   ) in the river tomorrow.",
+      "choices": [
+        "swims",
+        "swim"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_228",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You will (   ) in the river tomorrow.",
+      "choices": [
+        "swimming",
+        "swim",
+        "swims",
+        "swam"
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_229",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（swim）",
+      "cloze": {
+        "text": "You will [1] in the river tomorrow.",
+        "blanks": [
+          [
+            "swim",
+            "Swim"
+          ]
+        ]
+      },
+      "explanation": "答え：swim。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_230",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは明日川で泳ぐだろう。",
+      "order": {
+        "items": [
+          "You",
+          "will",
+          "swim",
+          "in",
+          "the river",
+          "tomorrow"
+        ]
+      },
+      "explanation": "You will swim in the river tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_231",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは明日川で泳ぐだろう。",
+      "choices": [
+        "You will swims in the river tomorrow.",
+        "You will swim in the river tomorrow.",
+        "You will swam in the river tomorrow.",
+        "You will swimming in the river tomorrow."
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_232",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You will swim in the river tomorrow.",
+      "choices": [
+        "あなたは明日川で泳ぐだろう。",
+        "あなたは昨日川で泳いだ。",
+        "あなたは今川で泳いでいる。",
+        "あなたは明日川で泳ぐことができる。"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_233",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) going to buy a bag next week.",
+      "choices": [
+        "am",
+        "is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_234",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) going to buy a bag next week.",
+      "choices": [
+        "will",
+        "are",
+        "am",
+        "is"
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_235",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私は来週かばんを買うつもりだ。",
+      "cloze": {
+        "text": "I [1] going to buy a bag next week.",
+        "blanks": [
+          [
+            "am",
+            "Am"
+          ]
+        ]
+      },
+      "explanation": "答え：am。be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_236",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は来週かばんを買うつもりだ。",
+      "order": {
+        "items": [
+          "I",
+          "am",
+          "going",
+          "to buy",
+          "a bag",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "I am going to buy a bag next week.　be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_237",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は来週かばんを買うつもりだ。",
+      "choices": [
+        "I is going to buy a bag next week.",
+        "I are going to buy a bag next week.",
+        "I am going to buy a bag next week.",
+        "I will going to buy a bag next week."
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が I なので am。",
+      "id": "english_gd_future_238",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) going to sing a song next week.",
+      "choices": [
+        "is",
+        "am"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_239",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) going to sing a song next week.",
+      "choices": [
+        "is",
+        "are",
+        "am",
+        "will"
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_240",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は来週歌を歌うつもりだ。",
+      "cloze": {
+        "text": "My brother [1] going to sing a song next week.",
+        "blanks": [
+          [
+            "is",
+            "Is"
+          ]
+        ]
+      },
+      "explanation": "答え：is。be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_241",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は来週歌を歌うつもりだ。",
+      "order": {
+        "items": [
+          "My brother",
+          "is",
+          "going",
+          "to sing",
+          "a song",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "My brother is going to sing a song next week.　be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_242",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は来週歌を歌うつもりだ。",
+      "choices": [
+        "My brother am going to sing a song next week.",
+        "My brother will going to sing a song next week.",
+        "My brother is going to sing a song next week.",
+        "My brother are going to sing a song next week."
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が My brother なので is。",
+      "id": "english_gd_future_243",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) going to draw a picture next week.",
+      "choices": [
+        "am",
+        "are"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_244",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) going to draw a picture next week.",
+      "choices": [
+        "are",
+        "is",
+        "will",
+        "am"
+      ],
+      "answerIndex": 0,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_245",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは来週絵をかくつもりだ。",
+      "cloze": {
+        "text": "They [1] going to draw a picture next week.",
+        "blanks": [
+          [
+            "are",
+            "Are"
+          ]
+        ]
+      },
+      "explanation": "答え：are。be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_246",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは来週絵をかくつもりだ。",
+      "order": {
+        "items": [
+          "They",
+          "are",
+          "going",
+          "to draw",
+          "a picture",
+          "next",
+          "week"
+        ]
+      },
+      "explanation": "They are going to draw a picture next week.　be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_247",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは来週絵をかくつもりだ。",
+      "choices": [
+        "They will going to draw a picture next week.",
+        "They am going to draw a picture next week.",
+        "They are going to draw a picture next week.",
+        "They is going to draw a picture next week."
+      ],
+      "answerIndex": 2,
+      "explanation": "be going to + 原形で「〜するつもりだ」。主語が They なので are。",
+      "id": "english_gd_future_248",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I will (   ) a movie tomorrow.",
+      "choices": [
+        "sees",
+        "see"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_249",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I will (   ) a movie tomorrow.",
+      "choices": [
+        "saw",
+        "seeing",
+        "see",
+        "sees"
+      ],
+      "answerIndex": 2,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_250",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は明日映画を見るだろう。",
+      "order": {
+        "items": [
+          "I",
+          "will",
+          "see",
+          "a movie",
+          "tomorrow"
+        ]
+      },
+      "explanation": "I will see a movie tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_252",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は明日映画を見るだろう。",
+      "choices": [
+        "I will saw a movie tomorrow.",
+        "I will seeing a movie tomorrow.",
+        "I will sees a movie tomorrow.",
+        "I will see a movie tomorrow."
+      ],
+      "answerIndex": 3,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_253",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I will see a movie tomorrow.",
+      "choices": [
+        "私は今映画を見ている。",
+        "私は明日映画を見るだろう。",
+        "私は昨日映画を見た。",
+        "私は明日映画を見ることができる。"
+      ],
+      "answerIndex": 1,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_254",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "(   ) の語を正しい形にして書きなさい：（study）",
+      "cloze": {
+        "text": "She will [1] English tomorrow.",
+        "blanks": [
+          [
+            "study",
+            "Study"
+          ]
+        ]
+      },
+      "explanation": "答え：study。will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_257",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は明日英語を勉強するだろう。",
+      "order": {
+        "items": [
+          "She",
+          "will",
+          "study",
+          "English",
+          "tomorrow"
+        ]
+      },
+      "explanation": "She will study English tomorrow.　will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_258",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は明日英語を勉強するだろう。",
+      "choices": [
+        "She will study English tomorrow.",
+        "She will studying English tomorrow.",
+        "She will studies English tomorrow.",
+        "She will studied English tomorrow."
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_259",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She will study English tomorrow.",
+      "choices": [
+        "彼女は明日英語を勉強するだろう。",
+        "彼女は昨日英語を勉強した。",
+        "彼女は明日英語を勉強することができる。",
+        "彼女は今英語を勉強している。"
+      ],
+      "answerIndex": 0,
+      "explanation": "will のあとの動詞は原形。主語が何でも形は変わらない。",
+      "id": "english_gd_future_260",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

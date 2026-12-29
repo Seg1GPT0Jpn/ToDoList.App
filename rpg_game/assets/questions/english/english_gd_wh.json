@@ -1,0 +1,4277 @@
+{
+  "setId": "english_gd_wh",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはどこで公園で走るのですか。）",
+      "sentence": "(   ) do we run in the park?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_001",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはどこで公園で走るのですか。）",
+      "sentence": "(   ) do we run in the park?",
+      "choices": [
+        "Where",
+        "Who",
+        "When",
+        "What"
+      ],
+      "answerIndex": 0,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_002",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはどこで公園で走るのですか。",
+      "cloze": {
+        "text": "[1] do we run in the park?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_003",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはどこで公園で走るのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "we",
+          "run",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "Where do we run in the park?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_004",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはどこで公園で走るのですか。",
+      "choices": [
+        "Who do we run in the park?",
+        "What do we run in the park?",
+        "When do we run in the park?",
+        "Where do we run in the park?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_005",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはいつ夕食を作ったのですか。）",
+      "sentence": "(   ) did we cook dinner?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_006",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはいつ夕食を作ったのですか。）",
+      "sentence": "(   ) did we cook dinner?",
+      "choices": [
+        "Where",
+        "How",
+        "When",
+        "What"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_007",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはいつ夕食を作ったのですか。",
+      "cloze": {
+        "text": "[1] did we cook dinner?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_008",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはいつ夕食を作ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "we",
+          "cook",
+          "dinner"
+        ]
+      },
+      "explanation": "When did we cook dinner?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_009",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはいつ夕食を作ったのですか。",
+      "choices": [
+        "What did we cook dinner?",
+        "How did we cook dinner?",
+        "Where did we cook dinner?",
+        "When did we cook dinner?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_010",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはいつ先生を手伝ったのですか。）",
+      "sentence": "(   ) did Ken help the teacher?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_011",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはいつ先生を手伝ったのですか。）",
+      "sentence": "(   ) did Ken help the teacher?",
+      "choices": [
+        "How",
+        "Where",
+        "When",
+        "What"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_012",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはいつ先生を手伝ったのですか。",
+      "cloze": {
+        "text": "[1] did Ken help the teacher?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_013",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはいつ先生を手伝ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Ken",
+          "help",
+          "the teacher"
+        ]
+      },
+      "explanation": "When did Ken help the teacher?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_014",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはいつ先生を手伝ったのですか。",
+      "choices": [
+        "What did Ken help the teacher?",
+        "When did Ken help the teacher?",
+        "How did Ken help the teacher?",
+        "Where did Ken help the teacher?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_015",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼はどこでコンピューターを使うのですか。）",
+      "sentence": "(   ) does he use a computer?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_016",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼はどこでコンピューターを使うのですか。）",
+      "sentence": "(   ) does he use a computer?",
+      "choices": [
+        "What",
+        "When",
+        "Where",
+        "Who"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_017",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はどこでコンピューターを使うのですか。",
+      "cloze": {
+        "text": "[1] does he use a computer?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_018",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はどこでコンピューターを使うのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "he",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "Where does he use a computer?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_019",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はどこでコンピューターを使うのですか。",
+      "choices": [
+        "What does he use a computer?",
+        "Where does he use a computer?",
+        "Who does he use a computer?",
+        "When does he use a computer?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_020",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはどこでコンピューターを使うのですか。）",
+      "sentence": "(   ) do we use a computer?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_021",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはどこでコンピューターを使うのですか。）",
+      "sentence": "(   ) do we use a computer?",
+      "choices": [
+        "When",
+        "Who",
+        "Where",
+        "What"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_022",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはどこでコンピューターを使うのですか。",
+      "cloze": {
+        "text": "[1] do we use a computer?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_023",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはどこでコンピューターを使うのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "we",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "Where do we use a computer?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_024",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはどこでコンピューターを使うのですか。",
+      "choices": [
+        "Where do we use a computer?",
+        "Who do we use a computer?",
+        "When do we use a computer?",
+        "What do we use a computer?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_025",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はどこで川で泳ぐのですか。）",
+      "sentence": "(   ) does she swim in the river?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_026",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はどこで川で泳ぐのですか。）",
+      "sentence": "(   ) does she swim in the river?",
+      "choices": [
+        "Who",
+        "What",
+        "When",
+        "Where"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_027",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はどこで川で泳ぐのですか。",
+      "cloze": {
+        "text": "[1] does she swim in the river?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_028",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はどこで川で泳ぐのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "she",
+          "swim",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "Where does she swim in the river?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_029",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はどこで川で泳ぐのですか。",
+      "choices": [
+        "What does she swim in the river?",
+        "Who does she swim in the river?",
+        "When does she swim in the river?",
+        "Where does she swim in the river?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_030",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはいつコンピューターを使ったのですか。）",
+      "sentence": "(   ) did Ken use a computer?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_031",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはいつコンピューターを使ったのですか。）",
+      "sentence": "(   ) did Ken use a computer?",
+      "choices": [
+        "What",
+        "How",
+        "When",
+        "Where"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_032",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはいつコンピューターを使ったのですか。",
+      "cloze": {
+        "text": "[1] did Ken use a computer?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_033",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはいつコンピューターを使ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Ken",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "When did Ken use a computer?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_034",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはいつコンピューターを使ったのですか。",
+      "choices": [
+        "How did Ken use a computer?",
+        "Where did Ken use a computer?",
+        "What did Ken use a computer?",
+        "When did Ken use a computer?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_035",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はいつ皿を洗ったのですか。）",
+      "sentence": "(   ) did she wash the dishes?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_036",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はいつ皿を洗ったのですか。）",
+      "sentence": "(   ) did she wash the dishes?",
+      "choices": [
+        "What",
+        "When",
+        "Where",
+        "How"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_037",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はいつ皿を洗ったのですか。",
+      "cloze": {
+        "text": "[1] did she wash the dishes?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_038",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はいつ皿を洗ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "she",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "When did she wash the dishes?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_039",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はいつ皿を洗ったのですか。",
+      "choices": [
+        "When did she wash the dishes?",
+        "How did she wash the dishes?",
+        "What did she wash the dishes?",
+        "Where did she wash the dishes?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_040",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼はいつ音楽を聞いたのですか。）",
+      "sentence": "(   ) did he listen to music?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_041",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼はいつ音楽を聞いたのですか。）",
+      "sentence": "(   ) did he listen to music?",
+      "choices": [
+        "What",
+        "How",
+        "When",
+        "Where"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_042",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はいつ音楽を聞いたのですか。",
+      "cloze": {
+        "text": "[1] did he listen to music?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_043",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はいつ音楽を聞いたのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "he",
+          "listen",
+          "to music"
+        ]
+      },
+      "explanation": "When did he listen to music?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_044",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はいつ音楽を聞いたのですか。",
+      "choices": [
+        "What did he listen to music?",
+        "When did he listen to music?",
+        "How did he listen to music?",
+        "Where did he listen to music?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_045",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄はどこで昼ごはんを食べるのですか。）",
+      "sentence": "(   ) does my brother eat lunch?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_046",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄はどこで昼ごはんを食べるのですか。）",
+      "sentence": "(   ) does my brother eat lunch?",
+      "choices": [
+        "Who",
+        "What",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_047",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄はどこで昼ごはんを食べるのですか。",
+      "cloze": {
+        "text": "[1] does my brother eat lunch?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_048",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はどこで昼ごはんを食べるのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "my brother",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "Where does my brother eat lunch?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_049",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はどこで昼ごはんを食べるのですか。",
+      "choices": [
+        "What does my brother eat lunch?",
+        "When does my brother eat lunch?",
+        "Who does my brother eat lunch?",
+        "Where does my brother eat lunch?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_050",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼らはどこで英語を話すのですか。）",
+      "sentence": "(   ) do they speak English?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_051",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼らはどこで英語を話すのですか。）",
+      "sentence": "(   ) do they speak English?",
+      "choices": [
+        "Where",
+        "When",
+        "Who",
+        "What"
+      ],
+      "answerIndex": 0,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_052",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らはどこで英語を話すのですか。",
+      "cloze": {
+        "text": "[1] do they speak English?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_053",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはどこで英語を話すのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "they",
+          "speak",
+          "English"
+        ]
+      },
+      "explanation": "Where do they speak English?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_054",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはどこで英語を話すのですか。",
+      "choices": [
+        "When do they speak English?",
+        "Where do they speak English?",
+        "Who do they speak English?",
+        "What do they speak English?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_055",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はどこでコンピューターを使うのですか。）",
+      "sentence": "(   ) does she use a computer?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_056",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はどこでコンピューターを使うのですか。）",
+      "sentence": "(   ) does she use a computer?",
+      "choices": [
+        "When",
+        "What",
+        "Who",
+        "Where"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_057",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はどこでコンピューターを使うのですか。",
+      "cloze": {
+        "text": "[1] does she use a computer?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_058",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はどこでコンピューターを使うのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "she",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "Where does she use a computer?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_059",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はどこでコンピューターを使うのですか。",
+      "choices": [
+        "Who does she use a computer?",
+        "What does she use a computer?",
+        "When does she use a computer?",
+        "Where does she use a computer?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_060",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキはどこで映画を見るのですか。）",
+      "sentence": "(   ) does Yuki see a movie?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_061",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキはどこで映画を見るのですか。）",
+      "sentence": "(   ) does Yuki see a movie?",
+      "choices": [
+        "Where",
+        "Who",
+        "When",
+        "What"
+      ],
+      "answerIndex": 0,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_062",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキはどこで映画を見るのですか。",
+      "cloze": {
+        "text": "[1] does Yuki see a movie?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_063",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはどこで映画を見るのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "Yuki",
+          "see",
+          "a movie"
+        ]
+      },
+      "explanation": "Where does Yuki see a movie?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_064",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはどこで映画を見るのですか。",
+      "choices": [
+        "What does Yuki see a movie?",
+        "Where does Yuki see a movie?",
+        "When does Yuki see a movie?",
+        "Who does Yuki see a movie?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_065",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはどこで部屋をそうじするのですか。）",
+      "sentence": "(   ) does Ken clean the room?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_066",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはどこで部屋をそうじするのですか。）",
+      "sentence": "(   ) does Ken clean the room?",
+      "choices": [
+        "Who",
+        "What",
+        "When",
+        "Where"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_067",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはどこで部屋をそうじするのですか。",
+      "cloze": {
+        "text": "[1] does Ken clean the room?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_068",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはどこで部屋をそうじするのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "Ken",
+          "clean",
+          "the room"
+        ]
+      },
+      "explanation": "Where does Ken clean the room?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_069",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはどこで部屋をそうじするのですか。",
+      "choices": [
+        "Where does Ken clean the room?",
+        "When does Ken clean the room?",
+        "What does Ken clean the room?",
+        "Who does Ken clean the room?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_070",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはいつ絵をかいたのですか。）",
+      "sentence": "(   ) did Ken draw a picture?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_071",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはいつ絵をかいたのですか。）",
+      "sentence": "(   ) did Ken draw a picture?",
+      "choices": [
+        "When",
+        "What",
+        "Where",
+        "How"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_072",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはいつ絵をかいたのですか。",
+      "cloze": {
+        "text": "[1] did Ken draw a picture?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_073",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはいつ絵をかいたのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Ken",
+          "draw",
+          "a picture"
+        ]
+      },
+      "explanation": "When did Ken draw a picture?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_074",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはいつ絵をかいたのですか。",
+      "choices": [
+        "When did Ken draw a picture?",
+        "How did Ken draw a picture?",
+        "What did Ken draw a picture?",
+        "Where did Ken draw a picture?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_075",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはいつコンピューターを使ったのですか。）",
+      "sentence": "(   ) did we use a computer?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_076",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはいつコンピューターを使ったのですか。）",
+      "sentence": "(   ) did we use a computer?",
+      "choices": [
+        "What",
+        "How",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_077",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはいつコンピューターを使ったのですか。",
+      "cloze": {
+        "text": "[1] did we use a computer?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_078",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはいつコンピューターを使ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "we",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "When did we use a computer?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_079",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはいつコンピューターを使ったのですか。",
+      "choices": [
+        "What did we use a computer?",
+        "How did we use a computer?",
+        "When did we use a computer?",
+        "Where did we use a computer?"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_080",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（あなたはいつ公園で走ったのですか。）",
+      "sentence": "(   ) did you run in the park?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_081",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（あなたはいつ公園で走ったのですか。）",
+      "sentence": "(   ) did you run in the park?",
+      "choices": [
+        "When",
+        "What",
+        "Where",
+        "How"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_082",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたはいつ公園で走ったのですか。",
+      "cloze": {
+        "text": "[1] did you run in the park?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_083",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはいつ公園で走ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "you",
+          "run",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "When did you run in the park?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_084",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはいつ公園で走ったのですか。",
+      "choices": [
+        "How did you run in the park?",
+        "What did you run in the park?",
+        "Where did you run in the park?",
+        "When did you run in the park?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_085",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンはどこで牛乳を飲むのですか。）",
+      "sentence": "(   ) do Tom and Ken drink milk?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_086",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンはどこで牛乳を飲むのですか。）",
+      "sentence": "(   ) do Tom and Ken drink milk?",
+      "choices": [
+        "What",
+        "When",
+        "Where",
+        "Who"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_087",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはどこで牛乳を飲むのですか。",
+      "cloze": {
+        "text": "[1] do Tom and Ken drink milk?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_088",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはどこで牛乳を飲むのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "Tom",
+          "and",
+          "Ken",
+          "drink",
+          "milk"
+        ]
+      },
+      "explanation": "Where do Tom and Ken drink milk?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_089",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはどこで牛乳を飲むのですか。",
+      "choices": [
+        "Where do Tom and Ken drink milk?",
+        "Who do Tom and Ken drink milk?",
+        "When do Tom and Ken drink milk?",
+        "What do Tom and Ken drink milk?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_090",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はどこでかばんを買うのですか。）",
+      "sentence": "(   ) does she buy a bag?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_091",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はどこでかばんを買うのですか。）",
+      "sentence": "(   ) does she buy a bag?",
+      "choices": [
+        "When",
+        "Where",
+        "Who",
+        "What"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_092",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はどこでかばんを買うのですか。",
+      "cloze": {
+        "text": "[1] does she buy a bag?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_093",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はどこでかばんを買うのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "she",
+          "buy",
+          "a bag"
+        ]
+      },
+      "explanation": "Where does she buy a bag?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_094",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はどこでかばんを買うのですか。",
+      "choices": [
+        "When does she buy a bag?",
+        "Where does she buy a bag?",
+        "What does she buy a bag?",
+        "Who does she buy a bag?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_095",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はいつケーキを作ったのですか。）",
+      "sentence": "(   ) did she make a cake?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_096",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はいつケーキを作ったのですか。）",
+      "sentence": "(   ) did she make a cake?",
+      "choices": [
+        "What",
+        "How",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_097",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はいつケーキを作ったのですか。",
+      "cloze": {
+        "text": "[1] did she make a cake?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_098",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はいつケーキを作ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "she",
+          "make",
+          "a cake"
+        ]
+      },
+      "explanation": "When did she make a cake?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_099",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はいつケーキを作ったのですか。",
+      "choices": [
+        "What did she make a cake?",
+        "When did she make a cake?",
+        "Where did she make a cake?",
+        "How did she make a cake?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_100",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はいつピアノを練習したのですか。）",
+      "sentence": "(   ) did she practice the piano?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_101",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はいつピアノを練習したのですか。）",
+      "sentence": "(   ) did she practice the piano?",
+      "choices": [
+        "Where",
+        "What",
+        "When",
+        "How"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_102",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はいつピアノを練習したのですか。",
+      "cloze": {
+        "text": "[1] did she practice the piano?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_103",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はいつピアノを練習したのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "she",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "When did she practice the piano?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_104",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はいつピアノを練習したのですか。",
+      "choices": [
+        "When did she practice the piano?",
+        "How did she practice the piano?",
+        "What did she practice the piano?",
+        "Where did she practice the piano?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_105",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンはどこで京都を訪れるのですか。）",
+      "sentence": "(   ) do Tom and Ken visit Kyoto?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_106",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンはどこで京都を訪れるのですか。）",
+      "sentence": "(   ) do Tom and Ken visit Kyoto?",
+      "choices": [
+        "Where",
+        "When",
+        "What",
+        "Who"
+      ],
+      "answerIndex": 0,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_107",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはどこで京都を訪れるのですか。",
+      "cloze": {
+        "text": "[1] do Tom and Ken visit Kyoto?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_108",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはどこで京都を訪れるのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "Tom",
+          "and",
+          "Ken",
+          "visit",
+          "Kyoto"
+        ]
+      },
+      "explanation": "Where do Tom and Ken visit Kyoto?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_109",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはどこで京都を訪れるのですか。",
+      "choices": [
+        "Who do Tom and Ken visit Kyoto?",
+        "What do Tom and Ken visit Kyoto?",
+        "When do Tom and Ken visit Kyoto?",
+        "Where do Tom and Ken visit Kyoto?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_110",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキはいつ夕食を作ったのですか。）",
+      "sentence": "(   ) did Yuki cook dinner?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_111",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキはいつ夕食を作ったのですか。）",
+      "sentence": "(   ) did Yuki cook dinner?",
+      "choices": [
+        "When",
+        "How",
+        "What",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_112",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキはいつ夕食を作ったのですか。",
+      "cloze": {
+        "text": "[1] did Yuki cook dinner?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_113",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはいつ夕食を作ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Yuki",
+          "cook",
+          "dinner"
+        ]
+      },
+      "explanation": "When did Yuki cook dinner?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_114",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはいつ夕食を作ったのですか。",
+      "choices": [
+        "Where did Yuki cook dinner?",
+        "When did Yuki cook dinner?",
+        "How did Yuki cook dinner?",
+        "What did Yuki cook dinner?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_115",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンはどこで図書館に行くのですか。）",
+      "sentence": "(   ) do Tom and Ken go to the library?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_116",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンはどこで図書館に行くのですか。）",
+      "sentence": "(   ) do Tom and Ken go to the library?",
+      "choices": [
+        "Who",
+        "When",
+        "Where",
+        "What"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_117",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはどこで図書館に行くのですか。",
+      "cloze": {
+        "text": "[1] do Tom and Ken go to the library?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_118",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはどこで図書館に行くのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "Tom",
+          "and",
+          "Ken",
+          "go",
+          "to the",
+          "library"
+        ]
+      },
+      "explanation": "Where do Tom and Ken go to the library?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_119",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはどこで図書館に行くのですか。",
+      "choices": [
+        "Who do Tom and Ken go to the library?",
+        "Where do Tom and Ken go to the library?",
+        "What do Tom and Ken go to the library?",
+        "When do Tom and Ken go to the library?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_120",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はどこで音楽を聞くのですか。）",
+      "sentence": "(   ) does she listen to music?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_121",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はどこで音楽を聞くのですか。）",
+      "sentence": "(   ) does she listen to music?",
+      "choices": [
+        "When",
+        "Who",
+        "Where",
+        "What"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_122",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はどこで音楽を聞くのですか。",
+      "cloze": {
+        "text": "[1] does she listen to music?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_123",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はどこで音楽を聞くのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "she",
+          "listen",
+          "to music"
+        ]
+      },
+      "explanation": "Where does she listen to music?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_124",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はどこで音楽を聞くのですか。",
+      "choices": [
+        "Who does she listen to music?",
+        "Where does she listen to music?",
+        "When does she listen to music?",
+        "What does she listen to music?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_125",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはいつ昼ごはんを食べたのですか。）",
+      "sentence": "(   ) did Ken eat lunch?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_126",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはいつ昼ごはんを食べたのですか。）",
+      "sentence": "(   ) did Ken eat lunch?",
+      "choices": [
+        "What",
+        "How",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_127",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはいつ昼ごはんを食べたのですか。",
+      "cloze": {
+        "text": "[1] did Ken eat lunch?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_128",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはいつ昼ごはんを食べたのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Ken",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "When did Ken eat lunch?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_129",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはいつ昼ごはんを食べたのですか。",
+      "choices": [
+        "What did Ken eat lunch?",
+        "When did Ken eat lunch?",
+        "How did Ken eat lunch?",
+        "Where did Ken eat lunch?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_130",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンはいつ先生を手伝ったのですか。）",
+      "sentence": "(   ) did Tom and Ken help the teacher?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_131",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンはいつ先生を手伝ったのですか。）",
+      "sentence": "(   ) did Tom and Ken help the teacher?",
+      "choices": [
+        "When",
+        "How",
+        "Where",
+        "What"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_132",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはいつ先生を手伝ったのですか。",
+      "cloze": {
+        "text": "[1] did Tom and Ken help the teacher?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_133",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはいつ先生を手伝ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Tom",
+          "and",
+          "Ken",
+          "help",
+          "the teacher"
+        ]
+      },
+      "explanation": "When did Tom and Ken help the teacher?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_134",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはいつ先生を手伝ったのですか。",
+      "choices": [
+        "Where did Tom and Ken help the teacher?",
+        "When did Tom and Ken help the teacher?",
+        "What did Tom and Ken help the teacher?",
+        "How did Tom and Ken help the teacher?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_135",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはいつ昼ごはんを食べたのですか。）",
+      "sentence": "(   ) did we eat lunch?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_136",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはいつ昼ごはんを食べたのですか。）",
+      "sentence": "(   ) did we eat lunch?",
+      "choices": [
+        "What",
+        "When",
+        "Where",
+        "How"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_137",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはいつ昼ごはんを食べたのですか。",
+      "cloze": {
+        "text": "[1] did we eat lunch?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_138",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはいつ昼ごはんを食べたのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "we",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "When did we eat lunch?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_139",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはいつ昼ごはんを食べたのですか。",
+      "choices": [
+        "When did we eat lunch?",
+        "Where did we eat lunch?",
+        "How did we eat lunch?",
+        "What did we eat lunch?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_140",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはどこで絵をかくのですか。）",
+      "sentence": "(   ) does Ken draw a picture?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_141",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはどこで絵をかくのですか。）",
+      "sentence": "(   ) does Ken draw a picture?",
+      "choices": [
+        "When",
+        "Who",
+        "Where",
+        "What"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_142",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはどこで絵をかくのですか。",
+      "cloze": {
+        "text": "[1] does Ken draw a picture?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_143",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはどこで絵をかくのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "Ken",
+          "draw",
+          "a picture"
+        ]
+      },
+      "explanation": "Where does Ken draw a picture?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_144",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはどこで絵をかくのですか。",
+      "choices": [
+        "When does Ken draw a picture?",
+        "What does Ken draw a picture?",
+        "Where does Ken draw a picture?",
+        "Who does Ken draw a picture?"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_145",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはいつ部屋をそうじしたのですか。）",
+      "sentence": "(   ) did Ken clean the room?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_146",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはいつ部屋をそうじしたのですか。）",
+      "sentence": "(   ) did Ken clean the room?",
+      "choices": [
+        "What",
+        "How",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_147",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはいつ部屋をそうじしたのですか。",
+      "cloze": {
+        "text": "[1] did Ken clean the room?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_148",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはいつ部屋をそうじしたのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Ken",
+          "clean",
+          "the room"
+        ]
+      },
+      "explanation": "When did Ken clean the room?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_149",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはいつ部屋をそうじしたのですか。",
+      "choices": [
+        "Where did Ken clean the room?",
+        "How did Ken clean the room?",
+        "What did Ken clean the room?",
+        "When did Ken clean the room?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_150",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキはいつ手紙を書いたのですか。）",
+      "sentence": "(   ) did Yuki write a letter?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_151",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキはいつ手紙を書いたのですか。）",
+      "sentence": "(   ) did Yuki write a letter?",
+      "choices": [
+        "How",
+        "When",
+        "What",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_152",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキはいつ手紙を書いたのですか。",
+      "cloze": {
+        "text": "[1] did Yuki write a letter?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_153",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはいつ手紙を書いたのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Yuki",
+          "write",
+          "a letter"
+        ]
+      },
+      "explanation": "When did Yuki write a letter?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_154",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはいつ手紙を書いたのですか。",
+      "choices": [
+        "Where did Yuki write a letter?",
+        "What did Yuki write a letter?",
+        "How did Yuki write a letter?",
+        "When did Yuki write a letter?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_155",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼はいつ映画を見たのですか。）",
+      "sentence": "(   ) did he see a movie?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_156",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼はいつ映画を見たのですか。）",
+      "sentence": "(   ) did he see a movie?",
+      "choices": [
+        "How",
+        "What",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_157",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はいつ映画を見たのですか。",
+      "cloze": {
+        "text": "[1] did he see a movie?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_158",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はいつ映画を見たのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "he",
+          "see",
+          "a movie"
+        ]
+      },
+      "explanation": "When did he see a movie?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_159",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はいつ映画を見たのですか。",
+      "choices": [
+        "When did he see a movie?",
+        "What did he see a movie?",
+        "Where did he see a movie?",
+        "How did he see a movie?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_160",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼らはどこでテニスをするのですか。）",
+      "sentence": "(   ) do they play tennis?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_161",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼らはどこでテニスをするのですか。）",
+      "sentence": "(   ) do they play tennis?",
+      "choices": [
+        "When",
+        "Where",
+        "What",
+        "Who"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_162",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らはどこでテニスをするのですか。",
+      "cloze": {
+        "text": "[1] do they play tennis?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_163",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはどこでテニスをするのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "they",
+          "play",
+          "tennis"
+        ]
+      },
+      "explanation": "Where do they play tennis?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_164",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはどこでテニスをするのですか。",
+      "choices": [
+        "Who do they play tennis?",
+        "Where do they play tennis?",
+        "What do they play tennis?",
+        "When do they play tennis?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_165",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはいつ映画を見たのですか。）",
+      "sentence": "(   ) did we see a movie?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_166",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはいつ映画を見たのですか。）",
+      "sentence": "(   ) did we see a movie?",
+      "choices": [
+        "Where",
+        "When",
+        "How",
+        "What"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_167",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはいつ映画を見たのですか。",
+      "cloze": {
+        "text": "[1] did we see a movie?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_168",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはいつ映画を見たのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "we",
+          "see",
+          "a movie"
+        ]
+      },
+      "explanation": "When did we see a movie?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_169",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはいつ映画を見たのですか。",
+      "choices": [
+        "What did we see a movie?",
+        "Where did we see a movie?",
+        "How did we see a movie?",
+        "When did we see a movie?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_170",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ケンはいつテレビを見たのですか。）",
+      "sentence": "(   ) did Ken watch TV?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_171",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ケンはいつテレビを見たのですか。）",
+      "sentence": "(   ) did Ken watch TV?",
+      "choices": [
+        "What",
+        "When",
+        "How",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_172",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンはいつテレビを見たのですか。",
+      "cloze": {
+        "text": "[1] did Ken watch TV?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_173",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンはいつテレビを見たのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Ken",
+          "watch",
+          "TV"
+        ]
+      },
+      "explanation": "When did Ken watch TV?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_174",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンはいつテレビを見たのですか。",
+      "choices": [
+        "When did Ken watch TV?",
+        "Where did Ken watch TV?",
+        "How did Ken watch TV?",
+        "What did Ken watch TV?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_175",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼はどこで歌を歌うのですか。）",
+      "sentence": "(   ) does he sing a song?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_176",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼はどこで歌を歌うのですか。）",
+      "sentence": "(   ) does he sing a song?",
+      "choices": [
+        "Who",
+        "What",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_177",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はどこで歌を歌うのですか。",
+      "cloze": {
+        "text": "[1] does he sing a song?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_178",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はどこで歌を歌うのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "he",
+          "sing",
+          "a song"
+        ]
+      },
+      "explanation": "Where does he sing a song?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_179",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はどこで歌を歌うのですか。",
+      "choices": [
+        "What does he sing a song?",
+        "When does he sing a song?",
+        "Who does he sing a song?",
+        "Where does he sing a song?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_180",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はいつ川で泳いだのですか。）",
+      "sentence": "(   ) did she swim in the river?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_181",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はいつ川で泳いだのですか。）",
+      "sentence": "(   ) did she swim in the river?",
+      "choices": [
+        "When",
+        "What",
+        "Where",
+        "How"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_182",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はいつ川で泳いだのですか。",
+      "cloze": {
+        "text": "[1] did she swim in the river?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_183",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はいつ川で泳いだのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "she",
+          "swim",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "When did she swim in the river?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_184",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はいつ川で泳いだのですか。",
+      "choices": [
+        "Where did she swim in the river?",
+        "What did she swim in the river?",
+        "How did she swim in the river?",
+        "When did she swim in the river?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_185",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄はいつ川で泳いだのですか。）",
+      "sentence": "(   ) did my brother swim in the river?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_186",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄はいつ川で泳いだのですか。）",
+      "sentence": "(   ) did my brother swim in the river?",
+      "choices": [
+        "How",
+        "What",
+        "When",
+        "Where"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_187",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄はいつ川で泳いだのですか。",
+      "cloze": {
+        "text": "[1] did my brother swim in the river?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_188",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はいつ川で泳いだのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "my brother",
+          "swim",
+          "in",
+          "the river"
+        ]
+      },
+      "explanation": "When did my brother swim in the river?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_189",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はいつ川で泳いだのですか。",
+      "choices": [
+        "Where did my brother swim in the river?",
+        "When did my brother swim in the river?",
+        "What did my brother swim in the river?",
+        "How did my brother swim in the river?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_190",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはいつ絵をかいたのですか。）",
+      "sentence": "(   ) did we draw a picture?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_191",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはいつ絵をかいたのですか。）",
+      "sentence": "(   ) did we draw a picture?",
+      "choices": [
+        "Where",
+        "When",
+        "What",
+        "How"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_192",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはいつ絵をかいたのですか。",
+      "cloze": {
+        "text": "[1] did we draw a picture?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_193",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはいつ絵をかいたのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "we",
+          "draw",
+          "a picture"
+        ]
+      },
+      "explanation": "When did we draw a picture?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_194",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはいつ絵をかいたのですか。",
+      "choices": [
+        "How did we draw a picture?",
+        "What did we draw a picture?",
+        "Where did we draw a picture?",
+        "When did we draw a picture?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_195",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンはどこで手紙を書くのですか。）",
+      "sentence": "(   ) do Tom and Ken write a letter?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_196",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンはどこで手紙を書くのですか。）",
+      "sentence": "(   ) do Tom and Ken write a letter?",
+      "choices": [
+        "Who",
+        "What",
+        "When",
+        "Where"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_197",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはどこで手紙を書くのですか。",
+      "cloze": {
+        "text": "[1] do Tom and Ken write a letter?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_198",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはどこで手紙を書くのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "Tom",
+          "and",
+          "Ken",
+          "write",
+          "a letter"
+        ]
+      },
+      "explanation": "Where do Tom and Ken write a letter?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_199",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはどこで手紙を書くのですか。",
+      "choices": [
+        "Where do Tom and Ken write a letter?",
+        "Who do Tom and Ken write a letter?",
+        "When do Tom and Ken write a letter?",
+        "What do Tom and Ken write a letter?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_200",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはいつかばんを買ったのですか。）",
+      "sentence": "(   ) did we buy a bag?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_201",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはいつかばんを買ったのですか。）",
+      "sentence": "(   ) did we buy a bag?",
+      "choices": [
+        "When",
+        "Where",
+        "What",
+        "How"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_202",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはいつかばんを買ったのですか。",
+      "cloze": {
+        "text": "[1] did we buy a bag?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_203",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはいつかばんを買ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "we",
+          "buy",
+          "a bag"
+        ]
+      },
+      "explanation": "When did we buy a bag?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_204",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはいつかばんを買ったのですか。",
+      "choices": [
+        "When did we buy a bag?",
+        "Where did we buy a bag?",
+        "What did we buy a bag?",
+        "How did we buy a bag?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_205",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはいつ歌を歌ったのですか。）",
+      "sentence": "(   ) did we sing a song?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_206",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはいつ歌を歌ったのですか。）",
+      "sentence": "(   ) did we sing a song?",
+      "choices": [
+        "What",
+        "When",
+        "How",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_207",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはいつ歌を歌ったのですか。",
+      "cloze": {
+        "text": "[1] did we sing a song?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_208",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはいつ歌を歌ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "we",
+          "sing",
+          "a song"
+        ]
+      },
+      "explanation": "When did we sing a song?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_209",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはいつ歌を歌ったのですか。",
+      "choices": [
+        "What did we sing a song?",
+        "Where did we sing a song?",
+        "How did we sing a song?",
+        "When did we sing a song?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_210",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私の兄はいつかばんを買ったのですか。）",
+      "sentence": "(   ) did my brother buy a bag?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_211",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私の兄はいつかばんを買ったのですか。）",
+      "sentence": "(   ) did my brother buy a bag?",
+      "choices": [
+        "What",
+        "How",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 3,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_212",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄はいつかばんを買ったのですか。",
+      "cloze": {
+        "text": "[1] did my brother buy a bag?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_213",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はいつかばんを買ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "my brother",
+          "buy",
+          "a bag"
+        ]
+      },
+      "explanation": "When did my brother buy a bag?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_214",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はいつかばんを買ったのですか。",
+      "choices": [
+        "What did my brother buy a bag?",
+        "Where did my brother buy a bag?",
+        "When did my brother buy a bag?",
+        "How did my brother buy a bag?"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_215",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（ユキはどこでピアノを練習するのですか。）",
+      "sentence": "(   ) does Yuki practice the piano?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_216",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（ユキはどこでピアノを練習するのですか。）",
+      "sentence": "(   ) does Yuki practice the piano?",
+      "choices": [
+        "Who",
+        "What",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_217",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキはどこでピアノを練習するのですか。",
+      "cloze": {
+        "text": "[1] does Yuki practice the piano?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_218",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはどこでピアノを練習するのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "Yuki",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "Where does Yuki practice the piano?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_219",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはどこでピアノを練習するのですか。",
+      "choices": [
+        "Who does Yuki practice the piano?",
+        "When does Yuki practice the piano?",
+        "Where does Yuki practice the piano?",
+        "What does Yuki practice the piano?"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_220",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼らはいつ牛乳を飲んだのですか。）",
+      "sentence": "(   ) did they drink milk?",
+      "choices": [
+        "Where",
+        "When"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_221",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼らはいつ牛乳を飲んだのですか。）",
+      "sentence": "(   ) did they drink milk?",
+      "choices": [
+        "When",
+        "What",
+        "Where",
+        "How"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_222",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らはいつ牛乳を飲んだのですか。",
+      "cloze": {
+        "text": "[1] did they drink milk?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_223",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らはいつ牛乳を飲んだのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "they",
+          "drink",
+          "milk"
+        ]
+      },
+      "explanation": "When did they drink milk?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_224",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らはいつ牛乳を飲んだのですか。",
+      "choices": [
+        "How did they drink milk?",
+        "When did they drink milk?",
+        "Where did they drink milk?",
+        "What did they drink milk?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_225",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（私たちはどこでテニスをするのですか。）",
+      "sentence": "(   ) do we play tennis?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_226",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（私たちはどこでテニスをするのですか。）",
+      "sentence": "(   ) do we play tennis?",
+      "choices": [
+        "Who",
+        "Where",
+        "What",
+        "When"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_227",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちはどこでテニスをするのですか。",
+      "cloze": {
+        "text": "[1] do we play tennis?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_228",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちはどこでテニスをするのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "we",
+          "play",
+          "tennis"
+        ]
+      },
+      "explanation": "Where do we play tennis?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_229",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちはどこでテニスをするのですか。",
+      "choices": [
+        "What do we play tennis?",
+        "When do we play tennis?",
+        "Who do we play tennis?",
+        "Where do we play tennis?"
+      ],
+      "answerIndex": 3,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_230",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼はどこで図書館に行くのですか。）",
+      "sentence": "(   ) does he go to the library?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_231",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼はどこで図書館に行くのですか。）",
+      "sentence": "(   ) does he go to the library?",
+      "choices": [
+        "Who",
+        "What",
+        "Where",
+        "When"
+      ],
+      "answerIndex": 2,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_232",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼はどこで図書館に行くのですか。",
+      "cloze": {
+        "text": "[1] does he go to the library?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_233",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼はどこで図書館に行くのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "does",
+          "he",
+          "go",
+          "to the",
+          "library"
+        ]
+      },
+      "explanation": "Where does he go to the library?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_234",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼はどこで図書館に行くのですか。",
+      "choices": [
+        "Who does he go to the library?",
+        "Where does he go to the library?",
+        "What does he go to the library?",
+        "When does he go to the library?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_235",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（彼女はいつテニスをしたのですか。）",
+      "sentence": "(   ) did she play tennis?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_236",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（彼女はいつテニスをしたのですか。）",
+      "sentence": "(   ) did she play tennis?",
+      "choices": [
+        "When",
+        "Where",
+        "What",
+        "How"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_237",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女はいつテニスをしたのですか。",
+      "cloze": {
+        "text": "[1] did she play tennis?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_238",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女はいつテニスをしたのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "she",
+          "play",
+          "tennis"
+        ]
+      },
+      "explanation": "When did she play tennis?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_239",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女はいつテニスをしたのですか。",
+      "choices": [
+        "How did she play tennis?",
+        "What did she play tennis?",
+        "When did she play tennis?",
+        "Where did she play tennis?"
+      ],
+      "answerIndex": 2,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_240",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（あなたはどこで牛乳を飲むのですか。）",
+      "sentence": "(   ) do you drink milk?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_241",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（あなたはどこで牛乳を飲むのですか。）",
+      "sentence": "(   ) do you drink milk?",
+      "choices": [
+        "Where",
+        "When",
+        "What",
+        "Who"
+      ],
+      "answerIndex": 0,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_242",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたはどこで牛乳を飲むのですか。",
+      "cloze": {
+        "text": "[1] do you drink milk?",
+        "blanks": [
+          [
+            "Where",
+            "Where"
+          ]
+        ]
+      },
+      "explanation": "答え：Where。「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_243",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはどこで牛乳を飲むのですか。",
+      "order": {
+        "items": [
+          "Where",
+          "do",
+          "you",
+          "drink",
+          "milk"
+        ]
+      },
+      "explanation": "Where do you drink milk?　「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_244",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはどこで牛乳を飲むのですか。",
+      "choices": [
+        "Who do you drink milk?",
+        "Where do you drink milk?",
+        "When do you drink milk?",
+        "What do you drink milk?"
+      ],
+      "answerIndex": 1,
+      "explanation": "「どこで」は Where。疑問詞を文の初めに置き、do / does の疑問文を続ける。",
+      "id": "english_gd_wh_245",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。（トムとケンはいつ夕食を作ったのですか。）",
+      "sentence": "(   ) did Tom and Ken cook dinner?",
+      "choices": [
+        "When",
+        "Where"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_246",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？（トムとケンはいつ夕食を作ったのですか。）",
+      "sentence": "(   ) did Tom and Ken cook dinner?",
+      "choices": [
+        "What",
+        "When",
+        "Where",
+        "How"
+      ],
+      "answerIndex": 1,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_247",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはいつ夕食を作ったのですか。",
+      "cloze": {
+        "text": "[1] did Tom and Ken cook dinner?",
+        "blanks": [
+          [
+            "When",
+            "When"
+          ]
+        ]
+      },
+      "explanation": "答え：When。「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_248",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはいつ夕食を作ったのですか。",
+      "order": {
+        "items": [
+          "When",
+          "did",
+          "Tom",
+          "and",
+          "Ken",
+          "cook",
+          "dinner"
+        ]
+      },
+      "explanation": "When did Tom and Ken cook dinner?　「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_249",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはいつ夕食を作ったのですか。",
+      "choices": [
+        "When did Tom and Ken cook dinner?",
+        "Where did Tom and Ken cook dinner?",
+        "How did Tom and Ken cook dinner?",
+        "What did Tom and Ken cook dinner?"
+      ],
+      "answerIndex": 0,
+      "explanation": "「いつ」は When。過去のことなので did。",
+      "id": "english_gd_wh_250",
+      "unit": "english.eng.grammar.construction.basic",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

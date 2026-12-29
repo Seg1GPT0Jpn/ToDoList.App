@@ -1,0 +1,4094 @@
+{
+  "setId": "english_gd_present",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) a computer every day.",
+      "choices": [
+        "uses",
+        "use"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_001",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) a computer every day.",
+      "choices": [
+        "use",
+        "using",
+        "uses",
+        "used"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_002",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は毎日コンピューターを使う。",
+      "order": {
+        "items": [
+          "I",
+          "use",
+          "a computer",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "I use a computer every day.　主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_004",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は毎日コンピューターを使う。",
+      "choices": [
+        "I using a computer every day.",
+        "I used a computer every day.",
+        "I uses a computer every day.",
+        "I use a computer every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_005",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I use a computer every day.",
+      "choices": [
+        "私は昨日コンピューターを使った。",
+        "私は今コンピューターを使っている。",
+        "私は明日コンピューターを使うだろう。",
+        "私は毎日コンピューターを使う。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_006",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) to music every day.",
+      "choices": [
+        "listen",
+        "listens"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_007",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) to music every day.",
+      "choices": [
+        "listened",
+        "listening",
+        "listens",
+        "listen"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_008",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは毎日音楽を聞く。",
+      "order": {
+        "items": [
+          "We",
+          "listen",
+          "to music",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "We listen to music every day.　主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_010",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは毎日音楽を聞く。",
+      "choices": [
+        "We listens to music every day.",
+        "We listened to music every day.",
+        "We listening to music every day.",
+        "We listen to music every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_011",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We listen to music every day.",
+      "choices": [
+        "私たちは毎日音楽を聞く。",
+        "私たちは明日音楽を聞くだろう。",
+        "私たちは今音楽を聞いている。",
+        "私たちは昨日音楽を聞いた。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_012",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) a picture every day.",
+      "choices": [
+        "draws",
+        "draw"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_013",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) a picture every day.",
+      "choices": [
+        "drawing",
+        "drew",
+        "draws",
+        "draw"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_014",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは毎日絵をかく。",
+      "order": {
+        "items": [
+          "We",
+          "draw",
+          "a picture",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "We draw a picture every day.　主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_016",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは毎日絵をかく。",
+      "choices": [
+        "We drawing a picture every day.",
+        "We drew a picture every day.",
+        "We draws a picture every day.",
+        "We draw a picture every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_017",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "We draw a picture every day.",
+      "choices": [
+        "私たちは明日絵をかくだろう。",
+        "私たちは昨日絵をかいた。",
+        "私たちは今絵をかいている。",
+        "私たちは毎日絵をかく。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の We は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_018",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) the room every day.",
+      "choices": [
+        "cleans",
+        "clean"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_019",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) the room every day.",
+      "choices": [
+        "cleans",
+        "cleaned",
+        "clean",
+        "cleaning"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_020",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は毎日部屋をそうじする。",
+      "order": {
+        "items": [
+          "I",
+          "clean",
+          "the room",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "I clean the room every day.　主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_022",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は毎日部屋をそうじする。",
+      "choices": [
+        "I clean the room every day.",
+        "I cleaning the room every day.",
+        "I cleans the room every day.",
+        "I cleaned the room every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_023",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I clean the room every day.",
+      "choices": [
+        "私は昨日部屋をそうじした。",
+        "私は明日部屋をそうじするだろう。",
+        "私は毎日部屋をそうじする。",
+        "私は今部屋をそうじしている。"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_024",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) pictures every day.",
+      "choices": [
+        "takes",
+        "take"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_025",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) pictures every day.",
+      "choices": [
+        "took",
+        "taking",
+        "takes",
+        "take"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_026",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは毎日写真をとる。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "take",
+          "pictures",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Tom and Ken take pictures every day.　主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_028",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは毎日写真をとる。",
+      "choices": [
+        "Tom and Ken takes pictures every day.",
+        "Tom and Ken took pictures every day.",
+        "Tom and Ken take pictures every day.",
+        "Tom and Ken taking pictures every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_029",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken take pictures every day.",
+      "choices": [
+        "トムとケンは毎日写真をとる。",
+        "トムとケンは今写真をとっている。",
+        "トムとケンは昨日写真をとった。",
+        "トムとケンは明日写真をとるだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_030",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) a letter every day.",
+      "choices": [
+        "writes",
+        "write"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_031",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) a letter every day.",
+      "choices": [
+        "write",
+        "writes",
+        "writing",
+        "wrote"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_032",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは毎日手紙を書く。",
+      "order": {
+        "items": [
+          "They",
+          "write",
+          "a letter",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "They write a letter every day.　主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_034",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは毎日手紙を書く。",
+      "choices": [
+        "They write a letter every day.",
+        "They writes a letter every day.",
+        "They wrote a letter every day.",
+        "They writing a letter every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_035",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They write a letter every day.",
+      "choices": [
+        "彼らは毎日手紙を書く。",
+        "彼らは今手紙を書いている。",
+        "彼らは昨日手紙を書いた。",
+        "彼らは明日手紙を書くだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_036",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) dinner every day.",
+      "choices": [
+        "cook",
+        "cooks"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_037",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) dinner every day.",
+      "choices": [
+        "cook",
+        "cooking",
+        "cooked",
+        "cooks"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_038",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は毎日夕食を作る。",
+      "order": {
+        "items": [
+          "She",
+          "cooks",
+          "dinner",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "She cooks dinner every day.　主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_040",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は毎日夕食を作る。",
+      "choices": [
+        "She cooks dinner every day.",
+        "She cooking dinner every day.",
+        "She cook dinner every day.",
+        "She cooked dinner every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_041",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She cooks dinner every day.",
+      "choices": [
+        "彼女は毎日夕食を作る。",
+        "彼女は明日夕食を作るだろう。",
+        "彼女は昨日夕食を作った。",
+        "彼女は今夕食を作っている。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_042",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) the teacher every day.",
+      "choices": [
+        "helps",
+        "help"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_043",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) the teacher every day.",
+      "choices": [
+        "help",
+        "helped",
+        "helping",
+        "helps"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_044",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは毎日先生を手伝う。",
+      "order": {
+        "items": [
+          "You",
+          "help",
+          "the teacher",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "You help the teacher every day.　主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_046",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは毎日先生を手伝う。",
+      "choices": [
+        "You help the teacher every day.",
+        "You helps the teacher every day.",
+        "You helping the teacher every day.",
+        "You helped the teacher every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_047",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You help the teacher every day.",
+      "choices": [
+        "あなたは昨日先生を手伝った。",
+        "あなたは明日先生を手伝うだろう。",
+        "あなたは今先生を手伝っている。",
+        "あなたは毎日先生を手伝う。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_048",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) to the library every day.",
+      "choices": [
+        "goes",
+        "go"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_049",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) to the library every day.",
+      "choices": [
+        "went",
+        "going",
+        "go",
+        "goes"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_050",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは毎日図書館に行く。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "go",
+          "to the",
+          "library",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Tom and Ken go to the library every day.　主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_052",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは毎日図書館に行く。",
+      "choices": [
+        "Tom and Ken goes to the library every day.",
+        "Tom and Ken go to the library every day.",
+        "Tom and Ken went to the library every day.",
+        "Tom and Ken going to the library every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_053",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken go to the library every day.",
+      "choices": [
+        "トムとケンは毎日図書館に行く。",
+        "トムとケンは昨日図書館に行った。",
+        "トムとケンは今図書館に行っている。",
+        "トムとケンは明日図書館に行くだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_054",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) to music every day.",
+      "choices": [
+        "listens",
+        "listen"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_055",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) to music every day.",
+      "choices": [
+        "listens",
+        "listened",
+        "listen",
+        "listening"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_056",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは毎日音楽を聞く。",
+      "order": {
+        "items": [
+          "Yuki",
+          "listens",
+          "to music",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Yuki listens to music every day.　主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_058",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは毎日音楽を聞く。",
+      "choices": [
+        "Yuki listened to music every day.",
+        "Yuki listen to music every day.",
+        "Yuki listens to music every day.",
+        "Yuki listening to music every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_059",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki listens to music every day.",
+      "choices": [
+        "ユキは今音楽を聞いている。",
+        "ユキは昨日音楽を聞いた。",
+        "ユキは明日音楽を聞くだろう。",
+        "ユキは毎日音楽を聞く。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_060",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) tennis every day.",
+      "choices": [
+        "plays",
+        "play"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_061",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) tennis every day.",
+      "choices": [
+        "played",
+        "playing",
+        "play",
+        "plays"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_062",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは毎日テニスをする。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "play",
+          "tennis",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Tom and Ken play tennis every day.　主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_064",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは毎日テニスをする。",
+      "choices": [
+        "Tom and Ken plays tennis every day.",
+        "Tom and Ken playing tennis every day.",
+        "Tom and Ken played tennis every day.",
+        "Tom and Ken play tennis every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_065",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken play tennis every day.",
+      "choices": [
+        "トムとケンは明日テニスをするだろう。",
+        "トムとケンは昨日テニスをした。",
+        "トムとケンは今テニスをしている。",
+        "トムとケンは毎日テニスをする。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_066",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) to the library every day.",
+      "choices": [
+        "go",
+        "goes"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_067",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) to the library every day.",
+      "choices": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_068",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは毎日図書館に行く。",
+      "order": {
+        "items": [
+          "Ken",
+          "goes",
+          "to the",
+          "library",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Ken goes to the library every day.　主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_070",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは毎日図書館に行く。",
+      "choices": [
+        "Ken going to the library every day.",
+        "Ken go to the library every day.",
+        "Ken went to the library every day.",
+        "Ken goes to the library every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_071",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken goes to the library every day.",
+      "choices": [
+        "ケンは昨日図書館に行った。",
+        "ケンは毎日図書館に行く。",
+        "ケンは明日図書館に行くだろう。",
+        "ケンは今図書館に行っている。"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_072",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) milk every day.",
+      "choices": [
+        "drink",
+        "drinks"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_073",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) milk every day.",
+      "choices": [
+        "drank",
+        "drinking",
+        "drink",
+        "drinks"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_074",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は毎日牛乳を飲む。",
+      "order": {
+        "items": [
+          "My brother",
+          "drinks",
+          "milk",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "My brother drinks milk every day.　主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_076",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は毎日牛乳を飲む。",
+      "choices": [
+        "My brother drinks milk every day.",
+        "My brother drinking milk every day.",
+        "My brother drink milk every day.",
+        "My brother drank milk every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_077",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother drinks milk every day.",
+      "choices": [
+        "私の兄は明日牛乳を飲むだろう。",
+        "私の兄は毎日牛乳を飲む。",
+        "私の兄は今牛乳を飲んでいる。",
+        "私の兄は昨日牛乳を飲んだ。"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_078",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) the piano every day.",
+      "choices": [
+        "practice",
+        "practices"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_079",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) the piano every day.",
+      "choices": [
+        "practiced",
+        "practices",
+        "practice",
+        "practicing"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_080",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は毎日ピアノを練習する。",
+      "order": {
+        "items": [
+          "She",
+          "practices",
+          "the piano",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "She practices the piano every day.　主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_082",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は毎日ピアノを練習する。",
+      "choices": [
+        "She practices the piano every day.",
+        "She practiced the piano every day.",
+        "She practicing the piano every day.",
+        "She practice the piano every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_083",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She practices the piano every day.",
+      "choices": [
+        "彼女は今ピアノを練習している。",
+        "彼女は毎日ピアノを練習する。",
+        "彼女は昨日ピアノを練習した。",
+        "彼女は明日ピアノを練習するだろう。"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_084",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) the room every day.",
+      "choices": [
+        "cleans",
+        "clean"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_085",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) the room every day.",
+      "choices": [
+        "cleaned",
+        "clean",
+        "cleaning",
+        "cleans"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_086",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は毎日部屋をそうじする。",
+      "order": {
+        "items": [
+          "He",
+          "cleans",
+          "the room",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "He cleans the room every day.　主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_088",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は毎日部屋をそうじする。",
+      "choices": [
+        "He cleans the room every day.",
+        "He cleaning the room every day.",
+        "He cleaned the room every day.",
+        "He clean the room every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_089",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He cleans the room every day.",
+      "choices": [
+        "彼は昨日部屋をそうじした。",
+        "彼は明日部屋をそうじするだろう。",
+        "彼は毎日部屋をそうじする。",
+        "彼は今部屋をそうじしている。"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_090",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) the teacher every day.",
+      "choices": [
+        "helps",
+        "help"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_091",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) the teacher every day.",
+      "choices": [
+        "helping",
+        "helps",
+        "help",
+        "helped"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_092",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは毎日先生を手伝う。",
+      "order": {
+        "items": [
+          "Ken",
+          "helps",
+          "the teacher",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Ken helps the teacher every day.　主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_094",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは毎日先生を手伝う。",
+      "choices": [
+        "Ken helps the teacher every day.",
+        "Ken helping the teacher every day.",
+        "Ken helped the teacher every day.",
+        "Ken help the teacher every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_095",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken helps the teacher every day.",
+      "choices": [
+        "ケンは毎日先生を手伝う。",
+        "ケンは今先生を手伝っている。",
+        "ケンは昨日先生を手伝った。",
+        "ケンは明日先生を手伝うだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_096",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) a letter every day.",
+      "choices": [
+        "writes",
+        "write"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_097",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) a letter every day.",
+      "choices": [
+        "writes",
+        "writing",
+        "wrote",
+        "write"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_098",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は毎日手紙を書く。",
+      "order": {
+        "items": [
+          "My brother",
+          "writes",
+          "a letter",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "My brother writes a letter every day.　主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_100",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は毎日手紙を書く。",
+      "choices": [
+        "My brother wrote a letter every day.",
+        "My brother writing a letter every day.",
+        "My brother write a letter every day.",
+        "My brother writes a letter every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_101",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother writes a letter every day.",
+      "choices": [
+        "私の兄は毎日手紙を書く。",
+        "私の兄は明日手紙を書くだろう。",
+        "私の兄は今手紙を書いている。",
+        "私の兄は昨日手紙を書いた。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_102",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) a letter every day.",
+      "choices": [
+        "writes",
+        "write"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_103",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) a letter every day.",
+      "choices": [
+        "writing",
+        "wrote",
+        "write",
+        "writes"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_104",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は毎日手紙を書く。",
+      "order": {
+        "items": [
+          "I",
+          "write",
+          "a letter",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "I write a letter every day.　主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_106",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は毎日手紙を書く。",
+      "choices": [
+        "I wrote a letter every day.",
+        "I writes a letter every day.",
+        "I write a letter every day.",
+        "I writing a letter every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_107",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I write a letter every day.",
+      "choices": [
+        "私は明日手紙を書くだろう。",
+        "私は毎日手紙を書く。",
+        "私は昨日手紙を書いた。",
+        "私は今手紙を書いている。"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_108",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) lunch every day.",
+      "choices": [
+        "eat",
+        "eats"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_109",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) lunch every day.",
+      "choices": [
+        "ate",
+        "eat",
+        "eats",
+        "eating"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_110",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は毎日昼ごはんを食べる。",
+      "order": {
+        "items": [
+          "He",
+          "eats",
+          "lunch",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "He eats lunch every day.　主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_112",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は毎日昼ごはんを食べる。",
+      "choices": [
+        "He eat lunch every day.",
+        "He eats lunch every day.",
+        "He ate lunch every day.",
+        "He eating lunch every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_113",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He eats lunch every day.",
+      "choices": [
+        "彼は昨日昼ごはんを食べた。",
+        "彼は今昼ごはんを食べている。",
+        "彼は毎日昼ごはんを食べる。",
+        "彼は明日昼ごはんを食べるだろう。"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_114",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) a picture every day.",
+      "choices": [
+        "draws",
+        "draw"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_115",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) a picture every day.",
+      "choices": [
+        "drawing",
+        "drew",
+        "draws",
+        "draw"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_116",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは毎日絵をかく。",
+      "order": {
+        "items": [
+          "Ken",
+          "draws",
+          "a picture",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Ken draws a picture every day.　主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_118",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは毎日絵をかく。",
+      "choices": [
+        "Ken draw a picture every day.",
+        "Ken draws a picture every day.",
+        "Ken drew a picture every day.",
+        "Ken drawing a picture every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_119",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken draws a picture every day.",
+      "choices": [
+        "ケンは毎日絵をかく。",
+        "ケンは昨日絵をかいた。",
+        "ケンは今絵をかいている。",
+        "ケンは明日絵をかくだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_120",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) a cake every day.",
+      "choices": [
+        "make",
+        "makes"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_121",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) a cake every day.",
+      "choices": [
+        "make",
+        "making",
+        "made",
+        "makes"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_122",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は毎日ケーキを作る。",
+      "order": {
+        "items": [
+          "My brother",
+          "makes",
+          "a cake",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "My brother makes a cake every day.　主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_124",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は毎日ケーキを作る。",
+      "choices": [
+        "My brother making a cake every day.",
+        "My brother made a cake every day.",
+        "My brother makes a cake every day.",
+        "My brother make a cake every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_125",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother makes a cake every day.",
+      "choices": [
+        "私の兄は昨日ケーキを作った。",
+        "私の兄は明日ケーキを作るだろう。",
+        "私の兄は今ケーキを作っている。",
+        "私の兄は毎日ケーキを作る。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_126",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) the room every day.",
+      "choices": [
+        "cleans",
+        "clean"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_127",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) the room every day.",
+      "choices": [
+        "clean",
+        "cleaning",
+        "cleans",
+        "cleaned"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_128",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは毎日部屋をそうじする。",
+      "order": {
+        "items": [
+          "You",
+          "clean",
+          "the room",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "You clean the room every day.　主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_130",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは毎日部屋をそうじする。",
+      "choices": [
+        "You cleans the room every day.",
+        "You cleaning the room every day.",
+        "You cleaned the room every day.",
+        "You clean the room every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_131",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You clean the room every day.",
+      "choices": [
+        "あなたは昨日部屋をそうじした。",
+        "あなたは毎日部屋をそうじする。",
+        "あなたは明日部屋をそうじするだろう。",
+        "あなたは今部屋をそうじしている。"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_132",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) tennis every day.",
+      "choices": [
+        "plays",
+        "play"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_133",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) tennis every day.",
+      "choices": [
+        "plays",
+        "playing",
+        "play",
+        "played"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_134",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は毎日テニスをする。",
+      "order": {
+        "items": [
+          "He",
+          "plays",
+          "tennis",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "He plays tennis every day.　主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_136",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は毎日テニスをする。",
+      "choices": [
+        "He play tennis every day.",
+        "He playing tennis every day.",
+        "He plays tennis every day.",
+        "He played tennis every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_137",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He plays tennis every day.",
+      "choices": [
+        "彼は明日テニスをするだろう。",
+        "彼は今テニスをしている。",
+        "彼は毎日テニスをする。",
+        "彼は昨日テニスをした。"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_138",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) pictures every day.",
+      "choices": [
+        "take",
+        "takes"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_139",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) pictures every day.",
+      "choices": [
+        "taking",
+        "takes",
+        "took",
+        "take"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_140",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は毎日写真をとる。",
+      "order": {
+        "items": [
+          "She",
+          "takes",
+          "pictures",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "She takes pictures every day.　主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_142",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は毎日写真をとる。",
+      "choices": [
+        "She takes pictures every day.",
+        "She took pictures every day.",
+        "She taking pictures every day.",
+        "She take pictures every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_143",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She takes pictures every day.",
+      "choices": [
+        "彼女は毎日写真をとる。",
+        "彼女は昨日写真をとった。",
+        "彼女は今写真をとっている。",
+        "彼女は明日写真をとるだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_144",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) in the park every day.",
+      "choices": [
+        "runs",
+        "run"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_145",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) in the park every day.",
+      "choices": [
+        "run",
+        "running",
+        "ran",
+        "runs"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_146",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは毎日公園で走る。",
+      "order": {
+        "items": [
+          "Yuki",
+          "runs",
+          "in",
+          "the park",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Yuki runs in the park every day.　主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_148",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは毎日公園で走る。",
+      "choices": [
+        "Yuki run in the park every day.",
+        "Yuki running in the park every day.",
+        "Yuki ran in the park every day.",
+        "Yuki runs in the park every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_149",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki runs in the park every day.",
+      "choices": [
+        "ユキは毎日公園で走る。",
+        "ユキは明日公園で走るだろう。",
+        "ユキは昨日公園で走った。",
+        "ユキは今公園で走っている。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_150",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) English every day.",
+      "choices": [
+        "study",
+        "studies"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_151",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) English every day.",
+      "choices": [
+        "study",
+        "studying",
+        "studies",
+        "studied"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_152",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは毎日英語を勉強する。",
+      "order": {
+        "items": [
+          "Ken",
+          "studies",
+          "English",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Ken studies English every day.　主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_154",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは毎日英語を勉強する。",
+      "choices": [
+        "Ken studied English every day.",
+        "Ken studying English every day.",
+        "Ken studies English every day.",
+        "Ken study English every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_155",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken studies English every day.",
+      "choices": [
+        "ケンは昨日英語を勉強した。",
+        "ケンは明日英語を勉強するだろう。",
+        "ケンは今英語を勉強している。",
+        "ケンは毎日英語を勉強する。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_156",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) a bag every day.",
+      "choices": [
+        "buys",
+        "buy"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_157",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) a bag every day.",
+      "choices": [
+        "bought",
+        "buys",
+        "buy",
+        "buying"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_158",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は毎日かばんを買う。",
+      "order": {
+        "items": [
+          "I",
+          "buy",
+          "a bag",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "I buy a bag every day.　主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_160",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は毎日かばんを買う。",
+      "choices": [
+        "I buys a bag every day.",
+        "I bought a bag every day.",
+        "I buy a bag every day.",
+        "I buying a bag every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_161",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I buy a bag every day.",
+      "choices": [
+        "私は今かばんを買っている。",
+        "私は昨日かばんを買った。",
+        "私は毎日かばんを買う。",
+        "私は明日かばんを買うだろう。"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_162",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) lunch every day.",
+      "choices": [
+        "eats",
+        "eat"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_163",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) lunch every day.",
+      "choices": [
+        "ate",
+        "eats",
+        "eating",
+        "eat"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_164",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは毎日昼ごはんを食べる。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "eat",
+          "lunch",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Tom and Ken eat lunch every day.　主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_166",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは毎日昼ごはんを食べる。",
+      "choices": [
+        "Tom and Ken eating lunch every day.",
+        "Tom and Ken eats lunch every day.",
+        "Tom and Ken eat lunch every day.",
+        "Tom and Ken ate lunch every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_167",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken eat lunch every day.",
+      "choices": [
+        "トムとケンは毎日昼ごはんを食べる。",
+        "トムとケンは今昼ごはんを食べている。",
+        "トムとケンは昨日昼ごはんを食べた。",
+        "トムとケンは明日昼ごはんを食べるだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_168",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) pictures every day.",
+      "choices": [
+        "take",
+        "takes"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_169",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) pictures every day.",
+      "choices": [
+        "take",
+        "taking",
+        "took",
+        "takes"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_170",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは毎日写真をとる。",
+      "order": {
+        "items": [
+          "They",
+          "take",
+          "pictures",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "They take pictures every day.　主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_172",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは毎日写真をとる。",
+      "choices": [
+        "They took pictures every day.",
+        "They taking pictures every day.",
+        "They take pictures every day.",
+        "They takes pictures every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_173",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They take pictures every day.",
+      "choices": [
+        "彼らは毎日写真をとる。",
+        "彼らは明日写真をとるだろう。",
+        "彼らは昨日写真をとった。",
+        "彼らは今写真をとっている。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_174",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) a picture every day.",
+      "choices": [
+        "draw",
+        "draws"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_175",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) a picture every day.",
+      "choices": [
+        "draw",
+        "draws",
+        "drew",
+        "drawing"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_176",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは毎日絵をかく。",
+      "order": {
+        "items": [
+          "Yuki",
+          "draws",
+          "a picture",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Yuki draws a picture every day.　主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_178",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは毎日絵をかく。",
+      "choices": [
+        "Yuki draws a picture every day.",
+        "Yuki drawing a picture every day.",
+        "Yuki draw a picture every day.",
+        "Yuki drew a picture every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_179",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki draws a picture every day.",
+      "choices": [
+        "ユキは毎日絵をかく。",
+        "ユキは今絵をかいている。",
+        "ユキは明日絵をかくだろう。",
+        "ユキは昨日絵をかいた。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_180",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) dinner every day.",
+      "choices": [
+        "cook",
+        "cooks"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_181",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) dinner every day.",
+      "choices": [
+        "cooking",
+        "cooks",
+        "cook",
+        "cooked"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_182",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは毎日夕食を作る。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "cook",
+          "dinner",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Tom and Ken cook dinner every day.　主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_184",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは毎日夕食を作る。",
+      "choices": [
+        "Tom and Ken cooking dinner every day.",
+        "Tom and Ken cooked dinner every day.",
+        "Tom and Ken cooks dinner every day.",
+        "Tom and Ken cook dinner every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_185",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken cook dinner every day.",
+      "choices": [
+        "トムとケンは明日夕食を作るだろう。",
+        "トムとケンは昨日夕食を作った。",
+        "トムとケンは今夕食を作っている。",
+        "トムとケンは毎日夕食を作る。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_186",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) lunch every day.",
+      "choices": [
+        "eat",
+        "eats"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_187",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) lunch every day.",
+      "choices": [
+        "eat",
+        "ate",
+        "eating",
+        "eats"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_188",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは毎日昼ごはんを食べる。",
+      "order": {
+        "items": [
+          "Ken",
+          "eats",
+          "lunch",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Ken eats lunch every day.　主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_190",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは毎日昼ごはんを食べる。",
+      "choices": [
+        "Ken eats lunch every day.",
+        "Ken eat lunch every day.",
+        "Ken eating lunch every day.",
+        "Ken ate lunch every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_191",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Ken eats lunch every day.",
+      "choices": [
+        "ケンは毎日昼ごはんを食べる。",
+        "ケンは今昼ごはんを食べている。",
+        "ケンは昨日昼ごはんを食べた。",
+        "ケンは明日昼ごはんを食べるだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Ken は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_192",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) the room every day.",
+      "choices": [
+        "clean",
+        "cleans"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_193",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) the room every day.",
+      "choices": [
+        "cleaned",
+        "cleans",
+        "cleaning",
+        "clean"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_194",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は毎日部屋をそうじする。",
+      "order": {
+        "items": [
+          "My brother",
+          "cleans",
+          "the room",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "My brother cleans the room every day.　主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_196",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は毎日部屋をそうじする。",
+      "choices": [
+        "My brother cleaned the room every day.",
+        "My brother cleaning the room every day.",
+        "My brother cleans the room every day.",
+        "My brother clean the room every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_197",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother cleans the room every day.",
+      "choices": [
+        "私の兄は明日部屋をそうじするだろう。",
+        "私の兄は今部屋をそうじしている。",
+        "私の兄は毎日部屋をそうじする。",
+        "私の兄は昨日部屋をそうじした。"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_198",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) a picture every day.",
+      "choices": [
+        "draw",
+        "draws"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_199",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) a picture every day.",
+      "choices": [
+        "draw",
+        "draws",
+        "drawing",
+        "drew"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_200",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは毎日絵をかく。",
+      "order": {
+        "items": [
+          "They",
+          "draw",
+          "a picture",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "They draw a picture every day.　主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_202",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは毎日絵をかく。",
+      "choices": [
+        "They drew a picture every day.",
+        "They drawing a picture every day.",
+        "They draws a picture every day.",
+        "They draw a picture every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_203",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "They draw a picture every day.",
+      "choices": [
+        "彼らは昨日絵をかいた。",
+        "彼らは毎日絵をかく。",
+        "彼らは今絵をかいている。",
+        "彼らは明日絵をかくだろう。"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の They は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_204",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) pictures every day.",
+      "choices": [
+        "take",
+        "takes"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_205",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) pictures every day.",
+      "choices": [
+        "takes",
+        "taking",
+        "take",
+        "took"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_206",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は毎日写真をとる。",
+      "order": {
+        "items": [
+          "He",
+          "takes",
+          "pictures",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "He takes pictures every day.　主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_208",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は毎日写真をとる。",
+      "choices": [
+        "He take pictures every day.",
+        "He took pictures every day.",
+        "He taking pictures every day.",
+        "He takes pictures every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_209",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He takes pictures every day.",
+      "choices": [
+        "彼は今写真をとっている。",
+        "彼は明日写真をとるだろう。",
+        "彼は昨日写真をとった。",
+        "彼は毎日写真をとる。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_210",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) a song every day.",
+      "choices": [
+        "sings",
+        "sing"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_211",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) a song every day.",
+      "choices": [
+        "sing",
+        "sings",
+        "sang",
+        "singing"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_212",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは毎日歌を歌う。",
+      "order": {
+        "items": [
+          "You",
+          "sing",
+          "a song",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "You sing a song every day.　主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_214",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは毎日歌を歌う。",
+      "choices": [
+        "You sang a song every day.",
+        "You singing a song every day.",
+        "You sing a song every day.",
+        "You sings a song every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_215",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You sing a song every day.",
+      "choices": [
+        "あなたは毎日歌を歌う。",
+        "あなたは昨日歌を歌った。",
+        "あなたは明日歌を歌うだろう。",
+        "あなたは今歌を歌っている。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_216",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) the teacher every day.",
+      "choices": [
+        "helps",
+        "help"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_217",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) the teacher every day.",
+      "choices": [
+        "helped",
+        "helping",
+        "help",
+        "helps"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_218",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は毎日先生を手伝う。",
+      "order": {
+        "items": [
+          "She",
+          "helps",
+          "the teacher",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "She helps the teacher every day.　主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_220",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は毎日先生を手伝う。",
+      "choices": [
+        "She helped the teacher every day.",
+        "She help the teacher every day.",
+        "She helping the teacher every day.",
+        "She helps the teacher every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_221",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She helps the teacher every day.",
+      "choices": [
+        "彼女は明日先生を手伝うだろう。",
+        "彼女は毎日先生を手伝う。",
+        "彼女は今先生を手伝っている。",
+        "彼女は昨日先生を手伝った。"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_222",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) the room every day.",
+      "choices": [
+        "clean",
+        "cleans"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_223",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) the room every day.",
+      "choices": [
+        "cleans",
+        "clean",
+        "cleaned",
+        "cleaning"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_224",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は毎日部屋をそうじする。",
+      "order": {
+        "items": [
+          "She",
+          "cleans",
+          "the room",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "She cleans the room every day.　主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_226",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は毎日部屋をそうじする。",
+      "choices": [
+        "She cleaned the room every day.",
+        "She clean the room every day.",
+        "She cleaning the room every day.",
+        "She cleans the room every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_227",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She cleans the room every day.",
+      "choices": [
+        "彼女は毎日部屋をそうじする。",
+        "彼女は明日部屋をそうじするだろう。",
+        "彼女は昨日部屋をそうじした。",
+        "彼女は今部屋をそうじしている。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_228",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) in the river every day.",
+      "choices": [
+        "swim",
+        "swims"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_229",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) in the river every day.",
+      "choices": [
+        "swimming",
+        "swim",
+        "swam",
+        "swims"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_230",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは毎日川で泳ぐ。",
+      "order": {
+        "items": [
+          "You",
+          "swim",
+          "in",
+          "the river",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "You swim in the river every day.　主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_232",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは毎日川で泳ぐ。",
+      "choices": [
+        "You swims in the river every day.",
+        "You swam in the river every day.",
+        "You swim in the river every day.",
+        "You swimming in the river every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_233",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You swim in the river every day.",
+      "choices": [
+        "あなたは毎日川で泳ぐ。",
+        "あなたは今川で泳いでいる。",
+        "あなたは昨日川で泳いだ。",
+        "あなたは明日川で泳ぐだろう。"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_234",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) dinner every day.",
+      "choices": [
+        "cook",
+        "cooks"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_235",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) dinner every day.",
+      "choices": [
+        "cooks",
+        "cooked",
+        "cooking",
+        "cook"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_236",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは毎日夕食を作る。",
+      "order": {
+        "items": [
+          "Yuki",
+          "cooks",
+          "dinner",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Yuki cooks dinner every day.　主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_238",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは毎日夕食を作る。",
+      "choices": [
+        "Yuki cooked dinner every day.",
+        "Yuki cook dinner every day.",
+        "Yuki cooking dinner every day.",
+        "Yuki cooks dinner every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_239",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki cooks dinner every day.",
+      "choices": [
+        "ユキは昨日夕食を作った。",
+        "ユキは今夕食を作っている。",
+        "ユキは明日夕食を作るだろう。",
+        "ユキは毎日夕食を作る。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_240",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) Kyoto every day.",
+      "choices": [
+        "visits",
+        "visit"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_241",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) Kyoto every day.",
+      "choices": [
+        "visited",
+        "visits",
+        "visiting",
+        "visit"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_242",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは毎日京都を訪れる。",
+      "order": {
+        "items": [
+          "You",
+          "visit",
+          "Kyoto",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "You visit Kyoto every day.　主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_244",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは毎日京都を訪れる。",
+      "choices": [
+        "You visiting Kyoto every day.",
+        "You visit Kyoto every day.",
+        "You visited Kyoto every day.",
+        "You visits Kyoto every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_245",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You visit Kyoto every day.",
+      "choices": [
+        "あなたは昨日京都を訪れた。",
+        "あなたは今京都を訪れている。",
+        "あなたは毎日京都を訪れる。",
+        "あなたは明日京都を訪れるだろう。"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_246",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) a picture every day.",
+      "choices": [
+        "draw",
+        "draws"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_247",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) a picture every day.",
+      "choices": [
+        "draws",
+        "drew",
+        "draw",
+        "drawing"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_248",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは毎日絵をかく。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "draw",
+          "a picture",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Tom and Ken draw a picture every day.　主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_250",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは毎日絵をかく。",
+      "choices": [
+        "Tom and Ken draws a picture every day.",
+        "Tom and Ken drew a picture every day.",
+        "Tom and Ken draw a picture every day.",
+        "Tom and Ken drawing a picture every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_251",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken draw a picture every day.",
+      "choices": [
+        "トムとケンは明日絵をかくだろう。",
+        "トムとケンは今絵をかいている。",
+        "トムとケンは昨日絵をかいた。",
+        "トムとケンは毎日絵をかく。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_252",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) lunch every day.",
+      "choices": [
+        "eat",
+        "eats"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_253",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) lunch every day.",
+      "choices": [
+        "eating",
+        "eats",
+        "ate",
+        "eat"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_254",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は毎日昼ごはんを食べる。",
+      "order": {
+        "items": [
+          "My brother",
+          "eats",
+          "lunch",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "My brother eats lunch every day.　主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_256",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は毎日昼ごはんを食べる。",
+      "choices": [
+        "My brother ate lunch every day.",
+        "My brother eats lunch every day.",
+        "My brother eat lunch every day.",
+        "My brother eating lunch every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_257",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "My brother eats lunch every day.",
+      "choices": [
+        "私の兄は今昼ごはんを食べている。",
+        "私の兄は昨日昼ごはんを食べた。",
+        "私の兄は毎日昼ごはんを食べる。",
+        "私の兄は明日昼ごはんを食べるだろう。"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の My brother は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_258",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) tennis every day.",
+      "choices": [
+        "plays",
+        "play"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_259",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) tennis every day.",
+      "choices": [
+        "playing",
+        "play",
+        "played",
+        "plays"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_260",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は毎日テニスをする。",
+      "order": {
+        "items": [
+          "She",
+          "plays",
+          "tennis",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "She plays tennis every day.　主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_262",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は毎日テニスをする。",
+      "choices": [
+        "She plays tennis every day.",
+        "She playing tennis every day.",
+        "She played tennis every day.",
+        "She play tennis every day."
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_263",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "She plays tennis every day.",
+      "choices": [
+        "彼女は昨日テニスをした。",
+        "彼女は明日テニスをするだろう。",
+        "彼女は今テニスをしている。",
+        "彼女は毎日テニスをする。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の She は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_264",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) a cake every day.",
+      "choices": [
+        "makes",
+        "make"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_265",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) a cake every day.",
+      "choices": [
+        "make",
+        "made",
+        "making",
+        "makes"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_266",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは毎日ケーキを作る。",
+      "order": {
+        "items": [
+          "You",
+          "make",
+          "a cake",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "You make a cake every day.　主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_268",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは毎日ケーキを作る。",
+      "choices": [
+        "You making a cake every day.",
+        "You makes a cake every day.",
+        "You made a cake every day.",
+        "You make a cake every day."
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_269",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "You make a cake every day.",
+      "choices": [
+        "あなたは昨日ケーキを作った。",
+        "あなたは明日ケーキを作るだろう。",
+        "あなたは毎日ケーキを作る。",
+        "あなたは今ケーキを作っている。"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の You は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_270",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) to the library every day.",
+      "choices": [
+        "go",
+        "goes"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_271",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) to the library every day.",
+      "choices": [
+        "go",
+        "going",
+        "goes",
+        "went"
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_272",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は毎日図書館に行く。",
+      "order": {
+        "items": [
+          "He",
+          "goes",
+          "to the",
+          "library",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "He goes to the library every day.　主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_274",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は毎日図書館に行く。",
+      "choices": [
+        "He go to the library every day.",
+        "He going to the library every day.",
+        "He goes to the library every day.",
+        "He went to the library every day."
+      ],
+      "answerIndex": 2,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_275",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "He goes to the library every day.",
+      "choices": [
+        "彼は明日図書館に行くだろう。",
+        "彼は昨日図書館に行った。",
+        "彼は今図書館に行っている。",
+        "彼は毎日図書館に行く。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の He は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_276",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) a cake every day.",
+      "choices": [
+        "make",
+        "makes"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_277",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) a cake every day.",
+      "choices": [
+        "make",
+        "making",
+        "made",
+        "makes"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_278",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは毎日ケーキを作る。",
+      "order": {
+        "items": [
+          "Yuki",
+          "makes",
+          "a cake",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Yuki makes a cake every day.　主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_280",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは毎日ケーキを作る。",
+      "choices": [
+        "Yuki making a cake every day.",
+        "Yuki makes a cake every day.",
+        "Yuki made a cake every day.",
+        "Yuki make a cake every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_281",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Yuki makes a cake every day.",
+      "choices": [
+        "ユキは昨日ケーキを作った。",
+        "ユキは明日ケーキを作るだろう。",
+        "ユキは今ケーキを作っている。",
+        "ユキは毎日ケーキを作る。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Yuki は3人称単数なので、現在形の動詞に -s（-es）をつける。",
+      "id": "english_gd_present_282",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) the piano every day.",
+      "choices": [
+        "practice",
+        "practices"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_283",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) the piano every day.",
+      "choices": [
+        "practicing",
+        "practice",
+        "practiced",
+        "practices"
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_284",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは毎日ピアノを練習する。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "practice",
+          "the piano",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "Tom and Ken practice the piano every day.　主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_286",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは毎日ピアノを練習する。",
+      "choices": [
+        "Tom and Ken practicing the piano every day.",
+        "Tom and Ken practice the piano every day.",
+        "Tom and Ken practices the piano every day.",
+        "Tom and Ken practiced the piano every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_287",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "Tom and Ken practice the piano every day.",
+      "choices": [
+        "トムとケンは今ピアノを練習している。",
+        "トムとケンは昨日ピアノを練習した。",
+        "トムとケンは明日ピアノを練習するだろう。",
+        "トムとケンは毎日ピアノを練習する。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の Tom and Ken は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_288",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "I (   ) a picture every day.",
+      "choices": [
+        "draws",
+        "draw"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_289",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "I (   ) a picture every day.",
+      "choices": [
+        "draw",
+        "drawing",
+        "draws",
+        "drew"
+      ],
+      "answerIndex": 0,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_290",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私は毎日絵をかく。",
+      "order": {
+        "items": [
+          "I",
+          "draw",
+          "a picture",
+          "every",
+          "day"
+        ]
+      },
+      "explanation": "I draw a picture every day.　主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_292",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私は毎日絵をかく。",
+      "choices": [
+        "I draws a picture every day.",
+        "I draw a picture every day.",
+        "I drawing a picture every day.",
+        "I drew a picture every day."
+      ],
+      "answerIndex": 1,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_293",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の英文の意味として正しいものは？",
+      "sentence": "I draw a picture every day.",
+      "choices": [
+        "私は昨日絵をかいた。",
+        "私は今絵をかいている。",
+        "私は明日絵をかくだろう。",
+        "私は毎日絵をかく。"
+      ],
+      "answerIndex": 3,
+      "explanation": "主語の I は3人称単数ではないので、現在形は原形と同じ形。",
+      "id": "english_gd_present_294",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

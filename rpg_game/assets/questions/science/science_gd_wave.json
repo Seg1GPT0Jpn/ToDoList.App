@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_wave",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "振動数 140 Hz、波長 4 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 560.0,
+        "tolerance": 5.600000001000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 140×4 = 560。",
+      "id": "science_gd_wave_001",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 60 Hz、波長 1.7 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 102.0,
+        "tolerance": 1.020000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 60×1.7 = 102。",
+      "id": "science_gd_wave_002",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "周期 0.5 s の波の振動数は何 Hz か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "Hz"
+      },
+      "explanation": "f = 1/T = 1/0.5 = 2。",
+      "id": "science_gd_wave_003",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 250 Hz、波長 0.5 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 125.0,
+        "tolerance": 1.250000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 250×0.5 = 125。",
+      "id": "science_gd_wave_004",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 470 Hz、波長 4 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 1880.0,
+        "tolerance": 18.800000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 470×4 = 1880。",
+      "id": "science_gd_wave_005",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 210 Hz、波長 1.7 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 357.0,
+        "tolerance": 3.5700000010000004,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 210×1.7 = 357。",
+      "id": "science_gd_wave_006",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 420 Hz、波長 2 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 840.0,
+        "tolerance": 8.400000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 420×2 = 840。",
+      "id": "science_gd_wave_007",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "周期 0.05 s の波の振動数は何 Hz か。",
+      "numeric": {
+        "value": 20.0,
+        "tolerance": 0.200000001,
+        "unit": "Hz"
+      },
+      "explanation": "f = 1/T = 1/0.05 = 20。",
+      "id": "science_gd_wave_008",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 390 Hz、波長 2 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 780.0,
+        "tolerance": 7.800000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 390×2 = 780。",
+      "id": "science_gd_wave_009",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "周期 0.1 s の波の振動数は何 Hz か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "Hz"
+      },
+      "explanation": "f = 1/T = 1/0.1 = 10。",
+      "id": "science_gd_wave_010",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 130 Hz、波長 1 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 130.0,
+        "tolerance": 1.3000000010000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 130×1 = 130。",
+      "id": "science_gd_wave_011",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 450 Hz、波長 3.4 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 1530.0,
+        "tolerance": 15.300000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 450×3.4 = 1530。",
+      "id": "science_gd_wave_012",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "周期 0.25 s の波の振動数は何 Hz か。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "Hz"
+      },
+      "explanation": "f = 1/T = 1/0.25 = 4。",
+      "id": "science_gd_wave_013",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 370 Hz、波長 0.5 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 185.0,
+        "tolerance": 1.8500000010000002,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 370×0.5 = 185。",
+      "id": "science_gd_wave_014",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 120 Hz、波長 4 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 480.0,
+        "tolerance": 4.800000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 120×4 = 480。",
+      "id": "science_gd_wave_015",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 370 Hz、波長 4 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 1480.0,
+        "tolerance": 14.800000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 370×4 = 1480。",
+      "id": "science_gd_wave_016",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 70 Hz、波長 2 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 140.0,
+        "tolerance": 1.4000000010000002,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 70×2 = 140。",
+      "id": "science_gd_wave_017",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 310 Hz、波長 2 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 620.0,
+        "tolerance": 6.200000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 310×2 = 620。",
+      "id": "science_gd_wave_018",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 230 Hz、波長 0.5 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 115.0,
+        "tolerance": 1.1500000010000002,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 230×0.5 = 115。",
+      "id": "science_gd_wave_019",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "振動数 160 Hz、波長 4 m の波の速さは何 m/s か。",
+      "numeric": {
+        "value": 640.0,
+        "tolerance": 6.400000001,
+        "unit": "m/s"
+      },
+      "explanation": "v = fλ = 160×4 = 640。",
+      "id": "science_gd_wave_020",
+      "unit": "science.physics.waves.basic.describe",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

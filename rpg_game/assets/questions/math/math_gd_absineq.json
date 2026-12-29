@@ -1,0 +1,368 @@
+{
+  "setId": "math_gd_absineq",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "不等式 |x − 3| < 3 を解け。",
+      "choices": [
+        "x < 0, 6 < x",
+        "-6 < x < 0",
+        "0 < x < 6",
+        "0 ≦ x ≦ 6"
+      ],
+      "answerIndex": 2,
+      "explanation": "|x − 3| < 3 ⇔ −3 < x − 3 < 3。",
+      "id": "math_gd_absineq_001",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 3| < 1 を解け。",
+      "choices": [
+        "-4 ≦ x ≦ -2",
+        "x < -4, -2 < x",
+        "-4 < x < -2",
+        "2 < x < 4"
+      ],
+      "answerIndex": 2,
+      "explanation": "|x − -3| < 1 ⇔ −1 < x − -3 < 1。",
+      "id": "math_gd_absineq_002",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 5| < 6 を解け。",
+      "choices": [
+        "-1 ≦ x ≦ 11",
+        "-1 < x < 11",
+        "x < -1, 11 < x",
+        "-11 < x < 1"
+      ],
+      "answerIndex": 1,
+      "explanation": "|x − 5| < 6 ⇔ −6 < x − 5 < 6。",
+      "id": "math_gd_absineq_003",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 0| < 1 を解け。",
+      "choices": [
+        "-1 ≦ x ≦ 1",
+        "-1 < x < 1",
+        "-1 < x < 1（2）",
+        "x < -1, 1 < x"
+      ],
+      "answerIndex": 1,
+      "explanation": "|x − 0| < 1 ⇔ −1 < x − 0 < 1。",
+      "id": "math_gd_absineq_004",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 1| < 2 を解け。",
+      "choices": [
+        "-3 < x < 1",
+        "-1 < x < 3",
+        "-3 ≦ x ≦ 1",
+        "x < -3, 1 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − -1| < 2 ⇔ −2 < x − -1 < 2。",
+      "id": "math_gd_absineq_005",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 3| < 4 を解け。",
+      "choices": [
+        "x < -1, 7 < x",
+        "-1 ≦ x ≦ 7",
+        "-7 < x < 1",
+        "-1 < x < 7"
+      ],
+      "answerIndex": 3,
+      "explanation": "|x − 3| < 4 ⇔ −4 < x − 3 < 4。",
+      "id": "math_gd_absineq_006",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 4| < 1 を解け。",
+      "choices": [
+        "-5 < x < -3",
+        "x < 3, 5 < x",
+        "3 < x < 5",
+        "3 ≦ x ≦ 5"
+      ],
+      "answerIndex": 2,
+      "explanation": "|x − 4| < 1 ⇔ −1 < x − 4 < 1。",
+      "id": "math_gd_absineq_007",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 3| < 1 を解け。",
+      "choices": [
+        "2 < x < 4",
+        "2 ≦ x ≦ 4",
+        "-4 < x < -2",
+        "x < 2, 4 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − 3| < 1 ⇔ −1 < x − 3 < 1。",
+      "id": "math_gd_absineq_008",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 2| < 6 を解け。",
+      "choices": [
+        "-8 < x < 4",
+        "-4 ≦ x ≦ 8",
+        "-4 < x < 8",
+        "x < -4, 8 < x"
+      ],
+      "answerIndex": 2,
+      "explanation": "|x − 2| < 6 ⇔ −6 < x − 2 < 6。",
+      "id": "math_gd_absineq_009",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 1| < 1 を解け。",
+      "choices": [
+        "x < -2, 0 < x",
+        "-2 < x < 0",
+        "0 < x < 2",
+        "-2 ≦ x ≦ 0"
+      ],
+      "answerIndex": 1,
+      "explanation": "|x − -1| < 1 ⇔ −1 < x − -1 < 1。",
+      "id": "math_gd_absineq_010",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 5| < 4 を解け。",
+      "choices": [
+        "1 < x < 9",
+        "-9 < x < -1",
+        "x < 1, 9 < x",
+        "1 ≦ x ≦ 9"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − 5| < 4 ⇔ −4 < x − 5 < 4。",
+      "id": "math_gd_absineq_011",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 4| < 6 を解け。",
+      "choices": [
+        "x < -10, 2 < x",
+        "-2 < x < 10",
+        "-10 < x < 2",
+        "-10 ≦ x ≦ 2"
+      ],
+      "answerIndex": 2,
+      "explanation": "|x − -4| < 6 ⇔ −6 < x − -4 < 6。",
+      "id": "math_gd_absineq_012",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 2| < 5 を解け。",
+      "choices": [
+        "-3 < x < 7",
+        "-7 < x < 3",
+        "-3 ≦ x ≦ 7",
+        "x < -3, 7 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − 2| < 5 ⇔ −5 < x − 2 < 5。",
+      "id": "math_gd_absineq_013",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 5| < 5 を解け。",
+      "choices": [
+        "-10 < x < 0",
+        "0 < x < 10",
+        "-10 ≦ x ≦ 0",
+        "x < -10, 0 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − -5| < 5 ⇔ −5 < x − -5 < 5。",
+      "id": "math_gd_absineq_014",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 0| < 4 を解け。",
+      "choices": [
+        "-4 < x < 4（2）",
+        "-4 < x < 4",
+        "x < -4, 4 < x",
+        "-4 ≦ x ≦ 4"
+      ],
+      "answerIndex": 1,
+      "explanation": "|x − 0| < 4 ⇔ −4 < x − 0 < 4。",
+      "id": "math_gd_absineq_015",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 5| < 2 を解け。",
+      "choices": [
+        "3 < x < 7",
+        "x < 3, 7 < x",
+        "3 ≦ x ≦ 7",
+        "-7 < x < -3"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − 5| < 2 ⇔ −2 < x − 5 < 2。",
+      "id": "math_gd_absineq_016",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 3| < 5 を解け。",
+      "choices": [
+        "-2 < x < 8",
+        "-8 ≦ x ≦ 2",
+        "-8 < x < 2",
+        "x < -8, 2 < x"
+      ],
+      "answerIndex": 2,
+      "explanation": "|x − -3| < 5 ⇔ −5 < x − -3 < 5。",
+      "id": "math_gd_absineq_017",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 5| < 3 を解け。",
+      "choices": [
+        "-8 < x < -2",
+        "-8 ≦ x ≦ -2",
+        "x < -8, -2 < x",
+        "2 < x < 8"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − -5| < 3 ⇔ −3 < x − -5 < 3。",
+      "id": "math_gd_absineq_018",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 5| < 1 を解け。",
+      "choices": [
+        "4 < x < 6",
+        "x < 4, 6 < x",
+        "-6 < x < -4",
+        "4 ≦ x ≦ 6"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − 5| < 1 ⇔ −1 < x − 5 < 1。",
+      "id": "math_gd_absineq_019",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 2| < 4 を解け。",
+      "choices": [
+        "-2 < x < 6",
+        "x < -2, 6 < x",
+        "-2 ≦ x ≦ 6",
+        "-6 < x < 2"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − 2| < 4 ⇔ −4 < x − 2 < 4。",
+      "id": "math_gd_absineq_020",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 2| < 4 を解け。",
+      "choices": [
+        "-6 < x < 2",
+        "-6 ≦ x ≦ 2",
+        "x < -6, 2 < x",
+        "-2 < x < 6"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − -2| < 4 ⇔ −4 < x − -2 < 4。",
+      "id": "math_gd_absineq_021",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 5| < 3 を解け。",
+      "choices": [
+        "2 < x < 8",
+        "-8 < x < -2",
+        "x < 2, 8 < x",
+        "2 ≦ x ≦ 8"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − 5| < 3 ⇔ −3 < x − 5 < 3。",
+      "id": "math_gd_absineq_022",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x + 2| < 6 を解け。",
+      "choices": [
+        "-8 < x < 4",
+        "-8 ≦ x ≦ 4",
+        "-4 < x < 8",
+        "x < -8, 4 < x"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − -2| < 6 ⇔ −6 < x − -2 < 6。",
+      "id": "math_gd_absineq_023",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "不等式 |x − 4| < 4 を解け。",
+      "choices": [
+        "0 < x < 8",
+        "x < 0, 8 < x",
+        "-8 < x < 0",
+        "0 ≦ x ≦ 8"
+      ],
+      "answerIndex": 0,
+      "explanation": "|x − 4| < 4 ⇔ −4 < x − 4 < 4。",
+      "id": "math_gd_absineq_024",
+      "unit": "math.m1.numexpr.ineq1.absineq",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

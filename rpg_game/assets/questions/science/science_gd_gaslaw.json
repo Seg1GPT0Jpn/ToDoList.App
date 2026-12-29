@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_gaslaw",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 500 kPa・体積 16 L の気体を 2 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：500×16 = 1000×V。V = 8。",
+      "id": "science_gd_gaslaw_001",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 200 kPa・体積 2 L の気体を 2 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：200×2 = 400×V。V = 1。",
+      "id": "science_gd_gaslaw_002",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 200 kPa・体積 12 L の気体を 4 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 3.0,
+        "tolerance": 0.030000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：200×12 = 800×V。V = 3。",
+      "id": "science_gd_gaslaw_003",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 200 kPa・体積 40 L の気体を 5 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：200×40 = 1000×V。V = 8。",
+      "id": "science_gd_gaslaw_004",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 300 kPa・体積 18 L の気体を 2 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 9.0,
+        "tolerance": 0.090000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：300×18 = 600×V。V = 9。",
+      "id": "science_gd_gaslaw_005",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 200 kPa・体積 32 L の気体を 4 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：200×32 = 800×V。V = 8。",
+      "id": "science_gd_gaslaw_006",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 400 kPa・体積 24 L の気体を 4 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：400×24 = 1600×V。V = 6。",
+      "id": "science_gd_gaslaw_007",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 100 kPa・体積 16 L の気体を 2 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：100×16 = 200×V。V = 8。",
+      "id": "science_gd_gaslaw_008",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 400 kPa・体積 20 L の気体を 5 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：400×20 = 2000×V。V = 4。",
+      "id": "science_gd_gaslaw_009",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 400 kPa・体積 40 L の気体を 5 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：400×40 = 2000×V。V = 8。",
+      "id": "science_gd_gaslaw_010",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 300 kPa・体積 8 L の気体を 4 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：300×8 = 1200×V。V = 2。",
+      "id": "science_gd_gaslaw_011",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 300 kPa・体積 20 L の気体を 4 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：300×20 = 1200×V。V = 5。",
+      "id": "science_gd_gaslaw_012",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 200 kPa・体積 24 L の気体を 4 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：200×24 = 800×V。V = 6。",
+      "id": "science_gd_gaslaw_013",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 500 kPa・体積 40 L の気体を 4 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：500×40 = 2000×V。V = 10。",
+      "id": "science_gd_gaslaw_014",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 200 kPa・体積 20 L の気体を 4 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：200×20 = 800×V。V = 5。",
+      "id": "science_gd_gaslaw_015",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 100 kPa・体積 20 L の気体を 5 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：100×20 = 500×V。V = 4。",
+      "id": "science_gd_gaslaw_016",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 100 kPa・体積 10 L の気体を 2 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：100×10 = 200×V。V = 5。",
+      "id": "science_gd_gaslaw_017",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 100 kPa・体積 12 L の気体を 2 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：100×12 = 200×V。V = 6。",
+      "id": "science_gd_gaslaw_018",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 500 kPa・体積 32 L の気体を 4 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：500×32 = 2000×V。V = 8。",
+      "id": "science_gd_gaslaw_019",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "温度一定で、圧力 500 kPa・体積 18 L の気体を 2 倍の圧力にした。体積は何 L か。",
+      "numeric": {
+        "value": 9.0,
+        "tolerance": 0.090000001,
+        "unit": "L"
+      },
+      "explanation": "ボイルの法則 pV = 一定：500×18 = 1000×V。V = 9。",
+      "id": "science_gd_gaslaw_020",
+      "unit": "science.physics.thermo.gas.law",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

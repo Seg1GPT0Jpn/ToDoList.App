@@ -1,0 +1,4274 @@
+{
+  "setId": "english_gd_negq",
+  "worldId": "english",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) you eat lunch?",
+      "choices": [
+        "Are",
+        "Do"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_001",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you eat lunch?",
+      "choices": [
+        "Do",
+        "Be",
+        "Are",
+        "Does"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_002",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは昼ごはんを食べるのですか。",
+      "cloze": {
+        "text": "[1] you eat lunch?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_003",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは昼ごはんを食べるのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "Do you eat lunch?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_004",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは昼ごはんを食べるのですか。",
+      "choices": [
+        "Be you eat lunch?",
+        "Does you eat lunch?",
+        "Are you eat lunch?",
+        "Do you eat lunch?"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_005",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) practice the piano on Sundays.",
+      "choices": [
+        "isn't",
+        "doesn't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_006",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) practice the piano on Sundays.",
+      "choices": [
+        "isn't",
+        "don't",
+        "not",
+        "doesn't"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_007",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは日曜日にはピアノを練習しない。",
+      "cloze": {
+        "text": "Ken [1] practice the piano on Sundays.",
+        "blanks": [
+          [
+            "doesn't",
+            "Doesn't"
+          ]
+        ]
+      },
+      "explanation": "答え：doesn't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_008",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは日曜日にはピアノを練習しない。",
+      "order": {
+        "items": [
+          "Ken",
+          "doesn't",
+          "practice",
+          "the piano",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "Ken doesn't practice the piano on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_009",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは日曜日にはピアノを練習しない。",
+      "choices": [
+        "Ken doesn't practice the piano on Sundays.",
+        "Ken don't practice the piano on Sundays.",
+        "Ken isn't practice the piano on Sundays.",
+        "Ken not practice the piano on Sundays."
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_010",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Tom and Ken sing a song?",
+      "choices": [
+        "Do",
+        "Are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_011",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Tom and Ken sing a song?",
+      "choices": [
+        "Are",
+        "Do",
+        "Be",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_012",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは歌を歌うのですか。",
+      "cloze": {
+        "text": "[1] Tom and Ken sing a song?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_013",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは歌を歌うのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "Tom",
+          "and",
+          "Ken",
+          "sing",
+          "a song"
+        ]
+      },
+      "explanation": "Do Tom and Ken sing a song?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_014",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは歌を歌うのですか。",
+      "choices": [
+        "Do Tom and Ken sing a song?",
+        "Be Tom and Ken sing a song?",
+        "Are Tom and Ken sing a song?",
+        "Does Tom and Ken sing a song?"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_015",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Yuki wash the dishes?",
+      "choices": [
+        "Does",
+        "Is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_016",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Yuki wash the dishes?",
+      "choices": [
+        "Do",
+        "Does",
+        "Be",
+        "Is"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_017",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは皿を洗うのですか。",
+      "cloze": {
+        "text": "[1] Yuki wash the dishes?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_018",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは皿を洗うのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "Yuki",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "Does Yuki wash the dishes?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_019",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは皿を洗うのですか。",
+      "choices": [
+        "Do Yuki wash the dishes?",
+        "Does Yuki wash the dishes?",
+        "Is Yuki wash the dishes?",
+        "Be Yuki wash the dishes?"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_020",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) swim in the river on Sundays.",
+      "choices": [
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_021",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) swim in the river on Sundays.",
+      "choices": [
+        "aren't",
+        "doesn't",
+        "not",
+        "don't"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_022",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは日曜日には川で泳がない。",
+      "cloze": {
+        "text": "We [1] swim in the river on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_023",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは日曜日には川で泳がない。",
+      "order": {
+        "items": [
+          "We",
+          "don't",
+          "swim",
+          "in",
+          "the river",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "We don't swim in the river on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_024",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは日曜日には川で泳がない。",
+      "choices": [
+        "We aren't swim in the river on Sundays.",
+        "We not swim in the river on Sundays.",
+        "We don't swim in the river on Sundays.",
+        "We doesn't swim in the river on Sundays."
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_025",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) read a book on Sundays.",
+      "choices": [
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_026",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) read a book on Sundays.",
+      "choices": [
+        "not",
+        "don't",
+        "doesn't",
+        "aren't"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_027",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは日曜日には本を読まない。",
+      "cloze": {
+        "text": "Tom and Ken [1] read a book on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_028",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは日曜日には本を読まない。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "don't",
+          "read",
+          "a book",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "Tom and Ken don't read a book on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_029",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは日曜日には本を読まない。",
+      "choices": [
+        "Tom and Ken don't read a book on Sundays.",
+        "Tom and Ken not read a book on Sundays.",
+        "Tom and Ken aren't read a book on Sundays.",
+        "Tom and Ken doesn't read a book on Sundays."
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_030",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Ken run in the park?",
+      "choices": [
+        "Is",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_031",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Ken run in the park?",
+      "choices": [
+        "Do",
+        "Is",
+        "Be",
+        "Does"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_032",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは公園で走るのですか。",
+      "cloze": {
+        "text": "[1] Ken run in the park?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_033",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは公園で走るのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "Ken",
+          "run",
+          "in",
+          "the park"
+        ]
+      },
+      "explanation": "Does Ken run in the park?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_034",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは公園で走るのですか。",
+      "choices": [
+        "Be Ken run in the park?",
+        "Is Ken run in the park?",
+        "Does Ken run in the park?",
+        "Do Ken run in the park?"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_035",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) clean the room on Sundays.",
+      "choices": [
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_036",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) clean the room on Sundays.",
+      "choices": [
+        "doesn't",
+        "not",
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_037",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは日曜日には部屋をそうじしない。",
+      "cloze": {
+        "text": "They [1] clean the room on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_038",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは日曜日には部屋をそうじしない。",
+      "order": {
+        "items": [
+          "They",
+          "don't",
+          "clean",
+          "the room",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "They don't clean the room on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_039",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは日曜日には部屋をそうじしない。",
+      "choices": [
+        "They doesn't clean the room on Sundays.",
+        "They aren't clean the room on Sundays.",
+        "They not clean the room on Sundays.",
+        "They don't clean the room on Sundays."
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_040",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) draw a picture on Sundays.",
+      "choices": [
+        "aren't",
+        "don't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_041",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) draw a picture on Sundays.",
+      "choices": [
+        "aren't",
+        "doesn't",
+        "don't",
+        "not"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_042",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは日曜日には絵をかかない。",
+      "cloze": {
+        "text": "Tom and Ken [1] draw a picture on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_043",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは日曜日には絵をかかない。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "don't",
+          "draw",
+          "a picture",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "Tom and Ken don't draw a picture on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_044",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは日曜日には絵をかかない。",
+      "choices": [
+        "Tom and Ken doesn't draw a picture on Sundays.",
+        "Tom and Ken not draw a picture on Sundays.",
+        "Tom and Ken don't draw a picture on Sundays.",
+        "Tom and Ken aren't draw a picture on Sundays."
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_045",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) practice the piano on Sundays.",
+      "choices": [
+        "aren't",
+        "don't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_046",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) practice the piano on Sundays.",
+      "choices": [
+        "not",
+        "aren't",
+        "don't",
+        "doesn't"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_047",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは日曜日にはピアノを練習しない。",
+      "cloze": {
+        "text": "Tom and Ken [1] practice the piano on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_048",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは日曜日にはピアノを練習しない。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "don't",
+          "practice",
+          "the piano",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "Tom and Ken don't practice the piano on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_049",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは日曜日にはピアノを練習しない。",
+      "choices": [
+        "Tom and Ken aren't practice the piano on Sundays.",
+        "Tom and Ken doesn't practice the piano on Sundays.",
+        "Tom and Ken not practice the piano on Sundays.",
+        "Tom and Ken don't practice the piano on Sundays."
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_050",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) clean the room on Sundays.",
+      "choices": [
+        "doesn't",
+        "isn't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_051",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) clean the room on Sundays.",
+      "choices": [
+        "not",
+        "isn't",
+        "doesn't",
+        "don't"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_052",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は日曜日には部屋をそうじしない。",
+      "cloze": {
+        "text": "He [1] clean the room on Sundays.",
+        "blanks": [
+          [
+            "doesn't",
+            "Doesn't"
+          ]
+        ]
+      },
+      "explanation": "答え：doesn't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_053",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は日曜日には部屋をそうじしない。",
+      "order": {
+        "items": [
+          "He",
+          "doesn't",
+          "clean",
+          "the room",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "He doesn't clean the room on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_054",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は日曜日には部屋をそうじしない。",
+      "choices": [
+        "He doesn't clean the room on Sundays.",
+        "He not clean the room on Sundays.",
+        "He isn't clean the room on Sundays.",
+        "He don't clean the room on Sundays."
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_055",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) wash the dishes on Sundays.",
+      "choices": [
+        "isn't",
+        "doesn't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_056",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) wash the dishes on Sundays.",
+      "choices": [
+        "don't",
+        "isn't",
+        "doesn't",
+        "not"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_057",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は日曜日には皿を洗わない。",
+      "cloze": {
+        "text": "My brother [1] wash the dishes on Sundays.",
+        "blanks": [
+          [
+            "doesn't",
+            "Doesn't"
+          ]
+        ]
+      },
+      "explanation": "答え：doesn't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_058",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は日曜日には皿を洗わない。",
+      "order": {
+        "items": [
+          "My brother",
+          "doesn't",
+          "wash",
+          "the dishes",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "My brother doesn't wash the dishes on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_059",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は日曜日には皿を洗わない。",
+      "choices": [
+        "My brother doesn't wash the dishes on Sundays.",
+        "My brother don't wash the dishes on Sundays.",
+        "My brother not wash the dishes on Sundays.",
+        "My brother isn't wash the dishes on Sundays."
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_060",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) they listen to music?",
+      "choices": [
+        "Do",
+        "Are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_061",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) they listen to music?",
+      "choices": [
+        "Are",
+        "Be",
+        "Do",
+        "Does"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_062",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは音楽を聞くのですか。",
+      "cloze": {
+        "text": "[1] they listen to music?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_063",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは音楽を聞くのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "they",
+          "listen",
+          "to music"
+        ]
+      },
+      "explanation": "Do they listen to music?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_064",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは音楽を聞くのですか。",
+      "choices": [
+        "Does they listen to music?",
+        "Do they listen to music?",
+        "Be they listen to music?",
+        "Are they listen to music?"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_065",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) listen to music on Sundays.",
+      "choices": [
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_066",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) listen to music on Sundays.",
+      "choices": [
+        "don't",
+        "aren't",
+        "not",
+        "doesn't"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_067",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは日曜日には音楽を聞かない。",
+      "cloze": {
+        "text": "You [1] listen to music on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_068",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは日曜日には音楽を聞かない。",
+      "order": {
+        "items": [
+          "You",
+          "don't",
+          "listen",
+          "to music",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "You don't listen to music on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_069",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは日曜日には音楽を聞かない。",
+      "choices": [
+        "You aren't listen to music on Sundays.",
+        "You doesn't listen to music on Sundays.",
+        "You not listen to music on Sundays.",
+        "You don't listen to music on Sundays."
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_070",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "He (   ) draw a picture on Sundays.",
+      "choices": [
+        "doesn't",
+        "isn't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_071",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "He (   ) draw a picture on Sundays.",
+      "choices": [
+        "isn't",
+        "doesn't",
+        "don't",
+        "not"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_072",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は日曜日には絵をかかない。",
+      "cloze": {
+        "text": "He [1] draw a picture on Sundays.",
+        "blanks": [
+          [
+            "doesn't",
+            "Doesn't"
+          ]
+        ]
+      },
+      "explanation": "答え：doesn't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_073",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は日曜日には絵をかかない。",
+      "order": {
+        "items": [
+          "He",
+          "doesn't",
+          "draw",
+          "a picture",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "He doesn't draw a picture on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_074",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は日曜日には絵をかかない。",
+      "choices": [
+        "He not draw a picture on Sundays.",
+        "He doesn't draw a picture on Sundays.",
+        "He don't draw a picture on Sundays.",
+        "He isn't draw a picture on Sundays."
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_075",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) take pictures on Sundays.",
+      "choices": [
+        "doesn't",
+        "isn't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_076",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) take pictures on Sundays.",
+      "choices": [
+        "isn't",
+        "don't",
+        "doesn't",
+        "not"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_077",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は日曜日には写真をとらない。",
+      "cloze": {
+        "text": "She [1] take pictures on Sundays.",
+        "blanks": [
+          [
+            "doesn't",
+            "Doesn't"
+          ]
+        ]
+      },
+      "explanation": "答え：doesn't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_078",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は日曜日には写真をとらない。",
+      "order": {
+        "items": [
+          "She",
+          "doesn't",
+          "take",
+          "pictures",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "She doesn't take pictures on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_079",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は日曜日には写真をとらない。",
+      "choices": [
+        "She isn't take pictures on Sundays.",
+        "She doesn't take pictures on Sundays.",
+        "She not take pictures on Sundays.",
+        "She don't take pictures on Sundays."
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_080",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) my brother visit Kyoto?",
+      "choices": [
+        "Does",
+        "Is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_081",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) my brother visit Kyoto?",
+      "choices": [
+        "Is",
+        "Do",
+        "Be",
+        "Does"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_082",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は京都を訪れるのですか。",
+      "cloze": {
+        "text": "[1] my brother visit Kyoto?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_083",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は京都を訪れるのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "my brother",
+          "visit",
+          "Kyoto"
+        ]
+      },
+      "explanation": "Does my brother visit Kyoto?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_084",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は京都を訪れるのですか。",
+      "choices": [
+        "Be my brother visit Kyoto?",
+        "Is my brother visit Kyoto?",
+        "Does my brother visit Kyoto?",
+        "Do my brother visit Kyoto?"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_085",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) you listen to music?",
+      "choices": [
+        "Do",
+        "Are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_086",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you listen to music?",
+      "choices": [
+        "Does",
+        "Be",
+        "Do",
+        "Are"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_087",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは音楽を聞くのですか。",
+      "cloze": {
+        "text": "[1] you listen to music?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_088",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは音楽を聞くのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "listen",
+          "to music"
+        ]
+      },
+      "explanation": "Do you listen to music?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_089",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは音楽を聞くのですか。",
+      "choices": [
+        "Does you listen to music?",
+        "Are you listen to music?",
+        "Be you listen to music?",
+        "Do you listen to music?"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_090",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) you write a letter?",
+      "choices": [
+        "Do",
+        "Are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_091",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you write a letter?",
+      "choices": [
+        "Does",
+        "Are",
+        "Do",
+        "Be"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_092",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは手紙を書くのですか。",
+      "cloze": {
+        "text": "[1] you write a letter?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_093",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは手紙を書くのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "write",
+          "a letter"
+        ]
+      },
+      "explanation": "Do you write a letter?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_094",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは手紙を書くのですか。",
+      "choices": [
+        "Be you write a letter?",
+        "Are you write a letter?",
+        "Does you write a letter?",
+        "Do you write a letter?"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_095",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Yuki write a letter?",
+      "choices": [
+        "Does",
+        "Is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_096",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Yuki write a letter?",
+      "choices": [
+        "Is",
+        "Be",
+        "Does",
+        "Do"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_097",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは手紙を書くのですか。",
+      "cloze": {
+        "text": "[1] Yuki write a letter?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_098",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは手紙を書くのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "Yuki",
+          "write",
+          "a letter"
+        ]
+      },
+      "explanation": "Does Yuki write a letter?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_099",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは手紙を書くのですか。",
+      "choices": [
+        "Do Yuki write a letter?",
+        "Is Yuki write a letter?",
+        "Be Yuki write a letter?",
+        "Does Yuki write a letter?"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_100",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Yuki (   ) practice the piano on Sundays.",
+      "choices": [
+        "doesn't",
+        "isn't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_101",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Yuki (   ) practice the piano on Sundays.",
+      "choices": [
+        "don't",
+        "isn't",
+        "not",
+        "doesn't"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_102",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは日曜日にはピアノを練習しない。",
+      "cloze": {
+        "text": "Yuki [1] practice the piano on Sundays.",
+        "blanks": [
+          [
+            "doesn't",
+            "Doesn't"
+          ]
+        ]
+      },
+      "explanation": "答え：doesn't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_103",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは日曜日にはピアノを練習しない。",
+      "order": {
+        "items": [
+          "Yuki",
+          "doesn't",
+          "practice",
+          "the piano",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "Yuki doesn't practice the piano on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_104",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは日曜日にはピアノを練習しない。",
+      "choices": [
+        "Yuki don't practice the piano on Sundays.",
+        "Yuki not practice the piano on Sundays.",
+        "Yuki doesn't practice the piano on Sundays.",
+        "Yuki isn't practice the piano on Sundays."
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_105",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) visit Kyoto on Sundays.",
+      "choices": [
+        "aren't",
+        "don't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_106",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) visit Kyoto on Sundays.",
+      "choices": [
+        "doesn't",
+        "aren't",
+        "don't",
+        "not"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_107",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは日曜日には京都を訪れない。",
+      "cloze": {
+        "text": "We [1] visit Kyoto on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_108",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは日曜日には京都を訪れない。",
+      "order": {
+        "items": [
+          "We",
+          "don't",
+          "visit",
+          "Kyoto",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "We don't visit Kyoto on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_109",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは日曜日には京都を訪れない。",
+      "choices": [
+        "We don't visit Kyoto on Sundays.",
+        "We not visit Kyoto on Sundays.",
+        "We doesn't visit Kyoto on Sundays.",
+        "We aren't visit Kyoto on Sundays."
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_110",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) they eat lunch?",
+      "choices": [
+        "Are",
+        "Do"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_111",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) they eat lunch?",
+      "choices": [
+        "Be",
+        "Does",
+        "Are",
+        "Do"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_112",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは昼ごはんを食べるのですか。",
+      "cloze": {
+        "text": "[1] they eat lunch?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_113",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは昼ごはんを食べるのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "they",
+          "eat",
+          "lunch"
+        ]
+      },
+      "explanation": "Do they eat lunch?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_114",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは昼ごはんを食べるのですか。",
+      "choices": [
+        "Do they eat lunch?",
+        "Be they eat lunch?",
+        "Does they eat lunch?",
+        "Are they eat lunch?"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_115",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) he clean the room?",
+      "choices": [
+        "Is",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_116",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) he clean the room?",
+      "choices": [
+        "Do",
+        "Be",
+        "Does",
+        "Is"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_117",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は部屋をそうじするのですか。",
+      "cloze": {
+        "text": "[1] he clean the room?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_118",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は部屋をそうじするのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "he",
+          "clean",
+          "the room"
+        ]
+      },
+      "explanation": "Does he clean the room?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_119",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は部屋をそうじするのですか。",
+      "choices": [
+        "Is he clean the room?",
+        "Do he clean the room?",
+        "Does he clean the room?",
+        "Be he clean the room?"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_120",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) they visit Kyoto?",
+      "choices": [
+        "Are",
+        "Do"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_121",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) they visit Kyoto?",
+      "choices": [
+        "Are",
+        "Does",
+        "Be",
+        "Do"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_122",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは京都を訪れるのですか。",
+      "cloze": {
+        "text": "[1] they visit Kyoto?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_123",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは京都を訪れるのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "they",
+          "visit",
+          "Kyoto"
+        ]
+      },
+      "explanation": "Do they visit Kyoto?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_124",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは京都を訪れるのですか。",
+      "choices": [
+        "Are they visit Kyoto?",
+        "Be they visit Kyoto?",
+        "Does they visit Kyoto?",
+        "Do they visit Kyoto?"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_125",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Ken (   ) listen to music on Sundays.",
+      "choices": [
+        "isn't",
+        "doesn't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_126",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Ken (   ) listen to music on Sundays.",
+      "choices": [
+        "isn't",
+        "not",
+        "don't",
+        "doesn't"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_127",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは日曜日には音楽を聞かない。",
+      "cloze": {
+        "text": "Ken [1] listen to music on Sundays.",
+        "blanks": [
+          [
+            "doesn't",
+            "Doesn't"
+          ]
+        ]
+      },
+      "explanation": "答え：doesn't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_128",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは日曜日には音楽を聞かない。",
+      "order": {
+        "items": [
+          "Ken",
+          "doesn't",
+          "listen",
+          "to music",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "Ken doesn't listen to music on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_129",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは日曜日には音楽を聞かない。",
+      "choices": [
+        "Ken isn't listen to music on Sundays.",
+        "Ken doesn't listen to music on Sundays.",
+        "Ken don't listen to music on Sundays.",
+        "Ken not listen to music on Sundays."
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_130",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) read a book on Sundays.",
+      "choices": [
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_131",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) read a book on Sundays.",
+      "choices": [
+        "doesn't",
+        "not",
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_132",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは日曜日には本を読まない。",
+      "cloze": {
+        "text": "They [1] read a book on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_133",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは日曜日には本を読まない。",
+      "order": {
+        "items": [
+          "They",
+          "don't",
+          "read",
+          "a book",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "They don't read a book on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_134",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは日曜日には本を読まない。",
+      "choices": [
+        "They not read a book on Sundays.",
+        "They aren't read a book on Sundays.",
+        "They doesn't read a book on Sundays.",
+        "They don't read a book on Sundays."
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_135",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Yuki make a cake?",
+      "choices": [
+        "Does",
+        "Is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_136",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Yuki make a cake?",
+      "choices": [
+        "Do",
+        "Is",
+        "Does",
+        "Be"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_137",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキはケーキを作るのですか。",
+      "cloze": {
+        "text": "[1] Yuki make a cake?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_138",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキはケーキを作るのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "Yuki",
+          "make",
+          "a cake"
+        ]
+      },
+      "explanation": "Does Yuki make a cake?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_139",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキはケーキを作るのですか。",
+      "choices": [
+        "Be Yuki make a cake?",
+        "Does Yuki make a cake?",
+        "Do Yuki make a cake?",
+        "Is Yuki make a cake?"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_140",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) he draw a picture?",
+      "choices": [
+        "Is",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_141",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) he draw a picture?",
+      "choices": [
+        "Does",
+        "Be",
+        "Do",
+        "Is"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_142",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は絵をかくのですか。",
+      "cloze": {
+        "text": "[1] he draw a picture?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_143",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は絵をかくのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "he",
+          "draw",
+          "a picture"
+        ]
+      },
+      "explanation": "Does he draw a picture?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_144",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は絵をかくのですか。",
+      "choices": [
+        "Is he draw a picture?",
+        "Be he draw a picture?",
+        "Does he draw a picture?",
+        "Do he draw a picture?"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_145",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Tom and Ken help the teacher?",
+      "choices": [
+        "Are",
+        "Do"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_146",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Tom and Ken help the teacher?",
+      "choices": [
+        "Do",
+        "Does",
+        "Are",
+        "Be"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_147",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは先生を手伝うのですか。",
+      "cloze": {
+        "text": "[1] Tom and Ken help the teacher?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_148",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは先生を手伝うのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "Tom",
+          "and",
+          "Ken",
+          "help",
+          "the teacher"
+        ]
+      },
+      "explanation": "Do Tom and Ken help the teacher?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_149",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは先生を手伝うのですか。",
+      "choices": [
+        "Are Tom and Ken help the teacher?",
+        "Does Tom and Ken help the teacher?",
+        "Do Tom and Ken help the teacher?",
+        "Be Tom and Ken help the teacher?"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_150",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) they clean the room?",
+      "choices": [
+        "Do",
+        "Are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_151",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) they clean the room?",
+      "choices": [
+        "Are",
+        "Do",
+        "Does",
+        "Be"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_152",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは部屋をそうじするのですか。",
+      "cloze": {
+        "text": "[1] they clean the room?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_153",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは部屋をそうじするのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "they",
+          "clean",
+          "the room"
+        ]
+      },
+      "explanation": "Do they clean the room?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_154",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは部屋をそうじするのですか。",
+      "choices": [
+        "Are they clean the room?",
+        "Does they clean the room?",
+        "Do they clean the room?",
+        "Be they clean the room?"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_155",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Tom and Ken play tennis?",
+      "choices": [
+        "Do",
+        "Are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_156",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Tom and Ken play tennis?",
+      "choices": [
+        "Do",
+        "Be",
+        "Does",
+        "Are"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_157",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはテニスをするのですか。",
+      "cloze": {
+        "text": "[1] Tom and Ken play tennis?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_158",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはテニスをするのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "Tom",
+          "and",
+          "Ken",
+          "play",
+          "tennis"
+        ]
+      },
+      "explanation": "Do Tom and Ken play tennis?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_159",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはテニスをするのですか。",
+      "choices": [
+        "Do Tom and Ken play tennis?",
+        "Are Tom and Ken play tennis?",
+        "Be Tom and Ken play tennis?",
+        "Does Tom and Ken play tennis?"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_160",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) practice the piano on Sundays.",
+      "choices": [
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_161",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) practice the piano on Sundays.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "aren't",
+        "not"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_162",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは日曜日にはピアノを練習しない。",
+      "cloze": {
+        "text": "We [1] practice the piano on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_163",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは日曜日にはピアノを練習しない。",
+      "order": {
+        "items": [
+          "We",
+          "don't",
+          "practice",
+          "the piano",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "We don't practice the piano on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_164",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは日曜日にはピアノを練習しない。",
+      "choices": [
+        "We don't practice the piano on Sundays.",
+        "We not practice the piano on Sundays.",
+        "We doesn't practice the piano on Sundays.",
+        "We aren't practice the piano on Sundays."
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_165",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) he read a book?",
+      "choices": [
+        "Is",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_166",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) he read a book?",
+      "choices": [
+        "Is",
+        "Be",
+        "Does",
+        "Do"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_167",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼は本を読むのですか。",
+      "cloze": {
+        "text": "[1] he read a book?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_168",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼は本を読むのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "he",
+          "read",
+          "a book"
+        ]
+      },
+      "explanation": "Does he read a book?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_169",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼は本を読むのですか。",
+      "choices": [
+        "Does he read a book?",
+        "Do he read a book?",
+        "Is he read a book?",
+        "Be he read a book?"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_170",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Ken study English?",
+      "choices": [
+        "Is",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_171",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Ken study English?",
+      "choices": [
+        "Do",
+        "Is",
+        "Does",
+        "Be"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_172",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは英語を勉強するのですか。",
+      "cloze": {
+        "text": "[1] Ken study English?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_173",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは英語を勉強するのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "Ken",
+          "study",
+          "English"
+        ]
+      },
+      "explanation": "Does Ken study English?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_174",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは英語を勉強するのですか。",
+      "choices": [
+        "Is Ken study English?",
+        "Does Ken study English?",
+        "Be Ken study English?",
+        "Do Ken study English?"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_175",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Tom and Ken buy a bag?",
+      "choices": [
+        "Are",
+        "Do"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_176",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Tom and Ken buy a bag?",
+      "choices": [
+        "Be",
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_177",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンはかばんを買うのですか。",
+      "cloze": {
+        "text": "[1] Tom and Ken buy a bag?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_178",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンはかばんを買うのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "Tom",
+          "and",
+          "Ken",
+          "buy",
+          "a bag"
+        ]
+      },
+      "explanation": "Do Tom and Ken buy a bag?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_179",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンはかばんを買うのですか。",
+      "choices": [
+        "Be Tom and Ken buy a bag?",
+        "Does Tom and Ken buy a bag?",
+        "Are Tom and Ken buy a bag?",
+        "Do Tom and Ken buy a bag?"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_180",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "She (   ) see a movie on Sundays.",
+      "choices": [
+        "isn't",
+        "doesn't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_181",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "She (   ) see a movie on Sundays.",
+      "choices": [
+        "not",
+        "isn't",
+        "don't",
+        "doesn't"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_182",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼女は日曜日には映画を見ない。",
+      "cloze": {
+        "text": "She [1] see a movie on Sundays.",
+        "blanks": [
+          [
+            "doesn't",
+            "Doesn't"
+          ]
+        ]
+      },
+      "explanation": "答え：doesn't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_183",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼女は日曜日には映画を見ない。",
+      "order": {
+        "items": [
+          "She",
+          "doesn't",
+          "see",
+          "a movie",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "She doesn't see a movie on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_184",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼女は日曜日には映画を見ない。",
+      "choices": [
+        "She not see a movie on Sundays.",
+        "She isn't see a movie on Sundays.",
+        "She don't see a movie on Sundays.",
+        "She doesn't see a movie on Sundays."
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_185",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Yuki drink milk?",
+      "choices": [
+        "Does",
+        "Is"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_186",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Yuki drink milk?",
+      "choices": [
+        "Be",
+        "Does",
+        "Is",
+        "Do"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_187",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは牛乳を飲むのですか。",
+      "cloze": {
+        "text": "[1] Yuki drink milk?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_188",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは牛乳を飲むのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "Yuki",
+          "drink",
+          "milk"
+        ]
+      },
+      "explanation": "Does Yuki drink milk?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_189",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは牛乳を飲むのですか。",
+      "choices": [
+        "Does Yuki drink milk?",
+        "Be Yuki drink milk?",
+        "Do Yuki drink milk?",
+        "Is Yuki drink milk?"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_190",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) swim in the river on Sundays.",
+      "choices": [
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_191",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) swim in the river on Sundays.",
+      "choices": [
+        "doesn't",
+        "aren't",
+        "not",
+        "don't"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_192",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは日曜日には川で泳がない。",
+      "cloze": {
+        "text": "Tom and Ken [1] swim in the river on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_193",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは日曜日には川で泳がない。",
+      "order": {
+        "items": [
+          "Tom and",
+          "Ken",
+          "don't",
+          "swim",
+          "in",
+          "the river",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "Tom and Ken don't swim in the river on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_194",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは日曜日には川で泳がない。",
+      "choices": [
+        "Tom and Ken aren't swim in the river on Sundays.",
+        "Tom and Ken not swim in the river on Sundays.",
+        "Tom and Ken doesn't swim in the river on Sundays.",
+        "Tom and Ken don't swim in the river on Sundays."
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_195",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "You (   ) sing a song on Sundays.",
+      "choices": [
+        "aren't",
+        "don't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_196",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "You (   ) sing a song on Sundays.",
+      "choices": [
+        "don't",
+        "doesn't",
+        "not",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_197",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは日曜日には歌を歌わない。",
+      "cloze": {
+        "text": "You [1] sing a song on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_198",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは日曜日には歌を歌わない。",
+      "order": {
+        "items": [
+          "You",
+          "don't",
+          "sing",
+          "a song",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "You don't sing a song on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_199",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは日曜日には歌を歌わない。",
+      "choices": [
+        "You aren't sing a song on Sundays.",
+        "You not sing a song on Sundays.",
+        "You don't sing a song on Sundays.",
+        "You doesn't sing a song on Sundays."
+      ],
+      "answerIndex": 2,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_200",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "They (   ) study English on Sundays.",
+      "choices": [
+        "aren't",
+        "don't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_201",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "They (   ) study English on Sundays.",
+      "choices": [
+        "doesn't",
+        "not",
+        "aren't",
+        "don't"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_202",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：彼らは日曜日には英語を勉強しない。",
+      "cloze": {
+        "text": "They [1] study English on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_203",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：彼らは日曜日には英語を勉強しない。",
+      "order": {
+        "items": [
+          "They",
+          "don't",
+          "study",
+          "English",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "They don't study English on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_204",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "彼らは日曜日には英語を勉強しない。",
+      "choices": [
+        "They don't study English on Sundays.",
+        "They not study English on Sundays.",
+        "They doesn't study English on Sundays.",
+        "They aren't study English on Sundays."
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_205",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) you practice the piano?",
+      "choices": [
+        "Are",
+        "Do"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_206",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you practice the piano?",
+      "choices": [
+        "Does",
+        "Are",
+        "Be",
+        "Do"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_207",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたはピアノを練習するのですか。",
+      "cloze": {
+        "text": "[1] you practice the piano?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_208",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたはピアノを練習するのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "Do you practice the piano?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_209",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたはピアノを練習するのですか。",
+      "choices": [
+        "Do you practice the piano?",
+        "Are you practice the piano?",
+        "Does you practice the piano?",
+        "Be you practice the piano?"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_210",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "My brother (   ) drink milk on Sundays.",
+      "choices": [
+        "isn't",
+        "doesn't"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_211",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "My brother (   ) drink milk on Sundays.",
+      "choices": [
+        "don't",
+        "isn't",
+        "not",
+        "doesn't"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_212",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄は日曜日には牛乳を飲まない。",
+      "cloze": {
+        "text": "My brother [1] drink milk on Sundays.",
+        "blanks": [
+          [
+            "doesn't",
+            "Doesn't"
+          ]
+        ]
+      },
+      "explanation": "答え：doesn't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_213",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄は日曜日には牛乳を飲まない。",
+      "order": {
+        "items": [
+          "My brother",
+          "doesn't",
+          "drink",
+          "milk",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "My brother doesn't drink milk on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_214",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄は日曜日には牛乳を飲まない。",
+      "choices": [
+        "My brother doesn't drink milk on Sundays.",
+        "My brother isn't drink milk on Sundays.",
+        "My brother not drink milk on Sundays.",
+        "My brother don't drink milk on Sundays."
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ので doesn't。",
+      "id": "english_gd_negq_215",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) my brother use a computer?",
+      "choices": [
+        "Is",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_216",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) my brother use a computer?",
+      "choices": [
+        "Does",
+        "Do",
+        "Be",
+        "Is"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_217",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄はコンピューターを使うのですか。",
+      "cloze": {
+        "text": "[1] my brother use a computer?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_218",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はコンピューターを使うのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "my brother",
+          "use",
+          "a computer"
+        ]
+      },
+      "explanation": "Does my brother use a computer?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_219",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はコンピューターを使うのですか。",
+      "choices": [
+        "Does my brother use a computer?",
+        "Is my brother use a computer?",
+        "Be my brother use a computer?",
+        "Do my brother use a computer?"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_220",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "We (   ) use a computer on Sundays.",
+      "choices": [
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_221",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "We (   ) use a computer on Sundays.",
+      "choices": [
+        "don't",
+        "aren't",
+        "doesn't",
+        "not"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_222",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私たちは日曜日にはコンピューターを使わない。",
+      "cloze": {
+        "text": "We [1] use a computer on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_223",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私たちは日曜日にはコンピューターを使わない。",
+      "order": {
+        "items": [
+          "We",
+          "don't",
+          "use",
+          "a computer",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "We don't use a computer on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_224",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私たちは日曜日にはコンピューターを使わない。",
+      "choices": [
+        "We not use a computer on Sundays.",
+        "We doesn't use a computer on Sundays.",
+        "We aren't use a computer on Sundays.",
+        "We don't use a computer on Sundays."
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_225",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Yuki sing a song?",
+      "choices": [
+        "Is",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_226",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Yuki sing a song?",
+      "choices": [
+        "Do",
+        "Does",
+        "Is",
+        "Be"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_227",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ユキは歌を歌うのですか。",
+      "cloze": {
+        "text": "[1] Yuki sing a song?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_228",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ユキは歌を歌うのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "Yuki",
+          "sing",
+          "a song"
+        ]
+      },
+      "explanation": "Does Yuki sing a song?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_229",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ユキは歌を歌うのですか。",
+      "choices": [
+        "Is Yuki sing a song?",
+        "Be Yuki sing a song?",
+        "Do Yuki sing a song?",
+        "Does Yuki sing a song?"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_230",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) my brother practice the piano?",
+      "choices": [
+        "Is",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_231",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) my brother practice the piano?",
+      "choices": [
+        "Does",
+        "Do",
+        "Be",
+        "Is"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_232",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：私の兄はピアノを練習するのですか。",
+      "cloze": {
+        "text": "[1] my brother practice the piano?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_233",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：私の兄はピアノを練習するのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "my brother",
+          "practice",
+          "the piano"
+        ]
+      },
+      "explanation": "Does my brother practice the piano?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_234",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "私の兄はピアノを練習するのですか。",
+      "choices": [
+        "Do my brother practice the piano?",
+        "Be my brother practice the piano?",
+        "Is my brother practice the piano?",
+        "Does my brother practice the piano?"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_235",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "Tom and Ken (   ) listen to music on Sundays.",
+      "choices": [
+        "don't",
+        "aren't"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_236",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "Tom and Ken (   ) listen to music on Sundays.",
+      "choices": [
+        "not",
+        "aren't",
+        "doesn't",
+        "don't"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_237",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：トムとケンは日曜日には音楽を聞かない。",
+      "cloze": {
+        "text": "Tom and Ken [1] listen to music on Sundays.",
+        "blanks": [
+          [
+            "don't",
+            "Don't"
+          ]
+        ]
+      },
+      "explanation": "答え：don't。一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_238",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：トムとケンは日曜日には音楽を聞かない。",
+      "order": {
+        "items": [
+          "Tom",
+          "and",
+          "Ken",
+          "don't",
+          "listen",
+          "to music",
+          "on",
+          "Sundays"
+        ]
+      },
+      "explanation": "Tom and Ken don't listen to music on Sundays.　一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_239",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "トムとケンは日曜日には音楽を聞かない。",
+      "choices": [
+        "Tom and Ken not listen to music on Sundays.",
+        "Tom and Ken don't listen to music on Sundays.",
+        "Tom and Ken doesn't listen to music on Sundays.",
+        "Tom and Ken aren't listen to music on Sundays."
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の否定は do / does + not + 原形。主語が3人称単数ではないので don't。",
+      "id": "english_gd_negq_240",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) you wash the dishes?",
+      "choices": [
+        "Do",
+        "Are"
+      ],
+      "answerIndex": 0,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_241",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) you wash the dishes?",
+      "choices": [
+        "Do",
+        "Be",
+        "Does",
+        "Are"
+      ],
+      "answerIndex": 0,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_242",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：あなたは皿を洗うのですか。",
+      "cloze": {
+        "text": "[1] you wash the dishes?",
+        "blanks": [
+          [
+            "Do",
+            "Do"
+          ]
+        ]
+      },
+      "explanation": "答え：Do。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_243",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：あなたは皿を洗うのですか。",
+      "order": {
+        "items": [
+          "Do",
+          "you",
+          "wash",
+          "the dishes"
+        ]
+      },
+      "explanation": "Do you wash the dishes?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_244",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "あなたは皿を洗うのですか。",
+      "choices": [
+        "Are you wash the dishes?",
+        "Do you wash the dishes?",
+        "Be you wash the dishes?",
+        "Does you wash the dishes?"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数ではないので Do。",
+      "id": "english_gd_negq_245",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入るほうを選びなさい。",
+      "sentence": "(   ) Ken visit Kyoto?",
+      "choices": [
+        "Is",
+        "Does"
+      ],
+      "answerIndex": 1,
+      "tags": [
+        "choice2"
+      ],
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_246",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "(   ) に入る最も適切なものは？",
+      "sentence": "(   ) Ken visit Kyoto?",
+      "choices": [
+        "Be",
+        "Does",
+        "Do",
+        "Is"
+      ],
+      "answerIndex": 1,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_247",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "cloze",
+      "prompt": "日本語に合うように、空らんに入る語を書きなさい：ケンは京都を訪れるのですか。",
+      "cloze": {
+        "text": "[1] Ken visit Kyoto?",
+        "blanks": [
+          [
+            "Does",
+            "Does"
+          ]
+        ]
+      },
+      "explanation": "答え：Does。一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_248",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "format": "order",
+      "prompt": "日本語に合うように、語句を並べかえなさい：ケンは京都を訪れるのですか。",
+      "order": {
+        "items": [
+          "Does",
+          "Ken",
+          "visit",
+          "Kyoto"
+        ]
+      },
+      "explanation": "Does Ken visit Kyoto?　一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_249",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    },
+    {
+      "prompt": "次の日本語を英語にしたものとして、正しいものは？",
+      "sentence": "ケンは京都を訪れるのですか。",
+      "choices": [
+        "Do Ken visit Kyoto?",
+        "Be Ken visit Kyoto?",
+        "Is Ken visit Kyoto?",
+        "Does Ken visit Kyoto?"
+      ],
+      "answerIndex": 3,
+      "explanation": "一般動詞の現在の疑問文は Do / Does を文の初めに置く。主語が3人称単数なので Does。",
+      "id": "english_gd_negq_250",
+      "unit": "english.eng.grammar.tense.simple",
+      "unitLocked": true,
+      "category": "usage"
+    }
+  ]
+}

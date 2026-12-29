@@ -1,0 +1,152 @@
+{
+  "setId": "math_gd_integbasic",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 x^4 dx を求めよ。",
+      "numeric": {
+        "value": 48.6
+      },
+      "explanation": "[x^5/5] を 0 から 3 まで：243/5。",
+      "id": "math_gd_integbasic_001",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 x^3 dx を求めよ。",
+      "numeric": {
+        "value": 4.0
+      },
+      "explanation": "[x^4/4] を 0 から 2 まで：4。",
+      "id": "math_gd_integbasic_002",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 x^1 dx を求めよ。",
+      "numeric": {
+        "value": 0.5
+      },
+      "explanation": "[x^2/2] を 0 から 1 まで：1/2。",
+      "id": "math_gd_integbasic_003",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 x^4 dx を求めよ。",
+      "numeric": {
+        "value": 0.2
+      },
+      "explanation": "[x^5/5] を 0 から 1 まで：1/5。",
+      "id": "math_gd_integbasic_004",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 x^3 dx を求めよ。",
+      "numeric": {
+        "value": 20.25
+      },
+      "explanation": "[x^4/4] を 0 から 3 まで：81/4。",
+      "id": "math_gd_integbasic_005",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 x^4 dx を求めよ。",
+      "numeric": {
+        "value": 6.4
+      },
+      "explanation": "[x^5/5] を 0 から 2 まで：32/5。",
+      "id": "math_gd_integbasic_006",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 x^1 dx を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "[x^2/2] を 0 から 2 まで：2。",
+      "id": "math_gd_integbasic_007",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^2 x^2 dx を求めよ。",
+      "numeric": {
+        "value": 2.6666666666666665
+      },
+      "explanation": "[x^3/3] を 0 から 2 まで：8/3。",
+      "id": "math_gd_integbasic_008",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 x^3 dx を求めよ。",
+      "numeric": {
+        "value": 0.25
+      },
+      "explanation": "[x^4/4] を 0 から 1 まで：1/4。",
+      "id": "math_gd_integbasic_009",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^1 x^2 dx を求めよ。",
+      "numeric": {
+        "value": 0.3333333333333333
+      },
+      "explanation": "[x^3/3] を 0 から 1 まで：1/3。",
+      "id": "math_gd_integbasic_010",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 x^2 dx を求めよ。",
+      "numeric": {
+        "value": 9.0
+      },
+      "explanation": "[x^3/3] を 0 から 3 まで：9。",
+      "id": "math_gd_integbasic_011",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "∫₀^3 x^1 dx を求めよ。",
+      "numeric": {
+        "value": 4.5
+      },
+      "explanation": "[x^2/2] を 0 から 3 まで：9/2。",
+      "id": "math_gd_integbasic_012",
+      "unit": "math.m3.integ.method.basic",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

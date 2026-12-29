@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_speed",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "312 m の距離を 13 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 24.0,
+        "tolerance": 0.240000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 312 ÷ 13 = 24 m/s。",
+      "id": "science_gd_speed_001",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "162 m の距離を 9 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 18.0,
+        "tolerance": 0.180000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 162 ÷ 9 = 18 m/s。",
+      "id": "science_gd_speed_002",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "220 m の距離を 10 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 22.0,
+        "tolerance": 0.220000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 220 ÷ 10 = 22 m/s。",
+      "id": "science_gd_speed_003",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "180 m の距離を 18 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 180 ÷ 18 = 10 m/s。",
+      "id": "science_gd_speed_004",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "40 m の距離を 5 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 8.0,
+        "tolerance": 0.080000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 40 ÷ 5 = 8 m/s。",
+      "id": "science_gd_speed_005",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "156 m の距離を 13 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 12.0,
+        "tolerance": 0.120000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 156 ÷ 13 = 12 m/s。",
+      "id": "science_gd_speed_006",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "160 m の距離を 16 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 10.0,
+        "tolerance": 0.100000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 160 ÷ 16 = 10 m/s。",
+      "id": "science_gd_speed_007",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "18 m の距離を 9 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 2.0,
+        "tolerance": 0.020000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 18 ÷ 9 = 2 m/s。",
+      "id": "science_gd_speed_008",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "156 m の距離を 12 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 13.0,
+        "tolerance": 0.130000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 156 ÷ 12 = 13 m/s。",
+      "id": "science_gd_speed_009",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "90 m の距離を 15 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 90 ÷ 15 = 6 m/s。",
+      "id": "science_gd_speed_010",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "66 m の距離を 3 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 22.0,
+        "tolerance": 0.220000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 66 ÷ 3 = 22 m/s。",
+      "id": "science_gd_speed_011",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "128 m の距離を 8 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 16.0,
+        "tolerance": 0.160000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 128 ÷ 8 = 16 m/s。",
+      "id": "science_gd_speed_012",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "161 m の距離を 7 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 23.0,
+        "tolerance": 0.230000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 161 ÷ 7 = 23 m/s。",
+      "id": "science_gd_speed_013",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "252 m の距離を 12 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 21.0,
+        "tolerance": 0.210000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 252 ÷ 12 = 21 m/s。",
+      "id": "science_gd_speed_014",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "108 m の距離を 6 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 18.0,
+        "tolerance": 0.180000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 108 ÷ 6 = 18 m/s。",
+      "id": "science_gd_speed_015",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "84 m の距離を 14 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 6.0,
+        "tolerance": 0.060000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 84 ÷ 14 = 6 m/s。",
+      "id": "science_gd_speed_016",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "330 m の距離を 15 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 22.0,
+        "tolerance": 0.220000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 330 ÷ 15 = 22 m/s。",
+      "id": "science_gd_speed_017",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "45 m の距離を 5 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 9.0,
+        "tolerance": 0.090000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 45 ÷ 5 = 9 m/s。",
+      "id": "science_gd_speed_018",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "125 m の距離を 5 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 25.0,
+        "tolerance": 0.250000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 125 ÷ 5 = 25 m/s。",
+      "id": "science_gd_speed_019",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "77 m の距離を 7 s で進んだ。平均の速さは何 m/s か。",
+      "numeric": {
+        "value": 11.0,
+        "tolerance": 0.110000001,
+        "unit": "m/s"
+      },
+      "explanation": "速さ = 距離 ÷ 時間 = 77 ÷ 7 = 11 m/s。",
+      "id": "science_gd_speed_020",
+      "unit": "science.physics.mechanics.kinematics.velocity",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

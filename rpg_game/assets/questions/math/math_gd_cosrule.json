@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_cosrule",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 3、b = 7、C = 60° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 37.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 9 + 49 − 2·3·7·cos60° = 37。",
+      "id": "math_gd_cosrule_001",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 3、b = 5、C = 60° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 19.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 9 + 25 − 2·3·5·cos60° = 19。",
+      "id": "math_gd_cosrule_002",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 4、b = 9、C = 120° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 133.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 16 + 81 − 2·4·9·cos120° = 133。",
+      "id": "math_gd_cosrule_003",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 9、b = 9、C = 120° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 243.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 81 + 81 − 2·9·9·cos120° = 243。",
+      "id": "math_gd_cosrule_004",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 8、b = 9、C = 60° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 73.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 64 + 81 − 2·8·9·cos60° = 73。",
+      "id": "math_gd_cosrule_005",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 6、b = 7、C = 120° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 127.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 36 + 49 − 2·6·7·cos120° = 127。",
+      "id": "math_gd_cosrule_006",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 2、b = 7、C = 90° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 53.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 4 + 49 − 2·2·7·cos90° = 53。",
+      "id": "math_gd_cosrule_007",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 3、b = 8、C = 60° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 49.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 9 + 64 − 2·3·8·cos60° = 49。",
+      "id": "math_gd_cosrule_008",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 9、b = 2、C = 90° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 85.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 81 + 4 − 2·9·2·cos90° = 85。",
+      "id": "math_gd_cosrule_009",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 9、b = 6、C = 60° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 63.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 81 + 36 − 2·9·6·cos60° = 63。",
+      "id": "math_gd_cosrule_010",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 6、b = 9、C = 90° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 117.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 36 + 81 − 2·6·9·cos90° = 117。",
+      "id": "math_gd_cosrule_011",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 4、b = 3、C = 120° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 37.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 16 + 9 − 2·4·3·cos120° = 37。",
+      "id": "math_gd_cosrule_012",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 8、b = 3、C = 90° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 73.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 64 + 9 − 2·8·3·cos90° = 73。",
+      "id": "math_gd_cosrule_013",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 6、b = 8、C = 120° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 148.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 36 + 64 − 2·6·8·cos120° = 148。",
+      "id": "math_gd_cosrule_014",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 5、b = 3、C = 90° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 34.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 25 + 9 − 2·5·3·cos90° = 34。",
+      "id": "math_gd_cosrule_015",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 7、b = 9、C = 90° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 130.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 49 + 81 − 2·7·9·cos90° = 130。",
+      "id": "math_gd_cosrule_016",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 5、b = 2、C = 90° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 29.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 25 + 4 − 2·5·2·cos90° = 29。",
+      "id": "math_gd_cosrule_017",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 3、b = 6、C = 90° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 45.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 9 + 36 − 2·3·6·cos90° = 45。",
+      "id": "math_gd_cosrule_018",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 7、b = 5、C = 90° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 74.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 49 + 25 − 2·7·5·cos90° = 74。",
+      "id": "math_gd_cosrule_019",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 8、b = 6、C = 60° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 52.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 64 + 36 − 2·8·6·cos60° = 52。",
+      "id": "math_gd_cosrule_020",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 5、b = 3、C = 60° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 19.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 25 + 9 − 2·5·3·cos60° = 19。",
+      "id": "math_gd_cosrule_021",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 8、b = 3、C = 120° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 97.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 64 + 9 − 2·8·3·cos120° = 97。",
+      "id": "math_gd_cosrule_022",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 3、b = 2、C = 60° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 7.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 9 + 4 − 2·3·2·cos60° = 7。",
+      "id": "math_gd_cosrule_023",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 8、b = 4、C = 120° のとき、c² を求めよ。",
+      "numeric": {
+        "value": 112.0
+      },
+      "explanation": "c² = a² + b² − 2ab cos C = 64 + 16 − 2·8·4·cos120° = 112。",
+      "id": "math_gd_cosrule_024",
+      "unit": "math.m1.trig.solve.cosine",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

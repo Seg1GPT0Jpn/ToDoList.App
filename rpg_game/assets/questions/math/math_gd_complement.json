@@ -1,0 +1,53 @@
+{
+  "setId": "math_gd_complement",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "prompt": "硬貨を2回投げるとき、少なくとも1回表が出る確率は？",
+      "choices": [
+        "3/4（2）",
+        "1/2",
+        "1/4",
+        "3/4"
+      ],
+      "answerIndex": 3,
+      "explanation": "「1回も表が出ない」確率 1/4 を 1 から引く。",
+      "id": "math_gd_complement_001",
+      "unit": "math.ma.prob.probability.complement",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "硬貨を4回投げるとき、少なくとも1回表が出る確率は？",
+      "choices": [
+        "1/4",
+        "15/16",
+        "1/2",
+        "1/16"
+      ],
+      "answerIndex": 1,
+      "explanation": "「1回も表が出ない」確率 1/16 を 1 から引く。",
+      "id": "math_gd_complement_002",
+      "unit": "math.ma.prob.probability.complement",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "prompt": "硬貨を3回投げるとき、少なくとも1回表が出る確率は？",
+      "choices": [
+        "1/2",
+        "1/8",
+        "7/8",
+        "3/8"
+      ],
+      "answerIndex": 2,
+      "explanation": "「1回も表が出ない」確率 1/8 を 1 から引く。",
+      "id": "math_gd_complement_003",
+      "unit": "math.ma.prob.probability.complement",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

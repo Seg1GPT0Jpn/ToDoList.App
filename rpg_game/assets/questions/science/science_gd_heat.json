@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_heat",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "水 400 g の温度を 39 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 65520.0,
+        "tolerance": 655.200000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 400×4.2×39 = 65520。",
+      "id": "science_gd_heat_001",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 100 g の温度を 32 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 13440.0,
+        "tolerance": 134.400000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 100×4.2×32 = 13440。",
+      "id": "science_gd_heat_002",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 150 g の温度を 4 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 2520.0,
+        "tolerance": 25.200000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 150×4.2×4 = 2520。",
+      "id": "science_gd_heat_003",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 950 g の温度を 19 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 75810.0,
+        "tolerance": 758.100000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 950×4.2×19 = 75810。",
+      "id": "science_gd_heat_004",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 200 g の温度を 33 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 27720.0,
+        "tolerance": 277.200000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 200×4.2×33 = 27720。",
+      "id": "science_gd_heat_005",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 350 g の温度を 4 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 5880.0,
+        "tolerance": 58.800000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 350×4.2×4 = 5880。",
+      "id": "science_gd_heat_006",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 950 g の温度を 11 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 43890.0,
+        "tolerance": 438.900000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 950×4.2×11 = 43890。",
+      "id": "science_gd_heat_007",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 1000 g の温度を 12 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 50400.0,
+        "tolerance": 504.000000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 1000×4.2×12 = 50400。",
+      "id": "science_gd_heat_008",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 450 g の温度を 31 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 58590.0,
+        "tolerance": 585.900000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 450×4.2×31 = 58590。",
+      "id": "science_gd_heat_009",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 500 g の温度を 36 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 75600.0,
+        "tolerance": 756.000000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 500×4.2×36 = 75600。",
+      "id": "science_gd_heat_010",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 800 g の温度を 10 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 33600.0,
+        "tolerance": 336.000000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 800×4.2×10 = 33600。",
+      "id": "science_gd_heat_011",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 900 g の温度を 40 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 151200.0,
+        "tolerance": 1512.000000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 900×4.2×40 = 151200。",
+      "id": "science_gd_heat_012",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 800 g の温度を 23 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 77280.0,
+        "tolerance": 772.8000000010001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 800×4.2×23 = 77280。",
+      "id": "science_gd_heat_013",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 750 g の温度を 4 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 12600.0,
+        "tolerance": 126.000000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 750×4.2×4 = 12600。",
+      "id": "science_gd_heat_014",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 800 g の温度を 14 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 47040.0,
+        "tolerance": 470.400000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 800×4.2×14 = 47040。",
+      "id": "science_gd_heat_015",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 700 g の温度を 19 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 55860.0,
+        "tolerance": 558.600000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 700×4.2×19 = 55860。",
+      "id": "science_gd_heat_016",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 900 g の温度を 25 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 94500.0,
+        "tolerance": 945.000000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 900×4.2×25 = 94500。",
+      "id": "science_gd_heat_017",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 250 g の温度を 28 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 29400.0,
+        "tolerance": 294.000000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 250×4.2×28 = 29400。",
+      "id": "science_gd_heat_018",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 700 g の温度を 10 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 29400.0,
+        "tolerance": 294.000000001,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 700×4.2×10 = 29400。",
+      "id": "science_gd_heat_019",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 950 g の温度を 4 K 上げるのに必要な熱量は何 J か（水の比熱 4.2 J/(g·K)）。",
+      "numeric": {
+        "value": 15960.0,
+        "tolerance": 159.60000000099998,
+        "unit": "J"
+      },
+      "explanation": "Q = mcΔT = 950×4.2×4 = 15960。",
+      "id": "science_gd_heat_020",
+      "unit": "science.physics.thermo.heat.capacity",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

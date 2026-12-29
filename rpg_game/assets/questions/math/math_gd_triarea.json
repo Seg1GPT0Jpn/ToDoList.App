@@ -1,0 +1,296 @@
+{
+  "setId": "math_gd_triarea",
+  "worldId": "math",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 4、b = 6、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 6.0
+      },
+      "explanation": "S = ½ab sin C = ½·4·6·sin30° = 6。",
+      "id": "math_gd_triarea_001",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 6、b = 8、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 12.0
+      },
+      "explanation": "S = ½ab sin C = ½·6·8·sin30° = 12。",
+      "id": "math_gd_triarea_002",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 2、b = 5、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 2.5
+      },
+      "explanation": "S = ½ab sin C = ½·2·5·sin30° = 5/2。",
+      "id": "math_gd_triarea_003",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 9、b = 6、C = 90° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 27.0
+      },
+      "explanation": "S = ½ab sin C = ½·9·6·sin90° = 27。",
+      "id": "math_gd_triarea_004",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 10、b = 5、C = 150° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 12.5
+      },
+      "explanation": "S = ½ab sin C = ½·10·5·sin150° = 25/2。",
+      "id": "math_gd_triarea_005",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 8、b = 9、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 18.0
+      },
+      "explanation": "S = ½ab sin C = ½·8·9·sin30° = 18。",
+      "id": "math_gd_triarea_006",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 7、b = 11、C = 150° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 19.25
+      },
+      "explanation": "S = ½ab sin C = ½·7·11·sin150° = 77/4。",
+      "id": "math_gd_triarea_007",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 4、b = 5、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 5.0
+      },
+      "explanation": "S = ½ab sin C = ½·4·5·sin30° = 5。",
+      "id": "math_gd_triarea_008",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 5、b = 2、C = 150° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 2.5
+      },
+      "explanation": "S = ½ab sin C = ½·5·2·sin150° = 5/2。",
+      "id": "math_gd_triarea_009",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 2、b = 3、C = 150° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 1.5
+      },
+      "explanation": "S = ½ab sin C = ½·2·3·sin150° = 3/2。",
+      "id": "math_gd_triarea_010",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 2、b = 11、C = 90° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 11.0
+      },
+      "explanation": "S = ½ab sin C = ½·2·11·sin90° = 11。",
+      "id": "math_gd_triarea_011",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 3、b = 8、C = 90° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 12.0
+      },
+      "explanation": "S = ½ab sin C = ½·3·8·sin90° = 12。",
+      "id": "math_gd_triarea_012",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 2、b = 4、C = 150° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 2.0
+      },
+      "explanation": "S = ½ab sin C = ½·2·4·sin150° = 2。",
+      "id": "math_gd_triarea_013",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 11、b = 4、C = 150° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 11.0
+      },
+      "explanation": "S = ½ab sin C = ½·11·4·sin150° = 11。",
+      "id": "math_gd_triarea_014",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 6、b = 11、C = 90° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 33.0
+      },
+      "explanation": "S = ½ab sin C = ½·6·11·sin90° = 33。",
+      "id": "math_gd_triarea_015",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 5、b = 5、C = 90° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 12.5
+      },
+      "explanation": "S = ½ab sin C = ½·5·5·sin90° = 25/2。",
+      "id": "math_gd_triarea_016",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 9、b = 9、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 20.25
+      },
+      "explanation": "S = ½ab sin C = ½·9·9·sin30° = 81/4。",
+      "id": "math_gd_triarea_017",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 8、b = 2、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 4.0
+      },
+      "explanation": "S = ½ab sin C = ½·8·2·sin30° = 4。",
+      "id": "math_gd_triarea_018",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 9、b = 7、C = 90° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 31.5
+      },
+      "explanation": "S = ½ab sin C = ½·9·7·sin90° = 63/2。",
+      "id": "math_gd_triarea_019",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 4、b = 12、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 12.0
+      },
+      "explanation": "S = ½ab sin C = ½·4·12·sin30° = 12。",
+      "id": "math_gd_triarea_020",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 3、b = 4、C = 150° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 3.0
+      },
+      "explanation": "S = ½ab sin C = ½·3·4·sin150° = 3。",
+      "id": "math_gd_triarea_021",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 2、b = 5、C = 150° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 2.5
+      },
+      "explanation": "S = ½ab sin C = ½·2·5·sin150° = 5/2。",
+      "id": "math_gd_triarea_022",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 9、b = 3、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 6.75
+      },
+      "explanation": "S = ½ab sin C = ½·9·3·sin30° = 27/4。",
+      "id": "math_gd_triarea_023",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "△ABC で a = 7、b = 12、C = 30° のとき、面積を求めよ。",
+      "numeric": {
+        "value": 21.0
+      },
+      "explanation": "S = ½ab sin C = ½·7·12·sin30° = 21。",
+      "id": "math_gd_triarea_024",
+      "unit": "math.m1.trig.solve.area",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}

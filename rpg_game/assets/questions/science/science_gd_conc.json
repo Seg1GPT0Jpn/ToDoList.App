@@ -1,0 +1,288 @@
+{
+  "setId": "science_gd_conc",
+  "worldId": "science",
+  "origin": "original",
+  "version": 1,
+  "questions": [
+    {
+      "format": "numeric",
+      "prompt": "NaOH 40 g を水に溶かして 250 mL にした。モル濃度は何 mol/L か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "mol/L"
+      },
+      "explanation": "1 mol ÷ 0.25 L = 4。",
+      "id": "science_gd_conc_001",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 120 g に食塩 70 g を溶かした。質量パーセント濃度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 36.8421,
+        "tolerance": 0.3684210010000001,
+        "unit": "%"
+      },
+      "explanation": "70 ÷ (70 + 120) × 100 ≒ 36.8。",
+      "id": "science_gd_conc_002",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol/L の NaOH 水溶液 500 mL に含まれる溶質は何 mol か。",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "0.2 × 0.5 = 0.1。",
+      "id": "science_gd_conc_003",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 mol/L の NaCl 水溶液 200 mL に含まれる溶質は何 mol か。",
+      "numeric": {
+        "value": 0.2,
+        "tolerance": 0.002000001,
+        "unit": "mol"
+      },
+      "explanation": "1 × 0.2 = 0.2。",
+      "id": "science_gd_conc_004",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 130 g に食塩 95 g を溶かした。質量パーセント濃度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 42.2222,
+        "tolerance": 0.42222200100000007,
+        "unit": "%"
+      },
+      "explanation": "95 ÷ (95 + 130) × 100 ≒ 42.2。",
+      "id": "science_gd_conc_005",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NaOH 40 g を水に溶かして 1000 mL にした。モル濃度は何 mol/L か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "mol/L"
+      },
+      "explanation": "1 mol ÷ 1 L = 1。",
+      "id": "science_gd_conc_006",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.5 mol/L の C₆H₁₂O₆ 水溶液 200 mL に含まれる溶質は何 mol か。",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "0.5 × 0.2 = 0.1。",
+      "id": "science_gd_conc_007",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol/L の NaCl 水溶液 1000 mL に含まれる溶質は何 mol か。",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "0.1 × 1 = 0.1。",
+      "id": "science_gd_conc_008",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol/L の C₆H₁₂O₆ 水溶液 200 mL に含まれる溶質は何 mol か。",
+      "numeric": {
+        "value": 0.02,
+        "tolerance": 0.000200001,
+        "unit": "mol"
+      },
+      "explanation": "0.1 × 0.2 = 0.02。",
+      "id": "science_gd_conc_009",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "C₆H₁₂O₆ 18 g を水に溶かして 250 mL にした。モル濃度は何 mol/L か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 0.4,
+        "tolerance": 0.004000001,
+        "unit": "mol/L"
+      },
+      "explanation": "0.1 mol ÷ 0.25 L = 0.4。",
+      "id": "science_gd_conc_010",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 220 g に食塩 95 g を溶かした。質量パーセント濃度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 30.1587,
+        "tolerance": 0.301587001,
+        "unit": "%"
+      },
+      "explanation": "95 ÷ (95 + 220) × 100 ≒ 30.2。",
+      "id": "science_gd_conc_011",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.1 mol/L の NaCl 水溶液 500 mL に含まれる溶質は何 mol か。",
+      "numeric": {
+        "value": 0.05,
+        "tolerance": 0.000500001,
+        "unit": "mol"
+      },
+      "explanation": "0.1 × 0.5 = 0.05。",
+      "id": "science_gd_conc_012",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NaCl 5.85 g を水に溶かして 100 mL にした。モル濃度は何 mol/L か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 1.0,
+        "tolerance": 0.010000001,
+        "unit": "mol/L"
+      },
+      "explanation": "0.1 mol ÷ 0.1 L = 1。",
+      "id": "science_gd_conc_013",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NaCl 58.5 g を水に溶かして 250 mL にした。モル濃度は何 mol/L か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 4.0,
+        "tolerance": 0.040000001,
+        "unit": "mol/L"
+      },
+      "explanation": "1 mol ÷ 0.25 L = 4。",
+      "id": "science_gd_conc_014",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 mol/L の NaCl 水溶液 250 mL に含まれる溶質は何 mol か。",
+      "numeric": {
+        "value": 0.25,
+        "tolerance": 0.002500001,
+        "unit": "mol"
+      },
+      "explanation": "1 × 0.25 = 0.25。",
+      "id": "science_gd_conc_015",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "KCl 14.9 g を水に溶かして 1000 mL にした。モル濃度は何 mol/L か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 0.2,
+        "tolerance": 0.002000001,
+        "unit": "mol/L"
+      },
+      "explanation": "0.2 mol ÷ 1 L = 0.2。",
+      "id": "science_gd_conc_016",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "0.2 mol/L の KCl 水溶液 500 mL に含まれる溶質は何 mol か。",
+      "numeric": {
+        "value": 0.1,
+        "tolerance": 0.001000001,
+        "unit": "mol"
+      },
+      "explanation": "0.2 × 0.5 = 0.1。",
+      "id": "science_gd_conc_017",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "NaOH 40 g を水に溶かして 200 mL にした。モル濃度は何 mol/L か。（原子量 H=1, C=12, N=14, O=16, Na=23, Mg=24, S=32, Cl=35.5, K=39, Ca=40）",
+      "numeric": {
+        "value": 5.0,
+        "tolerance": 0.050000001,
+        "unit": "mol/L"
+      },
+      "explanation": "1 mol ÷ 0.2 L = 5。",
+      "id": "science_gd_conc_018",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "1 mol/L の NaOH 水溶液 250 mL に含まれる溶質は何 mol か。",
+      "numeric": {
+        "value": 0.25,
+        "tolerance": 0.002500001,
+        "unit": "mol"
+      },
+      "explanation": "1 × 0.25 = 0.25。",
+      "id": "science_gd_conc_019",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    },
+    {
+      "format": "numeric",
+      "prompt": "水 340 g に食塩 25 g を溶かした。質量パーセント濃度は何 % か（小数第1位まで）。",
+      "numeric": {
+        "value": 6.8493,
+        "tolerance": 0.06849300100000001,
+        "unit": "%"
+      },
+      "explanation": "25 ÷ (25 + 340) × 100 ≒ 6.8。",
+      "id": "science_gd_conc_020",
+      "unit": "science.chemistry.change.mole.concentration",
+      "unitLocked": true,
+      "category": "calculation"
+    }
+  ]
+}
