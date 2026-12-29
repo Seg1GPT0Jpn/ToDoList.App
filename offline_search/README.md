@@ -6,7 +6,9 @@
 
 - `v1/manifest.json`：ファイルの一覧・件数・出どころ
 - 基本（`wiki-*` `wikt-*` `ejdict-*` `docs-*`）：はじめにダウンロードするもの
-- すべての記事（`more-00` 〜 `more-63`）：あとから入れられる、のこりの記事の見出しと1文
+- すべての記事（`more-00` 〜 `more-63`）：あとから入れられる、のこりの記事の見出しと1文。
+  リダイレクト（別名・「作品#登場人物」などの節へのリンク）と、登場人物の一覧・ポケモンの一覧から取り出した
+  キャラクター（1人ずつ・1匹ずつの説明）もここに入っています（`tools/offline_search/extract_characters.py` → `add_aliases.py`）
 
 ファイルは gzip した UTF-8 のテキスト（1行1項目）です。形は `rpg_game/lib/src/search/offline_search.dart` の説明を見てください。
 
@@ -14,7 +16,7 @@
 
 | データ | 出どころ | ライセンス |
 | --- | --- | --- |
-| 百科事典（`wiki-*` `more-*`） | ウィキペディア日本語版（2025年12月29日のダンプ）。記事の冒頭・別名・読み・分類・出典のリンク、言語間リンク（外国語の題名） | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)。著作者はウィキペディアの各記事の執筆者 |
+| 百科事典（`wiki-*` `more-*`） | ウィキペディア日本語版（2025年12月29日のダンプ）。記事の冒頭・別名・読み・分類・出典のリンク、言語間リンク（外国語の題名）、リダイレクト、登場人物の節の説明 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)。著作者はウィキペディアの各記事の執筆者 |
 | 辞書（`wikt-*`） | ウィクショナリー日本語版（2025年12月29日のダンプ） | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) |
 | 英和辞典（`ejdict-*`） | [EJDict-hand](https://github.com/kujirahand/EJDict) | パブリックドメイン（CC0） |
 | 一次資料（`docs-*`）日本国憲法 | [e-Gov 法令検索](https://laws.e-gov.go.jp/)（デジタル庁） | 法令は著作権の対象外（著作権法第13条） |

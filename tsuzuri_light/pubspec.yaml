@@ -21,6 +21,7 @@ dependencies:
   # つづりクエストの画面・保存・同期をそのまま部品として使う（同じ記録を読み書きする）
   rpg_game_app:
     path: ../rpg_game_app
+  pdf: ^3.14.0
 
 dev_dependencies:
   flutter_test:

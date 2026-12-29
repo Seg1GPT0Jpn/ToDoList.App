@@ -26,3 +26,4 @@ export 'src/weather.dart';
 export 'src/weather_page.dart' show WeatherToolPage;
 export 'src/office/model.dart' show OfficeKind;
 export 'src/office/office_list_page.dart' show OfficeListPage;
+export 'src/office/save_file.dart' show exportFile;

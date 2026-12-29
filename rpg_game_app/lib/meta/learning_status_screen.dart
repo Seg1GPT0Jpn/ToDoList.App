@@ -7,6 +7,7 @@ import '../app/theme.dart';
 import '../art/paper.dart';
 import '../app/practice.dart';
 import '../study/comprehensive_exam_screen.dart';
+import '../study/weak_test_screen.dart';
 import 'curriculum_map_screen.dart';
 import 'growth_screen.dart';
 import 'question_library_screen.dart';
@@ -129,6 +130,23 @@ class LearningStatusScreen extends StatelessWidget {
                       MaterialPageRoute<void>(
                         builder: (_) =>
                             const ComprehensiveExamScreen(subject: 'math'),
+                      ),
+                    ),
+                  ),
+                ),
+                Card(
+                  margin: const EdgeInsets.only(top: 8),
+                  child: ListTile(
+                    leading: const Icon(
+                      Icons.fact_check_outlined,
+                      color: TsuzuriColors.stamp,
+                    ),
+                    title: const Text('苦手克服小テスト'),
+                    subtitle: const Text('苦手な単元から出題。アプリで解く（敵なし）か、紙のテスト（PDF）で'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => const WeakTestScreen(),
                       ),
                     ),
                   ),

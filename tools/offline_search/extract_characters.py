@@ -130,10 +130,12 @@ def parse(title, text, frag=None):
     out = []
     lines = text.split('\n')
     # 「;名前」の書き方があれば、見出しは「学校」「チーム」などのまとまりなので使わない
-    use_heads = not any(ln.startswith(';') for ln in lines)
+    poke = 'ポケモン' in title and '一覧' in title
+    # ポケモンの一覧は1匹ずつ見出し（「;」は分類・タイプなどの項目）
+    use_heads = poke or not any(ln.startswith(';') for ln in lines)
     for i, ln in enumerate(lines):
         head = None
-        if ln.startswith(';'):
+        if ln.startswith(';') and not poke:
             head = ln[1:]
             if ':' in head and not head.startswith('{{'):
                 head, _, rest = head.partition(':')
@@ -149,7 +151,7 @@ def parse(title, text, frag=None):
                     desc = cand
                 j += 1
         else:
-            m = re.match(r'^(={3,5})\s*(.+?)\s*\1\s*$', ln)
+            m = re.match(r'^(={2,5})\s*(.+?)\s*\1\s*$' if poke else r'^(={3,5})\s*(.+?)\s*\1\s*$', ln)
             if not m or not use_heads:
                 continue
             head = m.group(2)
@@ -158,7 +160,7 @@ def parse(title, text, frag=None):
             while j < len(lines) and not desc.strip():
                 if lines[j].startswith('='):
                     break
-                if not lines[j].startswith(('{', '[[ファイル', '[[File', '[[画像', '*', '|')):
+                if not lines[j].startswith(('{', '}', '[[ファイル', '[[File', '[[画像', '*', '|')):
                     desc = lines[j].lstrip(':')
                 j += 1
         if head is None:
@@ -167,8 +169,26 @@ def parse(title, text, frag=None):
         if not name or len(name) > 24 or len(name) < 2 or NAME_BAD.search(name):
             continue
         lead = first_sentence(desc)
-        if 'ポケモン' in title and '一覧' in title:
-            out.append((name, reading, f'ポケモンの1種。{lead}'.rstrip()))
+        if poke:
+            info = {}
+            for k in range(i + 1, min(i + 40, len(lines))):
+                if lines[k].startswith('='):
+                    break
+                fm = re.match(r'^\|\s*(No|分類|タイプ2?)\s*=\s*(.*?)\s*$', lines[k])
+                if fm and fm.group(2):
+                    info[fm.group(1)] = strip(fm.group(2)).replace('本文参照', '').strip('・ ')
+            if not info:
+                continue
+            kind = '・'.join(x for x in (info.get('タイプ'), info.get('タイプ2')) if x)
+            pre = 'ポケモンの1種'
+            if info.get('No'):
+                pre += f'（全国図鑑No.{info["No"]}）'
+            pre += '。'
+            if info.get('分類'):
+                pre += f'{info["分類"]}。'
+            if kind:
+                pre += f'タイプは{kind}。'
+            out.append((name, reading, f'{pre}{lead}'.rstrip()))
         else:
             out.append((name, reading, f'『{work}』の登場人物。{lead}'.rstrip()))
     return out
