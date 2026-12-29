@@ -27,6 +27,7 @@ import 'question_library_screen.dart';
 import 'review_tower_screen.dart';
 import 'settings_screen.dart';
 import 'story_screen.dart';
+import 'tool_screens.dart';
 
 /// ホームの下の6つのまとまり
 enum HomeSection {
@@ -45,7 +46,12 @@ enum HomeSection {
     Color(0xFFD9822B),
   ),
   records('記録・設定', 'ステータス・成長・設定', Icons.insights, Color(0xFF4A8C8C)),
-  tools('便利グッズ', 'つづり・おこづかい帳・検索', Icons.handyman_outlined, Color(0xFF8C6D3F));
+  tools(
+    '便利グッズ',
+    'つづり・天気・地図・電卓・翻訳・文書など',
+    Icons.handyman_outlined,
+    Color(0xFF8C6D3F),
+  );
 
   const HomeSection(this.label, this.hint, this.icon, this.color);
   final String label;
@@ -336,6 +342,15 @@ class _HomeSectionsState extends State<HomeSections> {
           description: '金額を押して「使った」「もらった」を押すだけ。ログインなしですぐ使える',
           builder: (_) => const PocketMoneyScreen(),
         ),
+        // 天気・地図・電卓・翻訳・文書・表計算・プレゼン（つづりと同じ道具）
+        for (final k in ToolKind.values)
+          HomeMenuButton(
+            id: 'tool_${k.name}',
+            icon: k.icon,
+            label: k.label,
+            description: k.description,
+            builder: (_) => ToolScreen(k),
+          ),
         // ネットがなくても使える辞書・百科事典・翻訳
         HomeMenuButton(
           id: 'offline_search',

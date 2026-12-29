@@ -78,6 +78,7 @@ import '../weather/weather_home_card.dart';
 import '../what_if/what_if_page.dart';
 import '../workload/workload.dart';
 import '../workload/workload_card.dart';
+import '../tools/tools_card.dart';
 import 'home_brief.dart';
 import '../../planner_firebase.dart';
 import '../../tsuzuri_planner.dart' show PlannerExitButton;
@@ -781,6 +782,11 @@ class _HomePageState extends State<HomePage> {
 
     final header = _Header(now: now, today: today, settings: settings);
 
+    // いちばん下：天気・地図・電卓・翻訳・文書・表計算・プレゼン
+    final tools = ToolsCard(
+      isSchoolDay: (d) => resolver.resolve(d).status == DayStatus.school,
+    );
+
     return LayoutBuilder(
       builder: (context, c) {
         // パソコンの広い画面では、左に「今日」、右に「明日・近日」
@@ -802,6 +808,8 @@ class _HomePageState extends State<HomePage> {
                       Expanded(child: Column(children: laterColumn)),
                     ],
                   ),
+                  gap,
+                  tools,
                 ],
               ),
             ),
@@ -819,6 +827,8 @@ class _HomePageState extends State<HomePage> {
                 ...todayColumn,
                 gap,
                 ...laterColumn,
+                gap,
+                tools,
               ],
             ),
           ),

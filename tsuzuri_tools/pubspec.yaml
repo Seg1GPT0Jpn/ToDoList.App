@@ -1,0 +1,29 @@
+name: tsuzuri_tools
+description: "つづりクエストとつづりで共通に使う便利ツール（天気・地図・電卓・翻訳・文書・表計算・プレゼン）"
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  archive: ^4.0.0
+  flutter_map: ^8.0.0
+  geolocator: ^13.0.0
+  http: ^1.6.0
+  latlong2: ^0.9.1
+  path_provider: ^2.1.5
+  share_plus: ^13.3.0
+  shared_preferences: ^2.5.5
+  url_launcher: ^6.3.2
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
